@@ -28,6 +28,12 @@
 - [野良Xマッチの選択理論](knowledge/theory-synthesis-b05.md)
 - [行動競合の模擬局面（12例）](research/cases-b05.md)
 
+- [資料台帳 batch06・地形と攻撃](research/evidence-b06.md)
+- [追加戦術候補 batch06（48件）](knowledge/common-v3-b06.md)
+- [位置・視点・照準・経路の同時選択](knowledge/theory-synthesis-b06.md)
+- [地形・射撃の模擬局面（12件）](research/cases-b06.md)
+- [既存規則8件の局所監査・修正（原文より優先）](research/audit-b06.md)
+
 ## 現在地
-v2 335登録行 + v3 100候補 + batch02 48候補 + batch03 60候補 + batch04 48候補 + batch05 48候補 = 639登録行。全件が独立知識であるとは限らない。全件の精査・重複排除・映像検証未完。新規候補はE0、映像時刻付きのE3は0件。
+v2 335登録行 + v3 100候補 + batch02 48候補 + batch03 60候補 + batch04 48候補 + batch05 48候補 + batch06 48候補 = 687登録行。全件が独立知識であるとは限らない。全件の精査・重複排除・映像検証未完。batch06で既存8件の局所監査を実施し、修正表を別管理。新規候補はE0、映像時刻付きのE3は0件。
 先に共通戦術の拡張と精査を実施し、決定木はその後。次担当はprotocolとevidenceを読み、未検証の候補を同じIDで更新する。追加資料は出典、取得レベル、対象ブキ、実績の根拠を記録する。
