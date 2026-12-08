@@ -8,6 +8,11 @@
 - [追加戦術知識v3 batch01（100候補）](knowledge/common-v3-b01.md)
 - [資料台帳・動画取得監査](research/evidence-b01.md)
 
+- [資料台帳 batch02・指定noteと海外資料](research/evidence-b02.md)
+- [資料連動型追加候補 batch02（48件）](knowledge/common-v3-b02.md)
+- [共通戦術理論の再整理](knowledge/theory-synthesis-b02.md)
+- [資料収集方針（改訂）](research/source-strategy.md)
+
 ## 現在地
-v2 335登録行 + v3 100候補 = 435登録行。全件が独立知識であるとは限らない。全件の精査・重複排除・映像検証未完。新規候補はE0、映像時刻付きのE3は0件。
+v2 335登録行 + v3 100候補 + batch02 48候補 = 483登録行。全件が独立知識であるとは限らない。全件の精査・重複排除・映像検証未完。新規候補はE0、映像時刻付きのE3は0件。
 先に共通戦術の拡張と精査を実施し、決定木はその後。次担当はprotocolとevidenceを読み、未検証の候補を同じIDで更新する。追加資料は出典、取得レベル、対象ブキ、実績の根拠を記録する。
