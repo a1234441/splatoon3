@@ -2,7 +2,15 @@
 
 勝つための行動選択を体系化する研究。XP5000を目標とするが保証しない。
 
-## 統合版（優先して読む）
+## 共通理論 v2（最優先）
+- [共通戦術教科書 v2](knowledge/unified-handbook-v2.md) — 目的・制約・応答、20原理、全段階、行動選択、個別攻略への入力仕様
+- [全19SPの共通戦術表](knowledge/special-tactics-v1.md)
+- [優先75規則の原文監査・11統合クラスタ](research/priority-audit-v2.md)
+- [追加資料](research/evidence-common-v2.md)
+
+共通設計体系 v2 を作成。全735件の原文ID再確認済み。P01/P08/P18の75件は個別原文照合、残り660件の意味監査と映像検証は未完。過去の46規則クラスタ・16局所監査と重複するため加算しない。
+
+## 統合版 v1（履歴）
 - [統合戦術教科書 v1：20原理と一手の判断](knowledge/unified-handbook-v1.md)
 - [試合中の行動判断カード v1](knowledge/action-cards-v1.md)
 - [全735規則の体系別索引](knowledge/rule-crosswalk-v1.md)
