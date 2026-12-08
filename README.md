@@ -5,7 +5,14 @@
 ## 使用ブキ（現行）
 エクスプロッシャー無印（暫定）・スクリュースロッシャーネオの2ブキ。キャンピングシェルターは敵/味方対策のみ。[詳細と履歴の扱い](knowledge/weapon-scope.md)。
 
-## 4ルールの具体化 v1（新規）
+## 全マップ×4ルール v1（文章地形・戦術候補）
+- [100地形ID台帳・スポーンと可動状態](knowledge/maps/registry-v1.md)
+- [エリア25](knowledge/maps/zones-v1.md) / [ヤグラ25](knowledge/maps/tower-v1.md) / [ホコ25](knowledge/maps/rainmaker-v1.md) / [アサリ25](knowledge/maps/clams-v1.md)
+- [マップ資料台帳](research/map-evidence-v1.md)
+
+25ステージ×4ルールの100独立地形IDを登録、ルール固有の文章情報100件と条件付き位置・攻防候補を作成。地形画像の全件照合、スポーン座標・射出範囲・射線・移動時間の実測、2ブキの着弾検証と実戦検証は未完。デカラインエリアの射出範囲差は文章情報を取得。可動ギミックは状態別に管理。全季節のXマッチ採用状況の確定ではない。
+
+## 4ルールの具体化 v1
 - [ルール横断・実行体系](knowledge/rules/README.md)
 - [ガチエリア](knowledge/rules/zones-v1.md) / [ガチヤグラ](knowledge/rules/tower-v1.md) / [ガチホコ](knowledge/rules/rainmaker-v1.md) / [ガチアサリ](knowledge/rules/clams-v1.md)
 - [ルール仕様・出典監査](research/rule-evidence-v1.md)
