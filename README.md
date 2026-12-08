@@ -5,6 +5,13 @@
 ## 使用ブキ（現行）
 エクスプロッシャー無印（暫定）・スクリュースロッシャーネオの2ブキ。キャンピングシェルターは敵/味方対策のみ。[詳細と履歴の扱い](knowledge/weapon-scope.md)。
 
+## 4ルールの具体化 v1（新規）
+- [ルール横断・実行体系](knowledge/rules/README.md)
+- [ガチエリア](knowledge/rules/zones-v1.md) / [ガチヤグラ](knowledge/rules/tower-v1.md) / [ガチホコ](knowledge/rules/rainmaker-v1.md) / [ガチアサリ](knowledge/rules/clams-v1.md)
+- [ルール仕様・出典監査](research/rule-evidence-v1.md)
+
+4ルールの条件付き設計版を作成。各12局面、合計48実行カード。旧P19の52規則を参照し、2ブキに適用。マップ座標・性能数値・映像・実戦勝率は未検証。延長・ペナルティの資料間差を明示し、確定できない値は保留。
+
 ## 共通理論 v3（最優先・現行設計版）
 - [共通戦術教科書 v3](knowledge/unified-handbook-v3.md) — 勝利条件、情報、空間、資源、復帰、集団戦、交戦、行動選択、適応、SP、各段階、ルール・2ブキ入力
 - [実行カードと16局面・18反例チェック](knowledge/decision-policy-v3.md) — 試合中の短い判断ループ、応答分岐、競合条件
