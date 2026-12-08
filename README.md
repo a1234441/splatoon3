@@ -2,7 +2,14 @@
 
 勝つための行動選択を体系化する研究。XP5000を目標とするが保証しない。
 
-## 最初に読む
+## 統合版（優先して読む）
+- [統合戦術教科書 v1：20原理と一手の判断](knowledge/unified-handbook-v1.md)
+- [全735規則の体系別索引](knowledge/rule-crosswalk-v1.md)
+- [代表12統合クラスタ](knowledge/merge-clusters-v1.md)
+- [再調査・動画取得監査 batch08](research/evidence-b08.md)
+- [動画取得・分析仕様](research/video-acquisition-v1.md) / [観察CSV](research/video-observation-template.csv) / [ローカル映像抽出](tools/extract_local_frames.py)
+
+## 過去の知識・根拠
 - [研究仕様と継続手順](research/protocol.md)
 - [既存教科書v2（335登録規則）](archive/handbook-v2.md)
 - [追加戦術知識v3 batch01（100候補）](knowledge/common-v3-b01.md)
@@ -43,4 +50,4 @@
 
 ## 現在地
 v2 335登録行 + v3 100候補 + batch02 48候補 + batch03 60候補 + batch04 48候補 + batch05 48候補 + batch06 48候補 + batch07 48候補 = 735登録行。全件が独立知識であるとは限らない。全件の精査・重複排除・映像検証未完。batch06およびbatch07で既存各8件の局所監査を実施し、修正表を別管理。新規候補はE0、映像時刻付きのE3は0件。
-先に共通戦術の拡張と精査を実施し、決定木はその後。次担当はprotocolとevidenceを読み、未検証の候補を同じIDで更新する。追加資料は出典、取得レベル、対象ブキ、実績の根拠を記録する。
+batch08で全735件の主分類と20原理・代表12クラスタを作成。意味同一性の全件監査は未完。判断手順は試作。件数拡張より統合・根拠・反例・具体的適用を優先。次担当はprotocolとevidenceを読み、未検証の候補を同じIDで更新する。追加資料は出典、取得レベル、対象ブキ、実績の根拠を記録する。
