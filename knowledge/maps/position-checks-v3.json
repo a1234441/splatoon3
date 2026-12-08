@@ -1,7 +1,7 @@
 {
   "schema": "map-position-check-v3",
-  "status": "76 image-space candidate sets; all attack relations UNKNOWN",
-  "source": "research/map-position-audit-v3.md; research/map-position-audit-v3-b02.md; research/map-position-audit-v3-b03.md",
+  "status": "81 image-space candidate sets; all attack relations UNKNOWN",
+  "source": "research/map-position-audit-v3.md; research/map-position-audit-v3-b02.md; research/map-position-audit-v3-b03.md; research/map-position-audit-v3-b04.md",
   "layouts": [
     {
       "id": "M01-Z",
@@ -4790,6 +4790,321 @@
         }
       ],
       "stateNote": "中央マストと両側金網、甲板のゴール。右壁からの跳躍と左迂回を別監視。画像上で近くても金網と甲板の射線・移動は別。"
+    },
+    {
+      "id": "M08-Y",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/thumb/d/d6/S3_Map_Hammerhead_Bridge_Tower_Control_8.0.jpg/800px-S3_Map_Hammerhead_Bridge_Tower_Control_8.0.jpg",
+      "coordinateSystem": "source thumbnail percent top-left origin; approximate, not world coordinate",
+      "positions": {
+        "spawn": "33.6,85.1",
+        "Q": "51.8,51.1",
+        "L1": "55,37",
+        "L2": "64,31",
+        "P1": "43,50",
+        "P2": "45,62",
+        "S1": "43,43",
+        "S2": "56,58",
+        "R": "36,76"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "細長い中央軸と左右の張出し。正面からの長射線と横からの射線を分離。ヤグラ表示は中央付近で、関門までの射線は別に検証。"
+    },
+    {
+      "id": "M10-H",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/thumb/e/ea/S3_Map_Museum_d%27Alfonsino_Rainmaker_8.0.jpg/800px-S3_Map_Museum_d%27Alfonsino_Rainmaker_8.0.jpg",
+      "coordinateSystem": "source thumbnail percent top-left origin; approximate, not world coordinate",
+      "positions": {
+        "spawn": "21.2,76.1",
+        "Q": "50,50.7",
+        "L1": "55,34",
+        "L2": "62,48",
+        "P1": "34,47",
+        "P2": "42,64",
+        "S1": "40,39",
+        "S2": "53,60",
+        "R": "30,70"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "自関門表示42.4,46.9、敵関門57.5,55.1。中央の可動台と左右の接続。台の向きによる移動・帰路を別評価。"
+    },
+    {
+      "id": "M18-Y",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/thumb/a/aa/S3_Map_Manta_Maria_Tower_Control_8.0.jpg/800px-S3_Map_Manta_Maria_Tower_Control_8.0.jpg",
+      "coordinateSystem": "source thumbnail percent top-left origin; approximate, not world coordinate",
+      "positions": {
+        "spawn": "33,85.2",
+        "Q": "51.2,51",
+        "L1": "56,34",
+        "L2": "65,29",
+        "P1": "42,56",
+        "P2": "48,66",
+        "S1": "42,48",
+        "S2": "56,60",
+        "R": "37,76"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "中央の円柱付近に乗員表示。金網下と甲板側の射撃を区別、金網を遮蔽物とはしない。次関門への進行に合わせ地上援護位置を変える。"
+    },
+    {
+      "id": "M19-Y",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/thumb/1/10/S3_Map_Marlin_Airport_Tower_Control_8.0.jpg/800px-S3_Map_Marlin_Airport_Tower_Control_8.0.jpg",
+      "coordinateSystem": "source thumbnail percent top-left origin; approximate, not world coordinate",
+      "positions": {
+        "spawn": "30.1,80.7",
+        "Q": "50,49",
+        "L1": "55,36",
+        "L2": "63,39",
+        "P1": "41,48",
+        "P2": "45,62",
+        "S1": "42,40",
+        "S2": "53,59",
+        "R": "35,72"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "左右の固定床とリフトの接続。通常坂を仮定せず、固定床から乗員への作用と次関門へ移動する出口を確認。"
+    },
+    {
+      "id": "M19-H",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/thumb/2/2f/S3_Map_Marlin_Airport_Rainmaker_8.0.jpg/800px-S3_Map_Marlin_Airport_Rainmaker_8.0.jpg",
+      "coordinateSystem": "source thumbnail percent top-left origin; approximate, not world coordinate",
+      "positions": {
+        "spawn": "30,80.7",
+        "Q": "50,48.9",
+        "L1": "55,36",
+        "L2": "63,39",
+        "P1": "41,48",
+        "P2": "45,62",
+        "S1": "42,40",
+        "S2": "53,59",
+        "R": "35,72"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "自関門45.2,55.1、敵関門54.8,42.7。関門突破前後でリフト作動状態を分け、画像上の近さで通行可としない。"
     }
   ]
 }
