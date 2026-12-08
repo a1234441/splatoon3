@@ -4,6 +4,7 @@
 
 ## 共通理論 v2（最優先）
 - [共通戦術教科書 v2](knowledge/unified-handbook-v2.md) — 目的・制約・応答、20原理、全段階、行動選択、個別攻略への入力仕様
+- [12局面の実行用分岐カード](knowledge/decision-cases-v2.md)
 - [全19SPの共通戦術表](knowledge/special-tactics-v1.md)
 - [優先75規則の原文監査・11統合クラスタ](research/priority-audit-v2.md)
 - [追加資料](research/evidence-common-v2.md)
