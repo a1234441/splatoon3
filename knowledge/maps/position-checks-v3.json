@@ -1,7 +1,7 @@
 {
   "schema": "map-position-check-v3",
-  "status": "all attack relations UNKNOWN; candidates from image-space visual inspection",
-  "source": "research/map-position-audit-v3.md and research/map-position-audit-v3-b02.md",
+  "status": "76 image-space candidate sets; all attack relations UNKNOWN",
+  "source": "research/map-position-audit-v3.md; research/map-position-audit-v3-b02.md; research/map-position-audit-v3-b03.md",
   "layouts": [
     {
       "id": "M01-Z",
@@ -3026,6 +3026,1770 @@
         }
       ],
       "stateNote": "ホコ開始表示は画像上側中央、エリアの2床とは異なる。自関門表示(45,18)(46,34)、自ゴール(17,52)。L1/L2から両関門への射線を確認。中央可動部の位相・持ち手の選択関門で作用点を変更。"
+    },
+    {
+      "id": "M04-Y",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/6/6a/S3_Map_Undertow_Spillway_Tower_Control_7.2.0.jpg",
+      "coordinateSystem": "full source image percent top-left origin, visual approximation; not a world coordinate",
+      "positions": {
+        "spawn": "30,67",
+        "Q": "50.5,52.7",
+        "L1": "54,29",
+        "L2": "65,39",
+        "P1": "40,50",
+        "P2": "47,66",
+        "S1": "43,45",
+        "S2": "54,61",
+        "R": "35,70"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "中央の低地を囲む壁と階段。L1は画像上の中央寄り高所候補、L2は右上の段差付近。P1は左階段脇、P2は下側階段の手前。進むヤグラへの作用と階段での露出を別判定する。"
+    },
+    {
+      "id": "M06-Y",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/2/2b/S3_Map_Brinewater_Springs_Tower_Control_8.0.jpg",
+      "coordinateSystem": "full source image percent top-left origin, visual approximation; not a world coordinate",
+      "positions": {
+        "spawn": "32.5,85.3",
+        "Q": "50,50.9",
+        "L1": "53,32",
+        "L2": "61,24",
+        "P1": "43,57",
+        "P2": "53,64",
+        "S1": "40,47",
+        "S2": "59,57",
+        "R": "42,76"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "中央と上下の坂・壁。P1は画像左側の壁近く、P2は坂手前。L1中央寄りとL2奥の高所で露出を比較。乗員の進行で狙いを次関門に変える。"
+    },
+    {
+      "id": "M09-C",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/2/24/S3_Map_Wahoo_World_Clam_Blitz_3.0.jpg",
+      "coordinateSystem": "full source image percent top-left origin, visual approximation; not a world coordinate",
+      "positions": {
+        "spawn": "28.1,77.8",
+        "Q": "38.1,61.8;62,32.1",
+        "L1": "54,28",
+        "L2": "64,38",
+        "P1": "36,49",
+        "P2": "47,67",
+        "S1": "42,54",
+        "S2": "52,58",
+        "R": "33,77"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "円形中央と橋・湾曲壁。自ゴールは画像左下の内周。橋の状態を確認し、P1の外周側とP2のゴール側遮蔽を比較。回転床の位相は一枚では決めない。"
+    },
+    {
+      "id": "M11-Y",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/1/16/S3_Map_Lemuria_Hub_Tower_Control.png",
+      "coordinateSystem": "full source image percent top-left origin, visual approximation; not a world coordinate",
+      "positions": {
+        "spawn": "28.3,63.2",
+        "Q": "55,24.7",
+        "L1": "53,21",
+        "L2": "64,34",
+        "P1": "36,40",
+        "P2": "43,48",
+        "S1": "42,40",
+        "S2": "53,49",
+        "R": "32,57"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "表示上のヤグラは上側の中央通路にあり、中央の黄色い輪とは区別。線対称ステージ。左右の階段・可動部の接続を確認し、進行先に合わせP1/P2の作用を比較。"
+    },
+    {
+      "id": "M13-C",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/7/7a/S3_Map_Robo_ROM-en_Clam_Blitz.jpg",
+      "coordinateSystem": "full source image percent top-left origin, visual approximation; not a world coordinate",
+      "positions": {
+        "spawn": "31.8,82",
+        "Q": "41.6,76.6;58.2,29",
+        "L1": "52,39",
+        "L2": "63,39",
+        "P1": "39,64",
+        "P2": "47,66",
+        "S1": "43,52",
+        "S2": "53,62",
+        "R": "36,78"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "細長い中央と両側の折れた通路。P1は左側の角、P2は自ゴール寄りの足場。上層/下層を混同せずゴールへの最後の接近を監視する。"
+    },
+    {
+      "id": "M13-H",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/b/b2/S3_Map_Robo_ROM-en_Rainmaker.jpg",
+      "coordinateSystem": "full source image percent top-left origin, visual approximation; not a world coordinate",
+      "positions": {
+        "spawn": "31.9,83.3",
+        "Q": "49.8,53.1",
+        "L1": "52,39",
+        "L2": "63,38",
+        "P1": "39,63",
+        "P2": "47,64",
+        "S1": "43,48",
+        "S2": "53,61",
+        "R": "36,79"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "自陣側関門表示は約42.3,59.2と49.3,65.8。二経路で必要護衛を変える。L1/L2の高低差とレール接続は実機確認。"
+    },
+    {
+      "id": "M16-C",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/d/d9/S3_Map_MakoMart_Clam_Blitz_3.0.jpg",
+      "coordinateSystem": "full source image percent top-left origin, visual approximation; not a world coordinate",
+      "positions": {
+        "spawn": "37.4,79.4",
+        "Q": "41.3,66.7;58.5,38.9",
+        "L1": "51,36",
+        "L2": "64,39",
+        "P1": "38,56",
+        "P2": "47,69",
+        "S1": "43,49",
+        "S2": "55,62",
+        "R": "40,77"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "陳列台に囲まれた中央と自ゴール。左側低地と右側通路の接近を区別し、ゴールへの最短侵入を止める。旧版の可能性を保持。"
+    },
+    {
+      "id": "M16-Y",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/a/a3/S3_Map_MakoMart_Tower_Control_3.0.jpg",
+      "coordinateSystem": "full source image percent top-left origin, visual approximation; not a world coordinate",
+      "positions": {
+        "spawn": "37.7,79.4",
+        "Q": "50.2,54",
+        "L1": "51,35",
+        "L2": "64,38",
+        "P1": "38,56",
+        "P2": "48,69",
+        "S1": "43,49",
+        "S2": "55,62",
+        "R": "40,77"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "中央ヤグラと両側陳列台。L1/L2が進行先を見ている場合にP1/P2から曲射または横援護を比較。関門位置は別資料で確認。"
+    },
+    {
+      "id": "M16-H",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/3/30/S3_Map_Mako_Mart_Rainmaker.jpg",
+      "coordinateSystem": "full source image percent top-left origin, visual approximation; not a world coordinate",
+      "positions": {
+        "spawn": "25.5,61.7",
+        "Q": "50,52.5",
+        "L1": "55,33",
+        "L2": "67,41",
+        "P1": "35,58",
+        "P2": "45,69",
+        "S1": "40,50",
+        "S2": "54,62",
+        "R": "31,67"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "スポーン表示はヤグラ・アサリと異なる画像左側。自関門約38.9,57.4と43,71.9。画像は版番号なし。ルートごとに出発点と防衛位置を分ける。"
+    },
+    {
+      "id": "M17-C",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/4/45/S3_Map_Sturgeon_Shipyard_Clam_Blitz.jpg",
+      "coordinateSystem": "full source image percent top-left origin, visual approximation; not a world coordinate",
+      "positions": {
+        "spawn": "28.2,82.4",
+        "Q": "39.7,65.3;60.2,37.3",
+        "L1": "52,32",
+        "L2": "66,43",
+        "P1": "35,55",
+        "P2": "47,69",
+        "S1": "39,49",
+        "S2": "56,64",
+        "R": "33,78"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "中央階段と左右の金網。ゴールは中央の左右低地寄り。橋の状態で横からの投入経路を変更し、固定床を退路候補にする。"
+    },
+    {
+      "id": "M17-H",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/4/42/S3_Map_Sturgeon_Shipyard_Rainmaker.jpg",
+      "coordinateSystem": "full source image percent top-left origin, visual approximation; not a world coordinate",
+      "positions": {
+        "spawn": "28.2,82.4",
+        "Q": "50,50.3",
+        "L1": "52,31",
+        "L2": "66,43",
+        "P1": "35,55",
+        "P2": "47,68",
+        "S1": "39,49",
+        "S2": "56,64",
+        "R": "33,78"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "自関門約39.2,61.6と46.4,71.2。関門突破後の橋の接続を再評価。持ち手のルートと落下後の再取得候補を分離。"
+    },
+    {
+      "id": "M20-C",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/f/f0/S3_Map_Bluefin_Depot_Clam_Blitz_8.0.0.png",
+      "coordinateSystem": "full source image percent top-left origin, visual approximation; not a world coordinate",
+      "positions": {
+        "spawn": "36.6,82.2",
+        "Q": "42.6,71.8;57.5,27",
+        "L1": "53,30",
+        "L2": "62,38",
+        "P1": "36,58",
+        "P2": "45,66",
+        "S1": "43,43",
+        "S2": "53,64",
+        "R": "39,76"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "中央低地の二つの昇降機状構造と橋、両側の高い広場。自ゴールへ戻る登り口を監視し、下層へ降りる場合は帰路確認。"
+    },
+    {
+      "id": "M20-H",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/5/50/S3_Map_Bluefin_Depot_Rainmaker.png",
+      "coordinateSystem": "full source image percent top-left origin, visual approximation; not a world coordinate",
+      "positions": {
+        "spawn": "19.7,86.5",
+        "Q": "50.5,51",
+        "L1": "53,28",
+        "L2": "75,34",
+        "P1": "27,53",
+        "P2": "37,68",
+        "S1": "39,40",
+        "S2": "54,65",
+        "R": "28,79"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "切り抜き画像で他のルールと座標尺度が異なる。自関門約26.7,59と53,64。橋・昇降機の利用可否と分岐を確認。"
+    },
+    {
+      "id": "M20-Y",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/8/81/S3_Map_Bluefin_Depot_Tower_Control.png",
+      "coordinateSystem": "full source image percent top-left origin, visual approximation; not a world coordinate",
+      "positions": {
+        "spawn": "23.3,83.7",
+        "Q": "50.7,51",
+        "L1": "54,28",
+        "L2": "73,36",
+        "P1": "29,57",
+        "P2": "39,67",
+        "S1": "38,41",
+        "S2": "54,64",
+        "R": "29,78"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "切り抜き画像。中央の橋上にヤグラ。乗員の高さと低地からの着弾可否を別判定。次の高台への復帰経路も確認。"
+    },
+    {
+      "id": "M21-C",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/2/2d/S3_Map_Barnacle_%26_Dime_Clam_Blitz_8.0.0.png",
+      "coordinateSystem": "full source image percent top-left origin, visual approximation; not a world coordinate",
+      "positions": {
+        "spawn": "29,83",
+        "Q": "41.6,75.5;58.4,24.3",
+        "L1": "51,31",
+        "L2": "64,26",
+        "P1": "43,51",
+        "P2": "49,66",
+        "S1": "46,42",
+        "S2": "56,59",
+        "R": "36,76"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "S字中央と両側の大型構造、自ゴール前の段差。敵の坂/高台からの侵入と追加投入者を区別する。"
+    },
+    {
+      "id": "M21-Y",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/a/a7/S3_Map_Barnacle_%26_Dime_Tower_Control_8.0.0.png",
+      "coordinateSystem": "full source image percent top-left origin, visual approximation; not a world coordinate",
+      "positions": {
+        "spawn": "29,83",
+        "Q": "50,50",
+        "L1": "51,31",
+        "L2": "64,26",
+        "P1": "43,51",
+        "P2": "49,66",
+        "S1": "46,42",
+        "S2": "56,59",
+        "R": "36,76"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "中央ヤグラと階段・金網。アサリのゴール近辺を進行先と決めつけない。L1/L2から乗員に通る区間に応じて地上の攻撃先を変える。"
+    },
+    {
+      "id": "M22-Y",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/6/64/S3_Map_Crableg_Capital_Tower_Control.jpg",
+      "coordinateSystem": "full source image percent top-left origin, visual approximation; not a world coordinate",
+      "positions": {
+        "spawn": "31.7,80.3",
+        "Q": "51.2,48.7",
+        "L1": "57,32",
+        "L2": "67,37",
+        "P1": "41,51",
+        "P2": "44,65",
+        "S1": "44,40",
+        "S2": "55,57",
+        "R": "37,73"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "中央金網と左右の上層。金網を遮蔽物扱いしない。P1/P2の床高さと第2横のタワーの射線を確認してから進出。"
+    },
+    {
+      "id": "M24-C",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/8/87/S3_Map_Inkblot_Art_Academy_Clam_Blitz.jpg",
+      "coordinateSystem": "full source image percent top-left origin, visual approximation; not a world coordinate",
+      "positions": {
+        "spawn": "26,77.9",
+        "Q": "42.7,72.2;57.3,30.1",
+        "L1": "53,29",
+        "L2": "65,34",
+        "P1": "38,48",
+        "P2": "48,65",
+        "S1": "44,42",
+        "S2": "57,59",
+        "R": "34,75"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "中央左右の大型台と外周経路。自ゴールに近い側の坂と裏への侵入を別に監視。古い画像なので現行版照合が必要。"
+    },
+    {
+      "id": "M24-H",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/6/67/S3_Map_Inkblot_Art_Academy_Rainmaker.jpg",
+      "coordinateSystem": "full source image percent top-left origin, visual approximation; not a world coordinate",
+      "positions": {
+        "spawn": "26,77.9",
+        "Q": "50,54",
+        "L1": "53,29",
+        "L2": "65,34",
+        "P1": "38,48",
+        "P2": "48,65",
+        "S1": "44,42",
+        "S2": "57,59",
+        "R": "34,75"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "自関門約53.5,64.1、敵関門約46.5,43.7。広場を横断する持ち手と左側経路の射線を確認。版番号なし。"
+    },
+    {
+      "id": "M24-Y",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/c/c7/S3_Map_Inkblot_Art_Academy_Tower_Control.jpg",
+      "coordinateSystem": "full source image percent top-left origin, visual approximation; not a world coordinate",
+      "positions": {
+        "spawn": "26,77.9",
+        "Q": "50,54",
+        "L1": "53,29",
+        "L2": "65,34",
+        "P1": "38,48",
+        "P2": "48,65",
+        "S1": "44,42",
+        "S2": "57,59",
+        "R": "34,75"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "中央のヤグラ表示。エリアの中央大台はこの図面にない。左右の大型台に隣接する候補から乗員と護衛を分けて攻撃。"
+    },
+    {
+      "id": "M02-Y",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/2/2c/S3_Map_Eeltail_Alley_Tower_Control_8.0.jpg",
+      "coordinateSystem": "full source image percent top-left origin, visual approximation; not a world coordinate",
+      "positions": {
+        "spawn": "31.5,85.1",
+        "Q": "50.3,50.8",
+        "L1": "55,34",
+        "L2": "62,38",
+        "P1": "42,52",
+        "P2": "47,65",
+        "S1": "43,47",
+        "S2": "54,57",
+        "R": "39,75"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "橋上と下層が重なる。P1は左側壁脇、P2は橋手前下層候補。ヤグラから橋へ移る敵と乗員への作用を分離。"
+    },
+    {
+      "id": "M02-H",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/2/2e/S3_Map_Eeltail_Alley_Rainmaker_8.0.jpg",
+      "coordinateSystem": "full source image percent top-left origin, visual approximation; not a world coordinate",
+      "positions": {
+        "spawn": "31.5,85.1",
+        "Q": "50.3,50.8",
+        "L1": "55,34",
+        "L2": "62,38",
+        "P1": "42,52",
+        "P2": "47,65",
+        "S1": "43,47",
+        "S2": "54,57",
+        "R": "39,75"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "自関門約41.3,63と46.2,65。左・右の選択経路で迎撃地点を切り替え、橋上からの護衛の射線を確認。"
+    },
+    {
+      "id": "M02-C",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/9/90/S3_Map_Eeltail_Alley_Clam_Blitz_8.0.jpg",
+      "coordinateSystem": "full source image percent top-left origin, visual approximation; not a world coordinate",
+      "positions": {
+        "spawn": "31.5,85.1",
+        "Q": "40.6,63.7;60.5,38.8",
+        "L1": "55,34",
+        "L2": "62,38",
+        "P1": "42,52",
+        "P2": "47,65",
+        "S1": "43,47",
+        "S2": "54,57",
+        "R": "39,75"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "自ゴール下層と橋上の投擲候補。橋への登り口・下層出口の両方を監視し、立体重複は別層として扱う。"
+    },
+    {
+      "id": "M12-H",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/d/d1/S3_Map_Urchin_Underpass_Rainmaker.jpg",
+      "coordinateSystem": "full source image percent top-left origin, visual approximation; not a world coordinate",
+      "positions": {
+        "spawn": "21.7,84.5",
+        "Q": "50,53.8",
+        "L1": "58,32",
+        "L2": "67,43",
+        "P1": "39,46",
+        "P2": "44,68",
+        "S1": "43,42",
+        "S2": "53,63",
+        "R": "30,76"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "自関門約41.5,53.3、敵約58.6,52.9。一方通行段差・植栽の囲い・関門後の高台を区別。上流10.0.1改修との一致は未確認。"
+    },
+    {
+      "id": "M12-C",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/e/ef/S3_Map_Urchin_Underpass_Clam_Blitz.jpg",
+      "coordinateSystem": "full source image percent top-left origin, visual approximation; not a world coordinate",
+      "positions": {
+        "spawn": "21.7,84.5",
+        "Q": "37.6,74.1;62.4,32.2",
+        "L1": "58,32",
+        "L2": "67,43",
+        "P1": "39,46",
+        "P2": "44,68",
+        "S1": "43,42",
+        "S2": "53,63",
+        "R": "30,76"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "ゴール前に囲い・金網。正面と高台経由の投入ルートを監視。持ち手が高台を越える前後で照準を更新。"
+    },
+    {
+      "id": "M07-H",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/3/34/S3_Map_Flounder_Heights_Rainmaker_8.0.jpg",
+      "coordinateSystem": "full source image percent top-left origin, visual approximation; not a world coordinate",
+      "positions": {
+        "spawn": "27,85.3",
+        "Q": "50,45.8",
+        "L1": "58,30",
+        "L2": "65,38",
+        "P1": "35,40",
+        "P2": "43,65",
+        "S1": "36,49",
+        "S2": "55,56",
+        "R": "31,74"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "自関門約35.9,45.2と41,55.1。屋上側からの降下と低地経路を分け、持ち手が選んだ側へ作用する点を選択。"
+    },
+    {
+      "id": "M07-C",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/8/8f/S3_Map_Flounder_Heights_Clam_Blitz_8.0.jpg",
+      "coordinateSystem": "full source image percent top-left origin, visual approximation; not a world coordinate",
+      "positions": {
+        "spawn": "27,85.3",
+        "Q": "34.7,58.9;65.2,36",
+        "L1": "58,30",
+        "L2": "66,36",
+        "P1": "35,40",
+        "P2": "43,65",
+        "S1": "36,49",
+        "S2": "55,56",
+        "R": "31,74"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "屋上とゴール付近の低地。壁登り、屋上からの降下、追加投入を分ける。P1/P2を高低差で補正。"
+    },
+    {
+      "id": "M18-C",
+      "sourceUrl": "https://cdn.wikimg.net/en/splatoonwiki/images/5/5a/S3_Map_Manta_Maria_Clam_Blitz_8.0.jpg",
+      "coordinateSystem": "full source image percent top-left origin, visual approximation; not a world coordinate",
+      "positions": {
+        "spawn": "32.6,84.7",
+        "Q": "37,60.2;65.2,40",
+        "L1": "57,28",
+        "L2": "65,31",
+        "P1": "42,55",
+        "P2": "49,66",
+        "S1": "43,48",
+        "S2": "57,57",
+        "R": "37,77"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "中央マストと両側金網、甲板のゴール。右壁からの跳躍と左迂回を別監視。画像上で近くても金網と甲板の射線・移動は別。"
     }
   ]
 }
