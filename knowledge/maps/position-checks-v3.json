@@ -1,7 +1,7 @@
 {
   "schema": "map-position-check-v3",
   "status": "all attack relations UNKNOWN; candidates from image-space visual inspection",
-  "source": "research/map-position-audit-v3.md",
+  "source": "research/map-position-audit-v3.md and research/map-position-audit-v3-b02.md",
   "layouts": [
     {
       "id": "M01-Z",
@@ -1892,6 +1892,1140 @@
         }
       ],
       "stateNote": "エリアと中央周辺の壁・段差表示が異なる。第2への射線を高台ごとに検証。初期ヤグラから関門までのルートは別資料で登録する。"
+    },
+    {
+      "id": "M01-C",
+      "sourceUrl": "https://cdn.wikiwiki.jp/to/w/splatoon3mix/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8/%E3%83%A6%E3%83%8E%E3%83%8F%E3%83%8A%E5%A4%A7%E6%B8%93%E8%B0%B7/::ref/%E3%83%A6%E3%83%8E%E3%83%8F%E3%83%8A%E5%A4%A7%E6%B8%93%E8%B0%B7_%E3%82%A2%E3%82%B5%E3%83%AA_ver.8.0.0.webp.webp?rev=14ed88741bfc851c504bd31bebdf0cb1&t=20240608172525",
+      "coordinateSystem": "image percent top-left origin; approximate",
+      "positions": {
+        "spawn": "11,91",
+        "Q": "24,57;76,42",
+        "L1": "64,43",
+        "L2": "74,35",
+        "P1": "33,59",
+        "P2": "54,62",
+        "S1": "31,44",
+        "S2": "63,65",
+        "R": "27,74"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "自ゴールは画像左側広場、敵ゴールは右上。赤丸の資源表示と中央台を横切る金網。敵L1が中央寄りならP1側の低地ゴール経路とP2側の壁角の射線を比較、L2がゴール側なら中央を制御して別の投入経路を作る。"
+    },
+    {
+      "id": "M01-H",
+      "sourceUrl": "https://cdn.wikiwiki.jp/to/w/splatoon3mix/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8/%E3%83%A6%E3%83%8E%E3%83%8F%E3%83%8A%E5%A4%A7%E6%B8%93%E8%B0%B7/::ref/%E3%83%A6%E3%83%8E%E3%83%8F%E3%83%8A%E5%A4%A7%E6%B8%93%E8%B0%B7_%E3%83%9B%E3%82%B3_ver.8.0.0.webp.webp?rev=8be0cc1a3d77543b3fad186a75e9ea15&t=20240608172540",
+      "coordinateSystem": "image percent top-left origin; approximate",
+      "positions": {
+        "spawn": "11,91",
+        "Q": "50,51",
+        "L1": "62,39",
+        "L2": "74,44",
+        "P1": "31,54",
+        "P2": "47,65",
+        "S1": "34,47",
+        "S2": "64,59",
+        "R": "26,75"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "自関門候補(28,54)(41,65)、自ゴール(18,86)。中央台と金網方向がエリアと異なる。左右の関門ルートに応じてP1/P2を選ぶ。金網出口の援護は地上ルートの防衛と分ける。"
+    },
+    {
+      "id": "M01-Y",
+      "sourceUrl": "https://cdn.wikiwiki.jp/to/w/splatoon3mix/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8/%E3%83%A6%E3%83%8E%E3%83%8F%E3%83%8A%E5%A4%A7%E6%B8%93%E8%B0%B7/::ref/%E3%83%A6%E3%83%8E%E3%83%8F%E3%83%8A%E5%A4%A7%E6%B8%93%E8%B0%B7_%E3%83%A4%E3%82%B0%E3%83%A9_ver.8.0.0.webp.webp?rev=a9b1bf12efa0bbe8ddb7f59694a82318&t=20240608172543",
+      "coordinateSystem": "image percent top-left origin; approximate",
+      "positions": {
+        "spawn": "10,91",
+        "Q": "49,51",
+        "L1": "62,37",
+        "L2": "73,42",
+        "P1": "31,56",
+        "P2": "51,62",
+        "S1": "33,48",
+        "S2": "65,59",
+        "R": "26,74"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "中央の横断金網がエリアと異なり中央台周囲の床が広い。L1が正面なら側方のP1、L2が右側ならP2からの露出をまず確認。乗員の進行先が変われば中央初期位置への攻撃を終了。"
+    },
+    {
+      "id": "M03-C",
+      "sourceUrl": "https://cdn.wikiwiki.jp/to/w/splatoon3mix/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8/%E3%83%A4%E3%82%AC%E3%83%A9%E5%B8%82%E5%A0%B4/::ref/%E3%83%A4%E3%82%AC%E3%83%A9%E5%B8%82%E5%A0%B4_%E3%82%A2%E3%82%B5%E3%83%AA_ver.8.0.0.webp.webp?rev=c79564cc51f6da0a57f8b6ba2936e61e&t=20240611124859",
+      "coordinateSystem": "image percent top-left origin; approximate",
+      "positions": {
+        "spawn": "11,77",
+        "Q": "25,63;74,35",
+        "L1": "59,35",
+        "L2": "73,42",
+        "P1": "34,51",
+        "P2": "45,62",
+        "S1": "29,46",
+        "S2": "61,62",
+        "R": "24,71"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "自敵ゴールは中央より各陣寄り。赤丸のアサリ位置と屋根表示が複数。L1が屋根脇ならP1の側道射線、L2が坂上ならP2のゴール経路を比較。通常の追加投入者も別監視。"
+    },
+    {
+      "id": "M03-H",
+      "sourceUrl": "https://cdn.wikiwiki.jp/to/w/splatoon3mix/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8/%E3%83%A4%E3%82%AC%E3%83%A9%E5%B8%82%E5%A0%B4/::ref/%E3%83%A4%E3%82%AC%E3%83%A9%E5%B8%82%E5%A0%B4_%E3%83%9B%E3%82%B3_ver.8.0.0.webp.webp?rev=7b9f8c0a3eacc29d15179b07c7175bc4&t=20240611124909",
+      "coordinateSystem": "image percent top-left origin; approximate",
+      "positions": {
+        "spawn": "10,79",
+        "Q": "50,50",
+        "L1": "60,35",
+        "L2": "73,35",
+        "P1": "35,57",
+        "P2": "46,68",
+        "S1": "29,47",
+        "S2": "58,60",
+        "R": "24,75"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "自関門表示(36,59)(46,73)、自ゴール(24,74)。中央正面側と画像下側のルートを分離。長射程が選択経路を見ているなら、もう一方から敵を退かす位置を検証。ホコの進路を確認してから作用先変更。"
+    },
+    {
+      "id": "M03-Y",
+      "sourceUrl": "https://cdn.wikiwiki.jp/to/w/splatoon3mix/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8/%E3%83%A4%E3%82%AC%E3%83%A9%E5%B8%82%E5%A0%B4/::ref/%E3%83%A4%E3%82%AC%E3%83%A9%E5%B8%82%E5%A0%B4_%E3%83%A4%E3%82%B0%E3%83%A9_ver.8.0.0.webp.webp?rev=6946a8b0a34d744d004a93abafe00a60&t=20240611124911",
+      "coordinateSystem": "image percent top-left origin; approximate",
+      "positions": {
+        "spawn": "11,77",
+        "Q": "49,50",
+        "L1": "58,35",
+        "L2": "73,44",
+        "P1": "34,56",
+        "P2": "45,65",
+        "S1": "30,46",
+        "S2": "59,64",
+        "R": "24,71"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "中央にヤグラ表示、エリア時とは中央小障害物と側道の接続表示が異なる。敵高所L1/L2が乗員に届く区間を特定しP1/P2から護衛を攻撃できるか検証。"
+    },
+    {
+      "id": "M04-C",
+      "sourceUrl": "https://cdn.wikiwiki.jp/to/w/splatoon3mix/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8/%E3%83%9E%E3%83%86%E3%82%AC%E3%82%A4%E6%94%BE%E6%B0%B4%E8%B7%AF/::ref/%E3%83%9E%E3%83%86%E3%82%AC%E3%82%A4%E6%94%BE%E6%B0%B4%E8%B7%AF_%E3%82%A2%E3%82%B5%E3%83%AA_ver.7.2.0.webp.webp?rev=75393a2afce073033513b4e6c286f526&t=20240423190133",
+      "coordinateSystem": "image percent top-left origin; approximate",
+      "positions": {
+        "spawn": "8,68",
+        "Q": "25,57;75,43",
+        "L1": "58,33",
+        "L2": "72,39",
+        "P1": "30,51",
+        "P2": "44,64",
+        "S1": "33,40",
+        "S2": "64,62",
+        "R": "20,69"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "自ゴール左側の足場、敵ゴール右側。赤丸は中央低地と階段付近にも表示。L1正面寄り/L2ゴール側で侵入方向を変える。開門中は中央からゴールへつながる出口への監視を優先。"
+    },
+    {
+      "id": "M04-H",
+      "sourceUrl": "https://cdn.wikiwiki.jp/to/w/splatoon3mix/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8/%E3%83%9E%E3%83%86%E3%82%AC%E3%82%A4%E6%94%BE%E6%B0%B4%E8%B7%AF/::ref/%E3%83%9E%E3%83%86%E3%82%AC%E3%82%A4%E6%94%BE%E6%B0%B4%E8%B7%AF_%E3%83%9B%E3%82%B3_ver.7.2.0.webp.webp?rev=391992ec09aa6abb8cbe4eff95888d99&t=20240423190124",
+      "coordinateSystem": "image percent top-left origin; approximate",
+      "positions": {
+        "spawn": "8,68",
+        "Q": "50,50",
+        "L1": "55,29",
+        "L2": "73,42",
+        "P1": "31,57",
+        "P2": "46,68",
+        "S1": "34,39",
+        "S2": "64,61",
+        "R": "20,69"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "自関門表示(33,58)(49,84)、自ゴール(23,76)。高さの違う坂と回転状の構造表示。L1/L2により選択関門への射線を比較し、持ち手の実際のルートを確認してP1/P2を変更。"
+    },
+    {
+      "id": "M06-C",
+      "sourceUrl": "https://cdn.wikiwiki.jp/to/w/splatoon3mix/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8/%E3%82%AF%E3%82%B5%E3%83%A4%E6%B8%A9%E6%B3%89/::ref/%E3%82%AF%E3%82%B5%E3%83%A4%E6%B8%A9%E6%B3%89_%E3%82%A2%E3%82%B5%E3%83%AA_ver.8.0.0.webp.webp?rev=ca4356046c9efd87552c66d5d3b097d7&t=20240807183859",
+      "coordinateSystem": "image percent top-left origin; approximate",
+      "positions": {
+        "spawn": "12,86",
+        "Q": "54,69;46,26",
+        "L1": "40,31",
+        "L2": "68,30",
+        "P1": "35,59",
+        "P2": "59,61",
+        "S1": "29,46",
+        "S2": "68,52",
+        "R": "29,74"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "エリアとはスポーン表示が少し異なる。ゴールは自陣側の坂上付近。レールと中央低地の通路が別。L1/L2の監視位置で正面/側面からの投入援護を切り替える。レール到着点の射線は要確認。"
+    },
+    {
+      "id": "M06-H",
+      "sourceUrl": "https://cdn.wikiwiki.jp/to/w/splatoon3mix/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8/%E3%82%AF%E3%82%B5%E3%83%A4%E6%B8%A9%E6%B3%89/::ref/%E3%82%AF%E3%82%B5%E3%83%A4%E6%B8%A9%E6%B3%89_%E3%83%9B%E3%82%B3_ver.8.0.0.webp.webp?rev=066846ba6da1dc98b7f2356080b4beb3&t=20240807183912",
+      "coordinateSystem": "image percent top-left origin; approximate",
+      "positions": {
+        "spawn": "12,86",
+        "Q": "50,48",
+        "L1": "41,30",
+        "L2": "68,33",
+        "P1": "33,59",
+        "P2": "59,61",
+        "S1": "28,47",
+        "S2": "67,52",
+        "R": "30,74"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "自関門表示(65,55)、自ゴール(29,78)。敵ホコの坂上到達を防ぐ地点と長射程に攻撃されない位置を比較。L1に向けて中央露出せず、反対側のP2が有効か検証。"
+    },
+    {
+      "id": "M08-C",
+      "sourceUrl": "https://cdn.wikiwiki.jp/to/w/splatoon3mix/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8/%E3%83%9E%E3%82%B5%E3%83%90%E6%B5%B7%E5%B3%A1%E5%A4%A7%E6%A9%8B/::ref/%E3%83%9E%E3%82%B5%E3%83%90%E6%B5%B7%E5%B3%A1%E5%A4%A7%E6%A9%8B_%E3%82%A2%E3%82%B5%E3%83%AA_ver.8.0.0.webp.webp?rev=06b5d653cb9281d0e9e1f560f53cb510&t=20240616122820",
+      "coordinateSystem": "image percent top-left origin; approximate",
+      "positions": {
+        "spawn": "13,88",
+        "Q": "35,68;66,33",
+        "L1": "61,36",
+        "L2": "73,40",
+        "P1": "34,55",
+        "P2": "48,62",
+        "S1": "30,47",
+        "S2": "59,59",
+        "R": "24,75"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "正面軸にゴールがあり中央左右にアサリ表示。正面長射程L1と中央側方L2で危険方向を変更。P1/P2からブロック経由・正面接近のどちらに有効な攻撃が届くか比較。"
+    },
+    {
+      "id": "M08-H",
+      "sourceUrl": "https://cdn.wikiwiki.jp/to/w/splatoon3mix/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8/%E3%83%9E%E3%82%B5%E3%83%90%E6%B5%B7%E5%B3%A1%E5%A4%A7%E6%A9%8B/::ref/%E3%83%9E%E3%82%B5%E3%83%90%E6%B5%B7%E5%B3%A1%E5%A4%A7%E6%A9%8B_%E3%83%9B%E3%82%B3_ver.8.0.0.webp.webp?rev=3d93c02758fa21809f5f23598f339de4&t=20240616122835",
+      "coordinateSystem": "image percent top-left origin; approximate",
+      "positions": {
+        "spawn": "13,88",
+        "Q": "50,50",
+        "L1": "57,36",
+        "L2": "71,42",
+        "P1": "34,56",
+        "P2": "46,64",
+        "S1": "28,48",
+        "S2": "59,61",
+        "R": "24,75"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "自関門(48,59)、自ゴール(24,77)。一関門の正面進行と左右の張出し。L1が正面にいる時は護衛を退かせる側方角度を確認、L2が側面なら正面射線を切るか直接持ち手へ。"
+    },
+    {
+      "id": "M09-H",
+      "sourceUrl": "https://cdn.wikiwiki.jp/to/w/splatoon3mix/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8/%E3%82%B9%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89/::ref/%E3%82%B9%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89_%E3%83%9B%E3%82%B3.webp.webp?rev=4af861f0a6ceb5d5e361cc4957cd7def&t=20221117102602",
+      "coordinateSystem": "image percent top-left origin; approximate",
+      "positions": {
+        "spawn": "8,84",
+        "Q": "50,49",
+        "L1": "57,26",
+        "L2": "72,40",
+        "P1": "32,63",
+        "P2": "55,66",
+        "S1": "25,48",
+        "S2": "63,53",
+        "R": "23,76"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "自関門表示(33,65)(51,72)、自ゴール(31,83)。回転床中心にホコ開始表示。回転・橋状態を更新してP1/P2から次のホコ位置への作用を確認。画像一枚で作動周期を確定しない。"
+    },
+    {
+      "id": "M09-Y",
+      "sourceUrl": "https://cdn.wikiwiki.jp/to/w/splatoon3mix/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8/%E3%82%B9%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89/::ref/%E3%82%B9%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89_%E3%83%A4%E3%82%B0%E3%83%A9.webp.webp?rev=13629a8ac3f86d1dd83d4f58e293ef05&t=20221117102544",
+      "coordinateSystem": "image percent top-left origin; approximate",
+      "positions": {
+        "spawn": "8,84",
+        "Q": "50,49",
+        "L1": "57,25",
+        "L2": "73,40",
+        "P1": "32,61",
+        "P2": "55,65",
+        "S1": "25,48",
+        "S2": "64,53",
+        "R": "23,76"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "中央円形床上のヤグラ開始、中央橋の形状。ヤグラが低地へ進めばP1/P2の中央干渉を次関門へ更新。L1/L2の正面・側方の射線を区別。橋状態は別。"
+    },
+    {
+      "id": "M10-C",
+      "sourceUrl": "https://cdn.wikiwiki.jp/to/w/splatoon3mix/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8/%E3%82%AD%E3%83%B3%E3%83%A1%E3%83%80%E3%82%A4%E7%BE%8E%E8%A1%93%E9%A4%A8/::ref/%E3%82%AD%E3%83%B3%E3%83%A1%E3%83%80%E3%82%A4%E7%BE%8E%E8%A1%93%E9%A4%A8_%E3%82%A2%E3%82%B5%E3%83%AA_ver.8.0.0.webp.webp?rev=1c25c1061ef93fc81f2b73cc2ccf6a72&t=20240712213529",
+      "coordinateSystem": "image percent top-left origin; approximate",
+      "positions": {
+        "spawn": "5,86",
+        "Q": "25,59;75,40",
+        "L1": "61,35",
+        "L2": "75,52",
+        "P1": "30,51",
+        "P2": "44,70",
+        "S1": "25,42",
+        "S2": "60,66",
+        "R": "21,77"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "自ゴールは左円形台の下付近、敵ゴールは右側。赤丸資源は中央回転台と両側台周辺。回転台をゴールに向けた敵の投入角度とL1/L2の射線を確認。固定床のP1/P2を優先候補にする。"
+    },
+    {
+      "id": "M10-Y",
+      "sourceUrl": "https://cdn.wikiwiki.jp/to/w/splatoon3mix/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8/%E3%82%AD%E3%83%B3%E3%83%A1%E3%83%80%E3%82%A4%E7%BE%8E%E8%A1%93%E9%A4%A8/::ref/%E3%82%AD%E3%83%B3%E3%83%A1%E3%83%80%E3%82%A4%E7%BE%8E%E8%A1%93%E9%A4%A8_%E3%83%A4%E3%82%B0%E3%83%A9_ver.8.0.0.webp.webp?rev=1485bc98618bfc4a57d0ab4aa5efc6d8&t=20240712213551",
+      "coordinateSystem": "image percent top-left origin; approximate",
+      "positions": {
+        "spawn": "5,86",
+        "Q": "50,50",
+        "L1": "62,34",
+        "L2": "74,47",
+        "P1": "30,48",
+        "P2": "45,69",
+        "S1": "23,43",
+        "S2": "60,66",
+        "R": "21,77"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "エリアの中央十字台と異なる中央の細い構造、左右回転台の向きも異なる。L1/L2から進行区間への射線を別に検証。乗員に作用する固定床を選び、回転台での帰路を保証しない。"
+    },
+    {
+      "id": "M11-C",
+      "sourceUrl": "https://cdn.wikiwiki.jp/to/w/splatoon3mix/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8/%E3%83%AA%E3%83%A5%E3%82%A6%E3%82%B0%E3%82%A6%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB/::ref/%E3%83%AA%E3%83%A5%E3%82%A6%E3%82%B0%E3%82%A6%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB_%E3%82%A2%E3%82%B5%E3%83%AA.webp.webp?rev=797385e5b37832fe78ed054789776502&t=20240716174750",
+      "coordinateSystem": "image percent top-left origin; approximate",
+      "positions": {
+        "spawn": "15,65",
+        "Q": "18,34;88,61",
+        "L1": "63,24",
+        "L2": "79,31",
+        "P1": "31,36",
+        "P2": "42,48",
+        "S1": "36,25",
+        "S2": "57,45",
+        "R": "26,55"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "線対称、ゴールは左右の離れた位置。自陣左下開始から左ゴール付近と中央を接続。L1/L2が中央・右側に移る時の射線を別評価し、自ゴール側の追加投入経路へ戻れる候補を比較。"
+    },
+    {
+      "id": "M11-H",
+      "sourceUrl": "https://cdn.wikiwiki.jp/to/w/splatoon3mix/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8/%E3%83%AA%E3%83%A5%E3%82%A6%E3%82%B0%E3%82%A6%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB/::ref/%E3%83%AA%E3%83%A5%E3%82%A6%E3%82%B0%E3%82%A6%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB_%E3%83%9B%E3%82%B3.webp.webp?rev=2f0653e7d914b85b73ffbec6f4f06421&t=20240716174744",
+      "coordinateSystem": "image percent top-left origin; approximate",
+      "positions": {
+        "spawn": "14,65",
+        "Q": "64,15",
+        "L1": "66,20",
+        "L2": "80,30",
+        "P1": "39,32",
+        "P2": "49,46",
+        "S1": "30,26",
+        "S2": "66,40",
+        "R": "27,53"
+      },
+      "checks": [
+        {
+          "L": "L1",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L1",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P1",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        },
+        {
+          "L": "L2",
+          "P": "P2",
+          "enemy_hit": "UNKNOWN",
+          "own_hit_EX": "UNKNOWN",
+          "own_hit_SC": "UNKNOWN",
+          "exposure_on_move": "UNKNOWN"
+        }
+      ],
+      "objectiveChecks": [
+        {
+          "P": "P1",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        },
+        {
+          "P": "P2",
+          "EX": "UNKNOWN",
+          "SC": "UNKNOWN"
+        }
+      ],
+      "stateNote": "ホコ開始表示は画像上側中央、エリアの2床とは異なる。自関門表示(45,18)(46,34)、自ゴール(17,52)。L1/L2から両関門への射線を確認。中央可動部の位相・持ち手の選択関門で作用点を変更。"
     }
   ]
 }
