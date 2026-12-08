@@ -4,6 +4,7 @@
 
 ## 統合版（優先して読む）
 - [統合戦術教科書 v1：20原理と一手の判断](knowledge/unified-handbook-v1.md)
+- [試合中の行動判断カード v1](knowledge/action-cards-v1.md)
 - [全735規則の体系別索引](knowledge/rule-crosswalk-v1.md)
 - [代表12統合クラスタ](knowledge/merge-clusters-v1.md)
 - [再調査・動画取得監査 batch08](research/evidence-b08.md)
