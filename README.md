@@ -2,16 +2,21 @@
 
 勝つための行動選択を体系化する研究。XP5000を目標とするが保証しない。
 
+## 使用ブキ（現行）
+エクスプロッシャー無印（暫定）・スクリュースロッシャーネオの2ブキ。キャンピングシェルターは敵/味方対策のみ。[詳細と履歴の扱い](knowledge/weapon-scope.md)。
+
 ## 共通理論 v2（最優先）
 - [共通戦術教科書 v2](knowledge/unified-handbook-v2.md) — 目的・制約・応答、20原理、全段階、行動選択、個別攻略への入力仕様
 - [12局面の実行用分岐カード](knowledge/decision-cases-v2.md)
 - [全19SPの共通戦術表](knowledge/special-tactics-v1.md)
+- [集団戦・対面・攻撃選択・駆け引きの実行補遺](knowledge/team-combat-v2.md)
+- [P10–P14の220規則個別原文監査・14統合原理](research/team-combat-audit-v2.md)
 - [情報・視点・地形・進退の実行補遺](knowledge/spatial-information-v2.md)
 - [P02–P05の150規則個別原文監査・18統合原理](research/spatial-audit-v2.md)
 - [優先75規則の原文監査・11統合クラスタ](research/priority-audit-v2.md)
 - [追加資料](research/evidence-common-v2.md)
 
-共通設計体系 v2 を作成。全735件の原文ID再確認済み。P01/P08/P18の75件とP02–P05の150件、合計225件は個別原文照合・条件付き統合。残り510件の同水準の意味監査と全映像検証は未完。過去の46規則クラスタ・16局所監査と重複するため加算しない。
+共通設計体系 v2 を作成。全735件の原文ID再確認済み。P01/P08/P18の75件とP02–P05の150件、P10–P14の220件、合計445件は個別原文照合・条件付き統合。残り290件の同水準の意味監査と全映像検証は未完。過去の46規則クラスタ・16局所監査と重複するため加算しない。
 
 ## 統合版 v1（履歴）
 - [統合戦術教科書 v1：20原理と一手の判断](knowledge/unified-handbook-v1.md)
