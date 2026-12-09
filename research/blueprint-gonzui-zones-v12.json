@@ -1,0 +1,214 @@
+{
+  "id": "M02-Z",
+  "status": "indirect calibration, not direct ruler",
+  "source_page": "https://game8.jp/splatoon3/479884",
+  "source_image": "https://img.game8.jp/7692744/d255cd4e315e555ba2974b69be972f3c.jpeg/original",
+  "reference_images": {
+    "tower": "https://img.game8.jp/7694268/fd86b78c31363873f2ee7bbd29b42f7f.png/original",
+    "clams": "https://img.game8.jp/7694272/bf7d1e8a47fde4983bba2b6c3d10a06c.jpeg/original",
+    "tower_pdf": "https://note.com/api/v2/attachments/download/c6a782ab82fad46071931293b381dd6e"
+  },
+  "excluded_wrong_source": "https://note.com/api/v2/attachments/download/2d3886611b8de81a658202080e18b92f (コンブトラック・ナワバリ)",
+  "calibration": {
+    "pairs": [
+      {
+        "name": "left CP1",
+        "pdf_px": [
+          695,
+          512
+        ],
+        "image_px": [
+          302,
+          340
+        ]
+      },
+      {
+        "name": "left CP2",
+        "pdf_px": [
+          555,
+          483
+        ],
+        "image_px": [
+          230,
+          386
+        ]
+      },
+      {
+        "name": "left CP3",
+        "pdf_px": [
+          507,
+          566
+        ],
+        "image_px": [
+          247,
+          440
+        ]
+      },
+      {
+        "name": "left G",
+        "pdf_px": [
+          378,
+          566
+        ],
+        "image_px": [
+          192,
+          495
+        ]
+      },
+      {
+        "name": "right CP1",
+        "pdf_px": [
+          752,
+          512
+        ],
+        "image_px": [
+          324,
+          320
+        ]
+      },
+      {
+        "name": "right CP2",
+        "pdf_px": [
+          892,
+          541
+        ],
+        "image_px": [
+          398,
+          270
+        ]
+      },
+      {
+        "name": "right CP3",
+        "pdf_px": [
+          939,
+          457
+        ],
+        "image_px": [
+          383,
+          216
+        ]
+      },
+      {
+        "name": "right G",
+        "pdf_px": [
+          1069,
+          457
+        ],
+        "image_px": [
+          435,
+          163
+        ]
+      }
+    ],
+    "formula": "u=a*x-b*y+tx; v=b*x+a*y+ty; meters_per_image_pixel=(35/225)/hypot(a,b)",
+    "a": 0.41879764358859883,
+    "b": -0.4143823887299158,
+    "tx": -201.13293286343708,
+    "ty": 414.1841663410373,
+    "s": 0.5891555230708392,
+    "res": [
+      0.6201522990602356,
+      1.524395724090453,
+      1.6952195466573698,
+      0.5028509695621938,
+      3.5930280649022674,
+      1.7837433009535724,
+      1.5805743185887378,
+      1.016541746943731
+    ],
+    "loo_errors_px": [
+      0.7103634505423854,
+      1.8988842270789152,
+      2.2547717219970913,
+      0.8783775349751592,
+      4.115858215757287,
+      2.2227201522102313,
+      2.100421279388744,
+      1.7774363413026666
+    ],
+    "rms_px": 1.7838919090484278,
+    "meters_per_image_pixel": 0.2640313965737902,
+    "validation": "8 corresponding tower objective points fitted; leave-one-out residuals are internal checks, not external accuracy guarantees. Same-scale Game8 Z/C framing inferred from outer map outline, not independently measured."
+  },
+  "zone": {
+    "bbox_px": [
+      250,
+      271,
+      374,
+      390
+    ],
+    "bbox_center_px": [
+      312,
+      330.5
+    ],
+    "bbox_extent_m": [
+      32.74,
+      31.42
+    ],
+    "spawn_marker_px": [
+      69,
+      571
+    ],
+    "spawn_to_bbox_center_m": 90.27,
+    "note": "rotated image axes; bbox includes nonpaintable obstacles, not actual zone dimensions/area; center may not be walkable; one visible spawn marker only"
+  },
+  "clams_crosscheck": {
+    "goal_markers_px": [
+      [
+        185,
+        418
+      ],
+      [
+        440,
+        237
+      ]
+    ],
+    "game8_goal_separation_m": 82.56,
+    "sunfish_inferred_separation_m": 81.64,
+    "relative_difference": 0.011325406083590627,
+    "spawn_points_px": [
+      [
+        279,
+        269
+      ],
+      [
+        341,
+        261
+      ],
+      [
+        365,
+        231
+      ],
+      [
+        247,
+        320
+      ],
+      [
+        281,
+        320
+      ],
+      [
+        345,
+        339
+      ],
+      [
+        379,
+        339
+      ],
+      [
+        285,
+        390
+      ],
+      [
+        346,
+        385
+      ],
+      [
+        262,
+        424
+      ]
+    ],
+    "note": "Game8 explicitly labels pink circles as regular clam spawn points; initial single clams not shown; no current patch/height/walkability verification"
+  },
+  "limitations": "2D projected estimates only; no valid physical attack, route, time, area or current geometry conclusion. Source screenshot landmarks manually approximated."
+}
