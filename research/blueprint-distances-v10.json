@@ -1,0 +1,409 @@
+{
+  "scope": "six third-party blueprint images visually read, manual approximate pixel coordinates from 1000x708 displayed render; 7 range lines=35 internal m. The bounds only model reading uncertainty (each coordinate ±3px, ruler endpoints ±2px), not drawing accuracy. Not true game measurements, not mapped to v5 anchor IDs, not travel or shot distances from weapon muzzle. Own side is arbitrary one of symmetric sides. All 400/600 remain unknown.",
+  "page": "https://note.com/sunfish3/n/n45a9342f594a?hl=en",
+  "unit": "https://wikiwiki.jp/splatoon3mix/システム詳細仕様",
+  "diagrams": [
+    {
+      "id": "M06-H",
+      "name": "クサヤ温泉",
+      "date": "2024-08-04",
+      "url": "https://assets.st-note.com/img/1722738988708-eMpjAMxd6n.jpg?width=1200",
+      "scale": [
+        732,
+        923
+      ],
+      "S": [
+        500,
+        354
+      ],
+      "spawn": [
+        158,
+        486
+      ],
+      "goal": [
+        281,
+        484
+      ],
+      "cp": [
+        [
+          552,
+          450
+        ]
+      ],
+      "count": 73,
+      "note": "中央から自側73関門への投影と、関門を抜けた後のゴール方向は異なる。",
+      "displayPixels": [
+        1000,
+        708
+      ],
+      "scaleMeters": 35,
+      "legs": [
+        {
+          "from": "spawn_marker",
+          "to": "S",
+          "estimate": 67.18,
+          "diagramLow": 64.28,
+          "diagramHigh": 70.2
+        },
+        {
+          "from": "S",
+          "to": "own_CP1",
+          "estimate": 20.01,
+          "diagramLow": 18.07,
+          "diagramHigh": 22.02
+        },
+        {
+          "from": "own_CP1",
+          "to": "own_G",
+          "estimate": 50.05,
+          "diagramLow": 47.5,
+          "diagramHigh": 52.71
+        }
+      ]
+    },
+    {
+      "id": "M07-H",
+      "name": "ヒラメが丘団地",
+      "date": "2024-08-07",
+      "url": "https://assets.st-note.com/img/1723030585275-EJikjXGS4X.jpg?width=1200",
+      "scale": [
+        85,
+        252
+      ],
+      "S": [
+        500,
+        354
+      ],
+      "spawn": [
+        106,
+        211
+      ],
+      "goal": [
+        239,
+        185
+      ],
+      "cp": [
+        [
+          404,
+          275
+        ],
+        [
+          428,
+          185
+        ]
+      ],
+      "count": 61,
+      "note": "左上側を自陣と仮定。二つの61関門、網・段差・屋上の分岐を別扱い。PDF画像でも61表示を確認。",
+      "displayPixels": [
+        1000,
+        708
+      ],
+      "scaleMeters": 35,
+      "legs": [
+        {
+          "from": "spawn_marker",
+          "to": "S",
+          "estimate": 87.85,
+          "diagramLow": 84.05,
+          "diagramHigh": 91.82
+        },
+        {
+          "from": "S",
+          "to": "own_CP1",
+          "estimate": 26.06,
+          "diagramLow": 23.71,
+          "diagramHigh": 28.52
+        },
+        {
+          "from": "own_CP1",
+          "to": "own_G",
+          "estimate": 39.39,
+          "diagramLow": 36.73,
+          "diagramHigh": 42.18
+        },
+        {
+          "from": "S",
+          "to": "own_CP2",
+          "estimate": 38.5,
+          "diagramLow": 35.86,
+          "diagramHigh": 41.27
+        },
+        {
+          "from": "own_CP2",
+          "to": "own_G",
+          "estimate": 39.61,
+          "diagramLow": 36.95,
+          "diagramHigh": 42.4
+        }
+      ]
+    },
+    {
+      "id": "M14-H",
+      "name": "ナンプラー遺跡",
+      "date": "2024-07-03",
+      "url": "https://assets.st-note.com/img/1720010447882-fYgSEkckmx.jpg?width=1200",
+      "scale": [
+        646,
+        832
+      ],
+      "S": [
+        500,
+        354
+      ],
+      "spawn": [
+        118,
+        553
+      ],
+      "goal": [
+        208,
+        497
+      ],
+      "cp": [
+        [
+          414,
+          393
+        ]
+      ],
+      "count": 71,
+      "note": "中央台を挟む曲線状経路。関門はこの図面で各陣1個、両陣の71を選択可能な自陣側二関門と解釈しない。",
+      "displayPixels": [
+        1000,
+        708
+      ],
+      "scaleMeters": 35,
+      "legs": [
+        {
+          "from": "spawn_marker",
+          "to": "S",
+          "estimate": 81.05,
+          "diagramLow": 77.78,
+          "diagramHigh": 84.46
+        },
+        {
+          "from": "S",
+          "to": "own_CP1",
+          "estimate": 17.77,
+          "diagramLow": 15.83,
+          "diagramHigh": 19.79
+        },
+        {
+          "from": "own_CP1",
+          "to": "own_G",
+          "estimate": 43.42,
+          "diagramLow": 40.95,
+          "diagramHigh": 46.01
+        }
+      ]
+    },
+    {
+      "id": "M18-H",
+      "name": "マンタマリア号",
+      "date": "2024-08-06",
+      "url": "https://assets.st-note.com/img/1722942484185-VhgeV5FlQ3.jpg?width=1200",
+      "scale": [
+        627,
+        827
+      ],
+      "S": [
+        500,
+        354
+      ],
+      "spawn": [
+        59,
+        386
+      ],
+      "goal": [
+        204,
+        314
+      ],
+      "cp": [
+        [
+          356,
+          397
+        ],
+        [
+          377,
+          287
+        ]
+      ],
+      "count": 63,
+      "note": "二つの63関門。中央からの近さと関門後ゴールへの距離が異なる。金網・マストを通行床/遮蔽として混同しない。",
+      "displayPixels": [
+        1000,
+        708
+      ],
+      "scaleMeters": 35,
+      "legs": [
+        {
+          "from": "spawn_marker",
+          "to": "S",
+          "estimate": 77.38,
+          "diagramLow": 74.4,
+          "diagramHigh": 80.47
+        },
+        {
+          "from": "S",
+          "to": "own_CP1",
+          "estimate": 26.3,
+          "diagramLow": 24.33,
+          "diagramHigh": 28.35
+        },
+        {
+          "from": "own_CP1",
+          "to": "own_G",
+          "estimate": 30.31,
+          "diagramLow": 28.26,
+          "diagramHigh": 32.44
+        },
+        {
+          "from": "S",
+          "to": "own_CP2",
+          "estimate": 24.51,
+          "diagramLow": 22.57,
+          "diagramHigh": 26.53
+        },
+        {
+          "from": "own_CP2",
+          "to": "own_G",
+          "estimate": 30.64,
+          "diagramLow": 28.58,
+          "diagramHigh": 32.78
+        }
+      ]
+    },
+    {
+      "id": "M21-H",
+      "name": "タラポートショッピングパーク",
+      "date": "2025-03-22",
+      "url": "https://assets.st-note.com/img/1742710550-LxdaUIHokQpFuB67rmjc5sWR.jpg?width=1200",
+      "scale": [
+        632,
+        832
+      ],
+      "S": [
+        500,
+        354
+      ],
+      "spawn": [
+        100,
+        491
+      ],
+      "goal": [
+        214,
+        521
+      ],
+      "cp": [
+        [
+          409,
+          481
+        ]
+      ],
+      "count": 58,
+      "note": "v8の外部図面は59、別資料の図面は58。58を現行確定値にしない。相違は出典単位で保持。",
+      "displayPixels": [
+        1000,
+        708
+      ],
+      "scaleMeters": 35,
+      "legs": [
+        {
+          "from": "spawn_marker",
+          "to": "S",
+          "estimate": 73.99,
+          "diagramLow": 71.09,
+          "diagramHigh": 77.02
+        },
+        {
+          "from": "S",
+          "to": "own_CP1",
+          "estimate": 27.34,
+          "diagramLow": 25.35,
+          "diagramHigh": 29.41
+        },
+        {
+          "from": "own_CP1",
+          "to": "own_G",
+          "estimate": 34.84,
+          "diagramLow": 32.7,
+          "diagramHigh": 37.06
+        }
+      ]
+    },
+    {
+      "id": "M25-H",
+      "name": "コンブトラック",
+      "date": "2025-03-22",
+      "url": "https://assets.st-note.com/img/1742710545-SlmHKrbUDZGV9oXLcAkO3NjW.jpg?width=1200",
+      "scale": [
+        41,
+        269
+      ],
+      "S": [
+        500,
+        354
+      ],
+      "spawn": [
+        159,
+        329
+      ],
+      "goal": [
+        299,
+        404
+      ],
+      "cp": [
+        [
+          413,
+          536
+        ],
+        [
+          459,
+          174
+        ]
+      ],
+      "count": 60,
+      "note": "起伏が大きいので水平距離の小ささを実効射程や移動距離と同一視しない。",
+      "displayPixels": [
+        1000,
+        708
+      ],
+      "scaleMeters": 35,
+      "legs": [
+        {
+          "from": "spawn_marker",
+          "to": "S",
+          "estimate": 52.49,
+          "diagramLow": 50.3,
+          "diagramHigh": 54.75
+        },
+        {
+          "from": "S",
+          "to": "own_CP1",
+          "estimate": 30.97,
+          "diagramLow": 29.15,
+          "diagramHigh": 32.85
+        },
+        {
+          "from": "own_CP1",
+          "to": "own_G",
+          "estimate": 26.77,
+          "diagramLow": 25.03,
+          "diagramHigh": 28.58
+        },
+        {
+          "from": "S",
+          "to": "own_CP2",
+          "estimate": 28.34,
+          "diagramLow": 26.57,
+          "diagramHigh": 30.17
+        },
+        {
+          "from": "own_CP2",
+          "to": "own_G",
+          "estimate": 43.01,
+          "diagramLow": 40.99,
+          "diagramHigh": 45.1
+        }
+      ]
+    }
+  ]
+}
