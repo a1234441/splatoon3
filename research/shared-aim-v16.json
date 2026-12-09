@@ -1,0 +1,3616 @@
+{
+ "scope": "84 common height combinations from v16, shared sampled launch angle -30..45 degrees in .25 steps across four variants; vertical error at target horizontal plane only, hypothetical tolerance not player hitbox. Model-dependent angle is not shared-angle robustness. Known bunker AABB screening; no other geometry. A failed grid search is not continuous-angle impossibility.",
+ "tests": [
+  {
+   "id": "clear synthetic",
+   "pass": true
+  },
+  {
+   "id": "high wall synthetic",
+   "pass": true
+  }
+ ],
+ "summary": [
+  {
+   "tolerance": 0.25,
+   "offsetCases": 6,
+   "directions": 2,
+   "byWeapon": [
+    [
+     "EX",
+     0
+    ],
+    [
+     "SC",
+     2
+    ]
+   ]
+  },
+  {
+   "tolerance": 0.5,
+   "offsetCases": 10,
+   "directions": 4,
+   "byWeapon": [
+    [
+     "EX",
+     0
+    ],
+    [
+     "SC",
+     4
+    ]
+   ]
+  },
+  {
+   "tolerance": 1,
+   "offsetCases": 24,
+   "directions": 8,
+   "byWeapon": [
+    [
+     "EX",
+     2
+    ],
+    [
+     "SC",
+     6
+    ]
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "id": "M24-C",
+   "cards": [
+    {
+     "id": "M24-C-SC:resource9->19",
+     "weapon": "SC",
+     "cases": [
+      {
+       "offsets": {
+        "muzzle": 0.75,
+        "target": 0.75
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 0.75,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 0.75,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.2,
+        "target": 0.75
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.2,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.2,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 0.75
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "M24-C-SC:resource19->9",
+     "weapon": "SC",
+     "cases": [
+      {
+       "offsets": {
+        "muzzle": 0.75,
+        "target": 0.75
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 0.75,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 0.75,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.2,
+        "target": 0.75
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.2,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.2,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 0.75
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M11-C",
+   "cards": [
+    {
+     "id": "M11-C-SC:resource3->10",
+     "weapon": "SC",
+     "cases": [
+      {
+       "offsets": {
+        "muzzle": 0.75,
+        "target": 0.75
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 0.75,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 0.75,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 9,
+         "angleSamples": [
+          10.75,
+          11,
+          11.25,
+          11.5,
+          11.75,
+          12,
+          12.25,
+          12.5,
+          12.75
+         ],
+         "best": {
+          "angle": 10.75,
+          "maxError": 0.5616123465061016,
+          "flights": [
+           10.665638935857777,
+           10.041624631876301,
+           10.947531884302705,
+           10.304724717091565
+          ],
+          "verticalErrors": [
+           0.3367409407084201,
+           0.5616123465061016,
+           0.26816674925974704,
+           0.4998103997743437
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.2,
+        "target": 0.75
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 1,
+         "angleSamples": [
+          5.5
+         ],
+         "best": {
+          "angle": 5.5,
+          "maxError": 0.9913962740653796,
+          "flights": [
+           10.35879414814501,
+           9.794398377209285,
+           10.63702088818082,
+           10.014914454044472
+          ],
+          "verticalErrors": [
+           0.7885823904655899,
+           0.9913962740653796,
+           0.7209000527462301,
+           0.9450839336403705
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.2,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 9,
+         "angleSamples": [
+          5.5,
+          5.75,
+          6,
+          6.25,
+          6.5,
+          6.75,
+          7,
+          7.25,
+          7.5
+         ],
+         "best": {
+          "angle": 5.5,
+          "maxError": 0.5413962740653796,
+          "flights": [
+           10.35879414814501,
+           9.794398377209285,
+           10.63702088818082,
+           10.014914454044472
+          ],
+          "verticalErrors": [
+           0.3385823904655899,
+           0.5413962740653796,
+           0.2709000527462302,
+           0.4950839336403705
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.2,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 5,
+         "angleSamples": [
+          6,
+          6.25,
+          6.5,
+          6.75,
+          7
+         ],
+         "best": {
+          "angle": 6.5,
+          "maxError": 0.14617537642061484,
+          "flights": [
+           10.4015511858117,
+           9.827919894739969,
+           10.680288790679892,
+           10.055297829710273
+          ],
+          "verticalErrors": [
+           -0.06006010372137105,
+           0.14617537642061484,
+           -0.12786671607411026,
+           0.0973566403575622
+          ]
+         }
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 11,
+         "angleSamples": [
+          5.5,
+          5.75,
+          6,
+          6.25,
+          6.5,
+          6.75,
+          7,
+          7.25,
+          7.5,
+          7.75,
+          8
+         ],
+         "best": {
+          "angle": 6.5,
+          "maxError": 0.14617537642061484,
+          "flights": [
+           10.4015511858117,
+           9.827919894739969,
+           10.680288790679892,
+           10.055297829710273
+          ],
+          "verticalErrors": [
+           -0.06006010372137105,
+           0.14617537642061484,
+           -0.12786671607411026,
+           0.0973566403575622
+          ]
+         }
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 21,
+         "angleSamples": [
+          5.5,
+          5.75,
+          6,
+          6.25,
+          6.5,
+          6.75,
+          7,
+          7.25,
+          7.5,
+          7.75,
+          8,
+          8.25,
+          8.5,
+          8.75,
+          9,
+          9.25,
+          9.5,
+          9.75,
+          10,
+          10.25,
+          10.5
+         ],
+         "best": {
+          "angle": 6.5,
+          "maxError": 0.14617537642061484,
+          "flights": [
+           10.4015511858117,
+           9.827919894739969,
+           10.680288790679892,
+           10.055297829710273
+          ],
+          "verticalErrors": [
+           -0.06006010372137105,
+           0.14617537642061484,
+           -0.12786671607411026,
+           0.0973566403575622
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 0.75
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 1,
+         "angleSamples": [
+          -1
+         ],
+         "best": {
+          "angle": -1,
+          "maxError": 0.243390673689869,
+          "flights": [
+           10.25511947303649,
+           9.713117431924205,
+           10.532107498970198,
+           9.93027604425623
+          ],
+          "verticalErrors": [
+           0.04887327013694165,
+           0.243390673689869,
+           -0.01850773397880645,
+           0.19817540704060788
+          ]
+         }
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 5,
+         "angleSamples": [
+          -1,
+          -0.75,
+          -0.5,
+          -0.25,
+          0
+         ],
+         "best": {
+          "angle": -1,
+          "maxError": 0.243390673689869,
+          "flights": [
+           10.25511947303649,
+           9.713117431924205,
+           10.532107498970198,
+           9.93027604425623
+          ],
+          "verticalErrors": [
+           0.04887327013694165,
+           0.243390673689869,
+           -0.01850773397880645,
+           0.19817540704060788
+          ]
+         }
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 15,
+         "angleSamples": [
+          -1,
+          -0.75,
+          -0.5,
+          -0.25,
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1,
+          1.25,
+          1.5,
+          1.75,
+          2,
+          2.25,
+          2.5
+         ],
+         "best": {
+          "angle": -1,
+          "maxError": 0.243390673689869,
+          "flights": [
+           10.25511947303649,
+           9.713117431924205,
+           10.532107498970198,
+           9.93027604425623
+          ],
+          "verticalErrors": [
+           0.04887327013694165,
+           0.243390673689869,
+           -0.01850773397880645,
+           0.19817540704060788
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 4,
+         "angleSamples": [
+          0.25,
+          0.5,
+          0.75,
+          1
+         ],
+         "best": {
+          "angle": 0.5,
+          "maxError": 0.15367263370776518,
+          "flights": [
+           10.252471269534661,
+           9.711041240378771,
+           10.529427654500896,
+           9.928175046192298
+          ],
+          "verticalErrors": [
+           -0.08629932667622264,
+           0.1080061565838275,
+           -0.15367263370776518,
+           0.06279605497654461
+          ]
+         }
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 14,
+         "angleSamples": [
+          -1,
+          -0.75,
+          -0.5,
+          -0.25,
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1,
+          1.25,
+          1.5,
+          1.75,
+          2,
+          2.25
+         ],
+         "best": {
+          "angle": 0.5,
+          "maxError": 0.15367263370776518,
+          "flights": [
+           10.252471269534661,
+           9.711041240378771,
+           10.529427654500896,
+           9.928175046192298
+          ],
+          "verticalErrors": [
+           -0.08629932667622264,
+           0.1080061565838275,
+           -0.15367263370776518,
+           0.06279605497654461
+          ]
+         }
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 24,
+         "angleSamples": [
+          -1,
+          -0.75,
+          -0.5,
+          -0.25,
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1,
+          1.25,
+          1.5,
+          1.75,
+          2,
+          2.25,
+          2.5,
+          2.75,
+          3,
+          3.25,
+          3.5,
+          3.75,
+          4,
+          4.25,
+          4.5,
+          4.75
+         ],
+         "best": {
+          "angle": 0.5,
+          "maxError": 0.15367263370776518,
+          "flights": [
+           10.252471269534661,
+           9.711041240378771,
+           10.529427654500896,
+           9.928175046192298
+          ],
+          "verticalErrors": [
+           -0.08629932667622264,
+           0.1080061565838275,
+           -0.15367263370776518,
+           0.06279605497654461
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "M11-C-SC:resource10->3",
+     "weapon": "SC",
+     "cases": [
+      {
+       "offsets": {
+        "muzzle": 0.75,
+        "target": 0.75
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 0.75,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 0.75,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 9,
+         "angleSamples": [
+          10.75,
+          11,
+          11.25,
+          11.5,
+          11.75,
+          12,
+          12.25,
+          12.5,
+          12.75
+         ],
+         "best": {
+          "angle": 10.75,
+          "maxError": 0.5616123465061016,
+          "flights": [
+           10.665638935857777,
+           10.041624631876301,
+           10.947531884302705,
+           10.304724717091565
+          ],
+          "verticalErrors": [
+           0.3367409407084201,
+           0.5616123465061016,
+           0.26816674925974704,
+           0.4998103997743437
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.2,
+        "target": 0.75
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 1,
+         "angleSamples": [
+          5.5
+         ],
+         "best": {
+          "angle": 5.5,
+          "maxError": 0.9913962740653796,
+          "flights": [
+           10.35879414814501,
+           9.794398377209285,
+           10.63702088818082,
+           10.014914454044472
+          ],
+          "verticalErrors": [
+           0.7885823904655899,
+           0.9913962740653796,
+           0.7209000527462301,
+           0.9450839336403705
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.2,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 9,
+         "angleSamples": [
+          5.5,
+          5.75,
+          6,
+          6.25,
+          6.5,
+          6.75,
+          7,
+          7.25,
+          7.5
+         ],
+         "best": {
+          "angle": 5.5,
+          "maxError": 0.5413962740653796,
+          "flights": [
+           10.35879414814501,
+           9.794398377209285,
+           10.63702088818082,
+           10.014914454044472
+          ],
+          "verticalErrors": [
+           0.3385823904655899,
+           0.5413962740653796,
+           0.2709000527462302,
+           0.4950839336403705
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.2,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 5,
+         "angleSamples": [
+          6,
+          6.25,
+          6.5,
+          6.75,
+          7
+         ],
+         "best": {
+          "angle": 6.5,
+          "maxError": 0.14617537642061484,
+          "flights": [
+           10.4015511858117,
+           9.827919894739969,
+           10.680288790679892,
+           10.055297829710273
+          ],
+          "verticalErrors": [
+           -0.06006010372137105,
+           0.14617537642061484,
+           -0.12786671607411026,
+           0.0973566403575622
+          ]
+         }
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 11,
+         "angleSamples": [
+          5.5,
+          5.75,
+          6,
+          6.25,
+          6.5,
+          6.75,
+          7,
+          7.25,
+          7.5,
+          7.75,
+          8
+         ],
+         "best": {
+          "angle": 6.5,
+          "maxError": 0.14617537642061484,
+          "flights": [
+           10.4015511858117,
+           9.827919894739969,
+           10.680288790679892,
+           10.055297829710273
+          ],
+          "verticalErrors": [
+           -0.06006010372137105,
+           0.14617537642061484,
+           -0.12786671607411026,
+           0.0973566403575622
+          ]
+         }
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 21,
+         "angleSamples": [
+          5.5,
+          5.75,
+          6,
+          6.25,
+          6.5,
+          6.75,
+          7,
+          7.25,
+          7.5,
+          7.75,
+          8,
+          8.25,
+          8.5,
+          8.75,
+          9,
+          9.25,
+          9.5,
+          9.75,
+          10,
+          10.25,
+          10.5
+         ],
+         "best": {
+          "angle": 6.5,
+          "maxError": 0.14617537642061484,
+          "flights": [
+           10.4015511858117,
+           9.827919894739969,
+           10.680288790679892,
+           10.055297829710273
+          ],
+          "verticalErrors": [
+           -0.06006010372137105,
+           0.14617537642061484,
+           -0.12786671607411026,
+           0.0973566403575622
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 0.75
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 1,
+         "angleSamples": [
+          -1
+         ],
+         "best": {
+          "angle": -1,
+          "maxError": 0.243390673689869,
+          "flights": [
+           10.25511947303649,
+           9.713117431924205,
+           10.532107498970198,
+           9.93027604425623
+          ],
+          "verticalErrors": [
+           0.04887327013694165,
+           0.243390673689869,
+           -0.01850773397880645,
+           0.19817540704060788
+          ]
+         }
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 5,
+         "angleSamples": [
+          -1,
+          -0.75,
+          -0.5,
+          -0.25,
+          0
+         ],
+         "best": {
+          "angle": -1,
+          "maxError": 0.243390673689869,
+          "flights": [
+           10.25511947303649,
+           9.713117431924205,
+           10.532107498970198,
+           9.93027604425623
+          ],
+          "verticalErrors": [
+           0.04887327013694165,
+           0.243390673689869,
+           -0.01850773397880645,
+           0.19817540704060788
+          ]
+         }
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 15,
+         "angleSamples": [
+          -1,
+          -0.75,
+          -0.5,
+          -0.25,
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1,
+          1.25,
+          1.5,
+          1.75,
+          2,
+          2.25,
+          2.5
+         ],
+         "best": {
+          "angle": -1,
+          "maxError": 0.243390673689869,
+          "flights": [
+           10.25511947303649,
+           9.713117431924205,
+           10.532107498970198,
+           9.93027604425623
+          ],
+          "verticalErrors": [
+           0.04887327013694165,
+           0.243390673689869,
+           -0.01850773397880645,
+           0.19817540704060788
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 4,
+         "angleSamples": [
+          0.25,
+          0.5,
+          0.75,
+          1
+         ],
+         "best": {
+          "angle": 0.5,
+          "maxError": 0.15367263370776518,
+          "flights": [
+           10.252471269534661,
+           9.711041240378771,
+           10.529427654500896,
+           9.928175046192298
+          ],
+          "verticalErrors": [
+           -0.08629932667622264,
+           0.1080061565838275,
+           -0.15367263370776518,
+           0.06279605497654461
+          ]
+         }
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 14,
+         "angleSamples": [
+          -1,
+          -0.75,
+          -0.5,
+          -0.25,
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1,
+          1.25,
+          1.5,
+          1.75,
+          2,
+          2.25
+         ],
+         "best": {
+          "angle": 0.5,
+          "maxError": 0.15367263370776518,
+          "flights": [
+           10.252471269534661,
+           9.711041240378771,
+           10.529427654500896,
+           9.928175046192298
+          ],
+          "verticalErrors": [
+           -0.08629932667622264,
+           0.1080061565838275,
+           -0.15367263370776518,
+           0.06279605497654461
+          ]
+         }
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 24,
+         "angleSamples": [
+          -1,
+          -0.75,
+          -0.5,
+          -0.25,
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1,
+          1.25,
+          1.5,
+          1.75,
+          2,
+          2.25,
+          2.5,
+          2.75,
+          3,
+          3.25,
+          3.5,
+          3.75,
+          4,
+          4.25,
+          4.5,
+          4.75
+         ],
+         "best": {
+          "angle": 0.5,
+          "maxError": 0.15367263370776518,
+          "flights": [
+           10.252471269534661,
+           9.711041240378771,
+           10.529427654500896,
+           9.928175046192298
+          ],
+          "verticalErrors": [
+           -0.08629932667622264,
+           0.1080061565838275,
+           -0.15367263370776518,
+           0.06279605497654461
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M14-C",
+   "cards": [
+    {
+     "id": "M14-C-SC:resource4->0",
+     "weapon": "SC",
+     "cases": [
+      {
+       "offsets": {
+        "muzzle": 0.75,
+        "target": 0.75
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 0.75,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.2,
+        "target": 0.75
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.2,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.2,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 1,
+         "angleSamples": [
+          8.25
+         ],
+         "best": {
+          "angle": 8.25,
+          "maxError": 0.9726059584661266,
+          "flights": [
+           16.9949572720209,
+           14.788109609488572,
+           18.119803250590486,
+           15.476537041956506
+          ],
+          "verticalErrors": [
+           0.1578199560263691,
+           0.9726059584661266,
+           -0.22097756815780212,
+           0.7571467244939312
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 0.75
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 8,
+         "angleSamples": [
+          3.75,
+          4,
+          4.25,
+          4.5,
+          4.75,
+          5,
+          5.25,
+          5.5
+         ],
+         "best": {
+          "angle": 3.75,
+          "maxError": 0.5886924455339217,
+          "flights": [
+           16.355030719272907,
+           14.366679578910853,
+           17.32971514565059,
+           14.973825801734995
+          ],
+          "verticalErrors": [
+           -0.1443767320151581,
+           0.5886924455339217,
+           -0.4672175176338831,
+           0.4033624427346423
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "M14-C-SC:resource12->8",
+     "weapon": "SC",
+     "cases": [
+      {
+       "offsets": {
+        "muzzle": 0.75,
+        "target": 0.75
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 0.75,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.2,
+        "target": 0.75
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.2,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.2,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 1,
+         "angleSamples": [
+          8.25
+         ],
+         "best": {
+          "angle": 8.25,
+          "maxError": 0.9726059584661266,
+          "flights": [
+           16.9949572720209,
+           14.788109609488572,
+           18.119803250590486,
+           15.476537041956506
+          ],
+          "verticalErrors": [
+           0.1578199560263691,
+           0.9726059584661266,
+           -0.22097756815780212,
+           0.7571467244939312
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 0.75
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 8,
+         "angleSamples": [
+          3.75,
+          4,
+          4.25,
+          4.5,
+          4.75,
+          5,
+          5.25,
+          5.5
+         ],
+         "best": {
+          "angle": 3.75,
+          "maxError": 0.5886924455339217,
+          "flights": [
+           16.355030719272907,
+           14.366679578910853,
+           17.32971514565059,
+           14.973825801734995
+          ],
+          "verticalErrors": [
+           -0.1443767320151581,
+           0.5886924455339217,
+           -0.4672175176338831,
+           0.4033624427346423
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M10-C",
+   "cards": [
+    {
+     "id": "M10-C-EX:resource1->8",
+     "weapon": "EX",
+     "cases": [
+      {
+       "offsets": {
+        "muzzle": 0.75,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.2,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.2,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "M10-C-EX:resource9->16",
+     "weapon": "EX",
+     "cases": [
+      {
+       "offsets": {
+        "muzzle": 0.75,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.2,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.2,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M23-C",
+   "cards": [
+    {
+     "id": "M23-C-EX:resource2->14",
+     "weapon": "EX",
+     "cases": [
+      {
+       "offsets": {
+        "muzzle": 1.2,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "M23-C-EX:resource14->2",
+     "weapon": "EX",
+     "cases": [
+      {
+       "offsets": {
+        "muzzle": 1.2,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M05-C",
+   "cards": [
+    {
+     "id": "M05-C-SC:resource4->0",
+     "weapon": "SC",
+     "cases": [
+      {
+       "offsets": {
+        "muzzle": 0.75,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 8,
+         "angleSamples": [
+          -13.5,
+          -13.25,
+          -13,
+          -12.75,
+          -12.5,
+          -12.25,
+          -12,
+          -11.75
+         ],
+         "best": {
+          "angle": -12.75,
+          "maxError": 0.25171821410435147,
+          "flights": [
+           12.317904394307492,
+           11.413159614671645,
+           12.74109661764076,
+           11.744942317764925
+          ],
+          "verticalErrors": [
+           -0.13235831140518162,
+           0.1964221573038163,
+           -0.25171821410435147,
+           0.11104943816833979
+          ]
+         }
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 21,
+         "angleSamples": [
+          -14.75,
+          -14.5,
+          -14.25,
+          -14,
+          -13.75,
+          -13.5,
+          -13.25,
+          -13,
+          -12.75,
+          -12.5,
+          -12.25,
+          -12,
+          -11.75,
+          -11.5,
+          -11.25,
+          -11,
+          -10.75,
+          -10.5,
+          -10.25,
+          -10,
+          -9.75
+         ],
+         "best": {
+          "angle": -12.75,
+          "maxError": 0.25171821410435147,
+          "flights": [
+           12.317904394307492,
+           11.413159614671645,
+           12.74109661764076,
+           11.744942317764925
+          ],
+          "verticalErrors": [
+           -0.13235831140518162,
+           0.1964221573038163,
+           -0.25171821410435147,
+           0.11104943816833979
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.2,
+        "target": 0.75
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 6,
+         "angleSamples": [
+          -16.5,
+          -16.25,
+          -16,
+          -15.75,
+          -15.5,
+          -15.25
+         ],
+         "best": {
+          "angle": -16,
+          "maxError": 0.2818852641179186,
+          "flights": [
+           12.836727801839736,
+           11.819917166176927,
+           13.316808300839464,
+           12.186380766827865
+          ],
+          "verticalErrors": [
+           -0.14176847166012596,
+           0.22867946024101204,
+           -0.2818852641179186,
+           0.13087334988870225
+          ]
+         }
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 19,
+         "angleSamples": [
+          -17.75,
+          -17.5,
+          -17.25,
+          -17,
+          -16.75,
+          -16.5,
+          -16.25,
+          -16,
+          -15.75,
+          -15.5,
+          -15.25,
+          -15,
+          -14.75,
+          -14.5,
+          -14.25,
+          -14,
+          -13.75,
+          -13.5,
+          -13.25
+         ],
+         "best": {
+          "angle": -16,
+          "maxError": 0.2818852641179186,
+          "flights": [
+           12.836727801839736,
+           11.819917166176927,
+           13.316808300839464,
+           12.186380766827865
+          ],
+          "verticalErrors": [
+           -0.14176847166012596,
+           0.22867946024101204,
+           -0.2818852641179186,
+           0.13087334988870225
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "M05-C-SC:resource12->8",
+     "weapon": "SC",
+     "cases": [
+      {
+       "offsets": {
+        "muzzle": 0.75,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 8,
+         "angleSamples": [
+          -13.5,
+          -13.25,
+          -13,
+          -12.75,
+          -12.5,
+          -12.25,
+          -12,
+          -11.75
+         ],
+         "best": {
+          "angle": -12.75,
+          "maxError": 0.25171821410435147,
+          "flights": [
+           12.317904394307492,
+           11.413159614671645,
+           12.74109661764076,
+           11.744942317764925
+          ],
+          "verticalErrors": [
+           -0.13235831140518162,
+           0.1964221573038163,
+           -0.25171821410435147,
+           0.11104943816833979
+          ]
+         }
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 21,
+         "angleSamples": [
+          -14.75,
+          -14.5,
+          -14.25,
+          -14,
+          -13.75,
+          -13.5,
+          -13.25,
+          -13,
+          -12.75,
+          -12.5,
+          -12.25,
+          -12,
+          -11.75,
+          -11.5,
+          -11.25,
+          -11,
+          -10.75,
+          -10.5,
+          -10.25,
+          -10,
+          -9.75
+         ],
+         "best": {
+          "angle": -12.75,
+          "maxError": 0.25171821410435147,
+          "flights": [
+           12.317904394307492,
+           11.413159614671645,
+           12.74109661764076,
+           11.744942317764925
+          ],
+          "verticalErrors": [
+           -0.13235831140518162,
+           0.1964221573038163,
+           -0.25171821410435147,
+           0.11104943816833979
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.2,
+        "target": 0.75
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 6,
+         "angleSamples": [
+          -16.5,
+          -16.25,
+          -16,
+          -15.75,
+          -15.5,
+          -15.25
+         ],
+         "best": {
+          "angle": -16,
+          "maxError": 0.2818852641179186,
+          "flights": [
+           12.836727801839736,
+           11.819917166176927,
+           13.316808300839464,
+           12.186380766827865
+          ],
+          "verticalErrors": [
+           -0.14176847166012596,
+           0.22867946024101204,
+           -0.2818852641179186,
+           0.13087334988870225
+          ]
+         }
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 19,
+         "angleSamples": [
+          -17.75,
+          -17.5,
+          -17.25,
+          -17,
+          -16.75,
+          -16.5,
+          -16.25,
+          -16,
+          -15.75,
+          -15.5,
+          -15.25,
+          -15,
+          -14.75,
+          -14.5,
+          -14.25,
+          -14,
+          -13.75,
+          -13.5,
+          -13.25
+         ],
+         "best": {
+          "angle": -16,
+          "maxError": 0.2818852641179186,
+          "flights": [
+           12.836727801839736,
+           11.819917166176927,
+           13.316808300839464,
+           12.186380766827865
+          ],
+          "verticalErrors": [
+           -0.14176847166012596,
+           0.22867946024101204,
+           -0.2818852641179186,
+           0.13087334988870225
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M20-C",
+   "cards": [
+    {
+     "id": "M20-C-SC:resource4->11",
+     "weapon": "SC",
+     "cases": [
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 0.75
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "M20-C-SC:resource11->4",
+     "weapon": "SC",
+     "cases": [
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 0.75
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M08-C",
+   "cards": [
+    {
+     "id": "M08-C-EX:resource11->2",
+     "weapon": "EX",
+     "cases": [
+      {
+       "offsets": {
+        "muzzle": 0.75,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.2,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "M08-C-EX:resource3->10",
+     "weapon": "EX",
+     "cases": [
+      {
+       "offsets": {
+        "muzzle": 0.75,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.2,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M07-C",
+   "cards": [
+    {
+     "id": "M07-C-EX:resource5->6",
+     "weapon": "EX",
+     "cases": [
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 6,
+         "angleSamples": [
+          -12.5,
+          -12.25,
+          -12,
+          -11.75,
+          -11.5,
+          -11.25
+         ],
+         "best": {
+          "angle": -12,
+          "maxError": 0.6172785164155314,
+          "flights": [
+           23.66994717024678,
+           22.63062648458693,
+           25.575434765683106,
+           24.226288892407098
+          ],
+          "verticalErrors": [
+           0.08744993438022952,
+           0.5322449867807517,
+           -0.6172785164155314,
+           -0.0429930815572952
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 8,
+         "angleSamples": [
+          -11.5,
+          -11.25,
+          -11,
+          -10.75,
+          -10.5,
+          -10.25,
+          -10,
+          -9.75
+         ],
+         "best": {
+          "angle": -10.75,
+          "maxError": 0.5324935917173335,
+          "flights": [
+           23.184287034527205,
+           22.212742918918888,
+           24.946256000208063,
+           23.717176409675496
+          ],
+          "verticalErrors": [
+           0.11282620376847774,
+           0.5292646967571333,
+           -0.5324935917173335,
+           -0.008353833331502969
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "M07-C-EX:resource13->14",
+     "weapon": "EX",
+     "cases": [
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 1.2
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 6,
+         "angleSamples": [
+          -12.5,
+          -12.25,
+          -12,
+          -11.75,
+          -11.5,
+          -11.25
+         ],
+         "best": {
+          "angle": -12,
+          "maxError": 0.6172785164155314,
+          "flights": [
+           23.66994717024678,
+           22.63062648458693,
+           25.575434765683106,
+           24.226288892407098
+          ],
+          "verticalErrors": [
+           0.08744993438022952,
+           0.5322449867807517,
+           -0.6172785164155314,
+           -0.0429930815572952
+          ]
+         }
+        }
+       ]
+      },
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 8,
+         "angleSamples": [
+          -11.5,
+          -11.25,
+          -11,
+          -10.75,
+          -10.5,
+          -10.25,
+          -10,
+          -9.75
+         ],
+         "best": {
+          "angle": -10.75,
+          "maxError": 0.5324935917173335,
+          "flights": [
+           23.184287034527205,
+           22.212742918918888,
+           24.946256000208063,
+           23.717176409675496
+          ],
+          "verticalErrors": [
+           0.11282620376847774,
+           0.5292646967571333,
+           -0.5324935917173335,
+           -0.008353833331502969
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M09-C",
+   "cards": [
+    {
+     "id": "M09-C-EX:resource4->0",
+     "weapon": "EX",
+     "cases": [
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "M09-C-EX:resource11->7",
+     "weapon": "EX",
+     "cases": [
+      {
+       "offsets": {
+        "muzzle": 1.8,
+        "target": 1.8
+       },
+       "tested": 301,
+       "step": 0.25,
+       "passed": [
+        {
+         "tolerance": 0.25,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 0.5,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        },
+        {
+         "tolerance": 1,
+         "angleCount": 0,
+         "angleSamples": [],
+         "best": null
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
