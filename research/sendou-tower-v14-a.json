@@ -1,0 +1,1785 @@
+{
+  "scope": "Derived from Sendou map data; sum of full XYZ path segments, not player walk route. Checkpoint count calculated with upstream described game 12.0.0 method: allocate non-checkpoint count by truncated four-decimal fraction of path, round and monotone-clamp; not independently tested in game.",
+  "source": "https://github.com/sendou-ink/sendou.ink/blob/main/app/features/map-planner/core/MapTower.ts",
+  "rows": [
+    {
+      "id": "M01-Y",
+      "sendouId": 0,
+      "path": "app/features/map-planner/maps/0-TC.json",
+      "blob": "c551b0fdb1f6aa7fe0fcffc05a00801cdee3405d",
+      "teams": [
+        {
+          "team": 0,
+          "start": [
+            0,
+            6,
+            0
+          ],
+          "goal": [
+            18,
+            3,
+            -40
+          ],
+          "waypointCount": 23,
+          "route3D": 103.038,
+          "routeHorizontal": 94.932,
+          "heightSpan": 4.5,
+          "checkpoints": [
+            {
+              "xyz": [
+                10.5,
+                3,
+                -3.5
+              ],
+              "gauge": 12,
+              "routeFromStart": 29.46,
+              "routeFromPrevious": 29.46,
+              "horizontalRouteFromPrevious": 26.689,
+              "horizontalChordFromPrevious": 11.068,
+              "arriveCount": 79,
+              "clearCount": 67
+            },
+            {
+              "xyz": [
+                31,
+                6,
+                -3.5
+              ],
+              "gauge": 10,
+              "routeFromStart": 50.538,
+              "routeFromPrevious": 21.078,
+              "horizontalRouteFromPrevious": 20.5,
+              "horizontalChordFromPrevious": 20.5,
+              "arriveCount": 53,
+              "clearCount": 43
+            },
+            {
+              "xyz": [
+                18,
+                3,
+                -31
+              ],
+              "gauge": 6,
+              "routeFromStart": 94.038,
+              "routeFromPrevious": 43.5,
+              "horizontalRouteFromPrevious": 38.743,
+              "horizontalChordFromPrevious": 30.418,
+              "arriveCount": 12,
+              "clearCount": 6
+            }
+          ],
+          "lastLeg3D": 9,
+          "spawnToStartHorizontal": 79.601
+        },
+        {
+          "team": 1,
+          "start": [
+            0,
+            6,
+            0
+          ],
+          "goal": [
+            -18,
+            3,
+            40
+          ],
+          "waypointCount": 23,
+          "route3D": 103.038,
+          "routeHorizontal": 94.932,
+          "heightSpan": 4.5,
+          "checkpoints": [
+            {
+              "xyz": [
+                -10.5,
+                3,
+                3.5
+              ],
+              "gauge": 12,
+              "routeFromStart": 29.46,
+              "routeFromPrevious": 29.46,
+              "horizontalRouteFromPrevious": 26.689,
+              "horizontalChordFromPrevious": 11.068,
+              "arriveCount": 79,
+              "clearCount": 67
+            },
+            {
+              "xyz": [
+                -31,
+                6,
+                3.5
+              ],
+              "gauge": 10,
+              "routeFromStart": 50.538,
+              "routeFromPrevious": 21.078,
+              "horizontalRouteFromPrevious": 20.5,
+              "horizontalChordFromPrevious": 20.5,
+              "arriveCount": 53,
+              "clearCount": 43
+            },
+            {
+              "xyz": [
+                -18,
+                3,
+                31
+              ],
+              "gauge": 6,
+              "routeFromStart": 94.038,
+              "routeFromPrevious": 43.5,
+              "horizontalRouteFromPrevious": 38.743,
+              "horizontalChordFromPrevious": 30.418,
+              "arriveCount": 12,
+              "clearCount": 6
+            }
+          ],
+          "lastLeg3D": 9,
+          "spawnToStartHorizontal": 79.601
+        }
+      ],
+      "markCounts": {
+        "bunker": 2,
+        "sponge": 0,
+        "rail": 0
+      }
+    },
+    {
+      "id": "M02-Y",
+      "sendouId": 1,
+      "path": "app/features/map-planner/maps/1-TC.json",
+      "blob": "d9a971ffa982a902f5e0d5dfe97a3797106b4350",
+      "teams": [
+        {
+          "team": 0,
+          "start": [
+            0,
+            9,
+            0
+          ],
+          "goal": [
+            -9,
+            9,
+            -52.5
+          ],
+          "waypointCount": 15,
+          "route3D": 76.5,
+          "routeHorizontal": 70.5,
+          "heightSpan": 3,
+          "checkpoints": [
+            {
+              "xyz": [
+                0,
+                9,
+                -4.5
+              ],
+              "gauge": 8,
+              "routeFromStart": 4.5,
+              "routeFromPrevious": 4.5,
+              "horizontalRouteFromPrevious": 4.5,
+              "horizontalChordFromPrevious": 4.5,
+              "arriveCount": 96,
+              "clearCount": 88
+            },
+            {
+              "xyz": [
+                4.5,
+                6,
+                -25.5
+              ],
+              "gauge": 12,
+              "routeFromStart": 33,
+              "routeFromPrevious": 28.5,
+              "horizontalRouteFromPrevious": 25.5,
+              "horizontalChordFromPrevious": 21.477,
+              "arriveCount": 63,
+              "clearCount": 51
+            },
+            {
+              "xyz": [
+                -9,
+                9,
+                -33
+              ],
+              "gauge": 12,
+              "routeFromStart": 57,
+              "routeFromPrevious": 24,
+              "horizontalRouteFromPrevious": 21,
+              "horizontalChordFromPrevious": 15.443,
+              "arriveCount": 29,
+              "clearCount": 17
+            }
+          ],
+          "lastLeg3D": 19.5,
+          "spawnToStartHorizontal": 90.139
+        },
+        {
+          "team": 1,
+          "start": [
+            0,
+            9,
+            0
+          ],
+          "goal": [
+            9,
+            9,
+            52.5
+          ],
+          "waypointCount": 15,
+          "route3D": 76.5,
+          "routeHorizontal": 70.5,
+          "heightSpan": 3,
+          "checkpoints": [
+            {
+              "xyz": [
+                0,
+                9,
+                4.5
+              ],
+              "gauge": 8,
+              "routeFromStart": 4.5,
+              "routeFromPrevious": 4.5,
+              "horizontalRouteFromPrevious": 4.5,
+              "horizontalChordFromPrevious": 4.5,
+              "arriveCount": 96,
+              "clearCount": 88
+            },
+            {
+              "xyz": [
+                -4.5,
+                6,
+                25.5
+              ],
+              "gauge": 12,
+              "routeFromStart": 33,
+              "routeFromPrevious": 28.5,
+              "horizontalRouteFromPrevious": 25.5,
+              "horizontalChordFromPrevious": 21.477,
+              "arriveCount": 63,
+              "clearCount": 51
+            },
+            {
+              "xyz": [
+                9,
+                9,
+                33
+              ],
+              "gauge": 12,
+              "routeFromStart": 57,
+              "routeFromPrevious": 24,
+              "horizontalRouteFromPrevious": 21,
+              "horizontalChordFromPrevious": 15.443,
+              "arriveCount": 29,
+              "clearCount": 17
+            }
+          ],
+          "lastLeg3D": 19.5,
+          "spawnToStartHorizontal": 90.139
+        }
+      ],
+      "markCounts": {
+        "bunker": 0,
+        "sponge": 0,
+        "rail": 0
+      }
+    },
+    {
+      "id": "M03-Y",
+      "sendouId": 2,
+      "path": "app/features/map-planner/maps/2-TC.json",
+      "blob": "7847ee79f6f5f380c85446608f2c6dc30d1d11e6",
+      "teams": [
+        {
+          "team": 0,
+          "start": [
+            0,
+            6,
+            0
+          ],
+          "goal": [
+            -7.5,
+            7.5,
+            -38.25
+          ],
+          "waypointCount": 21,
+          "route3D": 92.204,
+          "routeHorizontal": 87.276,
+          "heightSpan": 4.5,
+          "checkpoints": [
+            {
+              "xyz": [
+                23.25,
+                3,
+                -15.75
+              ],
+              "gauge": 12,
+              "routeFromStart": 37.026,
+              "routeFromPrevious": 37.026,
+              "horizontalRouteFromPrevious": 34.026,
+              "horizontalChordFromPrevious": 28.082,
+              "arriveCount": 73,
+              "clearCount": 61
+            },
+            {
+              "xyz": [
+                13,
+                6,
+                -31.5
+              ],
+              "gauge": 10,
+              "routeFromStart": 64.769,
+              "routeFromPrevious": 27.743,
+              "horizontalRouteFromPrevious": 26,
+              "horizontalChordFromPrevious": 18.792,
+              "arriveCount": 40,
+              "clearCount": 30
+            },
+            {
+              "xyz": [
+                2.75,
+                7.5,
+                -38.25
+              ],
+              "gauge": 10,
+              "routeFromStart": 81.954,
+              "routeFromPrevious": 17.185,
+              "horizontalRouteFromPrevious": 17,
+              "horizontalChordFromPrevious": 12.273,
+              "arriveCount": 18,
+              "clearCount": 8
+            }
+          ],
+          "lastLeg3D": 10.25,
+          "spawnToStartHorizontal": 74.492
+        },
+        {
+          "team": 1,
+          "start": [
+            0,
+            6,
+            0
+          ],
+          "goal": [
+            7.5,
+            7.5,
+            38.25
+          ],
+          "waypointCount": 21,
+          "route3D": 92.204,
+          "routeHorizontal": 87.276,
+          "heightSpan": 4.5,
+          "checkpoints": [
+            {
+              "xyz": [
+                -23.25,
+                3,
+                15.75
+              ],
+              "gauge": 12,
+              "routeFromStart": 37.026,
+              "routeFromPrevious": 37.026,
+              "horizontalRouteFromPrevious": 34.026,
+              "horizontalChordFromPrevious": 28.082,
+              "arriveCount": 73,
+              "clearCount": 61
+            },
+            {
+              "xyz": [
+                -13,
+                6,
+                31.5
+              ],
+              "gauge": 10,
+              "routeFromStart": 64.769,
+              "routeFromPrevious": 27.743,
+              "horizontalRouteFromPrevious": 26,
+              "horizontalChordFromPrevious": 18.792,
+              "arriveCount": 40,
+              "clearCount": 30
+            },
+            {
+              "xyz": [
+                -2.75,
+                7.5,
+                38.25
+              ],
+              "gauge": 10,
+              "routeFromStart": 81.954,
+              "routeFromPrevious": 17.185,
+              "horizontalRouteFromPrevious": 17,
+              "horizontalChordFromPrevious": 12.273,
+              "arriveCount": 18,
+              "clearCount": 8
+            }
+          ],
+          "lastLeg3D": 10.25,
+          "spawnToStartHorizontal": 74.492
+        }
+      ],
+      "markCounts": {
+        "bunker": 4,
+        "sponge": 6,
+        "rail": 0
+      }
+    },
+    {
+      "id": "M04-Y",
+      "sendouId": 3,
+      "path": "app/features/map-planner/maps/3-TC.json",
+      "blob": "358736083c6101ad156eafe5fb1f293d340240d2",
+      "teams": [
+        {
+          "team": 0,
+          "start": [
+            0,
+            6,
+            0
+          ],
+          "goal": [
+            13.5,
+            3,
+            -28.5
+          ],
+          "waypointCount": 17,
+          "route3D": 79.854,
+          "routeHorizontal": 72,
+          "heightSpan": 4.5,
+          "checkpoints": [
+            {
+              "xyz": [
+                0,
+                6,
+                -5.4
+              ],
+              "gauge": 10,
+              "routeFromStart": 5.4,
+              "routeFromPrevious": 5.4,
+              "horizontalRouteFromPrevious": 5.4,
+              "horizontalChordFromPrevious": 5.4,
+              "arriveCount": 96,
+              "clearCount": 86
+            },
+            {
+              "xyz": [
+                -15,
+                1.5,
+                -19.5
+              ],
+              "gauge": 12,
+              "routeFromStart": 37.854,
+              "routeFromPrevious": 32.454,
+              "horizontalRouteFromPrevious": 29.1,
+              "horizontalChordFromPrevious": 20.587,
+              "arriveCount": 59,
+              "clearCount": 47
+            },
+            {
+              "xyz": [
+                0.75,
+                4.5,
+                -28.5
+              ],
+              "gauge": 12,
+              "routeFromStart": 65.604,
+              "routeFromPrevious": 27.75,
+              "horizontalRouteFromPrevious": 24.75,
+              "horizontalChordFromPrevious": 18.14,
+              "arriveCount": 24,
+              "clearCount": 12
+            }
+          ],
+          "lastLeg3D": 14.25,
+          "spawnToStartHorizontal": 65.928
+        },
+        {
+          "team": 1,
+          "start": [
+            0,
+            6,
+            0
+          ],
+          "goal": [
+            -13.5,
+            3,
+            28.5
+          ],
+          "waypointCount": 17,
+          "route3D": 79.854,
+          "routeHorizontal": 72,
+          "heightSpan": 4.5,
+          "checkpoints": [
+            {
+              "xyz": [
+                0,
+                6,
+                5.4
+              ],
+              "gauge": 10,
+              "routeFromStart": 5.4,
+              "routeFromPrevious": 5.4,
+              "horizontalRouteFromPrevious": 5.4,
+              "horizontalChordFromPrevious": 5.4,
+              "arriveCount": 96,
+              "clearCount": 86
+            },
+            {
+              "xyz": [
+                15,
+                1.5,
+                19.5
+              ],
+              "gauge": 12,
+              "routeFromStart": 37.854,
+              "routeFromPrevious": 32.454,
+              "horizontalRouteFromPrevious": 29.1,
+              "horizontalChordFromPrevious": 20.587,
+              "arriveCount": 59,
+              "clearCount": 47
+            },
+            {
+              "xyz": [
+                -0.75,
+                4.5,
+                28.5
+              ],
+              "gauge": 12,
+              "routeFromStart": 65.604,
+              "routeFromPrevious": 27.75,
+              "horizontalRouteFromPrevious": 24.75,
+              "horizontalChordFromPrevious": 18.14,
+              "arriveCount": 24,
+              "clearCount": 12
+            }
+          ],
+          "lastLeg3D": 14.25,
+          "spawnToStartHorizontal": 65.928
+        }
+      ],
+      "markCounts": {
+        "bunker": 0,
+        "sponge": 4,
+        "rail": 0
+      }
+    },
+    {
+      "id": "M05-Y",
+      "sendouId": 4,
+      "path": "app/features/map-planner/maps/4-TC.json",
+      "blob": "be68246f1685356fc48f347fd9307cfdd1a7dc9e",
+      "teams": [
+        {
+          "team": 0,
+          "start": [
+            0,
+            6,
+            0
+          ],
+          "goal": [
+            -0.75,
+            9,
+            -42
+          ],
+          "waypointCount": 18,
+          "route3D": 103.71,
+          "routeHorizontal": 97.993,
+          "heightSpan": 7.55,
+          "checkpoints": [
+            {
+              "xyz": [
+                -11.25,
+                6,
+                -5.25
+              ],
+              "gauge": 10,
+              "routeFromStart": 14.743,
+              "routeFromPrevious": 14.743,
+              "horizontalRouteFromPrevious": 14.743,
+              "horizontalChordFromPrevious": 12.415,
+              "arriveCount": 90,
+              "clearCount": 80
+            },
+            {
+              "xyz": [
+                18.75,
+                3,
+                -24
+              ],
+              "gauge": 10,
+              "routeFromStart": 65.236,
+              "routeFromPrevious": 50.494,
+              "horizontalRouteFromPrevious": 45.75,
+              "horizontalChordFromPrevious": 35.377,
+              "arriveCount": 46,
+              "clearCount": 36
+            },
+            {
+              "xyz": [
+                15,
+                6,
+                -42
+              ],
+              "gauge": 10,
+              "routeFromStart": 87.473,
+              "routeFromPrevious": 22.237,
+              "horizontalRouteFromPrevious": 21.75,
+              "horizontalChordFromPrevious": 18.386,
+              "arriveCount": 21,
+              "clearCount": 11
+            }
+          ],
+          "lastLeg3D": 16.237,
+          "spawnToStartHorizontal": 68.312
+        },
+        {
+          "team": 1,
+          "start": [
+            0,
+            6,
+            0
+          ],
+          "goal": [
+            0.75,
+            9,
+            42
+          ],
+          "waypointCount": 18,
+          "route3D": 103.71,
+          "routeHorizontal": 97.993,
+          "heightSpan": 7.55,
+          "checkpoints": [
+            {
+              "xyz": [
+                11.25,
+                6,
+                5.25
+              ],
+              "gauge": 10,
+              "routeFromStart": 14.743,
+              "routeFromPrevious": 14.743,
+              "horizontalRouteFromPrevious": 14.743,
+              "horizontalChordFromPrevious": 12.415,
+              "arriveCount": 90,
+              "clearCount": 80
+            },
+            {
+              "xyz": [
+                -18.75,
+                3,
+                24
+              ],
+              "gauge": 10,
+              "routeFromStart": 65.236,
+              "routeFromPrevious": 50.494,
+              "horizontalRouteFromPrevious": 45.75,
+              "horizontalChordFromPrevious": 35.377,
+              "arriveCount": 46,
+              "clearCount": 36
+            },
+            {
+              "xyz": [
+                -15,
+                6,
+                42
+              ],
+              "gauge": 10,
+              "routeFromStart": 87.473,
+              "routeFromPrevious": 22.237,
+              "horizontalRouteFromPrevious": 21.75,
+              "horizontalChordFromPrevious": 18.386,
+              "arriveCount": 21,
+              "clearCount": 11
+            }
+          ],
+          "lastLeg3D": 16.237,
+          "spawnToStartHorizontal": 68.312
+        }
+      ],
+      "markCounts": {
+        "bunker": 2,
+        "sponge": 2,
+        "rail": 0
+      }
+    },
+    {
+      "id": "M08-Y",
+      "sendouId": 5,
+      "path": "app/features/map-planner/maps/5-TC.json",
+      "blob": "4dc19f2427a87a1e8b0f6ba901a86a592125ecc1",
+      "teams": [
+        {
+          "team": 0,
+          "start": [
+            0,
+            10,
+            0
+          ],
+          "goal": [
+            4.5,
+            19,
+            -53
+          ],
+          "waypointCount": 21,
+          "route3D": 91.489,
+          "routeHorizontal": 82,
+          "heightSpan": 10.5,
+          "checkpoints": [
+            {
+              "xyz": [
+                -6.75,
+                10,
+                -6.75
+              ],
+              "gauge": 10,
+              "routeFromStart": 13.502,
+              "routeFromPrevious": 13.502,
+              "horizontalRouteFromPrevious": 13.5,
+              "horizontalChordFromPrevious": 9.546,
+              "arriveCount": 90,
+              "clearCount": 80
+            },
+            {
+              "xyz": [
+                -12.25,
+                14.5,
+                -30.25
+              ],
+              "gauge": 12,
+              "routeFromStart": 47.489,
+              "routeFromPrevious": 33.987,
+              "horizontalRouteFromPrevious": 29,
+              "horizontalChordFromPrevious": 24.135,
+              "arriveCount": 56,
+              "clearCount": 44
+            },
+            {
+              "xyz": [
+                4.5,
+                14.5,
+                -37.75
+              ],
+              "gauge": 12,
+              "routeFromStart": 71.739,
+              "routeFromPrevious": 24.25,
+              "horizontalRouteFromPrevious": 24.25,
+              "horizontalChordFromPrevious": 18.352,
+              "arriveCount": 26,
+              "clearCount": 14
+            }
+          ],
+          "lastLeg3D": 19.75,
+          "spawnToStartHorizontal": 94.5
+        },
+        {
+          "team": 1,
+          "start": [
+            0,
+            10,
+            0
+          ],
+          "goal": [
+            -4.5,
+            19,
+            53
+          ],
+          "waypointCount": 21,
+          "route3D": 91.489,
+          "routeHorizontal": 82,
+          "heightSpan": 10.5,
+          "checkpoints": [
+            {
+              "xyz": [
+                6.75,
+                10,
+                6.75
+              ],
+              "gauge": 10,
+              "routeFromStart": 13.502,
+              "routeFromPrevious": 13.502,
+              "horizontalRouteFromPrevious": 13.5,
+              "horizontalChordFromPrevious": 9.546,
+              "arriveCount": 90,
+              "clearCount": 80
+            },
+            {
+              "xyz": [
+                12.25,
+                14.5,
+                30.25
+              ],
+              "gauge": 12,
+              "routeFromStart": 47.489,
+              "routeFromPrevious": 33.987,
+              "horizontalRouteFromPrevious": 29,
+              "horizontalChordFromPrevious": 24.135,
+              "arriveCount": 56,
+              "clearCount": 44
+            },
+            {
+              "xyz": [
+                -4.5,
+                14.5,
+                37.75
+              ],
+              "gauge": 12,
+              "routeFromStart": 71.739,
+              "routeFromPrevious": 24.25,
+              "horizontalRouteFromPrevious": 24.25,
+              "horizontalChordFromPrevious": 18.352,
+              "arriveCount": 26,
+              "clearCount": 14
+            }
+          ],
+          "lastLeg3D": 19.75,
+          "spawnToStartHorizontal": 94.5
+        }
+      ],
+      "markCounts": {
+        "bunker": 8,
+        "sponge": 2,
+        "rail": 0
+      }
+    },
+    {
+      "id": "M10-Y",
+      "sendouId": 6,
+      "path": "app/features/map-planner/maps/6-TC.json",
+      "blob": "b5300ca44e9ad939b9fb587d301e0ce7d0e7ef0d",
+      "teams": [
+        {
+          "team": 0,
+          "start": [
+            0,
+            8.45,
+            0
+          ],
+          "goal": [
+            -17.175,
+            7,
+            -28
+          ],
+          "waypointCount": 24,
+          "route3D": 96.863,
+          "routeHorizontal": 89.462,
+          "heightSpan": 4.45,
+          "checkpoints": [
+            {
+              "xyz": [
+                14,
+                4,
+                -3.5
+              ],
+              "gauge": 8,
+              "routeFromStart": 19.613,
+              "routeFromPrevious": 19.613,
+              "horizontalRouteFromPrevious": 15.213,
+              "horizontalChordFromPrevious": 14.431,
+              "arriveCount": 85,
+              "clearCount": 77
+            },
+            {
+              "xyz": [
+                9.5,
+                7,
+                -18.5
+              ],
+              "gauge": 12,
+              "routeFromStart": 51.113,
+              "routeFromPrevious": 31.5,
+              "horizontalRouteFromPrevious": 28.5,
+              "horizontalChordFromPrevious": 15.66,
+              "arriveCount": 53,
+              "clearCount": 41
+            },
+            {
+              "xyz": [
+                -7,
+                7,
+                -35.5
+              ],
+              "gauge": 6,
+              "routeFromStart": 81.717,
+              "routeFromPrevious": 30.604,
+              "horizontalRouteFromPrevious": 30.604,
+              "horizontalChordFromPrevious": 23.691,
+              "arriveCount": 18,
+              "clearCount": 12
+            }
+          ],
+          "lastLeg3D": 15.146,
+          "spawnToStartHorizontal": 75.633
+        },
+        {
+          "team": 1,
+          "start": [
+            0,
+            8.45,
+            0
+          ],
+          "goal": [
+            17.176,
+            7,
+            28
+          ],
+          "waypointCount": 24,
+          "route3D": 96.864,
+          "routeHorizontal": 89.463,
+          "heightSpan": 4.45,
+          "checkpoints": [
+            {
+              "xyz": [
+                -14,
+                4,
+                3.5
+              ],
+              "gauge": 8,
+              "routeFromStart": 19.613,
+              "routeFromPrevious": 19.613,
+              "horizontalRouteFromPrevious": 15.213,
+              "horizontalChordFromPrevious": 14.431,
+              "arriveCount": 85,
+              "clearCount": 77
+            },
+            {
+              "xyz": [
+                -9.5,
+                7,
+                18.5
+              ],
+              "gauge": 12,
+              "routeFromStart": 51.113,
+              "routeFromPrevious": 31.5,
+              "horizontalRouteFromPrevious": 28.5,
+              "horizontalChordFromPrevious": 15.66,
+              "arriveCount": 53,
+              "clearCount": 41
+            },
+            {
+              "xyz": [
+                7,
+                7,
+                35.5
+              ],
+              "gauge": 6,
+              "routeFromStart": 81.717,
+              "routeFromPrevious": 30.604,
+              "horizontalRouteFromPrevious": 30.604,
+              "horizontalChordFromPrevious": 23.691,
+              "arriveCount": 18,
+              "clearCount": 12
+            }
+          ],
+          "lastLeg3D": 15.147,
+          "spawnToStartHorizontal": 75.633
+        }
+      ],
+      "markCounts": {
+        "bunker": 4,
+        "sponge": 2,
+        "rail": 0
+      }
+    },
+    {
+      "id": "M15-Y",
+      "sendouId": 7,
+      "path": "app/features/map-planner/maps/7-TC.json",
+      "blob": "d04d740e26df8b577f5fd5b45846b69634502e4b",
+      "teams": [
+        {
+          "team": 0,
+          "start": [
+            0,
+            13,
+            0
+          ],
+          "goal": [
+            -47,
+            13,
+            0.5
+          ],
+          "waypointCount": 14,
+          "route3D": 67.501,
+          "routeHorizontal": 64.5,
+          "heightSpan": 1.5,
+          "checkpoints": [
+            {
+              "xyz": [
+                0,
+                11.5,
+                9
+              ],
+              "gauge": 6,
+              "routeFromStart": 10.5,
+              "routeFromPrevious": 10.5,
+              "horizontalRouteFromPrevious": 9,
+              "horizontalChordFromPrevious": 9,
+              "arriveCount": 89,
+              "clearCount": 83
+            },
+            {
+              "xyz": [
+                -16.5,
+                11.575,
+                9
+              ],
+              "gauge": 14,
+              "routeFromStart": 27,
+              "routeFromPrevious": 16.5,
+              "horizontalRouteFromPrevious": 16.5,
+              "horizontalChordFromPrevious": 16.5,
+              "arriveCount": 65,
+              "clearCount": 51
+            },
+            {
+              "xyz": [
+                -39,
+                13,
+                4.35
+              ],
+              "gauge": 8,
+              "routeFromStart": 55.651,
+              "routeFromPrevious": 28.651,
+              "horizontalRouteFromPrevious": 27.15,
+              "horizontalChordFromPrevious": 22.975,
+              "arriveCount": 21,
+              "clearCount": 13
+            }
+          ],
+          "lastLeg3D": 11.85,
+          "spawnToStartHorizontal": 74.231
+        },
+        {
+          "team": 1,
+          "start": [
+            0,
+            13,
+            0
+          ],
+          "goal": [
+            47,
+            13,
+            -0.5
+          ],
+          "waypointCount": 14,
+          "route3D": 67.501,
+          "routeHorizontal": 64.5,
+          "heightSpan": 1.5,
+          "checkpoints": [
+            {
+              "xyz": [
+                0,
+                11.5,
+                -9
+              ],
+              "gauge": 6,
+              "routeFromStart": 10.5,
+              "routeFromPrevious": 10.5,
+              "horizontalRouteFromPrevious": 9,
+              "horizontalChordFromPrevious": 9,
+              "arriveCount": 89,
+              "clearCount": 83
+            },
+            {
+              "xyz": [
+                16.5,
+                11.575,
+                -9
+              ],
+              "gauge": 14,
+              "routeFromStart": 27,
+              "routeFromPrevious": 16.5,
+              "horizontalRouteFromPrevious": 16.5,
+              "horizontalChordFromPrevious": 16.5,
+              "arriveCount": 65,
+              "clearCount": 51
+            },
+            {
+              "xyz": [
+                39,
+                13,
+                -4.35
+              ],
+              "gauge": 8,
+              "routeFromStart": 55.651,
+              "routeFromPrevious": 28.651,
+              "horizontalRouteFromPrevious": 27.15,
+              "horizontalChordFromPrevious": 22.975,
+              "arriveCount": 21,
+              "clearCount": 13
+            }
+          ],
+          "lastLeg3D": 11.85,
+          "spawnToStartHorizontal": 74.231
+        }
+      ],
+      "markCounts": {
+        "bunker": 6,
+        "sponge": 2,
+        "rail": 2
+      }
+    },
+    {
+      "id": "M24-Y",
+      "sendouId": 8,
+      "path": "app/features/map-planner/maps/8-TC.json",
+      "blob": "fb1137147da03723f66ae0b59f1e03aebc413357",
+      "teams": [
+        {
+          "team": 0,
+          "start": [
+            0,
+            4,
+            0
+          ],
+          "goal": [
+            25,
+            10,
+            -29.5
+          ],
+          "waypointCount": 20,
+          "route3D": 104.237,
+          "routeHorizontal": 103,
+          "heightSpan": 6,
+          "checkpoints": [
+            {
+              "xyz": [
+                -13,
+                4,
+                -7
+              ],
+              "gauge": 10,
+              "routeFromStart": 20,
+              "routeFromPrevious": 20,
+              "horizontalRouteFromPrevious": 20,
+              "horizontalChordFromPrevious": 14.765,
+              "arriveCount": 86,
+              "clearCount": 76
+            },
+            {
+              "xyz": [
+                -11,
+                7,
+                -26.75
+              ],
+              "gauge": 10,
+              "routeFromStart": 51.279,
+              "routeFromPrevious": 31.279,
+              "horizontalRouteFromPrevious": 30.75,
+              "horizontalChordFromPrevious": 19.851,
+              "arriveCount": 55,
+              "clearCount": 45
+            },
+            {
+              "xyz": [
+                8.237,
+                7,
+                -29.5
+              ],
+              "gauge": 8,
+              "routeFromStart": 86.766,
+              "routeFromPrevious": 35.487,
+              "horizontalRouteFromPrevious": 35.487,
+              "horizontalChordFromPrevious": 19.433,
+              "arriveCount": 20,
+              "clearCount": 12
+            }
+          ],
+          "lastLeg3D": 17.471,
+          "spawnToStartHorizontal": 76.663
+        },
+        {
+          "team": 1,
+          "start": [
+            0,
+            4,
+            0
+          ],
+          "goal": [
+            -25,
+            10,
+            29.5
+          ],
+          "waypointCount": 20,
+          "route3D": 104.237,
+          "routeHorizontal": 103,
+          "heightSpan": 6,
+          "checkpoints": [
+            {
+              "xyz": [
+                13,
+                4,
+                7
+              ],
+              "gauge": 10,
+              "routeFromStart": 20,
+              "routeFromPrevious": 20,
+              "horizontalRouteFromPrevious": 20,
+              "horizontalChordFromPrevious": 14.765,
+              "arriveCount": 86,
+              "clearCount": 76
+            },
+            {
+              "xyz": [
+                11,
+                7,
+                26.75
+              ],
+              "gauge": 10,
+              "routeFromStart": 51.279,
+              "routeFromPrevious": 31.279,
+              "horizontalRouteFromPrevious": 30.75,
+              "horizontalChordFromPrevious": 19.851,
+              "arriveCount": 55,
+              "clearCount": 45
+            },
+            {
+              "xyz": [
+                -8.237,
+                7,
+                29.5
+              ],
+              "gauge": 8,
+              "routeFromStart": 86.766,
+              "routeFromPrevious": 35.487,
+              "horizontalRouteFromPrevious": 35.487,
+              "horizontalChordFromPrevious": 19.433,
+              "arriveCount": 20,
+              "clearCount": 12
+            }
+          ],
+          "lastLeg3D": 17.471,
+          "spawnToStartHorizontal": 76.663
+        }
+      ],
+      "markCounts": {
+        "bunker": 0,
+        "sponge": 0,
+        "rail": 2
+      }
+    },
+    {
+      "id": "M17-Y",
+      "sendouId": 9,
+      "path": "app/features/map-planner/maps/9-TC.json",
+      "blob": "09406495dd81bcbd8c6bbcf83c9e37d7664c5655",
+      "teams": [
+        {
+          "team": 0,
+          "start": [
+            0,
+            9,
+            0
+          ],
+          "goal": [
+            7.5,
+            5,
+            -48
+          ],
+          "waypointCount": 18,
+          "route3D": 83.894,
+          "routeHorizontal": 79.5,
+          "heightSpan": 7,
+          "checkpoints": [
+            {
+              "xyz": [
+                16.5,
+                5,
+                -8.5
+              ],
+              "gauge": 12,
+              "routeFromStart": 25.849,
+              "routeFromPrevious": 25.849,
+              "horizontalRouteFromPrevious": 25,
+              "horizontalChordFromPrevious": 18.561,
+              "arriveCount": 76,
+              "clearCount": 64
+            },
+            {
+              "xyz": [
+                4.5,
+                2,
+                -26.5
+              ],
+              "gauge": 10,
+              "routeFromStart": 58.85,
+              "routeFromPrevious": 33.001,
+              "horizontalRouteFromPrevious": 30,
+              "horizontalChordFromPrevious": 21.633,
+              "arriveCount": 33,
+              "clearCount": 23
+            }
+          ],
+          "lastLeg3D": 25.044,
+          "spawnToStartHorizontal": 81.196
+        },
+        {
+          "team": 1,
+          "start": [
+            0,
+            9,
+            0
+          ],
+          "goal": [
+            -7.5,
+            5,
+            48
+          ],
+          "waypointCount": 18,
+          "route3D": 83.894,
+          "routeHorizontal": 79.5,
+          "heightSpan": 7,
+          "checkpoints": [
+            {
+              "xyz": [
+                -16.5,
+                5,
+                8.5
+              ],
+              "gauge": 12,
+              "routeFromStart": 25.849,
+              "routeFromPrevious": 25.849,
+              "horizontalRouteFromPrevious": 25,
+              "horizontalChordFromPrevious": 18.561,
+              "arriveCount": 76,
+              "clearCount": 64
+            },
+            {
+              "xyz": [
+                -4.5,
+                2,
+                26.5
+              ],
+              "gauge": 10,
+              "routeFromStart": 58.85,
+              "routeFromPrevious": 33.001,
+              "horizontalRouteFromPrevious": 30,
+              "horizontalChordFromPrevious": 21.633,
+              "arriveCount": 33,
+              "clearCount": 23
+            }
+          ],
+          "lastLeg3D": 25.044,
+          "spawnToStartHorizontal": 81.196
+        }
+      ],
+      "markCounts": {
+        "bunker": 1,
+        "sponge": 2,
+        "rail": 0
+      }
+    },
+    {
+      "id": "M16-Y",
+      "sendouId": 10,
+      "path": "app/features/map-planner/maps/10-TC.json",
+      "blob": "20f32e89e08e2e505653f3877c6bd16ca0ff2d8c",
+      "teams": [
+        {
+          "team": 0,
+          "start": [
+            0,
+            11,
+            0
+          ],
+          "goal": [
+            18.5,
+            8,
+            -39.173
+          ],
+          "waypointCount": 17,
+          "route3D": 89.8,
+          "routeHorizontal": 84.72,
+          "heightSpan": 3,
+          "checkpoints": [
+            {
+              "xyz": [
+                -13.5,
+                8,
+                -6.5
+              ],
+              "gauge": 10,
+              "routeFromStart": 20.616,
+              "routeFromPrevious": 20.616,
+              "horizontalRouteFromPrevious": 20,
+              "horizontalChordFromPrevious": 14.983,
+              "arriveCount": 83,
+              "clearCount": 73
+            },
+            {
+              "xyz": [
+                3.5,
+                8,
+                -25
+              ],
+              "gauge": 8,
+              "routeFromStart": 60.58,
+              "routeFromPrevious": 39.964,
+              "horizontalRouteFromPrevious": 35.5,
+              "horizontalChordFromPrevious": 25.125,
+              "arriveCount": 39,
+              "clearCount": 31
+            },
+            {
+              "xyz": [
+                18.5,
+                8,
+                -29
+              ],
+              "gauge": 6,
+              "routeFromStart": 79.627,
+              "routeFromPrevious": 19.047,
+              "horizontalRouteFromPrevious": 19.047,
+              "horizontalChordFromPrevious": 15.524,
+              "arriveCount": 15,
+              "clearCount": 9
+            }
+          ],
+          "lastLeg3D": 10.173,
+          "spawnToStartHorizontal": 58.494
+        },
+        {
+          "team": 1,
+          "start": [
+            0,
+            11,
+            0
+          ],
+          "goal": [
+            -18.5,
+            8,
+            39.173
+          ],
+          "waypointCount": 17,
+          "route3D": 89.8,
+          "routeHorizontal": 84.72,
+          "heightSpan": 3,
+          "checkpoints": [
+            {
+              "xyz": [
+                13.5,
+                8,
+                6.5
+              ],
+              "gauge": 10,
+              "routeFromStart": 20.616,
+              "routeFromPrevious": 20.616,
+              "horizontalRouteFromPrevious": 20,
+              "horizontalChordFromPrevious": 14.983,
+              "arriveCount": 83,
+              "clearCount": 73
+            },
+            {
+              "xyz": [
+                -3.5,
+                8,
+                25
+              ],
+              "gauge": 8,
+              "routeFromStart": 60.58,
+              "routeFromPrevious": 39.964,
+              "horizontalRouteFromPrevious": 35.5,
+              "horizontalChordFromPrevious": 25.125,
+              "arriveCount": 39,
+              "clearCount": 31
+            },
+            {
+              "xyz": [
+                -18.5,
+                8,
+                29
+              ],
+              "gauge": 6,
+              "routeFromStart": 79.627,
+              "routeFromPrevious": 19.047,
+              "horizontalRouteFromPrevious": 19.047,
+              "horizontalChordFromPrevious": 15.524,
+              "arriveCount": 15,
+              "clearCount": 9
+            }
+          ],
+          "lastLeg3D": 10.173,
+          "spawnToStartHorizontal": 58.494
+        }
+      ],
+      "markCounts": {
+        "bunker": 4,
+        "sponge": 2,
+        "rail": 2
+      }
+    },
+    {
+      "id": "M09-Y",
+      "sendouId": 11,
+      "path": "app/features/map-planner/maps/11-TC.json",
+      "blob": "fca4c1959cb23c602b279426e15260a69f5ddf8d",
+      "teams": [
+        {
+          "team": 0,
+          "start": [
+            0,
+            13,
+            0
+          ],
+          "goal": [
+            48.3,
+            11.7,
+            -9.415
+          ],
+          "waypointCount": 38,
+          "route3D": 122.322,
+          "routeHorizontal": 115.258,
+          "heightSpan": 6.5,
+          "checkpoints": [
+            {
+              "xyz": [
+                12.75,
+                13,
+                -2
+              ],
+              "gauge": 12,
+              "routeFromStart": 26.759,
+              "routeFromPrevious": 26.759,
+              "horizontalRouteFromPrevious": 26.759,
+              "horizontalChordFromPrevious": 12.906,
+              "arriveCount": 84,
+              "clearCount": 72
+            },
+            {
+              "xyz": [
+                25.97,
+                8,
+                -21.55
+              ],
+              "gauge": 8,
+              "routeFromStart": 76.441,
+              "routeFromPrevious": 49.682,
+              "horizontalRouteFromPrevious": 42.909,
+              "horizontalChordFromPrevious": 23.6,
+              "arriveCount": 42,
+              "clearCount": 34
+            },
+            {
+              "xyz": [
+                48.3,
+                11.7,
+                -18.92
+              ],
+              "gauge": 6,
+              "routeFromStart": 112.817,
+              "routeFromPrevious": 36.376,
+              "horizontalRouteFromPrevious": 36.085,
+              "horizontalChordFromPrevious": 22.484,
+              "arriveCount": 12,
+              "clearCount": 6
+            }
+          ],
+          "lastLeg3D": 9.505,
+          "spawnToStartHorizontal": 84.054
+        },
+        {
+          "team": 1,
+          "start": [
+            0,
+            13,
+            0
+          ],
+          "goal": [
+            -48.3,
+            11.7,
+            9.415
+          ],
+          "waypointCount": 38,
+          "route3D": 122.322,
+          "routeHorizontal": 115.258,
+          "heightSpan": 6.5,
+          "checkpoints": [
+            {
+              "xyz": [
+                -12.75,
+                13,
+                2
+              ],
+              "gauge": 12,
+              "routeFromStart": 26.759,
+              "routeFromPrevious": 26.759,
+              "horizontalRouteFromPrevious": 26.759,
+              "horizontalChordFromPrevious": 12.906,
+              "arriveCount": 84,
+              "clearCount": 72
+            },
+            {
+              "xyz": [
+                -25.97,
+                8,
+                21.55
+              ],
+              "gauge": 8,
+              "routeFromStart": 76.441,
+              "routeFromPrevious": 49.682,
+              "horizontalRouteFromPrevious": 42.909,
+              "horizontalChordFromPrevious": 23.6,
+              "arriveCount": 42,
+              "clearCount": 34
+            },
+            {
+              "xyz": [
+                -48.3,
+                11.7,
+                18.92
+              ],
+              "gauge": 6,
+              "routeFromStart": 112.817,
+              "routeFromPrevious": 36.376,
+              "horizontalRouteFromPrevious": 36.085,
+              "horizontalChordFromPrevious": 22.484,
+              "arriveCount": 12,
+              "clearCount": 6
+            }
+          ],
+          "lastLeg3D": 9.505,
+          "spawnToStartHorizontal": 84.054
+        }
+      ],
+      "markCounts": {
+        "bunker": 4,
+        "sponge": 0,
+        "rail": 2
+      }
+    },
+    {
+      "id": "M07-Y",
+      "sendouId": 12,
+      "path": "app/features/map-planner/maps/12-TC.json",
+      "blob": "2c61f98a8f9f77baabcdc86f8f0388e7dab27504",
+      "teams": [
+        {
+          "team": 0,
+          "start": [
+            0,
+            17,
+            0
+          ],
+          "goal": [
+            27.75,
+            6,
+            -42.25
+          ],
+          "waypointCount": 20,
+          "route3D": 86.36,
+          "routeHorizontal": 80.38,
+          "heightSpan": 11,
+          "checkpoints": [
+            {
+              "xyz": [
+                16,
+                15,
+                0
+              ],
+              "gauge": 10,
+              "routeFromStart": 16.587,
+              "routeFromPrevious": 16.587,
+              "horizontalRouteFromPrevious": 16,
+              "horizontalChordFromPrevious": 16,
+              "arriveCount": 88,
+              "clearCount": 78
+            },
+            {
+              "xyz": [
+                27.5,
+                12,
+                -10.75
+              ],
+              "gauge": 13,
+              "routeFromStart": 40.522,
+              "routeFromPrevious": 23.935,
+              "horizontalRouteFromPrevious": 22.25,
+              "horizontalChordFromPrevious": 15.742,
+              "arriveCount": 60,
+              "clearCount": 47
+            },
+            {
+              "xyz": [
+                34,
+                9,
+                -26.5
+              ],
+              "gauge": 12,
+              "routeFromStart": 61.36,
+              "routeFromPrevious": 20.838,
+              "horizontalRouteFromPrevious": 20.13,
+              "horizontalChordFromPrevious": 17.039,
+              "arriveCount": 31,
+              "clearCount": 19
+            }
+          ],
+          "lastLeg3D": 25,
+          "spawnToStartHorizontal": 83.959
+        },
+        {
+          "team": 1,
+          "start": [
+            0,
+            17,
+            0
+          ],
+          "goal": [
+            -27.75,
+            6,
+            42.25
+          ],
+          "waypointCount": 20,
+          "route3D": 86.36,
+          "routeHorizontal": 80.38,
+          "heightSpan": 11,
+          "checkpoints": [
+            {
+              "xyz": [
+                -16,
+                15,
+                0
+              ],
+              "gauge": 10,
+              "routeFromStart": 16.587,
+              "routeFromPrevious": 16.587,
+              "horizontalRouteFromPrevious": 16,
+              "horizontalChordFromPrevious": 16,
+              "arriveCount": 88,
+              "clearCount": 78
+            },
+            {
+              "xyz": [
+                -27.5,
+                12,
+                10.75
+              ],
+              "gauge": 13,
+              "routeFromStart": 40.522,
+              "routeFromPrevious": 23.935,
+              "horizontalRouteFromPrevious": 22.25,
+              "horizontalChordFromPrevious": 15.742,
+              "arriveCount": 60,
+              "clearCount": 47
+            },
+            {
+              "xyz": [
+                -34,
+                9,
+                26.5
+              ],
+              "gauge": 12,
+              "routeFromStart": 61.36,
+              "routeFromPrevious": 20.838,
+              "horizontalRouteFromPrevious": 20.13,
+              "horizontalChordFromPrevious": 17.039,
+              "arriveCount": 31,
+              "clearCount": 19
+            }
+          ],
+          "lastLeg3D": 25,
+          "spawnToStartHorizontal": 83.959
+        }
+      ],
+      "markCounts": {
+        "bunker": 6,
+        "sponge": 0,
+        "rail": 2
+      }
+    }
+  ]
+}
