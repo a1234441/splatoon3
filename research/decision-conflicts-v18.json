@@ -1,0 +1,293 @@
+{
+  "scope": "24 manually reasoned cross-cluster decision conflicts. Some pairs already contain compatible conditions, so these are priority clashes, not 24 proven logical contradictions. Original rows preserved.",
+  "rules": [
+    {
+      "id": "K01",
+      "name": "緊急阻止と生存",
+      "rules": [
+        "G01",
+        "G03"
+      ],
+      "observe": "敵の確定敗北期限までに自分の有効効果が届くか。他の味方が間に合うか",
+      "resolution": "唯一の有効阻止なら被デスリスクを受け入れる候補。通常の逆転なら撤退・次防衛も比較。",
+      "exception": "発射前に倒される、または着弾が期限後なら突入を有効手としない",
+      "evidence": "CONDITIONAL_RESOLUTION_NOT_MATCH_VALIDATED"
+    },
+    {
+      "id": "K02",
+      "name": "回復と即時攻撃",
+      "rules": [
+        "G06",
+        "G01"
+      ],
+      "observe": "残インク・次弾の効果時刻・敵の終了期限",
+      "resolution": "回復後の効果が遅いなら現在撃てる弾や直接操作を比較。",
+      "exception": "撃っても停止しないなら回復を放棄する根拠にならない",
+      "evidence": "CONDITIONAL_RESOLUTION_NOT_MATCH_VALIDATED"
+    },
+    {
+      "id": "K03",
+      "name": "情報収集と即時行動",
+      "rules": [
+        "G08",
+        "G01"
+      ],
+      "observe": "索敵の結果で一手が変わるか、調査後にも効果が間に合うか",
+      "resolution": "未確認敵でも全候補で同じ有効手なら先に実行。確認が必要なら最短手段。",
+      "exception": "索敵を省略して不可逆移動する場合は未知脅威を残す",
+      "evidence": "CONDITIONAL_RESOLUTION_NOT_MATCH_VALIDATED"
+    },
+    {
+      "id": "K04",
+      "name": "潜伏と救援",
+      "rules": [
+        "D136",
+        "G27"
+      ],
+      "observe": "敵出現予測・味方が倒れる時刻・初弾効果",
+      "resolution": "味方救援が間に合い利益が高ければ露見を許容。",
+      "exception": "潜伏解除しても味方救援に間に合わず次の防衛が重要",
+      "evidence": "CONDITIONAL_RESOLUTION_NOT_MATCH_VALIDATED"
+    },
+    {
+      "id": "K05",
+      "name": "横展開と集中攻撃",
+      "rules": [
+        "G14",
+        "V3-TEAM-003"
+      ],
+      "observe": "横角度到着と即時追加弾の効果、味方の持続時間",
+      "resolution": "短い追加弾で撃破・得点なら集中、間に合う別角度なら分散を比較。",
+      "exception": "分散で味方が先に倒される",
+      "evidence": "CONDITIONAL_RESOLUTION_NOT_MATCH_VALIDATED"
+    },
+    {
+      "id": "K06",
+      "name": "裏取りと近い援護",
+      "rules": [
+        "M08",
+        "M10"
+      ],
+      "observe": "味方交戦終了までの時間と側面からの効果到達",
+      "resolution": "裏取りが間に合わなければ近い作用点へ。",
+      "exception": "裏取り自体で別の得点を取れるなら同じ目標の援護と別評価",
+      "evidence": "CONDITIONAL_RESOLUTION_NOT_MATCH_VALIDATED"
+    },
+    {
+      "id": "K07",
+      "name": "前進と退路",
+      "rules": [
+        "G48",
+        "M13"
+      ],
+      "observe": "目的への作用・経路露出・代替退路・終端勝利",
+      "resolution": "必要地点に届く最小進出を選び退路を確保。不可逆進出は確定勝利等の例外。",
+      "exception": "敵が既に退路を撃てる場合は出口の候補が安全でない",
+      "evidence": "CONDITIONAL_RESOLUTION_NOT_MATCH_VALIDATED"
+    },
+    {
+      "id": "K08",
+      "name": "高台と経路露出",
+      "rules": [
+        "M03",
+        "M02"
+      ],
+      "observe": "高台からの作用と登攀中の敵射線",
+      "resolution": "高台が有効でも到達が危険なら別角度や先に敵射線解除。",
+      "exception": "高台へ移らず現在地で目的を達成できる",
+      "evidence": "CONDITIONAL_RESOLUTION_NOT_MATCH_VALIDATED"
+    },
+    {
+      "id": "K09",
+      "name": "ヘイト継続と直接作用",
+      "rules": [
+        "D105",
+        "D107"
+      ],
+      "observe": "敵の実際の射撃方向、味方利用可能時間、直接得点能力",
+      "resolution": "敵が向くなら遮蔽で時間を作り、無視なら直接作用へ。",
+      "exception": "味方が間に合わず、自分の直接作用もない場所で露出しない",
+      "evidence": "CONDITIONAL_RESOLUTION_NOT_MATCH_VALIDATED"
+    },
+    {
+      "id": "K10",
+      "name": "囮と生存",
+      "rules": [
+        "D106",
+        "G42"
+      ],
+      "observe": "敵を引きつける間の味方の実際の得点・支点価値",
+      "resolution": "味方が利用できないなら離脱。利用できても退出時刻を監視。",
+      "exception": "敗北期限に自分しか作用できない場合は囮より直接停止",
+      "evidence": "CONDITIONAL_RESOLUTION_NOT_MATCH_VALIDATED"
+    },
+    {
+      "id": "K11",
+      "name": "追撃と得点",
+      "rules": [
+        "G17",
+        "V3-WIN-004"
+      ],
+      "observe": "追撃対象が得点を止めるか、追撃後の得点窓",
+      "resolution": "対象が唯一の阻止者なら処理、そうでなければ得点・位置確保を比較。",
+      "exception": "安全な追撃であっても敵復帰で得点窓を失う",
+      "evidence": "CONDITIONAL_RESOLUTION_NOT_MATCH_VALIDATED"
+    },
+    {
+      "id": "K12",
+      "name": "塗りと攻撃",
+      "rules": [
+        "G30",
+        "G05"
+      ],
+      "observe": "今後の移動に必要な自色接続と敵排除時刻",
+      "resolution": "必要な足場が切れたら修復・離脱。十分なら追加塗りと攻撃の利益を比較。",
+      "exception": "塗り直し中に敵が到達するなら別経路",
+      "evidence": "CONDITIONAL_RESOLUTION_NOT_MATCH_VALIDATED"
+    },
+    {
+      "id": "K13",
+      "name": "センサーとメイン",
+      "rules": [
+        "D133",
+        "D135"
+      ],
+      "observe": "情報が変える行動、投擲前後の時間、インク、接近脅威",
+      "resolution": "既に見える敵を投げて確認し直すより即射撃または退避を比較。",
+      "exception": "センサー非検出は潜伏不在を証明しない",
+      "evidence": "CONDITIONAL_RESOLUTION_NOT_MATCH_VALIDATED"
+    },
+    {
+      "id": "K14",
+      "name": "SP温存と単独使用",
+      "rules": [
+        "G32",
+        "V3-B04-WIN-007"
+      ],
+      "observe": "味方利用開始とSP効果開始・終了・敵得点期限",
+      "resolution": "単独で直接止められる期限なら使用候補。利用窓が合うなら温存候補。",
+      "exception": "発動時刻が早くても効果が期限後なら遅い",
+      "evidence": "CONDITIONAL_RESOLUTION_NOT_MATCH_VALIDATED"
+    },
+    {
+      "id": "K15",
+      "name": "SP準備と打開開始",
+      "rules": [
+        "G31",
+        "G45"
+      ],
+      "observe": "残SP、塗り完了と効果時刻、現在の味方攻撃窓",
+      "resolution": "現在の短いメイン援護が有効ならSP準備を中断。",
+      "exception": "安全な追加塗りでSPが間に合い打開効果が大きい場合",
+      "evidence": "CONDITIONAL_RESOLUTION_NOT_MATCH_VALIDATED"
+    },
+    {
+      "id": "K16",
+      "name": "抑え維持と一段後退",
+      "rules": [
+        "G48",
+        "G50"
+      ],
+      "observe": "敵SPが届く範囲、次防衛地点、直接対象の脅威",
+      "resolution": "前位置が危険なら次の防衛へ接続。直接停止期限も確認。",
+      "exception": "退避だけで対象へのSP作用は止まらない",
+      "evidence": "CONDITIONAL_RESOLUTION_NOT_MATCH_VALIDATED"
+    },
+    {
+      "id": "K17",
+      "name": "復帰待ちと局所攻撃",
+      "rules": [
+        "G44",
+        "G45"
+      ],
+      "observe": "味方復帰前の敵得点期限、現在の局所作用窓",
+      "resolution": "待機中に必要な塗り・索敵。短い局所利益や緊急阻止なら実行候補。",
+      "exception": "人数差だけで全行動を禁止しない",
+      "evidence": "CONDITIONAL_RESOLUTION_NOT_MATCH_VALIDATED"
+    },
+    {
+      "id": "K18",
+      "name": "ジャンプ安全と緊急阻止",
+      "rules": [
+        "G54",
+        "D029"
+      ],
+      "observe": "着地後の効果時刻、徒歩・他ジャンプ・遠隔の代替案",
+      "resolution": "通常は着地狩りを避ける。唯一の期限内有効手なら残す。",
+      "exception": "着地時刻だけ間に合っても発射前に倒される場合は不可",
+      "evidence": "CONDITIONAL_RESOLUTION_NOT_MATCH_VALIDATED"
+    },
+    {
+      "id": "K19",
+      "name": "支点保持と得点役",
+      "rules": [
+        "D030",
+        "V3-WIN-008"
+      ],
+      "observe": "復帰味方が支点を使う時刻、操作役不在による得点損失",
+      "resolution": "別の支点・操作担当がいないか確認し、得点窓と比較。",
+      "exception": "即KOが可能なら後方支点維持に固執しない",
+      "evidence": "CONDITIONAL_RESOLUTION_NOT_MATCH_VALIDATED"
+    },
+    {
+      "id": "K20",
+      "name": "エリアの敵処理と直接塗り",
+      "rules": [
+        "Z02",
+        "Z08"
+      ],
+      "observe": "塗り担当排除時刻と中立化時刻、延長終了条件",
+      "resolution": "敵カウント期限が短いなら直接中立化。確保維持は次に評価。",
+      "exception": "中立化だけで延長終了とは限らない",
+      "evidence": "CONDITIONAL_RESOLUTION_NOT_MATCH_VALIDATED"
+    },
+    {
+      "id": "K21",
+      "name": "ヤグラ護衛と乗車",
+      "rules": [
+        "T02",
+        "T03"
+      ],
+      "observe": "乗員の有無、関門、敵射線、乗車による得点",
+      "resolution": "乗員不在なら操作候補、乗員がいれば次の脅威を処理。関門は複数乗車も比較。",
+      "exception": "通常区間で重複乗車して護衛が空く",
+      "evidence": "CONDITIONAL_RESOLUTION_NOT_MATCH_VALIDATED"
+    },
+    {
+      "id": "K22",
+      "name": "ホコ割りと離脱",
+      "rules": [
+        "H01",
+        "H02"
+      ],
+      "observe": "バリアの勝敗・爆発範囲・退路・持ち手",
+      "resolution": "割り負ける見込みなら退避し取得を妨害。味方の安全な割りも評価。",
+      "exception": "割り勝ちだけで進行経路や持ち手が確保されない",
+      "evidence": "CONDITIONAL_RESOLUTION_NOT_MATCH_VALIDATED"
+    },
+    {
+      "id": "K23",
+      "name": "アサリ回収と中央戦闘",
+      "rules": [
+        "C01",
+        "G56"
+      ],
+      "observe": "回収による得点資源と遅延・中央での必要作用",
+      "resolution": "経路上の回収を基本に、味方の必要援護より遅れないか比較。",
+      "exception": "回収してもゴール到達手段がない、または中央崩壊",
+      "evidence": "CONDITIONAL_RESOLUTION_NOT_MATCH_VALIDATED"
+    },
+    {
+      "id": "K24",
+      "name": "短射程への攻撃継続と後退",
+      "rules": [
+        "G18",
+        "G03"
+      ],
+      "observe": "最終必要着弾・敵最早反撃・退避時間",
+      "resolution": "有効弾が間に合えば攻撃候補、次弾が遅ければ後退・足場・味方援護。",
+      "exception": "射程だけで先制やキルを保証しない",
+      "evidence": "CONDITIONAL_RESOLUTION_NOT_MATCH_VALIDATED"
+    }
+  ]
+}
