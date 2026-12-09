@@ -1,0 +1,1233 @@
+{
+  "version": "v11",
+  "source_author": "Sunfish (まんぼう) @図面",
+  "method": "PDF page 0 screenshots at 1447×1024; manually read 0 and 7 ruler ticks, 1 test line=5 internal m; approximate bounding rectangles, not paintable area; center may be obstacle; no path/LOS claims; source date not patch verification",
+  "unique_layouts": 24,
+  "state_diagrams": 29,
+  "missing": [
+    {
+      "id": "M02-Z",
+      "reason": "linked PDF actually コンブトラック ナワバリ; rejected",
+      "url": "https://note.com/api/v2/attachments/download/57c47a849da102f65c64f08f383f7664"
+    }
+  ],
+  "rows": [
+    {
+      "id": "M01-Z",
+      "source": "https://note.com/api/v2/attachments/download/963a647c39a7875e2953c38d4699f178",
+      "source_date": "2024-07-10",
+      "state": "normal",
+      "ruler_px": [
+        94,
+        353
+      ],
+      "meters_per_pixel": 0.13513513513513514,
+      "spawn_marker_px": [
+        125,
+        324
+      ],
+      "zones": [
+        {
+          "bbox_px": [
+            654,
+            408,
+            793,
+            616
+          ],
+          "center_px": [
+            723.5,
+            512
+          ],
+          "extent_m": [
+            18.8,
+            28.1
+          ],
+          "spawn_to_center_m": 84.8
+        }
+      ],
+      "center_gap_m": null,
+      "note": "中央の障害物を含む外接範囲。",
+      "verification": "diagram projection only"
+    },
+    {
+      "id": "M03-Z",
+      "source": "https://note.com/api/v2/attachments/download/b86a7faedfa0000d81a39190b1f2e0fc",
+      "source_date": "2025-03-22",
+      "state": "normal",
+      "ruler_px": [
+        94,
+        353
+      ],
+      "meters_per_pixel": 0.13513513513513514,
+      "spawn_marker_px": [
+        160,
+        535
+      ],
+      "zones": [
+        {
+          "bbox_px": [
+            665,
+            439,
+            782,
+            584
+          ],
+          "center_px": [
+            723.5,
+            511.5
+          ],
+          "extent_m": [
+            15.8,
+            19.6
+          ],
+          "spawn_to_center_m": 76.2
+        }
+      ],
+      "center_gap_m": null,
+      "note": "不規則な輪郭・中央障害物。",
+      "verification": "diagram projection only"
+    },
+    {
+      "id": "M04-Z",
+      "source": "https://note.com/api/v2/attachments/download/71d47d4e3fe3f2a041aa1af50a6ede14",
+      "source_date": "2024-05-06",
+      "state": "normal",
+      "ruler_px": [
+        123,
+        403
+      ],
+      "meters_per_pixel": 0.125,
+      "spawn_marker_px": [
+        226,
+        267
+      ],
+      "zones": [
+        {
+          "bbox_px": [
+            633,
+            396,
+            733,
+            461
+          ],
+          "center_px": [
+            683,
+            428.5
+          ],
+          "extent_m": [
+            12.5,
+            8.1
+          ],
+          "spawn_to_center_m": 60.6
+        },
+        {
+          "bbox_px": [
+            714,
+            563,
+            814,
+            628
+          ],
+          "center_px": [
+            764,
+            595.5
+          ],
+          "extent_m": [
+            12.5,
+            8.1
+          ],
+          "spawn_to_center_m": 78.8
+        }
+      ],
+      "center_gap_m": 23.2,
+      "note": "2区画。外接境界は概算。",
+      "verification": "diagram projection only"
+    },
+    {
+      "id": "M05-Z",
+      "source": "https://note.com/api/v2/attachments/download/1e614e6a3e5bde6712f32b30e705c62e",
+      "source_date": "2025-03-22",
+      "state": "normal",
+      "ruler_px": [
+        1050,
+        1323
+      ],
+      "meters_per_pixel": 0.1282051282051282,
+      "spawn_marker_px": [
+        172,
+        587
+      ],
+      "zones": [
+        {
+          "bbox_px": [
+            650,
+            464,
+            797,
+            560
+          ],
+          "center_px": [
+            723.5,
+            512
+          ],
+          "extent_m": [
+            18.8,
+            12.3
+          ],
+          "spawn_to_center_m": 71.4
+        }
+      ],
+      "center_gap_m": null,
+      "note": "金網部分と塗り床を区別。",
+      "verification": "diagram projection only"
+    },
+    {
+      "id": "M06-Z",
+      "source": "https://note.com/api/v2/attachments/download/a87d0e937db56083910b14e2b830fd08",
+      "source_date": "2024-08-04",
+      "state": "normal",
+      "ruler_px": [
+        1030,
+        1305
+      ],
+      "meters_per_pixel": 0.12727272727272726,
+      "spawn_marker_px": [
+        272,
+        703
+      ],
+      "zones": [
+        {
+          "bbox_px": [
+            674,
+            445,
+            774,
+            579
+          ],
+          "center_px": [
+            724,
+            512
+          ],
+          "extent_m": [
+            12.7,
+            17.1
+          ],
+          "spawn_to_center_m": 62.5
+        }
+      ],
+      "center_gap_m": null,
+      "note": "",
+      "verification": "diagram projection only"
+    },
+    {
+      "id": "M07-Z",
+      "source": "https://note.com/api/v2/attachments/download/44c15a01fc5de88bcbb408d8983c32ab",
+      "source_date": "2025-03-22",
+      "state": "normal",
+      "ruler_px": [
+        123,
+        365
+      ],
+      "meters_per_pixel": 0.1446280991735537,
+      "spawn_marker_px": [
+        155,
+        305
+      ],
+      "zones": [
+        {
+          "bbox_px": [
+            680,
+            347,
+            753,
+            438
+          ],
+          "center_px": [
+            716.5,
+            392.5
+          ],
+          "extent_m": [
+            10.6,
+            13.2
+          ],
+          "spawn_to_center_m": 82.2
+        },
+        {
+          "bbox_px": [
+            693,
+            586,
+            767,
+            677
+          ],
+          "center_px": [
+            730,
+            631.5
+          ],
+          "extent_m": [
+            10.7,
+            13.2
+          ],
+          "spawn_to_center_m": 95.6
+        }
+      ],
+      "center_gap_m": 34.6,
+      "note": "2区画。高さを別途確認。",
+      "verification": "diagram projection only"
+    },
+    {
+      "id": "M08-Z",
+      "source": "https://note.com/api/v2/attachments/download/59f5b7520aa5fb720607211a3210a622",
+      "source_date": "2024-09-02",
+      "state": "normal",
+      "ruler_px": [
+        150,
+        372
+      ],
+      "meters_per_pixel": 0.15765765765765766,
+      "spawn_marker_px": [
+        141,
+        496
+      ],
+      "zones": [
+        {
+          "bbox_px": [
+            672,
+            457,
+            775,
+            567
+          ],
+          "center_px": [
+            723.5,
+            512
+          ],
+          "extent_m": [
+            16.2,
+            17.3
+          ],
+          "spawn_to_center_m": 91.9
+        }
+      ],
+      "center_gap_m": null,
+      "note": "",
+      "verification": "diagram projection only"
+    },
+    {
+      "id": "M09-Z",
+      "source": "https://note.com/api/v2/attachments/download/38fe22e4bfbe8145a86400cf2c47e6b8",
+      "source_date": "2025-03-22",
+      "state": "normal",
+      "ruler_px": [
+        123,
+        349
+      ],
+      "meters_per_pixel": 0.15486725663716813,
+      "spawn_marker_px": [
+        141,
+        490
+      ],
+      "zones": [],
+      "center_gap_m": null,
+      "central_reference_px": [
+        723,
+        512
+      ],
+      "spawn_to_reference_m": 90.2,
+      "note": "中央回転盤の参照点のみ。塗り対象境界は確定できない。",
+      "verification": "diagram projection only"
+    },
+    {
+      "id": "M10-Z",
+      "source": "https://note.com/api/v2/attachments/download/fe928ee5a49bae81d9588f380efc6b4d",
+      "source_date": "2024-09-02",
+      "state": "normal",
+      "ruler_px": [
+        108,
+        338
+      ],
+      "meters_per_pixel": 0.15217391304347827,
+      "spawn_marker_px": [
+        318,
+        173
+      ],
+      "zones": [
+        {
+          "bbox_px": [
+            662,
+            451,
+            785,
+            573
+          ],
+          "center_px": [
+            723.5,
+            512
+          ],
+          "extent_m": [
+            18.7,
+            18.6
+          ],
+          "spawn_to_center_m": 80.4
+        }
+      ],
+      "center_gap_m": null,
+      "note": "中央回転地形。",
+      "verification": "diagram projection only"
+    },
+    {
+      "id": "M11-Z",
+      "source": "https://note.com/api/v2/attachments/download/4c7a38d86fa6233440d39820c07382f4",
+      "source_date": "unknown",
+      "state": "normal",
+      "ruler_px": [
+        1095,
+        1392
+      ],
+      "meters_per_pixel": 0.11784511784511785,
+      "spawn_marker_px": [
+        411,
+        832
+      ],
+      "zones": [
+        {
+          "bbox_px": [
+            578,
+            221,
+            707,
+            310
+          ],
+          "center_px": [
+            642.5,
+            265.5
+          ],
+          "extent_m": [
+            15.2,
+            10.5
+          ],
+          "spawn_to_center_m": 72.1
+        },
+        {
+          "bbox_px": [
+            740,
+            221,
+            869,
+            310
+          ],
+          "center_px": [
+            804.5,
+            265.5
+          ],
+          "extent_m": [
+            15.2,
+            10.5
+          ],
+          "spawn_to_center_m": 81.3
+        }
+      ],
+      "center_gap_m": 19.1,
+      "note": "左右の2区画。中央橋・階段を区別。",
+      "verification": "diagram projection only"
+    },
+    {
+      "id": "M12-Z",
+      "source": "https://note.com/api/v2/attachments/download/95725c86460b3cbd6737f69ee8f992cf",
+      "source_date": "unknown",
+      "state": "normal",
+      "ruler_px": [
+        1054,
+        1258
+      ],
+      "meters_per_pixel": 0.1715686274509804,
+      "spawn_marker_px": [
+        98,
+        606
+      ],
+      "zones": [
+        {
+          "bbox_px": [
+            675,
+            453,
+            772,
+            570
+          ],
+          "center_px": [
+            723.5,
+            511.5
+          ],
+          "extent_m": [
+            16.6,
+            20.1
+          ],
+          "spawn_to_center_m": 108.5
+        }
+      ],
+      "center_gap_m": null,
+      "note": "不規則輪郭。水面と囲いを区別。",
+      "verification": "diagram projection only"
+    },
+    {
+      "id": "M13-Z",
+      "source": "https://note.com/api/v2/attachments/download/65c14bfa70cfe3dd6eddf2d1fc0176c6",
+      "source_date": "2025-03-22",
+      "state": "upper",
+      "ruler_px": [
+        1045,
+        1323
+      ],
+      "meters_per_pixel": 0.12589928057553956,
+      "spawn_marker_px": [
+        194,
+        683
+      ],
+      "zones": [
+        {
+          "bbox_px": [
+            676,
+            421,
+            771,
+            603
+          ],
+          "center_px": [
+            723.5,
+            512
+          ],
+          "extent_m": [
+            12,
+            22.9
+          ],
+          "spawn_to_center_m": 70.1
+        }
+      ],
+      "center_gap_m": null,
+      "note": "上下層の同一投影範囲を独立エリアと数えない。",
+      "verification": "diagram projection only"
+    },
+    {
+      "id": "M13-Z",
+      "source": "https://note.com/api/v2/attachments/download/350278701ee5f972aa9c66cfed1a6e7e",
+      "source_date": "2025-03-22",
+      "state": "lower",
+      "ruler_px": [
+        1045,
+        1323
+      ],
+      "meters_per_pixel": 0.12589928057553956,
+      "spawn_marker_px": [
+        194,
+        683
+      ],
+      "zones": [
+        {
+          "bbox_px": [
+            676,
+            421,
+            771,
+            603
+          ],
+          "center_px": [
+            723.5,
+            512
+          ],
+          "extent_m": [
+            12,
+            22.9
+          ],
+          "spawn_to_center_m": 70.1
+        }
+      ],
+      "center_gap_m": null,
+      "note": "下層図。上層との投影対応のみ。",
+      "verification": "diagram projection only"
+    },
+    {
+      "id": "M14-Z",
+      "source": "https://note.com/api/v2/attachments/download/9786c12509ac4b81902b4e920954c2f0",
+      "source_date": "2024-07-03",
+      "state": "normal",
+      "ruler_px": [
+        934,
+        1202
+      ],
+      "meters_per_pixel": 0.13059701492537312,
+      "spawn_marker_px": [
+        172,
+        799
+      ],
+      "zones": [
+        {
+          "bbox_px": [
+            685,
+            414,
+            804,
+            479
+          ],
+          "center_px": [
+            744.5,
+            446.5
+          ],
+          "extent_m": [
+            15.5,
+            8.5
+          ],
+          "spawn_to_center_m": 87.8
+        },
+        {
+          "bbox_px": [
+            643,
+            545,
+            762,
+            610
+          ],
+          "center_px": [
+            702.5,
+            577.5
+          ],
+          "extent_m": [
+            15.5,
+            8.5
+          ],
+          "spawn_to_center_m": 75.1
+        }
+      ],
+      "center_gap_m": 18,
+      "note": "2区画、不規則輪郭。",
+      "verification": "diagram projection only"
+    },
+    {
+      "id": "M15-Z",
+      "source": "https://note.com/api/v2/attachments/download/33ee042c87505acc4955c18f344c0867",
+      "source_date": "2025-03-22",
+      "state": "high_water",
+      "ruler_px": [
+        137,
+        416
+      ],
+      "meters_per_pixel": 0.12544802867383512,
+      "spawn_marker_px": [
+        160,
+        287
+      ],
+      "zones": [
+        {
+          "bbox_px": [
+            666,
+            447,
+            781,
+            577
+          ],
+          "center_px": [
+            723.5,
+            512
+          ],
+          "extent_m": [
+            14.4,
+            16.3
+          ],
+          "spawn_to_center_m": 76.1
+        }
+      ],
+      "center_gap_m": null,
+      "note": "満潮。水域は通行不可の候補。",
+      "verification": "diagram projection only"
+    },
+    {
+      "id": "M15-Z",
+      "source": "https://note.com/api/v2/attachments/download/33af97d057b604cf05fd871870c5fde1",
+      "source_date": "2025-03-22",
+      "state": "low_water",
+      "ruler_px": [
+        137,
+        416
+      ],
+      "meters_per_pixel": 0.12544802867383512,
+      "spawn_marker_px": [
+        160,
+        287
+      ],
+      "zones": [
+        {
+          "bbox_px": [
+            666,
+            447,
+            781,
+            577
+          ],
+          "center_px": [
+            723.5,
+            512
+          ],
+          "extent_m": [
+            14.4,
+            16.3
+          ],
+          "spawn_to_center_m": 76.1
+        }
+      ],
+      "center_gap_m": null,
+      "note": "干潮。床状態を独立管理。",
+      "verification": "diagram projection only"
+    },
+    {
+      "id": "M16-Z",
+      "source": "https://note.com/api/v2/attachments/download/63fc755fbc78458f8bec3ab2a82aa5e5",
+      "source_date": "2024-09-02",
+      "state": "normal",
+      "ruler_px": [
+        127,
+        402
+      ],
+      "meters_per_pixel": 0.12727272727272726,
+      "spawn_marker_px": [
+        275,
+        585
+      ],
+      "zones": [
+        {
+          "bbox_px": [
+            654,
+            417,
+            802,
+            606
+          ],
+          "center_px": [
+            728,
+            511.5
+          ],
+          "extent_m": [
+            18.8,
+            24.1
+          ],
+          "spawn_to_center_m": 58.4
+        }
+      ],
+      "center_gap_m": null,
+      "note": "十字状の外接範囲。",
+      "verification": "diagram projection only"
+    },
+    {
+      "id": "M17-Z",
+      "source": "https://note.com/api/v2/attachments/download/6364d64afe7a34ae64831e1c8ba5bdd9",
+      "source_date": "2013-11-15 (source; apparent typo)",
+      "state": "state1",
+      "ruler_px": [
+        1068,
+        1323
+      ],
+      "meters_per_pixel": 0.13725490196078433,
+      "spawn_marker_px": [
+        162,
+        643
+      ],
+      "zones": [
+        {
+          "bbox_px": [
+            689,
+            411,
+            758,
+            613
+          ],
+          "center_px": [
+            723.5,
+            512
+          ],
+          "extent_m": [
+            9.5,
+            27.7
+          ],
+          "spawn_to_center_m": 79.1
+        }
+      ],
+      "center_gap_m": null,
+      "note": "可動床。記事日付は誤記疑い。",
+      "verification": "diagram projection only"
+    },
+    {
+      "id": "M17-Z",
+      "source": "https://note.com/api/v2/attachments/download/fcb05b9b1e18ab191760e28422c242ab",
+      "source_date": "2013-11-15 (source; apparent typo)",
+      "state": "state2",
+      "ruler_px": [
+        1068,
+        1323
+      ],
+      "meters_per_pixel": 0.13725490196078433,
+      "spawn_marker_px": [
+        162,
+        643
+      ],
+      "zones": [
+        {
+          "bbox_px": [
+            689,
+            411,
+            758,
+            613
+          ],
+          "center_px": [
+            723.5,
+            512
+          ],
+          "extent_m": [
+            9.5,
+            27.7
+          ],
+          "spawn_to_center_m": 79.1
+        }
+      ],
+      "center_gap_m": null,
+      "note": "水域の状態変化。",
+      "verification": "diagram projection only"
+    },
+    {
+      "id": "M18-Z",
+      "source": "https://note.com/api/v2/attachments/download/a86d396b307faf70baa788aa8d5f67b8",
+      "source_date": "2024-08-06",
+      "state": "normal",
+      "ruler_px": [
+        907,
+        1195
+      ],
+      "meters_per_pixel": 0.12152777777777778,
+      "spawn_marker_px": [
+        85,
+        558
+      ],
+      "zones": [
+        {
+          "bbox_px": [
+            701,
+            393,
+            790,
+            482
+          ],
+          "center_px": [
+            745.5,
+            437.5
+          ],
+          "extent_m": [
+            10.8,
+            10.8
+          ],
+          "spawn_to_center_m": 81.6
+        },
+        {
+          "bbox_px": [
+            655,
+            541,
+            745,
+            630
+          ],
+          "center_px": [
+            700,
+            585.5
+          ],
+          "extent_m": [
+            10.9,
+            10.8
+          ],
+          "spawn_to_center_m": 74.8
+        }
+      ],
+      "center_gap_m": 18.8,
+      "note": "2区画、マスト・金網を区別。",
+      "verification": "diagram projection only"
+    },
+    {
+      "id": "M19-Z",
+      "source": "https://note.com/api/v2/attachments/download/553bd116a97649147bb8decd65c5db7f",
+      "source_date": "2024-08-08",
+      "state": "lift_1",
+      "ruler_px": [
+        1081,
+        1323
+      ],
+      "meters_per_pixel": 0.1446280991735537,
+      "spawn_marker_px": [
+        254,
+        813
+      ],
+      "zones": [
+        {
+          "bbox_px": [
+            671,
+            461,
+            776,
+            563
+          ],
+          "center_px": [
+            723.5,
+            512
+          ],
+          "extent_m": [
+            15.2,
+            14.8
+          ],
+          "spawn_to_center_m": 80.7
+        }
+      ],
+      "center_gap_m": null,
+      "note": "リフト位置別。",
+      "verification": "diagram projection only"
+    },
+    {
+      "id": "M19-Z",
+      "source": "https://note.com/api/v2/attachments/download/0a0ba4b659d2e112c4b46429a7eeda2f",
+      "source_date": "2024-08-08",
+      "state": "lift_2",
+      "ruler_px": [
+        1081,
+        1323
+      ],
+      "meters_per_pixel": 0.1446280991735537,
+      "spawn_marker_px": [
+        254,
+        813
+      ],
+      "zones": [
+        {
+          "bbox_px": [
+            671,
+            461,
+            776,
+            563
+          ],
+          "center_px": [
+            723.5,
+            512
+          ],
+          "extent_m": [
+            15.2,
+            14.8
+          ],
+          "spawn_to_center_m": 80.7
+        }
+      ],
+      "center_gap_m": null,
+      "note": "リフト位置別。",
+      "verification": "diagram projection only"
+    },
+    {
+      "id": "M20-Z",
+      "source": "https://note.com/api/v2/attachments/download/0bb76c7dd9a4386b17a38293bbc7061c",
+      "source_date": "2023-12-17",
+      "state": "stop",
+      "ruler_px": [
+        1054,
+        1323
+      ],
+      "meters_per_pixel": 0.13011152416356878,
+      "spawn_marker_px": [
+        149,
+        640
+      ],
+      "zones": [
+        {
+          "bbox_px": [
+            660,
+            436,
+            787,
+            588
+          ],
+          "center_px": [
+            723.5,
+            512
+          ],
+          "extent_m": [
+            16.5,
+            19.8
+          ],
+          "spawn_to_center_m": 76.6
+        }
+      ],
+      "center_gap_m": null,
+      "note": "カウント停止状態。",
+      "verification": "diagram projection only"
+    },
+    {
+      "id": "M20-Z",
+      "source": "https://note.com/api/v2/attachments/download/f355d4af5ce83ca432e556557fcf4b88",
+      "source_date": "2023-12-17",
+      "state": "count_progress",
+      "ruler_px": [
+        1054,
+        1323
+      ],
+      "meters_per_pixel": 0.13011152416356878,
+      "spawn_marker_px": [
+        149,
+        640
+      ],
+      "zones": [
+        {
+          "bbox_px": [
+            660,
+            294,
+            787,
+            446
+          ],
+          "center_px": [
+            723.5,
+            370
+          ],
+          "extent_m": [
+            16.5,
+            19.8
+          ],
+          "spawn_to_center_m": 82.6
+        }
+      ],
+      "center_gap_m": null,
+      "note": "進行状態。塗り対象投影位置が移動。逆側の状態は未取得。",
+      "verification": "diagram projection only"
+    },
+    {
+      "id": "M21-Z",
+      "source": "https://note.com/api/v2/attachments/download/c441ea753d2da87c263f2e3b674d4a76",
+      "source_date": "2024-06-23",
+      "state": "normal",
+      "ruler_px": [
+        914,
+        1202
+      ],
+      "meters_per_pixel": 0.12152777777777778,
+      "spawn_marker_px": [
+        145,
+        710
+      ],
+      "zones": [
+        {
+          "bbox_px": [
+            666,
+            442,
+            781,
+            582
+          ],
+          "center_px": [
+            723.5,
+            512
+          ],
+          "extent_m": [
+            14,
+            17
+          ],
+          "spawn_to_center_m": 74.3
+        }
+      ],
+      "center_gap_m": null,
+      "note": "",
+      "verification": "diagram projection only"
+    },
+    {
+      "id": "M22-Z",
+      "source": "https://note.com/api/v2/attachments/download/21d68ace284304b3fe473dd12cdded9b",
+      "source_date": "2024-08-09",
+      "state": "normal",
+      "ruler_px": [
+        123,
+        419
+      ],
+      "meters_per_pixel": 0.11824324324324324,
+      "spawn_marker_px": [
+        209,
+        324
+      ],
+      "zones": [
+        {
+          "bbox_px": [
+            644,
+            453,
+            803,
+            571
+          ],
+          "center_px": [
+            723.5,
+            512
+          ],
+          "extent_m": [
+            18.8,
+            14
+          ],
+          "spawn_to_center_m": 64.8
+        }
+      ],
+      "center_gap_m": null,
+      "note": "金網を塗り床と同一視しない。",
+      "verification": "diagram projection only"
+    },
+    {
+      "id": "M23-Z",
+      "source": "https://note.com/api/v2/attachments/download/3a9a587eccd47539838588ce4351ad5d",
+      "source_date": "2023-11-15",
+      "state": "normal",
+      "ruler_px": [
+        927,
+        1198
+      ],
+      "meters_per_pixel": 0.12915129151291513,
+      "spawn_marker_px": [
+        196,
+        544
+      ],
+      "zones": [
+        {
+          "bbox_px": [
+            627,
+            454,
+            820,
+            570
+          ],
+          "center_px": [
+            723.5,
+            512
+          ],
+          "extent_m": [
+            24.9,
+            15
+          ],
+          "spawn_to_center_m": 68.3
+        }
+      ],
+      "center_gap_m": null,
+      "note": "不規則輪郭。",
+      "verification": "diagram projection only"
+    },
+    {
+      "id": "M24-Z",
+      "source": "https://note.com/api/v2/attachments/download/5ebaf56515fe17be5240dd504442cab4",
+      "source_date": "2024-09-02",
+      "state": "normal",
+      "ruler_px": [
+        189,
+        455
+      ],
+      "meters_per_pixel": 0.13157894736842105,
+      "spawn_marker_px": [
+        235,
+        167
+      ],
+      "zones": [
+        {
+          "bbox_px": [
+            662,
+            430,
+            785,
+            594
+          ],
+          "center_px": [
+            723.5,
+            512
+          ],
+          "extent_m": [
+            16.2,
+            21.6
+          ],
+          "spawn_to_center_m": 78.7
+        }
+      ],
+      "center_gap_m": null,
+      "note": "",
+      "verification": "diagram projection only"
+    },
+    {
+      "id": "M25-Z",
+      "source": "https://note.com/api/v2/attachments/download/199033eb5f6136d49941683f2be47d72",
+      "source_date": "2023-11-15",
+      "state": "normal",
+      "ruler_px": [
+        59,
+        388
+      ],
+      "meters_per_pixel": 0.10638297872340426,
+      "spawn_marker_px": [
+        232,
+        476
+      ],
+      "zones": [
+        {
+          "bbox_px": [
+            671,
+            422,
+            776,
+            602
+          ],
+          "center_px": [
+            723.5,
+            512
+          ],
+          "extent_m": [
+            11.2,
+            19.1
+          ],
+          "spawn_to_center_m": 52.4
+        }
+      ],
+      "center_gap_m": null,
+      "note": "起伏あり。",
+      "verification": "diagram projection only"
+    }
+  ],
+  "candidate_points": [
+    {
+      "id": "M04-Z",
+      "point_px": [
+        585,
+        487
+      ],
+      "to_zone_centers_m": [
+        14.3,
+        26.2
+      ],
+      "status": "UNVERIFIED diagram candidate; standability, attack, height and return path not established"
+    },
+    {
+      "id": "M04-Z",
+      "point_px": [
+        651,
+        575
+      ],
+      "to_zone_centers_m": [
+        18.7,
+        14.4
+      ],
+      "status": "UNVERIFIED diagram candidate; standability, attack, height and return path not established"
+    },
+    {
+      "id": "M18-Z",
+      "point_px": [
+        605,
+        590
+      ],
+      "to_zone_centers_m": [
+        25.2,
+        11.6
+      ],
+      "status": "UNVERIFIED diagram candidate; standability, attack, height and return path not established"
+    },
+    {
+      "id": "M18-Z",
+      "point_px": [
+        620,
+        430
+      ],
+      "to_zone_centers_m": [
+        15.3,
+        21.3
+      ],
+      "status": "UNVERIFIED diagram candidate; standability, attack, height and return path not established"
+    },
+    {
+      "id": "M12-Z",
+      "point_px": [
+        647,
+        506
+      ],
+      "to_zone_centers_m": [
+        13.2
+      ],
+      "status": "UNVERIFIED diagram candidate; standability, attack, height and return path not established"
+    },
+    {
+      "id": "M12-Z",
+      "point_px": [
+        799,
+        517
+      ],
+      "to_zone_centers_m": [
+        13
+      ],
+      "status": "UNVERIFIED diagram candidate; standability, attack, height and return path not established"
+    }
+  ]
+}
