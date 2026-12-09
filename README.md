@@ -5,7 +5,15 @@
 ## 使用ブキ（現行）
 エクスプロッシャー無印（暫定）・スクリュースロッシャーネオの2ブキ。キャンピングシェルターは敵/味方対策のみ。[詳細と履歴の扱い](knowledge/weapon-scope.md)。
 
-## 縮尺図面分析 v11（最新）
+## 縮尺図面分析 v12（最新）
+- [100/100投影データ進捗・限界](research/blueprint-progress-v12.md) / [全100 ID索引](research/blueprint-index-v12.json)
+- [ヤグラ25・28図面・107関門区間](research/blueprint-tower-v12.json)
+- [アサリ25・30図面・150距離](research/blueprint-clams-v12.json)
+- [ゴンズイエリア補完・間接縮尺・アサリ10資源点](research/blueprint-gonzui-zones-v12.json)
+
+全4ルール各25地形、投影距離登録100/100（直接目盛り98、間接推定2）、状態等117レコード。現行版・立位・射線・移動時間の確認ではない。実効射線0/400、経路実測0/600、目的地点0/200、映像観察E3=0。
+
+## 縮尺図面分析 v11（履歴）
 - [49/100地形の進捗・攻略上の意味・残51](research/blueprint-progress-v11.md)
 - [ホコ19追加・23状態PDF・101区間](research/blueprint-rainmaker-v11.json) / [前回6地形・24区間](research/blueprint-distances-v10.json)
 - [エリア24地形・29状態PDF・区画外接範囲と距離](research/blueprint-zones-v11.json)
