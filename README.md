@@ -5,7 +5,14 @@
 ## 使用ブキ（現行）
 エクスプロッシャー無印（暫定）・スクリュースロッシャーネオの2ブキ。キャンピングシェルターは敵/味方対策のみ。[詳細と履歴の扱い](knowledge/weapon-scope.md)。
 
-## 弾道根拠・共通照準 v16（最新）
+## 勝敗への変換・個別監査 v17（最新）
+- [実戦判断・ヘイト・相対射程・終盤](knowledge/field-decision-v17.md)
+- [行動比較コード](tools/action_compare_v17.js) / [23人工条件テスト](research/action-compare-tests-v17.json)
+- [優先判断・復帰・SPの75個別監査](research/priority-individual-audit-v17.json)
+
+4ルールの延長条件を公式・検証資料から確認し、直接作用と味方利用の時間、行動不能後の既発射効果、共通シナリオ・期限での複数行動比較を整備。従来A群75原文を個別照合し観測・判断・反例を記録、他660件はv2個別注記保持。735件すべてに個別注記があるが、全意味同値性・全外部根拠・実戦効果の確認ではない。元実効射線0/400、歩行実測0/600、目的地点0/200、映像E3=0。近似計算の追加だけで実測に代えない。
+
+## 弾道根拠・共通照準 v16（保持）
 - [研究成果・限界](research/projectile-physics-progress-v16.md)
 - [修正弾道コード](tools/projectile_physics_v16.js) / [64数学検査](research/projectile-physics-tests-v16.json)
 - [11,232再計算 前半](research/revised-arc-screen-v16-a.json) / [後半](research/revised-arc-screen-v16-b.json)
