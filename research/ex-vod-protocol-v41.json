@@ -1,0 +1,113 @@
+{
+  "version": 41,
+  "scope": "EX vanilla; separate other weapons, duos, old patch; no actual frames",
+  "criteria": [
+    {
+      "id": "A",
+      "title": "観測情報",
+      "rule": "行動前の本人視点で知り得た情報だけで予測する。敵位置/意図/HPを後知恵で補わない。"
+    },
+    {
+      "id": "B",
+      "title": "目的と期限",
+      "rule": "どの得点/防衛/必要位置をいつまでに変えるかを具体化。"
+    },
+    {
+      "id": "C",
+      "title": "妨害と代替",
+      "rule": "最も重要な脅威と別脅威、行動候補を最低2つ（唯一なら理由）。待機・退避も含む。"
+    },
+    {
+      "id": "D",
+      "title": "実行可能性",
+      "rule": "着弾・射線・インク・位置・味方準備・操作精度・時間を評価。不明は保留。"
+    },
+    {
+      "id": "E",
+      "title": "失敗時の枝",
+      "rule": "命中しない、相手が動かない、味方が来ない場合の損失・離脱・次手。"
+    },
+    {
+      "id": "F",
+      "title": "予測の固定",
+      "rule": "実際の行動を見る前に推奨/許容/非推奨/情報不足と理由を固定。複数許容で一意強制しない。"
+    },
+    {
+      "id": "G",
+      "title": "実行と結果",
+      "rule": "観測された行動、達成した目的、短期・次の局面の結果を別記。動画の意図は本人の明言以外は仮説。"
+    },
+    {
+      "id": "H",
+      "title": "不一致判定",
+      "rule": "判断ミス・操作ミス・情報不足・敵味方の予想外・モデル不足・判定不能を分離。成功=正解、失敗=誤りとしない。"
+    },
+    {
+      "id": "I",
+      "title": "改訂検証",
+      "rule": "不一致を消すため事後でルールを変更して終わらない。改訂後は別試合で予測評価。"
+    }
+  ],
+  "sampling": {
+    "proposedMinimumMatches": {
+      "EX solo each rule": 10,
+      "other weapons comparison": 20
+    },
+    "selection": "contiguous complete matches including losses; proposed target not statistical sufficiency",
+    "events": [
+      "opening",
+      "position_change",
+      "target_change",
+      "shot",
+      "rain",
+      "sensor",
+      "objective",
+      "death",
+      "retreat",
+      "respawn",
+      "unplanned_change"
+    ],
+    "grades": [
+      "RECOMMEND",
+      "ALLOW",
+      "DISCOURAGE",
+      "UNKNOWN"
+    ],
+    "errorClasses": [
+      "DECISION",
+      "EXECUTION",
+      "INFORMATION_UNAVAILABLE",
+      "UNEXPECTED_RESPONSE",
+      "MODEL_GAP",
+      "UNDETERMINED"
+    ],
+    "fields": [
+      "sourceId",
+      "matchId",
+      "time",
+      "patch",
+      "mode",
+      "kit",
+      "soloOrDuo",
+      "rankEvidence",
+      "visibleBefore",
+      "unknownBefore",
+      "goal",
+      "deadline",
+      "threat",
+      "candidates",
+      "predictionFrozen",
+      "actualAction",
+      "outcome",
+      "errorClass",
+      "counterexample",
+      "evidenceRef"
+    ],
+    "observations": []
+  },
+  "evidence": {
+    "actualFrames": 0,
+    "textEvents": 3,
+    "syntheticCases": 20
+  }
+}

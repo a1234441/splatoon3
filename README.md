@@ -5,7 +5,11 @@
 ## 使用ブキ（現行）
 エクスプロッシャー無印のみ（v37から一旦集中）。スクネオの自操作研究は休止、既存資料は履歴保持。キャンピングシェルターは敵/味方対策のみ。[詳細と履歴の扱い](knowledge/weapon-scope.md)。
 
-## EX無印・全体意思決定と統合 v40（現行）
+## EX無印・意思決定の批判的照合 v41（現行補遺）
+- **[新意思決定 v41](knowledge/ex-decision-v41.md)**・[研究報告](research/ex-decision-audit-v41.md)・[20資料](research/ex-vod-sources-v41.json)・[時刻付き自己解説3局面](research/ex-vod-text-events-v41.json)・[20構成反例](research/ex-decision-counterexamples-v41.json)・[映像観察仕様](research/ex-vod-protocol-v41.json)・[進捗](research/ex-completion-v41.json)
+- ダイナモン本人インタビュー、EX関連ライブ、SPIXコーチング、他ブキの自己解説・既存理論を区別。事前準備＋大局/射撃の二層ループ＋緊急割込み＋失敗時分岐へ更新。ライブ本編未取得、E3=0。実機0/1200。理論と実際の映像一致率は未確認。
+
+## EX無印・全体意思決定と統合 v40（暫定教科書）
 - **[試合中の意思決定・短縮版](knowledge/ex-decision-v40.md)** ／ **[実戦攻略教科書 v40](knowledge/ex-handbook-v40.md)**
 - [上位者解説・VOD取得監査](research/ex-vod-review-v40.md)・[資料台帳](research/ex-vod-evidence-v40.json)・[735 ID・25原理・36競合の意思決定索引](research/ex-decision-index-v40.json)・[進捗](research/ex-completion-v40.json)
 

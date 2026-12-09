@@ -1,0 +1,52 @@
+{
+  "scope": "author narrative, not frame observations",
+  "episodes": [
+    {
+      "id": "T41-01",
+      "source": "S41-04",
+      "remaining": "1:00",
+      "before": "残り12まで進められ、残1分、微有利、直前に時間差WIPOUT",
+      "action": "ヤグラ担当を選び、敵ウルショと曲射のヒッセンを警戒。バリアを温存",
+      "outcome": "著者は残時間でリスクを許容",
+      "mapping": [
+        "目的",
+        "制約",
+        "手段",
+        "予備"
+      ],
+      "exTransfer": "EXはバリアを使えない。乗員と次の高台のどちらへ作用するか、敵SPの起動を監視",
+      "grade": "TEXT_ACCOUNT_ONLY"
+    },
+    {
+      "id": "T41-02",
+      "source": "S41-04",
+      "remaining": "0:33",
+      "before": "敵ウルショ起動を確認",
+      "action": "バリアを展開",
+      "outcome": "著者は初弾を運良く回避し後続を防いだと説明",
+      "mapping": [
+        "割込み",
+        "手段",
+        "結果"
+      ],
+      "exTransfer": "SP種類の違いに注意。EXでは遮蔽・退避・射撃期限を比較。運による成功は判断の証明でない",
+      "grade": "TEXT_ACCOUNT_ONLY"
+    },
+    {
+      "id": "T41-03",
+      "source": "S41-04",
+      "remaining": "0:19",
+      "before": "第2関門近くの高台にヒッセンを確認",
+      "action": "射程外へ逃れ、味方援護に切替、ヤグラを一時停止",
+      "outcome": "味方が敵を倒し、著者の記述では逆転",
+      "mapping": [
+        "妨害",
+        "位置",
+        "手段",
+        "更新"
+      ],
+      "exTransfer": "高台の妨害を曲射で解除できる可能性。乗車継続と一時停止の比較。味方撃破は確約しない",
+      "grade": "TEXT_ACCOUNT_ONLY"
+    }
+  ]
+}

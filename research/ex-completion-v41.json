@@ -1,0 +1,83 @@
+{
+  "version": 41,
+  "scope": "EX only; gear excluded; machine deferred; integrated conditional edition; actual VOD blocked",
+  "items": [
+    {
+      "id": 1,
+      "state": "PREVALIDATION_DESIGN_DONE",
+      "remaining": "実際の雨到達、遮蔽、前線変化"
+    },
+    {
+      "id": 2,
+      "state": "PREVALIDATION_DESIGN_DONE",
+      "remaining": "実際の弾道、照準、命中、硬直"
+    },
+    {
+      "id": 3,
+      "state": "PREVALIDATION_DESIGN_DONE",
+      "remaining": "実際の投擲・索敵結果と行動改善"
+    },
+    {
+      "id": 5,
+      "state": "100_LAYOUT_PREVALIDATION_CARDS_DONE",
+      "remaining": "P/L/R同定、現行版・実効射線・経路・目的。資料上も世界参照対なしの地形あり。実機で確定"
+    },
+    {
+      "id": 6,
+      "state": "PREVALIDATION_DESIGN_DONE",
+      "remaining": "相手反応・反例の映像/実機観察"
+    },
+    {
+      "id": 7,
+      "state": "PRIMARY_TEXT_AND_LIVE_METADATA_REVIEWED_VIDEO_BLOCKED",
+      "remaining": "ダイナモン等の上位帯実際の配信フレームを取得、予測固定で照合"
+    },
+    {
+      "id": 8,
+      "state": "DEFERRED_BY_USER",
+      "remaining": "0/1200実機"
+    },
+    {
+      "id": 9,
+      "state": "CONDITIONAL_HANDBOOK_WITH_REVISED_DECISION_LOOP",
+      "remaining": "実機・実戦観察後の修正と確定"
+    }
+  ],
+  "excluded": [
+    4
+  ],
+  "verified": {
+    "attack": 0,
+    "routes": 0,
+    "objectives": 0,
+    "E3": 0
+  },
+  "counts": {
+    "layouts": 100,
+    "phaseCards": 700,
+    "enemyScenarios": 600,
+    "referencePairs": 544,
+    "rainTimingComparisons": 104448,
+    "fullBreakout": 92,
+    "fullHold": 92,
+    "withReferencePairs": 92,
+    "missingReferencePairs": [
+      "M01-Z",
+      "M06-Z",
+      "M09-Z",
+      "M17-Z",
+      "M18-Z",
+      "M21-Z",
+      "M24-Z",
+      "M25-Z"
+    ],
+    "dynamicStates": 4,
+    "byMode": {
+      "アサリ": 25,
+      "ホコ": 25,
+      "ヤグラ": 25,
+      "エリア": 25
+    }
+  },
+  "notes": "v41: 20 public sources, three timestamped self-described events, 20 constructed counterexamples; no observed footage, no actual concordance rate."
+}

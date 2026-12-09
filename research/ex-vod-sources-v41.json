@@ -1,0 +1,216 @@
+{
+  "scope": "Public texts and metadata; 20 sources incl historical repeats; no frames",
+  "sources": [
+    {
+      "id": "S41-01",
+      "url": "https://corocoro-news.jp/news/359000/",
+      "type": "PRIMARY_INTERVIEW",
+      "player": "ダイナモン",
+      "date": "2023",
+      "lines": "160-167, 200-205",
+      "claim": "初動と失敗時の代替を事前に用意し、低調でも成立する試合構成を練る。",
+      "scope": "大会・ナワバリ文脈。野良EXの実測ではない。"
+    },
+    {
+      "id": "S41-02",
+      "url": "https://corocoro-news.jp/news/359281/",
+      "type": "PRIMARY_INTERVIEW",
+      "player": "ダイナモン",
+      "date": "2023",
+      "lines": "50-78",
+      "claim": "ジムワイパーで最速撃破を狙う技には外した場合の危険があり、距離次第では安定した攻撃を選ぶ。移動の練度も重視。",
+      "scope": "異なるブキ。操作手順を移植せず、失敗時評価のみ転用。"
+    },
+    {
+      "id": "S41-03",
+      "url": "https://note.com/arlobow/n/n9694f7bb1758",
+      "type": "SELF_REPORT",
+      "player": "あろぼ",
+      "date": "2025-12-02",
+      "lines": "8-10, 76-85, 94-123",
+      "claim": "オバフロのエリアXP3000・最終ブキトップ自己申告。雨は通常早めに使い、詰めの抑えで敵打開に合わせる。高台・斜め・正面の方向を使い分ける。地形で打開力が異なる。",
+      "scope": "別メイン/サブ、旧版。雨の考え方の比較だけ。ランク独立未確認。"
+    },
+    {
+      "id": "S41-04",
+      "url": "https://note.com/tnt999/n/n30a5f341f43f",
+      "type": "AUTHOR_MATCH_ACCOUNT",
+      "player": "TNT",
+      "lines": "31-88, 90-140",
+      "claim": "試合前の主力行動、編成で役割を仮決定、カウント/時間/人数、脅威予測、行動中の監視。キンメヤグラ残60/33/19秒の自己解説。",
+      "scope": "わかば。XP不明。時刻付き記述のみ。映像フレーム未取得。"
+    },
+    {
+      "id": "S41-05",
+      "url": "https://note.com/frabyss/n/n34d086af0e57",
+      "type": "TRANSLATED_THEORY",
+      "player": "zyf",
+      "lines": "31-46,144-159",
+      "claim": "状態と行動の関係、結果の価値と実行可能性の両方を評価する。時間制約下の行動比較。",
+      "scope": "理論・設計例。実戦の頻度や勝率の根拠でない。"
+    },
+    {
+      "id": "S41-06",
+      "url": "https://note.com/frabyss/n/n7957dd46e85f",
+      "type": "TRANSLATED_THEORY",
+      "player": "zyf",
+      "lines": "11-25,144-154",
+      "claim": "状況認識、可能変化、価値、実行手段、リスクを分離し、レビューでフローチャートを修正。",
+      "scope": "S41-05と同著者、独立根拠でない。"
+    },
+    {
+      "id": "S41-07",
+      "url": "https://www.nintendo.com/jp/ichikara/av5ja/04.html",
+      "type": "OFFICIAL_GENERAL_GUIDE",
+      "lines": "33-60,63-94",
+      "claim": "初動の中央・牽制と塗り、有利時の前線・強ポジ、不利時の合流・迎撃・SP連携。",
+      "scope": "一般原則。EXの最適行動や上位帯実戦の証明ではない。"
+    },
+    {
+      "id": "S41-08",
+      "url": "https://note.com/maro8989/n/nf45aba3dd900",
+      "type": "THIRD_PARTY_VIDEO_NOTES",
+      "lines": "18-38,47-77",
+      "claim": "攻撃時のカウントを伸ばす、関門後のSP、中央の維持、危険なジャンプ回避、マップで復帰先判断。",
+      "scope": "二次メモ。元映像の本人の正確な発言と時刻は未確認。"
+    },
+    {
+      "id": "S41-09",
+      "url": "https://note.com/so9137/n/ne5e8bdbe1bd1",
+      "type": "SELF_REPORT",
+      "lines": "84-108,125-131",
+      "claim": "強ポジを情報取得に使い、その後に必要塗り、攻撃、前進を選ぶ。後から見える情報との差を分析。操作能力で選択肢が変わる。",
+      "scope": "シューター、上位XP証拠ではない。"
+    },
+    {
+      "id": "S41-10",
+      "url": "https://www.nicozon.net/watch/ss47116192",
+      "type": "SEARCH_DESCRIPTION",
+      "player": "EX XP3036自己申告",
+      "claim": "長射程対策の高低差・引き余地・置き撃ち・敵の注意が他に向く時間。",
+      "scope": "v40既出、同一投稿者の関連動画と重複。"
+    },
+    {
+      "id": "S41-11",
+      "url": "https://yutura.net/channel/29132/video/aKv0VjzrMis/",
+      "video": "https://www.youtube.com/watch?v=aKv0VjzrMis",
+      "type": "LIVE_METADATA",
+      "player": "ダイナモン",
+      "date": "2026-10-23 19:07",
+      "claim": "エリアエクス関連ライブ候補。",
+      "scope": "本編・キット・試合帯未確認。"
+    },
+    {
+      "id": "S41-12",
+      "url": "https://yutura.net/channel/29132/video/KMMWCfGNIvc/",
+      "video": "https://www.youtube.com/watch?v=KMMWCfGNIvc",
+      "type": "LIVE_METADATA",
+      "player": "ダイナモン",
+      "date": "2026-10-29",
+      "claim": "エクスほか複数ブキを言及したライブ候補。",
+      "scope": "エクス試合の有無・時刻未確認。"
+    },
+    {
+      "id": "S41-13",
+      "url": "https://yutura.net/channel/29132/video/0Wlh_6GcnMc/",
+      "video": "https://www.youtube.com/watch?v=0Wlh_6GcnMc",
+      "type": "LIVE_METADATA",
+      "player": "ダイナモン",
+      "date": "2026-10-30 18:03",
+      "claim": "エクス関連ライブ候補。",
+      "scope": "本編・キット・試合帯未確認。"
+    },
+    {
+      "id": "S41-14",
+      "url": "https://yutura.net/channel/29132/video/qMcZSc45UPQ/",
+      "video": "https://www.youtube.com/watch?v=qMcZSc45UPQ",
+      "type": "LIVE_METADATA",
+      "player": "ダイナモン",
+      "date": "2026-12-04 19:38",
+      "claim": "ソロとデュオの配信候補。",
+      "scope": "ソロ/デュオを別集計。EX使用未確認。"
+    },
+    {
+      "id": "S41-15",
+      "url": "https://yutura.net/channel/97919/video/d5IjOXgJoHM/",
+      "video": "https://www.youtube.com/watch?v=d5IjOXgJoHM",
+      "type": "CHAPTER_METADATA",
+      "player": "SPIX ダイナモン・メロン",
+      "date": "2025-12-10",
+      "chapters": [
+        "00:26 判断基準",
+        "02:37 打開",
+        "04:23 抑え",
+        "08:59 サポート妨害系",
+        "15:52 試合"
+      ],
+      "claim": "SPの判断、打開と抑えを分けた章が存在。",
+      "scope": "中身未確認。章名から具体ルールを創作しない。"
+    },
+    {
+      "id": "S41-16",
+      "url": "https://yutura.net/channel/97919/video/FC1LOtJ7sdY/",
+      "video": "https://www.youtube.com/watch?v=FC1LOtJ7sdY",
+      "type": "CHAPTER_METADATA",
+      "player": "SPIX",
+      "date": "2025-10-24",
+      "chapters": [
+        "00:32 試合分析",
+        "05:08 アドバイス"
+      ],
+      "claim": "抑えのコーチング候補。",
+      "scope": "本編未確認。"
+    },
+    {
+      "id": "S41-17",
+      "url": "https://yutura.net/channel/97919/video/fefe49smxRw/",
+      "video": "https://www.youtube.com/watch?v=fefe49smxRw",
+      "type": "CHAPTER_METADATA",
+      "player": "SPIX",
+      "chapters": [
+        "00:00 試合分析",
+        "04:33 アドバイス"
+      ],
+      "claim": "打開コーチング候補。",
+      "scope": "本編未確認。"
+    },
+    {
+      "id": "S41-18",
+      "url": "https://yutura.net/channel/97919/video/IvsNszJFwrY/",
+      "video": "https://www.youtube.com/watch?v=IvsNszJFwrY",
+      "type": "CHAPTER_METADATA",
+      "player": "SPIX",
+      "claim": "XP3311視聴者コーチング候補。",
+      "scope": "タイトル上のXPのみ、本編未確認。"
+    },
+    {
+      "id": "S41-19",
+      "url": "https://yutura.net/channel/97919/video/aIAIt_M7Ujk/",
+      "video": "https://www.youtube.com/watch?v=aIAIt_M7Ujk",
+      "type": "CHAPTER_METADATA",
+      "player": "SPIX",
+      "claim": "危険な動きの修正候補。",
+      "scope": "本編未確認。"
+    },
+    {
+      "id": "S41-20",
+      "url": "https://yutura.net/channel/97919/video/sC6Ez8FQf74/",
+      "video": "https://www.youtube.com/watch?v=sC6Ez8FQf74",
+      "type": "CHAPTER_METADATA",
+      "player": "SPIX",
+      "claim": "打開時間短縮コーチング候補。",
+      "scope": "本編未確認。"
+    }
+  ],
+  "counts": {
+    "fullText": 9,
+    "searchDescription": 1,
+    "metadata": 10
+  },
+  "accessFailures": [
+    "YouTube watch 0Wlh_6GcnMc, aKv0VjzrMis, d5IjOXgJoHM",
+    "container DNS for two watch URLs and timedtext",
+    "nicozon ss47116192"
+  ],
+  "actualFrames": 0
+}

@@ -1,0 +1,225 @@
+{
+  "scope": "constructed not observed",
+  "cases": [
+    {
+      "id": "C01",
+      "phase": "初動",
+      "state": "敵配置が未確認。中央への予定ルートが長射程に通る。",
+      "naive": "予定初動を継続",
+      "alternative": "代替の遮蔽へ変更し、必要足場へ作用",
+      "reason": "初動の到達先を決めるが経路は固定しない",
+      "source": "S41-01,S41-07",
+      "evidence": "CONSTRUCTED_COUNTEREXAMPLE_NOT_OBSERVED",
+      "note": "v40全体の反証ではなく単純化した誤用への反例。代替は記述条件下の候補。"
+    },
+    {
+      "id": "C02",
+      "phase": "攻撃",
+      "state": "関門後、敵復帰まで短い時間。安全な次の強ポジに進める。",
+      "naive": "現在の安全地点に留まる",
+      "alternative": "次の強ポジへ進み得点窓を延ばす",
+      "reason": "安全だけではなく機会損失を評価",
+      "source": "S41-08",
+      "evidence": "CONSTRUCTED_COUNTEREXAMPLE_NOT_OBSERVED",
+      "note": "v40全体の反証ではなく単純化した誤用への反例。代替は記述条件下の候補。"
+    },
+    {
+      "id": "C03",
+      "phase": "抑え",
+      "state": "雨満タン、敵の復帰まで長く、他の必要地点もない。",
+      "naive": "即使用",
+      "alternative": "敵の到達時間に合わせて温存する候補",
+      "reason": "早すぎる効果切れと次の雨の機会費用を比較",
+      "source": "S41-03,S41-15",
+      "evidence": "CONSTRUCTED_COUNTEREXAMPLE_NOT_OBSERVED",
+      "note": "v40全体の反証ではなく単純化した誤用への反例。代替は記述条件下の候補。"
+    },
+    {
+      "id": "C04",
+      "phase": "拮抗",
+      "state": "敵高台を今妨害すれば前進でき、後でSPを貯め直す時間あり。",
+      "naive": "必ず抑えまで温存",
+      "alternative": "今使う候補",
+      "reason": "早期雨の利益と温存の機会損失",
+      "source": "S41-03",
+      "evidence": "CONSTRUCTED_COUNTEREXAMPLE_NOT_OBSERVED",
+      "note": "v40全体の反証ではなく単純化した誤用への反例。代替は記述条件下の候補。"
+    },
+    {
+      "id": "C05",
+      "phase": "打開",
+      "state": "雨が高台を覆うが敵が射撃を続け、別敵が入口を守る。",
+      "naive": "雨が届いたので前進",
+      "alternative": "妨害が実際に減るか確認し別角度/足場",
+      "reason": "範囲被覆と有効な守備解除を分離",
+      "source": "v39",
+      "evidence": "CONSTRUCTED_COUNTEREXAMPLE_NOT_OBSERVED",
+      "note": "v40全体の反証ではなく単純化した誤用への反例。代替は記述条件下の候補。"
+    },
+    {
+      "id": "C06",
+      "phase": "人数不利",
+      "state": "2v3。孤立敵1人に味方と2人で攻撃できる。別敵は遠い。",
+      "naive": "全体人数だけで後退",
+      "alternative": "局所有利を使って短時間迎撃する候補",
+      "reason": "同一時間の実効戦力",
+      "source": "S41-07",
+      "evidence": "CONSTRUCTED_COUNTEREXAMPLE_NOT_OBSERVED",
+      "note": "v40全体の反証ではなく単純化した誤用への反例。代替は記述条件下の候補。"
+    },
+    {
+      "id": "C07",
+      "phase": "終盤",
+      "state": "リードされ残り時間短い。低リスク行動では逆転不能。",
+      "naive": "デス回避を最優先",
+      "alternative": "期限内に逆転可能なリスクを受け入れる",
+      "reason": "安全の価値は残時間と勝敗で変化",
+      "source": "S41-04",
+      "evidence": "CONSTRUCTED_COUNTEREXAMPLE_NOT_OBSERVED",
+      "note": "v40全体の反証ではなく単純化した誤用への反例。代替は記述条件下の候補。"
+    },
+    {
+      "id": "C08",
+      "phase": "対面",
+      "state": "90を狙うには長射程に露出、35を狙う安全な曲射で必要妨害は成立。",
+      "naive": "高ダメージだけを優先",
+      "alternative": "爆風・足元を優先候補",
+      "reason": "操作成功率と外した損失",
+      "source": "S41-02,S41-10",
+      "evidence": "CONSTRUCTED_COUNTEREXAMPLE_NOT_OBSERVED",
+      "note": "v40全体の反証ではなく単純化した誤用への反例。代替は記述条件下の候補。"
+    },
+    {
+      "id": "C09",
+      "phase": "対面",
+      "state": "最初の攻撃を外すと次の反撃が致命的、退路なし。",
+      "naive": "当たる前提で二発目",
+      "alternative": "初弾前に退路のある位置を選ぶ",
+      "reason": "ミスに頑健な行動",
+      "source": "S41-01,S41-02",
+      "evidence": "CONSTRUCTED_COUNTEREXAMPLE_NOT_OBSERVED",
+      "note": "v40全体の反証ではなく単純化した誤用への反例。代替は記述条件下の候補。"
+    },
+    {
+      "id": "C10",
+      "phase": "索敵",
+      "state": "攻撃後に敵位置不明、近接敵が到達し得る。",
+      "naive": "毎回マップを開く",
+      "alternative": "近接監視・離脱を先に、必要時のみマップ",
+      "reason": "情報取得費用と即時脅威",
+      "source": "v40,S41-04",
+      "evidence": "CONSTRUCTED_COUNTEREXAMPLE_NOT_OBSERVED",
+      "note": "v40全体の反証ではなく単純化した誤用への反例。代替は記述条件下の候補。"
+    },
+    {
+      "id": "C11",
+      "phase": "復帰",
+      "state": "味方へ飛べるが着地狩り候補が残り、徒歩でも間に合う。",
+      "naive": "最短復帰時間でジャンプ",
+      "alternative": "徒歩と安全着地の条件を比較",
+      "reason": "期待される最初の有効作用",
+      "source": "S41-08",
+      "evidence": "CONSTRUCTED_COUNTEREXAMPLE_NOT_OBSERVED",
+      "note": "v40全体の反証ではなく単純化した誤用への反例。代替は記述条件下の候補。"
+    },
+    {
+      "id": "C12",
+      "phase": "味方連携",
+      "state": "味方が前に出ると思って雨を使ったが実際は回復中。",
+      "naive": "予定通り突入",
+      "alternative": "味方の実際の準備と別の直接作用を再評価",
+      "reason": "味方予測誤りへの対応",
+      "source": "S41-07",
+      "evidence": "CONSTRUCTED_COUNTEREXAMPLE_NOT_OBSERVED",
+      "note": "v40全体の反証ではなく単純化した誤用への反例。代替は記述条件下の候補。"
+    },
+    {
+      "id": "C13",
+      "phase": "地形",
+      "state": "高所から敵は見えるが弾が届かない。情報で次の位置を選べる。",
+      "naive": "攻撃不能な位置は無価値",
+      "alternative": "短時間情報取得後に移動する候補",
+      "reason": "位置の情報価値",
+      "source": "S41-09",
+      "evidence": "CONSTRUCTED_COUNTEREXAMPLE_NOT_OBSERVED",
+      "note": "v40全体の反証ではなく単純化した誤用への反例。代替は記述条件下の候補。"
+    },
+    {
+      "id": "C14",
+      "phase": "エリア",
+      "state": "3v2でも二敵の遠隔塗り・SPがエリアに届く。",
+      "naive": "全員で敵陣に前進",
+      "alternative": "一部が得点維持・遠隔作用を妨害",
+      "reason": "前線を単一線とみなさない",
+      "source": "S41-07",
+      "evidence": "CONSTRUCTED_COUNTEREXAMPLE_NOT_OBSERVED",
+      "note": "v40全体の反証ではなく単純化した誤用への反例。代替は記述条件下の候補。"
+    },
+    {
+      "id": "C15",
+      "phase": "ヤグラ",
+      "state": "乗員に敵の高台曲射が届く。進むと倒されそうだが停止して味方が間に合う。",
+      "naive": "カウントを即進め続ける",
+      "alternative": "一時停止し妨害役の除去を待つ候補",
+      "reason": "短期得点と長期進行の比較",
+      "source": "S41-04",
+      "evidence": "CONSTRUCTED_COUNTEREXAMPLE_NOT_OBSERVED",
+      "note": "v40全体の反証ではなく単純化した誤用への反例。代替は記述条件下の候補。"
+    },
+    {
+      "id": "C16",
+      "phase": "抑え",
+      "state": "相手が強ポジを放棄、もう必要な得点時間が確保できる。",
+      "naive": "退いた敵を追撃",
+      "alternative": "侵入口・得点地点を維持",
+      "reason": "撃破は手段、深追いの損失",
+      "source": "S41-07",
+      "evidence": "CONSTRUCTED_COUNTEREXAMPLE_NOT_OBSERVED",
+      "note": "v40全体の反証ではなく単純化した誤用への反例。代替は記述条件下の候補。"
+    },
+    {
+      "id": "C17",
+      "phase": "打開",
+      "state": "自分の照準が不調、味方の攻撃も不確実。",
+      "naive": "高難度の単独撃破を前提",
+      "alternative": "足場・安全な妨害・別位置からの作用",
+      "reason": "成功時だけでなく失敗時の価値",
+      "source": "S41-01,S41-02",
+      "evidence": "CONSTRUCTED_COUNTEREXAMPLE_NOT_OBSERVED",
+      "note": "v40全体の反証ではなく単純化した誤用への反例。代替は記述条件下の候補。"
+    },
+    {
+      "id": "C18",
+      "phase": "アサリ",
+      "state": "敵がゴール前に退いたが自分たちの保持者が遠い。",
+      "naive": "雨が消える前に自分だけ突入",
+      "alternative": "必要資源、保持者の到着、足場と退路を確認",
+      "reason": "有効窓と利用可能性",
+      "source": "v39",
+      "evidence": "CONSTRUCTED_COUNTEREXAMPLE_NOT_OBSERVED",
+      "note": "v40全体の反証ではなく単純化した誤用への反例。代替は記述条件下の候補。"
+    },
+    {
+      "id": "C19",
+      "phase": "終盤",
+      "state": "相手が即KO、完全な索敵の時間はないが既知乗員への射撃が間に合う。",
+      "naive": "5段階を全部精査",
+      "alternative": "直接阻止を優先、未確認リスクを受容",
+      "reason": "割込み優先判断",
+      "source": "v40",
+      "evidence": "CONSTRUCTED_COUNTEREXAMPLE_NOT_OBSERVED",
+      "note": "v40全体の反証ではなく単純化した誤用への反例。代替は記述条件下の候補。"
+    },
+    {
+      "id": "C20",
+      "phase": "行動中",
+      "state": "射撃前隙に敵が急接近し、次弾より離脱が先。",
+      "naive": "次のサイクルまで予定維持",
+      "alternative": "可能な最早時点で離脱へ切替",
+      "reason": "逐次思考だけでなく監視を並行",
+      "source": "S41-04",
+      "evidence": "CONSTRUCTED_COUNTEREXAMPLE_NOT_OBSERVED",
+      "note": "v40全体の反証ではなく単純化した誤用への反例。代替は記述条件下の候補。"
+    }
+  ]
+}
