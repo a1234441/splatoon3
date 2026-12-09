@@ -1,0 +1,1630 @@
+{
+  "scope": "Manual readings of rendered PDF diagrams, 1447x1024; all distances are diagram horizontal projections, not real in-game range, traversal, or travel time. 7 test range lines assumed 35 internal m. Error interval only reflects chosen ±5px per marker axis and ±3px ruler endpoint; no guarantee on drawing accuracy. Same-side CP label denotes visually same half, not guaranteed selectable by same team (especially M11). Old M15 drawings must not be used as current. Prior 6 diagrams v10 separately retained. No raw third-party PDFs redistributed.",
+  "prior": "research/blueprint-distances-v10.json",
+  "uniqueNew": 19,
+  "uniqueTotal": 25,
+  "diagrams": [
+    {
+      "id": "M01-H",
+      "url": "https://note.com/api/v2/attachments/download/052b1b54a82f782d5db299de746d4620",
+      "date": "2024-07-10",
+      "state": "normal",
+      "displayPixels": [
+        1447,
+        1024
+      ],
+      "scale": [
+        94,
+        353
+      ],
+      "scaleMeters": 35,
+      "S": [
+        723,
+        512
+      ],
+      "spawn": [
+        125,
+        324
+      ],
+      "goal": [
+        227,
+        373
+      ],
+      "cp": [
+        [
+          586,
+          320
+        ],
+        [
+          525,
+          487
+        ]
+      ],
+      "count": 68,
+      "note": "左右関門で中央からの方向が異なる。中央台と金網を同一床としない。",
+      "legs": [
+        {
+          "from": "spawn_marker",
+          "to": "S",
+          "estimate": 84.71,
+          "diagramLow": 80.92,
+          "diagramHigh": 88.68
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP1",
+          "estimate": 31.87,
+          "diagramLow": 29.28,
+          "diagramHigh": 34.59
+        },
+        {
+          "from": "same_side_CP1",
+          "to": "same_side_G",
+          "estimate": 49.04,
+          "diagramLow": 46.06,
+          "diagramHigh": 52.16
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP2",
+          "estimate": 26.97,
+          "diagramLow": 24.49,
+          "diagramHigh": 29.57
+        },
+        {
+          "from": "same_side_CP2",
+          "to": "same_side_G",
+          "estimate": 43.12,
+          "diagramLow": 40.27,
+          "diagramHigh": 46.1
+        }
+      ]
+    },
+    {
+      "id": "M02-H",
+      "url": "https://note.com/api/v2/attachments/download/513955037ac77e60a39e2eb324b7e788",
+      "date": "2024-09-02",
+      "state": "normal",
+      "displayPixels": [
+        1447,
+        1024
+      ],
+      "scale": [
+        123,
+        348
+      ],
+      "scaleMeters": 35,
+      "S": [
+        723,
+        512
+      ],
+      "spawn": [
+        138,
+        539
+      ],
+      "goal": [
+        339,
+        552
+      ],
+      "cp": [
+        [
+          485,
+          472
+        ],
+        [
+          535,
+          567
+        ]
+      ],
+      "count": 51,
+      "note": "橋上・下層を分け、関門に直線で近い位置を通行可としない。",
+      "legs": [
+        {
+          "from": "spawn_marker",
+          "to": "S",
+          "estimate": 91.1,
+          "diagramLow": 86.59,
+          "diagramHigh": 95.85
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP1",
+          "estimate": 37.54,
+          "diagramLow": 34.42,
+          "diagramHigh": 40.83
+        },
+        {
+          "from": "same_side_CP1",
+          "to": "same_side_G",
+          "estimate": 25.9,
+          "diagramLow": 23.08,
+          "diagramHigh": 28.87
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP2",
+          "estimate": 30.47,
+          "diagramLow": 27.54,
+          "diagramHigh": 33.57
+        },
+        {
+          "from": "same_side_CP2",
+          "to": "same_side_G",
+          "estimate": 30.58,
+          "diagramLow": 27.64,
+          "diagramHigh": 33.68
+        }
+      ]
+    },
+    {
+      "id": "M03-H",
+      "url": "https://note.com/api/v2/attachments/download/789498d4ab56634bc2640d2793116d01",
+      "date": "2025-03-22",
+      "state": "normal",
+      "displayPixels": [
+        1447,
+        1024
+      ],
+      "scale": [
+        94,
+        353
+      ],
+      "scaleMeters": 35,
+      "S": [
+        723,
+        512
+      ],
+      "spawn": [
+        160,
+        535
+      ],
+      "goal": [
+        305,
+        585
+      ],
+      "cp": [
+        [
+          517,
+          512
+        ],
+        [
+          555,
+          691
+        ]
+      ],
+      "count": 62,
+      "note": "中央広場から左右関門への水平距離に差。斜面・レール経路を分離。",
+      "legs": [
+        {
+          "from": "spawn_marker",
+          "to": "S",
+          "estimate": 76.14,
+          "diagramLow": 72.55,
+          "diagramHigh": 79.91
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP1",
+          "estimate": 27.84,
+          "diagramLow": 25.34,
+          "diagramHigh": 30.45
+        },
+        {
+          "from": "same_side_CP1",
+          "to": "same_side_G",
+          "estimate": 30.3,
+          "diagramLow": 27.75,
+          "diagramHigh": 32.97
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP2",
+          "estimate": 33.17,
+          "diagramLow": 30.56,
+          "diagramHigh": 35.92
+        },
+        {
+          "from": "same_side_CP2",
+          "to": "same_side_G",
+          "estimate": 36.7,
+          "diagramLow": 34,
+          "diagramHigh": 39.52
+        }
+      ]
+    },
+    {
+      "id": "M04-H",
+      "url": "https://note.com/api/v2/attachments/download/089cf73ca2704a65251487ce51da90f3",
+      "date": "2025-03-22",
+      "state": "normal",
+      "displayPixels": [
+        1447,
+        1024
+      ],
+      "scale": [
+        123,
+        403
+      ],
+      "scaleMeters": 35,
+      "S": [
+        723,
+        512
+      ],
+      "spawn": [
+        226,
+        267
+      ],
+      "goal": [
+        275,
+        467
+      ],
+      "cp": [
+        [
+          518,
+          418
+        ],
+        [
+          403,
+          760
+        ]
+      ],
+      "count": 60,
+      "note": "中央の細い通路と外側関門。遮蔽物越しの可否は別判定。",
+      "legs": [
+        {
+          "from": "spawn_marker",
+          "to": "S",
+          "estimate": 69.26,
+          "diagramLow": 66.08,
+          "diagramHigh": 72.59
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP1",
+          "estimate": 28.19,
+          "diagramLow": 25.87,
+          "diagramHigh": 30.61
+        },
+        {
+          "from": "same_side_CP1",
+          "to": "same_side_G",
+          "estimate": 30.99,
+          "diagramLow": 28.61,
+          "diagramHigh": 33.47
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP2",
+          "estimate": 50.61,
+          "diagramLow": 47.81,
+          "diagramHigh": 53.52
+        },
+        {
+          "from": "same_side_CP2",
+          "to": "same_side_G",
+          "estimate": 39.97,
+          "diagramLow": 37.4,
+          "diagramHigh": 42.65
+        }
+      ]
+    },
+    {
+      "id": "M05-H",
+      "url": "https://note.com/api/v2/attachments/download/993be9ed53adbdb773c5883ce4c62942",
+      "date": "2025-03-22",
+      "state": "normal",
+      "displayPixels": [
+        1447,
+        1024
+      ],
+      "scale": [
+        1050,
+        1323
+      ],
+      "scaleMeters": 35,
+      "S": [
+        723,
+        512
+      ],
+      "spawn": [
+        172,
+        587
+      ],
+      "goal": [
+        293,
+        579
+      ],
+      "cp": [
+        [
+          528,
+          367
+        ],
+        [
+          488,
+          641
+        ]
+      ],
+      "count": 58,
+      "note": "中央金網と水面の境界を分離。図面距離は金網通過を保証しない。",
+      "legs": [
+        {
+          "from": "spawn_marker",
+          "to": "S",
+          "estimate": 71.29,
+          "diagramLow": 67.99,
+          "diagramHigh": 74.75
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP1",
+          "estimate": 31.15,
+          "diagramLow": 28.71,
+          "diagramHigh": 33.71
+        },
+        {
+          "from": "same_side_CP1",
+          "to": "same_side_G",
+          "estimate": 40.58,
+          "diagramLow": 37.93,
+          "diagramHigh": 43.34
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP2",
+          "estimate": 34.37,
+          "diagramLow": 31.86,
+          "diagramHigh": 37
+        },
+        {
+          "from": "same_side_CP2",
+          "to": "same_side_G",
+          "estimate": 26.23,
+          "diagramLow": 23.89,
+          "diagramHigh": 28.68
+        }
+      ]
+    },
+    {
+      "id": "M08-H",
+      "url": "https://note.com/api/v2/attachments/download/cd1b4d65118f96e974d233f4911a7d98",
+      "date": "2024-09-02",
+      "state": "normal",
+      "displayPixels": [
+        1447,
+        1024
+      ],
+      "scale": [
+        150,
+        372
+      ],
+      "scaleMeters": 35,
+      "S": [
+        723,
+        512
+      ],
+      "spawn": [
+        141,
+        496
+      ],
+      "goal": [
+        309,
+        511
+      ],
+      "cp": [
+        [
+          632,
+          557
+        ]
+      ],
+      "count": 76,
+      "note": "単一側関門。長い中央軸でも遮蔽・高低差は別確認。",
+      "legs": [
+        {
+          "from": "spawn_marker",
+          "to": "S",
+          "estimate": 91.79,
+          "diagramLow": 87.2,
+          "diagramHigh": 96.63
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP1",
+          "estimate": 16.01,
+          "diagramLow": 13.41,
+          "diagramHigh": 18.74
+        },
+        {
+          "from": "same_side_CP1",
+          "to": "same_side_G",
+          "estimate": 51.44,
+          "diagramLow": 47.91,
+          "diagramHigh": 55.16
+        }
+      ]
+    },
+    {
+      "id": "M10-H",
+      "url": "https://note.com/api/v2/attachments/download/c95b02d2ec35b4ef2b9ecd840be2c69e",
+      "date": "2024-09-02",
+      "state": "normal",
+      "displayPixels": [
+        1447,
+        1024
+      ],
+      "scale": [
+        108,
+        338
+      ],
+      "scaleMeters": 35,
+      "S": [
+        723,
+        512
+      ],
+      "spawn": [
+        318,
+        173
+      ],
+      "goal": [
+        434,
+        343
+      ],
+      "cp": [
+        [
+          723,
+          387
+        ]
+      ],
+      "count": 58,
+      "note": "回転台と固定床の位置関係に依存。中央Sの座標を固定床の立ち位置と解釈しない。",
+      "legs": [
+        {
+          "from": "spawn_marker",
+          "to": "S",
+          "estimate": 80.37,
+          "diagramLow": 76.23,
+          "diagramHigh": 84.73
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP1",
+          "estimate": 19.02,
+          "diagramLow": 16.44,
+          "diagramHigh": 21.74
+        },
+        {
+          "from": "same_side_CP1",
+          "to": "same_side_G",
+          "estimate": 44.49,
+          "diagramLow": 41.26,
+          "diagramHigh": 47.89
+        }
+      ]
+    },
+    {
+      "id": "M15-H",
+      "url": "https://note.com/api/v2/attachments/download/d9933a508908fb69a9fc4cca5a9d894c",
+      "date": "2023-01-15",
+      "state": "pre_checkpoint_old",
+      "displayPixels": [
+        1447,
+        1024
+      ],
+      "scale": [
+        137,
+        416
+      ],
+      "scaleMeters": 35,
+      "S": [
+        723,
+        512
+      ],
+      "spawn": [
+        160,
+        287
+      ],
+      "goal": [
+        312,
+        501
+      ],
+      "cp": [
+        [
+          552,
+          387
+        ],
+        [
+          551,
+          580
+        ]
+      ],
+      "count": 58,
+      "note": "旧版の満潮。水色部分は水没。現行版への転用禁止。",
+      "legs": [
+        {
+          "from": "spawn_marker",
+          "to": "S",
+          "estimate": 76.06,
+          "diagramLow": 72.72,
+          "diagramHigh": 79.54
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP1",
+          "estimate": 26.57,
+          "diagramLow": 24.28,
+          "diagramHigh": 28.97
+        },
+        {
+          "from": "same_side_CP1",
+          "to": "same_side_G",
+          "estimate": 33.33,
+          "diagramLow": 30.89,
+          "diagramHigh": 35.88
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP2",
+          "estimate": 23.2,
+          "diagramLow": 20.98,
+          "diagramHigh": 25.53
+        },
+        {
+          "from": "same_side_CP2",
+          "to": "same_side_G",
+          "estimate": 31.58,
+          "diagramLow": 29.18,
+          "diagramHigh": 34.08
+        }
+      ]
+    },
+    {
+      "id": "M15-H",
+      "url": "https://note.com/api/v2/attachments/download/ebb6580b4c76e7b5b9a3a4c0b050eaea",
+      "date": "2023-01-15",
+      "state": "post_checkpoint_old",
+      "displayPixels": [
+        1447,
+        1024
+      ],
+      "scale": [
+        137,
+        416
+      ],
+      "scaleMeters": 35,
+      "S": [
+        723,
+        512
+      ],
+      "spawn": [
+        160,
+        287
+      ],
+      "goal": [
+        312,
+        501
+      ],
+      "cp": [
+        [
+          552,
+          387
+        ],
+        [
+          551,
+          580
+        ]
+      ],
+      "count": 58,
+      "note": "旧版の干潮。同一水平座標でも水没区画が変化。現行版への転用禁止。",
+      "legs": [
+        {
+          "from": "spawn_marker",
+          "to": "S",
+          "estimate": 76.06,
+          "diagramLow": 72.72,
+          "diagramHigh": 79.54
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP1",
+          "estimate": 26.57,
+          "diagramLow": 24.28,
+          "diagramHigh": 28.97
+        },
+        {
+          "from": "same_side_CP1",
+          "to": "same_side_G",
+          "estimate": 33.33,
+          "diagramLow": 30.89,
+          "diagramHigh": 35.88
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP2",
+          "estimate": 23.2,
+          "diagramLow": 20.98,
+          "diagramHigh": 25.53
+        },
+        {
+          "from": "same_side_CP2",
+          "to": "same_side_G",
+          "estimate": 31.58,
+          "diagramLow": 29.18,
+          "diagramHigh": 34.08
+        }
+      ]
+    },
+    {
+      "id": "M24-H",
+      "url": "https://note.com/api/v2/attachments/download/924155edd92dc14f8205275c873a2dbb",
+      "date": "2025-03-22",
+      "state": "normal",
+      "displayPixels": [
+        1447,
+        1024
+      ],
+      "scale": [
+        189,
+        455
+      ],
+      "scaleMeters": 35,
+      "S": [
+        723,
+        512
+      ],
+      "spawn": [
+        235,
+        167
+      ],
+      "goal": [
+        470,
+        291
+      ],
+      "cp": [
+        [
+          629,
+          614
+        ]
+      ],
+      "count": 71,
+      "note": "左ゴール側の関門が中央より下側にある。中央からゴールへの直線を進行経路としない。",
+      "legs": [
+        {
+          "from": "spawn_marker",
+          "to": "S",
+          "estimate": 78.64,
+          "diagramLow": 75.08,
+          "diagramHigh": 82.35
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP1",
+          "estimate": 18.25,
+          "diagramLow": 16.03,
+          "diagramHigh": 20.58
+        },
+        {
+          "from": "same_side_CP1",
+          "to": "same_side_G",
+          "estimate": 47.37,
+          "diagramLow": 44.51,
+          "diagramHigh": 50.37
+        }
+      ]
+    },
+    {
+      "id": "M17-H",
+      "url": "https://note.com/api/v2/attachments/download/44510c17496c6952bb4c64cbb38d39bf",
+      "date": "2025-03-22",
+      "state": "pre_checkpoint",
+      "displayPixels": [
+        1447,
+        1024
+      ],
+      "scale": [
+        1068,
+        1323
+      ],
+      "scaleMeters": 35,
+      "S": [
+        723,
+        512
+      ],
+      "spawn": [
+        162,
+        643
+      ],
+      "goal": [
+        281,
+        599
+      ],
+      "cp": [
+        [
+          486,
+          505
+        ],
+        [
+          547,
+          692
+        ]
+      ],
+      "count": 55,
+      "note": "水色区画あり。関門突破前。",
+      "legs": [
+        {
+          "from": "spawn_marker",
+          "to": "S",
+          "estimate": 79.07,
+          "diagramLow": 75.36,
+          "diagramHigh": 82.96
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP1",
+          "estimate": 32.54,
+          "diagramLow": 29.9,
+          "diagramHigh": 35.32
+        },
+        {
+          "from": "same_side_CP1",
+          "to": "same_side_G",
+          "estimate": 30.95,
+          "diagramLow": 28.35,
+          "diagramHigh": 33.69
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP2",
+          "estimate": 34.55,
+          "diagramLow": 31.86,
+          "diagramHigh": 37.37
+        },
+        {
+          "from": "same_side_CP2",
+          "to": "same_side_G",
+          "estimate": 38.68,
+          "diagramLow": 35.89,
+          "diagramHigh": 41.6
+        }
+      ]
+    },
+    {
+      "id": "M17-H",
+      "url": "https://note.com/api/v2/attachments/download/9685cb82560a3b358877460cfb828000",
+      "date": "2025-03-22",
+      "state": "post_checkpoint",
+      "displayPixels": [
+        1447,
+        1024
+      ],
+      "scale": [
+        1068,
+        1323
+      ],
+      "scaleMeters": 35,
+      "S": [
+        723,
+        512
+      ],
+      "spawn": [
+        162,
+        643
+      ],
+      "goal": [
+        281,
+        599
+      ],
+      "cp": [
+        [
+          486,
+          505
+        ],
+        [
+          547,
+          692
+        ]
+      ],
+      "count": 55,
+      "note": "関門突破後は両外側の水色区画が床表示に変わる。中央の水色区画は残る。",
+      "legs": [
+        {
+          "from": "spawn_marker",
+          "to": "S",
+          "estimate": 79.07,
+          "diagramLow": 75.36,
+          "diagramHigh": 82.96
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP1",
+          "estimate": 32.54,
+          "diagramLow": 29.9,
+          "diagramHigh": 35.32
+        },
+        {
+          "from": "same_side_CP1",
+          "to": "same_side_G",
+          "estimate": 30.95,
+          "diagramLow": 28.35,
+          "diagramHigh": 33.69
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP2",
+          "estimate": 34.55,
+          "diagramLow": 31.86,
+          "diagramHigh": 37.37
+        },
+        {
+          "from": "same_side_CP2",
+          "to": "same_side_G",
+          "estimate": 38.68,
+          "diagramLow": 35.89,
+          "diagramHigh": 41.6
+        }
+      ]
+    },
+    {
+      "id": "M16-H",
+      "url": "https://note.com/api/v2/attachments/download/e51489e939e235ecc5ebe2059efd747f",
+      "date": "2023-11-15",
+      "state": "normal",
+      "displayPixels": [
+        1447,
+        1024
+      ],
+      "scale": [
+        123,
+        397
+      ],
+      "scaleMeters": 35,
+      "S": [
+        723,
+        512
+      ],
+      "spawn": [
+        250,
+        221
+      ],
+      "goal": [
+        269,
+        394
+      ],
+      "cp": [
+        [
+          531,
+          384
+        ],
+        [
+          447,
+          583
+        ]
+      ],
+      "count": 52,
+      "note": "二関門への入口は中央から別方向。レールの有無と使用条件を別確認。",
+      "legs": [
+        {
+          "from": "spawn_marker",
+          "to": "S",
+          "estimate": 70.94,
+          "diagramLow": 67.65,
+          "diagramHigh": 74.37
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP1",
+          "estimate": 29.48,
+          "diagramLow": 27.08,
+          "diagramHigh": 31.98
+        },
+        {
+          "from": "same_side_CP1",
+          "to": "same_side_G",
+          "estimate": 33.49,
+          "diagramLow": 31.01,
+          "diagramHigh": 36.09
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP2",
+          "estimate": 36.4,
+          "diagramLow": 33.86,
+          "diagramHigh": 39.07
+        },
+        {
+          "from": "same_side_CP2",
+          "to": "same_side_G",
+          "estimate": 33.16,
+          "diagramLow": 30.69,
+          "diagramHigh": 35.75
+        }
+      ]
+    },
+    {
+      "id": "M09-H",
+      "url": "https://note.com/api/v2/attachments/download/e70c8b8be165c99fe7e6f787b0b44452",
+      "date": "2024-09-02",
+      "state": "timed_diagram",
+      "displayPixels": [
+        1447,
+        1024
+      ],
+      "scale": [
+        123,
+        349
+      ],
+      "scaleMeters": 35,
+      "S": [
+        723,
+        512
+      ],
+      "spawn": [
+        146,
+        470
+      ],
+      "goal": [
+        330,
+        626
+      ],
+      "cp": [
+        [
+          488,
+          503
+        ],
+        [
+          563,
+          677
+        ]
+      ],
+      "count": 51,
+      "note": "図面表記：床0–7秒、壁7秒から、半周33秒、床突き出し停止33秒–1分。起点と現行再現未確認。",
+      "legs": [
+        {
+          "from": "spawn_marker",
+          "to": "S",
+          "estimate": 89.59,
+          "diagramLow": 85.14,
+          "diagramHigh": 94.29
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP1",
+          "estimate": 36.42,
+          "diagramLow": 33.35,
+          "diagramHigh": 39.66
+        },
+        {
+          "from": "same_side_CP1",
+          "to": "same_side_G",
+          "estimate": 31.01,
+          "diagramLow": 28.07,
+          "diagramHigh": 34.11
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP2",
+          "estimate": 35.59,
+          "diagramLow": 32.54,
+          "diagramHigh": 38.81
+        },
+        {
+          "from": "same_side_CP2",
+          "to": "same_side_G",
+          "estimate": 36.94,
+          "diagramLow": 33.85,
+          "diagramHigh": 40.2
+        }
+      ]
+    },
+    {
+      "id": "M23-H",
+      "url": "https://note.com/api/v2/attachments/download/188239f1a48c82630f506390ee9327e9",
+      "date": "2023-11-15",
+      "state": "normal",
+      "displayPixels": [
+        1447,
+        1024
+      ],
+      "scale": [
+        927,
+        1195
+      ],
+      "scaleMeters": 35,
+      "S": [
+        723,
+        512
+      ],
+      "spawn": [
+        196,
+        544
+      ],
+      "goal": [
+        315,
+        524
+      ],
+      "cp": [
+        [
+          514,
+          512
+        ],
+        [
+          443,
+          676
+        ]
+      ],
+      "count": 48,
+      "note": "元記事のタカアシ欄に誤リンクされているPDF。PDF表題オヒョウで識別。",
+      "legs": [
+        {
+          "from": "spawn_marker",
+          "to": "S",
+          "estimate": 68.95,
+          "diagramLow": 65.64,
+          "diagramHigh": 72.42
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP1",
+          "estimate": 27.29,
+          "diagramLow": 24.89,
+          "diagramHigh": 29.81
+        },
+        {
+          "from": "same_side_CP1",
+          "to": "same_side_G",
+          "estimate": 26.04,
+          "diagramLow": 23.66,
+          "diagramHigh": 28.52
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP2",
+          "estimate": 42.38,
+          "diagramLow": 39.64,
+          "diagramHigh": 45.24
+        },
+        {
+          "from": "same_side_CP2",
+          "to": "same_side_G",
+          "estimate": 25.95,
+          "diagramLow": 23.58,
+          "diagramHigh": 28.44
+        }
+      ]
+    },
+    {
+      "id": "M22-H",
+      "url": "https://note.com/api/v2/attachments/download/fa7f9b933473c0d75d838d870ad1a817",
+      "date": "2023-11-15",
+      "state": "normal",
+      "displayPixels": [
+        1447,
+        1024
+      ],
+      "scale": [
+        123,
+        423
+      ],
+      "scaleMeters": 35,
+      "S": [
+        723,
+        512
+      ],
+      "spawn": [
+        209,
+        324
+      ],
+      "goal": [
+        389,
+        268
+      ],
+      "cp": [
+        [
+          681,
+          309
+        ],
+        [
+          493,
+          547
+        ]
+      ],
+      "count": 61,
+      "note": "元記事のオヒョウ欄に誤リンクされているPDF。PDF表題タカアシで識別。金網多い。",
+      "legs": [
+        {
+          "from": "spawn_marker",
+          "to": "S",
+          "estimate": 63.85,
+          "diagramLow": 60.98,
+          "diagramHigh": 66.84
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP1",
+          "estimate": 24.18,
+          "diagramLow": 22.09,
+          "diagramHigh": 26.36
+        },
+        {
+          "from": "same_side_CP1",
+          "to": "same_side_G",
+          "estimate": 34.4,
+          "diagramLow": 32.11,
+          "diagramHigh": 36.79
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP2",
+          "estimate": 27.14,
+          "diagramLow": 24.99,
+          "diagramHigh": 29.38
+        },
+        {
+          "from": "same_side_CP2",
+          "to": "same_side_G",
+          "estimate": 34.74,
+          "diagramLow": 32.44,
+          "diagramHigh": 37.13
+        }
+      ]
+    },
+    {
+      "id": "M13-H",
+      "url": "https://note.com/api/v2/attachments/download/f21aadea2c0a3f90edbf71d3a2cb9cc5",
+      "date": "2025-03-22",
+      "state": "upper",
+      "displayPixels": [
+        1447,
+        1024
+      ],
+      "scale": [
+        1045,
+        1323
+      ],
+      "scaleMeters": 35,
+      "S": [
+        723,
+        512
+      ],
+      "spawn": [
+        194,
+        683
+      ],
+      "goal": [
+        297,
+        671
+      ],
+      "cp": [
+        [
+          560,
+          494
+        ],
+        [
+          636,
+          661
+        ]
+      ],
+      "count": 70,
+      "note": "上層図には関門2箇所が見える。下層と重複する記号を独立関門として数えない。",
+      "legs": [
+        {
+          "from": "spawn_marker",
+          "to": "S",
+          "estimate": 69.99,
+          "diagramLow": 66.77,
+          "diagramHigh": 73.36
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP1",
+          "estimate": 20.65,
+          "diagramLow": 18.47,
+          "diagramHigh": 22.92
+        },
+        {
+          "from": "same_side_CP1",
+          "to": "same_side_G",
+          "estimate": 39.91,
+          "diagramLow": 37.33,
+          "diagramHigh": 42.61
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP2",
+          "estimate": 21.72,
+          "diagramLow": 19.52,
+          "diagramHigh": 24.02
+        },
+        {
+          "from": "same_side_CP2",
+          "to": "same_side_G",
+          "estimate": 42.7,
+          "diagramLow": 40.05,
+          "diagramHigh": 45.46
+        }
+      ]
+    },
+    {
+      "id": "M13-H",
+      "url": "https://note.com/api/v2/attachments/download/0d55b87ecba0c80f9dde53f059998dcf",
+      "date": "2025-03-22",
+      "state": "lower",
+      "displayPixels": [
+        1447,
+        1024
+      ],
+      "scale": [
+        1045,
+        1323
+      ],
+      "scaleMeters": 35,
+      "S": [
+        723,
+        512
+      ],
+      "spawn": [
+        194,
+        683
+      ],
+      "goal": [
+        297,
+        671
+      ],
+      "cp": [
+        [
+          560,
+          494
+        ]
+      ],
+      "count": 70,
+      "note": "下層図で表示された関門のみ。上層の関門へ水平直線で通れるとしない。",
+      "legs": [
+        {
+          "from": "spawn_marker",
+          "to": "S",
+          "estimate": 69.99,
+          "diagramLow": 66.77,
+          "diagramHigh": 73.36
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP1",
+          "estimate": 20.65,
+          "diagramLow": 18.47,
+          "diagramHigh": 22.92
+        },
+        {
+          "from": "same_side_CP1",
+          "to": "same_side_G",
+          "estimate": 39.91,
+          "diagramLow": 37.33,
+          "diagramHigh": 42.61
+        }
+      ]
+    },
+    {
+      "id": "M20-H",
+      "url": "https://note.com/api/v2/attachments/download/8f387a9589772a97b4839dd4efd9311d",
+      "date": "2025-03-22",
+      "state": "normal",
+      "displayPixels": [
+        1447,
+        1024
+      ],
+      "scale": [
+        1054,
+        1354
+      ],
+      "scaleMeters": 35,
+      "S": [
+        723,
+        512
+      ],
+      "spawn": [
+        87,
+        640
+      ],
+      "goal": [
+        237,
+        638
+      ],
+      "cp": [
+        [
+          438,
+          407
+        ],
+        [
+          624,
+          655
+        ]
+      ],
+      "count": 70,
+      "note": "EV表示4箇所。上下移動と水面を分離し、EVの位置ごとに退路判定。",
+      "legs": [
+        {
+          "from": "spawn_marker",
+          "to": "S",
+          "estimate": 75.69,
+          "diagramLow": 72.59,
+          "diagramHigh": 78.92
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP1",
+          "estimate": 35.43,
+          "diagramLow": 33.12,
+          "diagramHigh": 37.84
+        },
+        {
+          "from": "same_side_CP1",
+          "to": "same_side_G",
+          "estimate": 35.72,
+          "diagramLow": 33.41,
+          "diagramHigh": 38.14
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP2",
+          "estimate": 20.29,
+          "diagramLow": 18.28,
+          "diagramHigh": 22.39
+        },
+        {
+          "from": "same_side_CP2",
+          "to": "same_side_G",
+          "estimate": 45.19,
+          "diagramLow": 42.69,
+          "diagramHigh": 47.8
+        }
+      ]
+    },
+    {
+      "id": "M19-H",
+      "url": "https://note.com/api/v2/attachments/download/b6cd2a4b07d70c075621920700153729",
+      "date": "2024-08-08",
+      "state": "lift_1",
+      "displayPixels": [
+        1447,
+        1024
+      ],
+      "scale": [
+        1081,
+        1323
+      ],
+      "scaleMeters": 35,
+      "S": [
+        723,
+        512
+      ],
+      "spawn": [
+        254,
+        813
+      ],
+      "goal": [
+        378,
+        722
+      ],
+      "cp": [
+        [
+          619,
+          558
+        ]
+      ],
+      "count": 72,
+      "note": "その1：中央外側に水色区画。",
+      "legs": [
+        {
+          "from": "spawn_marker",
+          "to": "S",
+          "estimate": 80.6,
+          "diagramLow": 76.65,
+          "diagramHigh": 84.74
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP1",
+          "estimate": 16.45,
+          "diagramLow": 14.05,
+          "diagramHigh": 18.96
+        },
+        {
+          "from": "same_side_CP1",
+          "to": "same_side_G",
+          "estimate": 42.16,
+          "diagramLow": 39.14,
+          "diagramHigh": 45.33
+        }
+      ]
+    },
+    {
+      "id": "M19-H",
+      "url": "https://note.com/api/v2/attachments/download/a62e1fe1adb48e6635c14b45cd326e64",
+      "date": "2024-08-08",
+      "state": "lift_2",
+      "displayPixels": [
+        1447,
+        1024
+      ],
+      "scale": [
+        1081,
+        1323
+      ],
+      "scaleMeters": 35,
+      "S": [
+        723,
+        512
+      ],
+      "spawn": [
+        254,
+        813
+      ],
+      "goal": [
+        378,
+        722
+      ],
+      "cp": [
+        [
+          619,
+          558
+        ]
+      ],
+      "count": 72,
+      "note": "その2：外側に灰色リフト表示、中央側は水色なし。実際の移動床時刻は未確認。",
+      "legs": [
+        {
+          "from": "spawn_marker",
+          "to": "S",
+          "estimate": 80.6,
+          "diagramLow": 76.65,
+          "diagramHigh": 84.74
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP1",
+          "estimate": 16.45,
+          "diagramLow": 14.05,
+          "diagramHigh": 18.96
+        },
+        {
+          "from": "same_side_CP1",
+          "to": "same_side_G",
+          "estimate": 42.16,
+          "diagramLow": 39.14,
+          "diagramHigh": 45.33
+        }
+      ]
+    },
+    {
+      "id": "M11-H",
+      "url": "https://note.com/api/v2/attachments/download/b49a10a8293a11bc8d188794ba8e7b9c",
+      "date": "2024-06-09",
+      "state": "normal",
+      "displayPixels": [
+        1447,
+        1024
+      ],
+      "scale": [
+        1095,
+        1392
+      ],
+      "scaleMeters": 35,
+      "S": [
+        723,
+        182
+      ],
+      "spawn": [
+        411,
+        832
+      ],
+      "goal": [
+        405,
+        708
+      ],
+      "cp": [
+        [
+          553,
+          270
+        ],
+        [
+          616,
+          407
+        ]
+      ],
+      "count": 72,
+      "note": "左右対称。左側を任意の陣営に設定。遠い関門と近い関門の選択可能条件・中央橋・左右昇降経路は未確定。",
+      "legs": [
+        {
+          "from": "spawn_marker",
+          "to": "S",
+          "estimate": 84.97,
+          "diagramLow": 81.65,
+          "diagramHigh": 88.42
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP1",
+          "estimate": 22.56,
+          "diagramLow": 20.48,
+          "diagramHigh": 24.72
+        },
+        {
+          "from": "same_side_CP1",
+          "to": "same_side_G",
+          "estimate": 54.48,
+          "diagramLow": 51.77,
+          "diagramHigh": 57.31
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP2",
+          "estimate": 29.36,
+          "diagramLow": 27.15,
+          "diagramHigh": 31.67
+        },
+        {
+          "from": "same_side_CP2",
+          "to": "same_side_G",
+          "estimate": 43.32,
+          "diagramLow": 40.83,
+          "diagramHigh": 45.91
+        }
+      ]
+    },
+    {
+      "id": "M12-H",
+      "url": "https://note.com/api/v2/attachments/download/99225c00305bcd5517923ff573288e82",
+      "date": "2025-06-30",
+      "state": "normal",
+      "displayPixels": [
+        1447,
+        1024
+      ],
+      "scale": [
+        1054,
+        1258
+      ],
+      "scaleMeters": 35,
+      "S": [
+        723,
+        512
+      ],
+      "spawn": [
+        98,
+        606
+      ],
+      "goal": [
+        415,
+        661
+      ],
+      "cp": [
+        [
+          585,
+          440
+        ]
+      ],
+      "count": 76,
+      "note": "囲いと水域を区別。旧v8の別俯瞰図との座標系は別。",
+      "legs": [
+        {
+          "from": "spawn_marker",
+          "to": "S",
+          "estimate": 108.44,
+          "diagramLow": 102.98,
+          "diagramHigh": 114.22
+        },
+        {
+          "from": "S",
+          "to": "same_side_CP1",
+          "estimate": 26.71,
+          "diagramLow": 23.59,
+          "diagramHigh": 30.01
+        },
+        {
+          "from": "same_side_CP1",
+          "to": "same_side_G",
+          "estimate": 47.84,
+          "diagramLow": 44.11,
+          "diagramHigh": 51.79
+        }
+      ]
+    }
+  ]
+}
