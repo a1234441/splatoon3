@@ -24,3 +24,5 @@ function makeModel(projectile,prism){
  return {solvePair,expandedBox};
 }
 module.exports=makeModel(require('./projectile_model_v9.js'),require('./partial_bunker_screen_v14.js'));
+
+module.exports.makeModel=makeModel;
