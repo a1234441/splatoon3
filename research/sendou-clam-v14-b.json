@@ -1,0 +1,5384 @@
+{
+  "source": "https://github.com/sendou-ink/sendou.ink/tree/main/app/features/map-planner/maps",
+  "scope": "Calculated distances and coordinate facts, not raw map files. Source MapData schema says baskets indexed by team throwing into them; spawn indexed by team. Source uses AGPL-3.0; see upstream license. No in-game validation or walkability proof.",
+  "rows": [
+    {
+      "id": "M06-C",
+      "sendouId": 13,
+      "path": "app/features/map-planner/maps/13-CB.json",
+      "blob": "879891554684a75161dd5509b1ef04de644c049a",
+      "coordinateUnit": "game world units; y up; 5 units/test line",
+      "spawn": [
+        [
+          28.75,
+          16.5,
+          65.75
+        ],
+        [
+          -28.75,
+          16.5,
+          -65.75
+        ]
+      ],
+      "baskets": [
+        [
+          -29.25,
+          5,
+          -11.25
+        ],
+        [
+          29.25,
+          5,
+          11.25
+        ]
+      ],
+      "goalGapHorizontal": 62.678,
+      "goalGap3D": 62.678,
+      "resources": [
+        {
+          "index": 0,
+          "xyz": [
+            0,
+            4.5,
+            0
+          ],
+          "toTeamBasket": [
+            31.339,
+            31.339
+          ],
+          "toSpawn": [
+            71.761,
+            71.761
+          ],
+          "nearestOther": 10.512
+        },
+        {
+          "index": 1,
+          "xyz": [
+            20.75,
+            4.5,
+            -12.5
+          ],
+          "toTeamBasket": [
+            50.016,
+            25.225
+          ],
+          "toSpawn": [
+            78.658,
+            72.704
+          ],
+          "nearestOther": 9.582
+        },
+        {
+          "index": 2,
+          "xyz": [
+            31.75,
+            4.5,
+            0
+          ],
+          "toTeamBasket": [
+            62.029,
+            11.524
+          ],
+          "toSpawn": [
+            65.818,
+            89.349
+          ],
+          "nearestOther": 16.651
+        },
+        {
+          "index": 3,
+          "xyz": [
+            19.5,
+            0,
+            -22
+          ],
+          "toTeamBasket": [
+            49.921,
+            34.65
+          ],
+          "toSpawn": [
+            88.236,
+            65.132
+          ],
+          "nearestOther": 9.582
+        },
+        {
+          "index": 4,
+          "xyz": [
+            -3.75,
+            0,
+            -30.25
+          ],
+          "toTeamBasket": [
+            31.8,
+            53.021
+          ],
+          "toSpawn": [
+            101.352,
+            43.419
+          ],
+          "nearestOther": 13.25
+        },
+        {
+          "index": 5,
+          "xyz": [
+            3.25,
+            3,
+            -19
+          ],
+          "toTeamBasket": [
+            33.411,
+            39.888
+          ],
+          "toSpawn": [
+            88.503,
+            56.653
+          ],
+          "nearestOther": 12.26
+        },
+        {
+          "index": 6,
+          "xyz": [
+            -4.5,
+            3,
+            -9.5
+          ],
+          "toTeamBasket": [
+            24.812,
+            39.618
+          ],
+          "toSpawn": [
+            82.269,
+            61.255
+          ],
+          "nearestOther": 10.512
+        },
+        {
+          "index": 7,
+          "xyz": [
+            17,
+            10.5,
+            25
+          ],
+          "toTeamBasket": [
+            58.763,
+            18.415
+          ],
+          "toSpawn": [
+            42.41,
+            101.63
+          ],
+          "nearestOther": 14.252
+        },
+        {
+          "index": 8,
+          "xyz": [
+            -20.75,
+            4.5,
+            12.5
+          ],
+          "toTeamBasket": [
+            25.225,
+            50.016
+          ],
+          "toSpawn": [
+            72.704,
+            78.658
+          ],
+          "nearestOther": 9.582
+        },
+        {
+          "index": 9,
+          "xyz": [
+            -31.75,
+            4.5,
+            0
+          ],
+          "toTeamBasket": [
+            11.524,
+            62.029
+          ],
+          "toSpawn": [
+            89.349,
+            65.818
+          ],
+          "nearestOther": 16.651
+        },
+        {
+          "index": 10,
+          "xyz": [
+            -19.5,
+            0,
+            22
+          ],
+          "toTeamBasket": [
+            34.65,
+            49.921
+          ],
+          "toSpawn": [
+            65.132,
+            88.236
+          ],
+          "nearestOther": 9.582
+        },
+        {
+          "index": 11,
+          "xyz": [
+            3.75,
+            0,
+            30.25
+          ],
+          "toTeamBasket": [
+            53.021,
+            31.8
+          ],
+          "toSpawn": [
+            43.419,
+            101.352
+          ],
+          "nearestOther": 13.25
+        },
+        {
+          "index": 12,
+          "xyz": [
+            -3.25,
+            3,
+            19
+          ],
+          "toTeamBasket": [
+            39.888,
+            33.411
+          ],
+          "toSpawn": [
+            56.653,
+            88.503
+          ],
+          "nearestOther": 12.26
+        },
+        {
+          "index": 13,
+          "xyz": [
+            4.5,
+            3,
+            9.5
+          ],
+          "toTeamBasket": [
+            39.618,
+            24.812
+          ],
+          "toSpawn": [
+            61.255,
+            82.269
+          ],
+          "nearestOther": 10.512
+        },
+        {
+          "index": 14,
+          "xyz": [
+            -17,
+            10.5,
+            -25
+          ],
+          "toTeamBasket": [
+            18.415,
+            58.763
+          ],
+          "toSpawn": [
+            101.63,
+            42.41
+          ],
+          "nearestOther": 14.252
+        }
+      ],
+      "initialAreas": [
+        {
+          "index": 0,
+          "weight": 2,
+          "center": [
+            19.5,
+            4.5,
+            -7.25
+          ],
+          "dimensions": [
+            5,
+            1,
+            12
+          ]
+        },
+        {
+          "index": 1,
+          "weight": 2,
+          "center": [
+            -2.62,
+            7,
+            -10
+          ],
+          "dimensions": [
+            10,
+            1,
+            9
+          ]
+        },
+        {
+          "index": 2,
+          "weight": 3,
+          "center": [
+            31,
+            6.75,
+            -8
+          ],
+          "dimensions": [
+            5,
+            1,
+            13.5
+          ]
+        },
+        {
+          "index": 3,
+          "weight": 4,
+          "center": [
+            20,
+            10.25,
+            11.25
+          ],
+          "dimensions": [
+            12,
+            1,
+            9
+          ]
+        },
+        {
+          "index": 4,
+          "weight": 1,
+          "center": [
+            6.5,
+            4.75,
+            -2.75
+          ],
+          "dimensions": [
+            3,
+            1,
+            3
+          ]
+        },
+        {
+          "index": 5,
+          "weight": 2,
+          "center": [
+            -19.5,
+            4.5,
+            7.25
+          ],
+          "dimensions": [
+            5,
+            1,
+            12
+          ]
+        },
+        {
+          "index": 6,
+          "weight": 2,
+          "center": [
+            2.62,
+            7,
+            10
+          ],
+          "dimensions": [
+            10,
+            1,
+            9
+          ]
+        },
+        {
+          "index": 7,
+          "weight": 3,
+          "center": [
+            -31,
+            6.75,
+            8
+          ],
+          "dimensions": [
+            5,
+            1,
+            13.5
+          ]
+        },
+        {
+          "index": 8,
+          "weight": 4,
+          "center": [
+            -20,
+            10.25,
+            -11.25
+          ],
+          "dimensions": [
+            12,
+            1,
+            9
+          ]
+        },
+        {
+          "index": 9,
+          "weight": 1,
+          "center": [
+            -6.5,
+            4.75,
+            2.75
+          ],
+          "dimensions": [
+            3,
+            1,
+            3
+          ]
+        }
+      ],
+      "resourceHeightSpan": 10.5,
+      "bunkerCount": 2,
+      "spongeCount": 4,
+      "railCount": 2
+    },
+    {
+      "id": "M18-C",
+      "sendouId": 14,
+      "path": "app/features/map-planner/maps/14-CB.json",
+      "blob": "fd8dff0697e3f48a75b5fc4c76d65207d45dce06",
+      "coordinateUnit": "game world units; y up; 5 units/test line",
+      "spawn": [
+        [
+          8.25,
+          10,
+          86.75
+        ],
+        [
+          -8.25,
+          10,
+          -86.75
+        ]
+      ],
+      "baskets": [
+        [
+          17,
+          5.5,
+          -44.5
+        ],
+        [
+          -17,
+          5.5,
+          44.5
+        ]
+      ],
+      "goalGapHorizontal": 95.273,
+      "goalGap3D": 95.273,
+      "resources": [
+        {
+          "index": 0,
+          "xyz": [
+            5.5,
+            5.5,
+            5.5
+          ],
+          "toTeamBasket": [
+            51.305,
+            45.025
+          ],
+          "toSpawn": [
+            81.297,
+            93.269
+          ],
+          "nearestOther": 10.308
+        },
+        {
+          "index": 1,
+          "xyz": [
+            30,
+            8,
+            -4
+          ],
+          "toTeamBasket": [
+            42.535,
+            67.537
+          ],
+          "toSpawn": [
+            93.32,
+            91.163
+          ],
+          "nearestOther": 17.755
+        },
+        {
+          "index": 2,
+          "xyz": [
+            1,
+            12.5,
+            -13.5
+          ],
+          "toTeamBasket": [
+            34.886,
+            60.729
+          ],
+          "toSpawn": [
+            100.512,
+            73.832
+          ],
+          "nearestOther": 10.308
+        },
+        {
+          "index": 3,
+          "xyz": [
+            12,
+            5.5,
+            -3
+          ],
+          "toTeamBasket": [
+            41.8,
+            55.653
+          ],
+          "toSpawn": [
+            89.828,
+            86.163
+          ],
+          "nearestOther": 10.7
+        },
+        {
+          "index": 4,
+          "xyz": [
+            7.25,
+            8,
+            21.25
+          ],
+          "toTeamBasket": [
+            66.469,
+            33.595
+          ],
+          "toSpawn": [
+            65.508,
+            109.107
+          ],
+          "nearestOther": 11.319
+        },
+        {
+          "index": 5,
+          "xyz": [
+            20.5,
+            8,
+            11
+          ],
+          "toTeamBasket": [
+            55.61,
+            50.284
+          ],
+          "toSpawn": [
+            76.734,
+            101.89
+          ],
+          "nearestOther": 15.977
+        },
+        {
+          "index": 6,
+          "xyz": [
+            0.5,
+            8,
+            32.25
+          ],
+          "toTeamBasket": [
+            78.504,
+            21.361
+          ],
+          "toSpawn": [
+            55.048,
+            119.321
+          ],
+          "nearestOther": 12.906
+        },
+        {
+          "index": 7,
+          "xyz": [
+            -5.5,
+            5.5,
+            -5.5
+          ],
+          "toTeamBasket": [
+            45.025,
+            51.305
+          ],
+          "toSpawn": [
+            93.269,
+            81.297
+          ],
+          "nearestOther": 10.308
+        },
+        {
+          "index": 8,
+          "xyz": [
+            -30,
+            8,
+            4
+          ],
+          "toTeamBasket": [
+            67.537,
+            42.535
+          ],
+          "toSpawn": [
+            91.163,
+            93.32
+          ],
+          "nearestOther": 17.755
+        },
+        {
+          "index": 9,
+          "xyz": [
+            -1,
+            12.5,
+            13.5
+          ],
+          "toTeamBasket": [
+            60.729,
+            34.886
+          ],
+          "toSpawn": [
+            73.832,
+            100.512
+          ],
+          "nearestOther": 10.308
+        },
+        {
+          "index": 10,
+          "xyz": [
+            -12,
+            5.5,
+            3
+          ],
+          "toTeamBasket": [
+            55.653,
+            41.8
+          ],
+          "toSpawn": [
+            86.163,
+            89.828
+          ],
+          "nearestOther": 10.7
+        },
+        {
+          "index": 11,
+          "xyz": [
+            -7.25,
+            8,
+            -21.25
+          ],
+          "toTeamBasket": [
+            33.595,
+            66.469
+          ],
+          "toSpawn": [
+            109.107,
+            65.508
+          ],
+          "nearestOther": 11.319
+        },
+        {
+          "index": 12,
+          "xyz": [
+            -20.5,
+            8,
+            -11
+          ],
+          "toTeamBasket": [
+            50.284,
+            55.61
+          ],
+          "toSpawn": [
+            101.89,
+            76.734
+          ],
+          "nearestOther": 15.977
+        },
+        {
+          "index": 13,
+          "xyz": [
+            -0.5,
+            8,
+            -32.25
+          ],
+          "toTeamBasket": [
+            21.361,
+            78.504
+          ],
+          "toSpawn": [
+            119.321,
+            55.048
+          ],
+          "nearestOther": 12.906
+        }
+      ],
+      "initialAreas": [
+        {
+          "index": 0,
+          "weight": 3,
+          "center": [
+            11.166,
+            9.908,
+            51.5
+          ],
+          "dimensions": [
+            5,
+            1.61,
+            16.75
+          ]
+        },
+        {
+          "index": 1,
+          "weight": 2,
+          "center": [
+            24.622,
+            13.816,
+            33.5
+          ],
+          "dimensions": [
+            14.5,
+            1,
+            15.25
+          ]
+        },
+        {
+          "index": 2,
+          "weight": 2,
+          "center": [
+            -0.425,
+            9.947,
+            32
+          ],
+          "dimensions": [
+            24,
+            1,
+            7
+          ]
+        },
+        {
+          "index": 3,
+          "weight": 2,
+          "center": [
+            8.702,
+            9.9,
+            15.361
+          ],
+          "dimensions": [
+            8.5,
+            1,
+            21
+          ]
+        },
+        {
+          "index": 4,
+          "weight": 3,
+          "center": [
+            17.5,
+            9.035,
+            -1.64
+          ],
+          "dimensions": [
+            21.75,
+            1,
+            11
+          ]
+        },
+        {
+          "index": 5,
+          "weight": 3,
+          "center": [
+            -11.166,
+            9.908,
+            -51.5
+          ],
+          "dimensions": [
+            5,
+            1.61,
+            16.75
+          ]
+        },
+        {
+          "index": 6,
+          "weight": 2,
+          "center": [
+            -24.622,
+            13.816,
+            -33.5
+          ],
+          "dimensions": [
+            14.5,
+            1,
+            15.25
+          ]
+        },
+        {
+          "index": 7,
+          "weight": 2,
+          "center": [
+            0.425,
+            9.947,
+            -32
+          ],
+          "dimensions": [
+            24,
+            1,
+            7
+          ]
+        },
+        {
+          "index": 8,
+          "weight": 2,
+          "center": [
+            -8.702,
+            9.9,
+            -15.361
+          ],
+          "dimensions": [
+            8.5,
+            1,
+            21
+          ]
+        },
+        {
+          "index": 9,
+          "weight": 3,
+          "center": [
+            -17.5,
+            9.035,
+            1.64
+          ],
+          "dimensions": [
+            21.75,
+            1,
+            11
+          ]
+        }
+      ],
+      "resourceHeightSpan": 7,
+      "bunkerCount": 2,
+      "spongeCount": 0,
+      "railCount": 2
+    },
+    {
+      "id": "M14-C",
+      "sendouId": 15,
+      "path": "app/features/map-planner/maps/15-CB.json",
+      "blob": "5dd6c496b7ec11008a2bda3d8c71d3f91a0facfe",
+      "coordinateUnit": "game world units; y up; 5 units/test line",
+      "spawn": [
+        [
+          41,
+          16.5,
+          74.5
+        ],
+        [
+          -41,
+          16.5,
+          -74.5
+        ]
+      ],
+      "baskets": [
+        [
+          -29.25,
+          7.5,
+          -25.25
+        ],
+        [
+          29.25,
+          7.5,
+          25.25
+        ]
+      ],
+      "goalGapHorizontal": 77.282,
+      "goalGap3D": 77.282,
+      "resources": [
+        {
+          "index": 0,
+          "xyz": [
+            -6.188,
+            6,
+            18.25
+          ],
+          "toTeamBasket": [
+            49.235,
+            36.123
+          ],
+          "toSpawn": [
+            73.422,
+            99.068
+          ],
+          "nearestOther": 12.324
+        },
+        {
+          "index": 1,
+          "xyz": [
+            -0.691,
+            10.5,
+            7.22
+          ],
+          "toTeamBasket": [
+            43.243,
+            34.951
+          ],
+          "toSpawn": [
+            79.15,
+            91.121
+          ],
+          "nearestOther": 11.36
+        },
+        {
+          "index": 2,
+          "xyz": [
+            11,
+            6.815,
+            11
+          ],
+          "toTeamBasket": [
+            54.168,
+            23.154
+          ],
+          "toSpawn": [
+            70.23,
+            100.071
+          ],
+          "nearestOther": 10.892
+        },
+        {
+          "index": 3,
+          "xyz": [
+            14.175,
+            6,
+            22.25
+          ],
+          "toTeamBasket": [
+            64.358,
+            15.371
+          ],
+          "toSpawn": [
+            58.734,
+            111.377
+          ],
+          "nearestOther": 11.689
+        },
+        {
+          "index": 4,
+          "xyz": [
+            -12.5,
+            7.5,
+            5.75
+          ],
+          "toTeamBasket": [
+            35.236,
+            46.079
+          ],
+          "toSpawn": [
+            87.114,
+            85.161
+          ],
+          "nearestOther": 6.824
+        },
+        {
+          "index": 5,
+          "xyz": [
+            -1.75,
+            4.5,
+            35.25
+          ],
+          "toTeamBasket": [
+            66.457,
+            32.573
+          ],
+          "toSpawn": [
+            58.036,
+            116.557
+          ],
+          "nearestOther": 17.57
+        },
+        {
+          "index": 6,
+          "xyz": [
+            22.5,
+            11.25,
+            13.5
+          ],
+          "toTeamBasket": [
+            64.65,
+            13.551
+          ],
+          "toSpawn": [
+            63.744,
+            108.518
+          ],
+          "nearestOther": 11.769
+        },
+        {
+          "index": 7,
+          "xyz": [
+            9.25,
+            7.5,
+            0.25
+          ],
+          "toTeamBasket": [
+            46.179,
+            32.016
+          ],
+          "toSpawn": [
+            80.753,
+            90.07
+          ],
+          "nearestOther": 6.824
+        },
+        {
+          "index": 8,
+          "xyz": [
+            6.188,
+            6,
+            -18.25
+          ],
+          "toTeamBasket": [
+            36.123,
+            49.235
+          ],
+          "toSpawn": [
+            99.068,
+            73.422
+          ],
+          "nearestOther": 12.324
+        },
+        {
+          "index": 9,
+          "xyz": [
+            0.691,
+            10.5,
+            -7.22
+          ],
+          "toTeamBasket": [
+            34.951,
+            43.243
+          ],
+          "toSpawn": [
+            91.121,
+            79.15
+          ],
+          "nearestOther": 11.36
+        },
+        {
+          "index": 10,
+          "xyz": [
+            -11,
+            6.815,
+            -11
+          ],
+          "toTeamBasket": [
+            23.154,
+            54.168
+          ],
+          "toSpawn": [
+            100.071,
+            70.23
+          ],
+          "nearestOther": 10.892
+        },
+        {
+          "index": 11,
+          "xyz": [
+            -14.175,
+            6,
+            -22.25
+          ],
+          "toTeamBasket": [
+            15.371,
+            64.358
+          ],
+          "toSpawn": [
+            111.377,
+            58.734
+          ],
+          "nearestOther": 11.689
+        },
+        {
+          "index": 12,
+          "xyz": [
+            12.5,
+            7.5,
+            -5.75
+          ],
+          "toTeamBasket": [
+            46.079,
+            35.236
+          ],
+          "toSpawn": [
+            85.161,
+            87.114
+          ],
+          "nearestOther": 6.824
+        },
+        {
+          "index": 13,
+          "xyz": [
+            1.75,
+            4.5,
+            -35.25
+          ],
+          "toTeamBasket": [
+            32.573,
+            66.457
+          ],
+          "toSpawn": [
+            116.557,
+            58.036
+          ],
+          "nearestOther": 17.57
+        },
+        {
+          "index": 14,
+          "xyz": [
+            -22.5,
+            11.25,
+            -13.5
+          ],
+          "toTeamBasket": [
+            13.551,
+            64.65
+          ],
+          "toSpawn": [
+            108.518,
+            63.744
+          ],
+          "nearestOther": 11.769
+        },
+        {
+          "index": 15,
+          "xyz": [
+            -9.25,
+            7.5,
+            -0.25
+          ],
+          "toTeamBasket": [
+            32.016,
+            46.179
+          ],
+          "toSpawn": [
+            90.07,
+            80.753
+          ],
+          "nearestOther": 6.824
+        }
+      ],
+      "initialAreas": [
+        {
+          "index": 0,
+          "weight": 3,
+          "center": [
+            28.5,
+            11.5,
+            39
+          ],
+          "dimensions": [
+            8,
+            1,
+            20
+          ]
+        },
+        {
+          "index": 1,
+          "weight": 2,
+          "center": [
+            1.5,
+            9,
+            16.5
+          ],
+          "dimensions": [
+            20,
+            1,
+            8
+          ]
+        },
+        {
+          "index": 2,
+          "weight": 3,
+          "center": [
+            -13,
+            11,
+            3.75
+          ],
+          "dimensions": [
+            8,
+            1,
+            16
+          ]
+        },
+        {
+          "index": 3,
+          "weight": 4,
+          "center": [
+            23,
+            12.25,
+            21.25
+          ],
+          "dimensions": [
+            16,
+            1,
+            16
+          ]
+        },
+        {
+          "index": 4,
+          "weight": 3,
+          "center": [
+            -28.5,
+            11.5,
+            -39
+          ],
+          "dimensions": [
+            8,
+            1,
+            20
+          ]
+        },
+        {
+          "index": 5,
+          "weight": 2,
+          "center": [
+            -1.5,
+            9,
+            -16.5
+          ],
+          "dimensions": [
+            20,
+            1,
+            8
+          ]
+        },
+        {
+          "index": 6,
+          "weight": 3,
+          "center": [
+            13,
+            11,
+            -3.75
+          ],
+          "dimensions": [
+            8,
+            1,
+            16
+          ]
+        },
+        {
+          "index": 7,
+          "weight": 4,
+          "center": [
+            -23,
+            12.25,
+            -21.25
+          ],
+          "dimensions": [
+            16,
+            1,
+            16
+          ]
+        }
+      ],
+      "resourceHeightSpan": 6.75,
+      "bunkerCount": 5,
+      "spongeCount": 0,
+      "railCount": 2
+    },
+    {
+      "id": "M25-C",
+      "sendouId": 16,
+      "path": "app/features/map-planner/maps/16-CB.json",
+      "blob": "c67661267805c25de1acb2c4744659acd6900a56",
+      "coordinateUnit": "game world units; y up; 5 units/test line",
+      "spawn": [
+        [
+          -1.8,
+          6,
+          60
+        ],
+        [
+          1.8,
+          6,
+          -60
+        ]
+      ],
+      "baskets": [
+        [
+          -5,
+          3,
+          -33
+        ],
+        [
+          5,
+          3,
+          33
+        ]
+      ],
+      "goalGapHorizontal": 66.753,
+      "goalGap3D": 66.753,
+      "resources": [
+        {
+          "index": 0,
+          "xyz": [
+            0,
+            3,
+            0
+          ],
+          "toTeamBasket": [
+            33.377,
+            33.377
+          ],
+          "toSpawn": [
+            60.027,
+            60.027
+          ],
+          "nearestOther": 13.537
+        },
+        {
+          "index": 1,
+          "xyz": [
+            -16,
+            0,
+            3
+          ],
+          "toTeamBasket": [
+            37.643,
+            36.62
+          ],
+          "toSpawn": [
+            58.742,
+            65.466
+          ],
+          "nearestOther": 11.673
+        },
+        {
+          "index": 2,
+          "xyz": [
+            -20.5,
+            0.13,
+            -17.25
+          ],
+          "toTeamBasket": [
+            22.098,
+            56.35
+          ],
+          "toSpawn": [
+            79.481,
+            48.217
+          ],
+          "nearestOther": 12.26
+        },
+        {
+          "index": 3,
+          "xyz": [
+            -1,
+            0,
+            -13.5
+          ],
+          "toTeamBasket": [
+            19.906,
+            46.885
+          ],
+          "toSpawn": [
+            73.504,
+            46.584
+          ],
+          "nearestOther": 13.537
+        },
+        {
+          "index": 4,
+          "xyz": [
+            23.5,
+            2,
+            -22.5
+          ],
+          "toTeamBasket": [
+            30.373,
+            58.502
+          ],
+          "toSpawn": [
+            86.292,
+            43.326
+          ],
+          "nearestOther": 20.893
+        },
+        {
+          "index": 5,
+          "xyz": [
+            -24,
+            -3,
+            -5.5
+          ],
+          "toTeamBasket": [
+            33.425,
+            48.2
+          ],
+          "toSpawn": [
+            69.16,
+            60.298
+          ],
+          "nearestOther": 11.413
+        },
+        {
+          "index": 6,
+          "xyz": [
+            -34,
+            1.7,
+            -11
+          ],
+          "toTeamBasket": [
+            36.401,
+            58.796
+          ],
+          "toSpawn": [
+            77.961,
+            60.685
+          ],
+          "nearestOther": 11.413
+        },
+        {
+          "index": 7,
+          "xyz": [
+            16,
+            0,
+            -3
+          ],
+          "toTeamBasket": [
+            36.62,
+            37.643
+          ],
+          "toSpawn": [
+            65.466,
+            58.742
+          ],
+          "nearestOther": 11.673
+        },
+        {
+          "index": 8,
+          "xyz": [
+            20.5,
+            0.13,
+            17.25
+          ],
+          "toTeamBasket": [
+            56.35,
+            22.098
+          ],
+          "toSpawn": [
+            48.217,
+            79.481
+          ],
+          "nearestOther": 12.26
+        },
+        {
+          "index": 9,
+          "xyz": [
+            1,
+            0,
+            13.5
+          ],
+          "toTeamBasket": [
+            46.885,
+            19.906
+          ],
+          "toSpawn": [
+            46.584,
+            73.504
+          ],
+          "nearestOther": 13.537
+        },
+        {
+          "index": 10,
+          "xyz": [
+            -23.5,
+            2,
+            22.5
+          ],
+          "toTeamBasket": [
+            58.502,
+            30.373
+          ],
+          "toSpawn": [
+            43.326,
+            86.292
+          ],
+          "nearestOther": 20.893
+        },
+        {
+          "index": 11,
+          "xyz": [
+            24,
+            -3,
+            5.5
+          ],
+          "toTeamBasket": [
+            48.2,
+            33.425
+          ],
+          "toSpawn": [
+            60.298,
+            69.16
+          ],
+          "nearestOther": 11.413
+        },
+        {
+          "index": 12,
+          "xyz": [
+            34,
+            1.7,
+            11
+          ],
+          "toTeamBasket": [
+            58.796,
+            36.401
+          ],
+          "toSpawn": [
+            60.685,
+            77.961
+          ],
+          "nearestOther": 11.413
+        }
+      ],
+      "initialAreas": [
+        {
+          "index": 0,
+          "weight": 10,
+          "center": [
+            0,
+            5.5,
+            0
+          ],
+          "dimensions": [
+            48.5,
+            1,
+            22
+          ]
+        },
+        {
+          "index": 1,
+          "weight": 2,
+          "center": [
+            3.5,
+            5,
+            18.888
+          ],
+          "dimensions": [
+            10,
+            1,
+            10.5
+          ]
+        },
+        {
+          "index": 2,
+          "weight": 2,
+          "center": [
+            -14.25,
+            6,
+            22.25
+          ],
+          "dimensions": [
+            10.5,
+            1,
+            12.5
+          ]
+        },
+        {
+          "index": 3,
+          "weight": 3,
+          "center": [
+            -3.374,
+            5.1,
+            36.25
+          ],
+          "dimensions": [
+            14,
+            1,
+            7.5
+          ]
+        },
+        {
+          "index": 4,
+          "weight": 2,
+          "center": [
+            -3.5,
+            5,
+            -18.887
+          ],
+          "dimensions": [
+            10,
+            1,
+            10.5
+          ]
+        },
+        {
+          "index": 5,
+          "weight": 2,
+          "center": [
+            14.25,
+            6,
+            -22.25
+          ],
+          "dimensions": [
+            10.5,
+            1,
+            12.5
+          ]
+        },
+        {
+          "index": 6,
+          "weight": 3,
+          "center": [
+            3.374,
+            5.1,
+            -36.25
+          ],
+          "dimensions": [
+            14,
+            1,
+            7.5
+          ]
+        }
+      ],
+      "resourceHeightSpan": 6,
+      "bunkerCount": 2,
+      "spongeCount": 2,
+      "railCount": 2
+    },
+    {
+      "id": "M21-C",
+      "sendouId": 17,
+      "path": "app/features/map-planner/maps/17-CB.json",
+      "blob": "080c5f8c8f975e420608fe09e40d9bcdb2c04e4d",
+      "coordinateUnit": "game world units; y up; 5 units/test line",
+      "spawn": [
+        [
+          27.75,
+          7.5,
+          74.25
+        ],
+        [
+          -27.75,
+          7.5,
+          -74.25
+        ]
+      ],
+      "baskets": [
+        [
+          -27.75,
+          1.5,
+          -37.75
+        ],
+        [
+          27.75,
+          1.5,
+          37.75
+        ]
+      ],
+      "goalGapHorizontal": 93.704,
+      "goalGap3D": 93.704,
+      "resources": [
+        {
+          "index": 0,
+          "xyz": [
+            27,
+            3,
+            9
+          ],
+          "toTeamBasket": [
+            71.994,
+            28.76
+          ],
+          "toSpawn": [
+            65.254,
+            99.64
+          ],
+          "nearestOther": 13.416
+        },
+        {
+          "index": 1,
+          "xyz": [
+            0,
+            3,
+            16
+          ],
+          "toTeamBasket": [
+            60.491,
+            35.258
+          ],
+          "toSpawn": [
+            64.522,
+            94.42
+          ],
+          "nearestOther": 10.112
+        },
+        {
+          "index": 2,
+          "xyz": [
+            21,
+            6,
+            -3
+          ],
+          "toTeamBasket": [
+            59.868,
+            41.305
+          ],
+          "toSpawn": [
+            77.544,
+            86.331
+          ],
+          "nearestOther": 8.951
+        },
+        {
+          "index": 3,
+          "xyz": [
+            14.25,
+            1.5,
+            34.5
+          ],
+          "toTeamBasket": [
+            83.571,
+            13.886
+          ],
+          "toSpawn": [
+            41.98,
+            116.579
+          ],
+          "nearestOther": 9.779
+        },
+        {
+          "index": 4,
+          "xyz": [
+            9,
+            4.5,
+            2.25
+          ],
+          "toTeamBasket": [
+            54.319,
+            40.147
+          ],
+          "toSpawn": [
+            74.401,
+            84.869
+          ],
+          "nearestOther": 11.15
+        },
+        {
+          "index": 5,
+          "xyz": [
+            13.75,
+            7.5,
+            -8.25
+          ],
+          "toTeamBasket": [
+            50.917,
+            48.083
+          ],
+          "toSpawn": [
+            83.679,
+            77.963
+          ],
+          "nearestOther": 8.951
+        },
+        {
+          "index": 6,
+          "xyz": [
+            13.5,
+            6,
+            24.75
+          ],
+          "toTeamBasket": [
+            74.885,
+            19.289
+          ],
+          "toSpawn": [
+            51.51,
+            107.25
+          ],
+          "nearestOther": 9.779
+        },
+        {
+          "index": 7,
+          "xyz": [
+            -1.5,
+            4.5,
+            6
+          ],
+          "toTeamBasket": [
+            51.021,
+            43.17
+          ],
+          "toSpawn": [
+            74.254,
+            84.434
+          ],
+          "nearestOther": 10.112
+        },
+        {
+          "index": 8,
+          "xyz": [
+            -27,
+            3,
+            -9
+          ],
+          "toTeamBasket": [
+            28.76,
+            71.994
+          ],
+          "toSpawn": [
+            99.64,
+            65.254
+          ],
+          "nearestOther": 13.416
+        },
+        {
+          "index": 9,
+          "xyz": [
+            0,
+            3,
+            -16
+          ],
+          "toTeamBasket": [
+            35.258,
+            60.491
+          ],
+          "toSpawn": [
+            94.42,
+            64.522
+          ],
+          "nearestOther": 10.112
+        },
+        {
+          "index": 10,
+          "xyz": [
+            -21,
+            6,
+            3
+          ],
+          "toTeamBasket": [
+            41.305,
+            59.868
+          ],
+          "toSpawn": [
+            86.331,
+            77.544
+          ],
+          "nearestOther": 8.951
+        },
+        {
+          "index": 11,
+          "xyz": [
+            -14.25,
+            1.5,
+            -34.5
+          ],
+          "toTeamBasket": [
+            13.886,
+            83.571
+          ],
+          "toSpawn": [
+            116.579,
+            41.98
+          ],
+          "nearestOther": 9.779
+        },
+        {
+          "index": 12,
+          "xyz": [
+            -9,
+            4.5,
+            -2.25
+          ],
+          "toTeamBasket": [
+            40.147,
+            54.319
+          ],
+          "toSpawn": [
+            84.869,
+            74.401
+          ],
+          "nearestOther": 11.15
+        },
+        {
+          "index": 13,
+          "xyz": [
+            -13.75,
+            7.5,
+            8.25
+          ],
+          "toTeamBasket": [
+            48.083,
+            50.917
+          ],
+          "toSpawn": [
+            77.963,
+            83.679
+          ],
+          "nearestOther": 8.951
+        },
+        {
+          "index": 14,
+          "xyz": [
+            -13.5,
+            6,
+            -24.75
+          ],
+          "toTeamBasket": [
+            19.289,
+            74.885
+          ],
+          "toSpawn": [
+            107.25,
+            51.51
+          ],
+          "nearestOther": 9.779
+        },
+        {
+          "index": 15,
+          "xyz": [
+            1.5,
+            4.5,
+            -6
+          ],
+          "toTeamBasket": [
+            43.17,
+            51.021
+          ],
+          "toSpawn": [
+            84.434,
+            74.254
+          ],
+          "nearestOther": 10.112
+        }
+      ],
+      "initialAreas": [
+        {
+          "index": 0,
+          "weight": 4,
+          "center": [
+            0,
+            10.5,
+            0
+          ],
+          "dimensions": [
+            18,
+            1,
+            17
+          ]
+        },
+        {
+          "index": 1,
+          "weight": 1,
+          "center": [
+            35.25,
+            7.5,
+            27.75
+          ],
+          "dimensions": [
+            3,
+            1,
+            3
+          ]
+        },
+        {
+          "index": 2,
+          "weight": 2,
+          "center": [
+            21,
+            9,
+            31.5
+          ],
+          "dimensions": [
+            6,
+            1,
+            10.5
+          ]
+        },
+        {
+          "index": 3,
+          "weight": 1,
+          "center": [
+            12,
+            9,
+            24.5
+          ],
+          "dimensions": [
+            4.5,
+            1,
+            4.5
+          ]
+        },
+        {
+          "index": 4,
+          "weight": 2,
+          "center": [
+            4.5,
+            9,
+            16.5
+          ],
+          "dimensions": [
+            20,
+            1,
+            6
+          ]
+        },
+        {
+          "index": 5,
+          "weight": 3,
+          "center": [
+            24,
+            9,
+            15
+          ],
+          "dimensions": [
+            10.5,
+            1,
+            19
+          ]
+        },
+        {
+          "index": 6,
+          "weight": 1,
+          "center": [
+            21,
+            9,
+            -2.25
+          ],
+          "dimensions": [
+            9,
+            1,
+            4.5
+          ]
+        },
+        {
+          "index": 7,
+          "weight": 1,
+          "center": [
+            -35.25,
+            7.5,
+            -27.75
+          ],
+          "dimensions": [
+            3,
+            1,
+            3
+          ]
+        },
+        {
+          "index": 8,
+          "weight": 2,
+          "center": [
+            -21,
+            9,
+            -31.5
+          ],
+          "dimensions": [
+            6,
+            1,
+            10.5
+          ]
+        },
+        {
+          "index": 9,
+          "weight": 1,
+          "center": [
+            -12,
+            9,
+            -24.5
+          ],
+          "dimensions": [
+            4.5,
+            1,
+            4.5
+          ]
+        },
+        {
+          "index": 10,
+          "weight": 2,
+          "center": [
+            -4.5,
+            9,
+            -16.5
+          ],
+          "dimensions": [
+            20,
+            1,
+            6
+          ]
+        },
+        {
+          "index": 11,
+          "weight": 3,
+          "center": [
+            -24,
+            9,
+            -15
+          ],
+          "dimensions": [
+            10.5,
+            1,
+            19
+          ]
+        },
+        {
+          "index": 12,
+          "weight": 1,
+          "center": [
+            -21,
+            9,
+            2.25
+          ],
+          "dimensions": [
+            9,
+            1,
+            4.5
+          ]
+        }
+      ],
+      "resourceHeightSpan": 6,
+      "bunkerCount": 6,
+      "spongeCount": 0,
+      "railCount": 2
+    },
+    {
+      "id": "M22-C",
+      "sendouId": 18,
+      "path": "app/features/map-planner/maps/18-CB.json",
+      "blob": "3bcac80a0c0cf550874e2fa3b431ebfe9a776da0",
+      "coordinateUnit": "game world units; y up; 5 units/test line",
+      "spawn": [
+        [
+          -21.5,
+          15,
+          65.5
+        ],
+        [
+          21.5,
+          15,
+          -65.5
+        ]
+      ],
+      "baskets": [
+        [
+          20,
+          9,
+          -35.5
+        ],
+        [
+          -20,
+          9,
+          35.5
+        ]
+      ],
+      "goalGapHorizontal": 81.492,
+      "goalGap3D": 81.492,
+      "resources": [
+        {
+          "index": 0,
+          "xyz": [
+            -12,
+            6,
+            8.25
+          ],
+          "toTeamBasket": [
+            54.204,
+            28.4
+          ],
+          "toSpawn": [
+            58.033,
+            81.002
+          ],
+          "nearestOther": 10.419
+        },
+        {
+          "index": 1,
+          "xyz": [
+            -12,
+            9,
+            26.5
+          ],
+          "toTeamBasket": [
+            69.771,
+            12.042
+          ],
+          "toSpawn": [
+            40.14,
+            97.909
+          ],
+          "nearestOther": 15.811
+        },
+        {
+          "index": 2,
+          "xyz": [
+            -27,
+            12,
+            3
+          ],
+          "toTeamBasket": [
+            60.756,
+            33.245
+          ],
+          "toSpawn": [
+            62.742,
+            83.932
+          ],
+          "nearestOther": 14.773
+        },
+        {
+          "index": 3,
+          "xyz": [
+            3,
+            6,
+            4.5
+          ],
+          "toTeamBasket": [
+            43.463,
+            38.601
+          ],
+          "toSpawn": [
+            65.736,
+            72.403
+          ],
+          "nearestOther": 10.817
+        },
+        {
+          "index": 4,
+          "xyz": [
+            21,
+            3,
+            10.5
+          ],
+          "toTeamBasket": [
+            46.011,
+            48.021
+          ],
+          "toSpawn": [
+            69.507,
+            76.002
+          ],
+          "nearestOther": 14.773
+        },
+        {
+          "index": 5,
+          "xyz": [
+            -3,
+            6,
+            13.5
+          ],
+          "toTeamBasket": [
+            54.129,
+            27.803
+          ],
+          "toSpawn": [
+            55.193,
+            82.712
+          ],
+          "nearestOther": 10.419
+        },
+        {
+          "index": 6,
+          "xyz": [
+            12,
+            6,
+            -8.25
+          ],
+          "toTeamBasket": [
+            28.4,
+            54.204
+          ],
+          "toSpawn": [
+            81.002,
+            58.033
+          ],
+          "nearestOther": 10.419
+        },
+        {
+          "index": 7,
+          "xyz": [
+            12,
+            9,
+            -26.5
+          ],
+          "toTeamBasket": [
+            12.042,
+            69.771
+          ],
+          "toSpawn": [
+            97.909,
+            40.14
+          ],
+          "nearestOther": 15.811
+        },
+        {
+          "index": 8,
+          "xyz": [
+            27,
+            12,
+            -3
+          ],
+          "toTeamBasket": [
+            33.245,
+            60.756
+          ],
+          "toSpawn": [
+            83.932,
+            62.742
+          ],
+          "nearestOther": 14.773
+        },
+        {
+          "index": 9,
+          "xyz": [
+            -3,
+            6,
+            -4.5
+          ],
+          "toTeamBasket": [
+            38.601,
+            43.463
+          ],
+          "toSpawn": [
+            72.403,
+            65.736
+          ],
+          "nearestOther": 10.817
+        },
+        {
+          "index": 10,
+          "xyz": [
+            -21,
+            3,
+            -10.5
+          ],
+          "toTeamBasket": [
+            48.021,
+            46.011
+          ],
+          "toSpawn": [
+            76.002,
+            69.507
+          ],
+          "nearestOther": 14.773
+        },
+        {
+          "index": 11,
+          "xyz": [
+            3,
+            6,
+            -13.5
+          ],
+          "toTeamBasket": [
+            27.803,
+            54.129
+          ],
+          "toSpawn": [
+            82.712,
+            55.193
+          ],
+          "nearestOther": 10.419
+        }
+      ],
+      "initialAreas": [
+        {
+          "index": 0,
+          "weight": 1,
+          "center": [
+            -27,
+            15,
+            3
+          ],
+          "dimensions": [
+            3,
+            1,
+            3
+          ]
+        },
+        {
+          "index": 1,
+          "weight": 2,
+          "center": [
+            2,
+            9,
+            10.5
+          ],
+          "dimensions": [
+            4.5,
+            1,
+            16
+          ]
+        },
+        {
+          "index": 2,
+          "weight": 1,
+          "center": [
+            -32.5,
+            18,
+            30.25
+          ],
+          "dimensions": [
+            4.5,
+            1,
+            9
+          ]
+        },
+        {
+          "index": 3,
+          "weight": 1,
+          "center": [
+            -3,
+            12,
+            26
+          ],
+          "dimensions": [
+            4.5,
+            1,
+            3
+          ]
+        },
+        {
+          "index": 4,
+          "weight": 2,
+          "center": [
+            -11.5,
+            9,
+            9.25
+          ],
+          "dimensions": [
+            10.5,
+            1,
+            7.5
+          ]
+        },
+        {
+          "index": 5,
+          "weight": 1,
+          "center": [
+            -37.5,
+            16.5,
+            43
+          ],
+          "dimensions": [
+            4.5,
+            1,
+            4.5
+          ]
+        },
+        {
+          "index": 6,
+          "weight": 2,
+          "center": [
+            -13,
+            12,
+            31.75
+          ],
+          "dimensions": [
+            10.5,
+            1,
+            12
+          ]
+        },
+        {
+          "index": 7,
+          "weight": 1,
+          "center": [
+            -3.75,
+            18,
+            2.25
+          ],
+          "dimensions": [
+            3,
+            1,
+            3
+          ]
+        },
+        {
+          "index": 8,
+          "weight": 1,
+          "center": [
+            -28.75,
+            16.5,
+            50
+          ],
+          "dimensions": [
+            4.5,
+            1,
+            4.5
+          ]
+        },
+        {
+          "index": 9,
+          "weight": 1,
+          "center": [
+            27,
+            15,
+            -3
+          ],
+          "dimensions": [
+            3,
+            1,
+            3
+          ]
+        },
+        {
+          "index": 10,
+          "weight": 2,
+          "center": [
+            -2,
+            9,
+            -10.5
+          ],
+          "dimensions": [
+            4.5,
+            1,
+            16
+          ]
+        },
+        {
+          "index": 11,
+          "weight": 1,
+          "center": [
+            32.5,
+            18,
+            -30.25
+          ],
+          "dimensions": [
+            4.5,
+            1,
+            9
+          ]
+        },
+        {
+          "index": 12,
+          "weight": 1,
+          "center": [
+            3,
+            12,
+            -26
+          ],
+          "dimensions": [
+            4.5,
+            1,
+            3
+          ]
+        },
+        {
+          "index": 13,
+          "weight": 2,
+          "center": [
+            11.5,
+            9,
+            -9.25
+          ],
+          "dimensions": [
+            10.5,
+            1,
+            7.5
+          ]
+        },
+        {
+          "index": 14,
+          "weight": 1,
+          "center": [
+            37.5,
+            16.5,
+            -43
+          ],
+          "dimensions": [
+            4.5,
+            1,
+            4.5
+          ]
+        },
+        {
+          "index": 15,
+          "weight": 2,
+          "center": [
+            13,
+            12,
+            -31.75
+          ],
+          "dimensions": [
+            10.5,
+            1,
+            12
+          ]
+        },
+        {
+          "index": 16,
+          "weight": 1,
+          "center": [
+            3.75,
+            18,
+            -2.25
+          ],
+          "dimensions": [
+            3,
+            1,
+            3
+          ]
+        },
+        {
+          "index": 17,
+          "weight": 1,
+          "center": [
+            28.75,
+            16.5,
+            -50
+          ],
+          "dimensions": [
+            4.5,
+            1,
+            4.5
+          ]
+        }
+      ],
+      "resourceHeightSpan": 9,
+      "bunkerCount": 2,
+      "spongeCount": 0,
+      "railCount": 4
+    },
+    {
+      "id": "M23-C",
+      "sendouId": 19,
+      "path": "app/features/map-planner/maps/19-CB.json",
+      "blob": "4d7b67e3bdeb60e8d62c962acbff069f1a94a96a",
+      "coordinateUnit": "game world units; y up; 5 units/test line",
+      "spawn": [
+        [
+          6,
+          6,
+          66
+        ],
+        [
+          -6,
+          6,
+          -66
+        ]
+      ],
+      "baskets": [
+        [
+          -10.5,
+          6,
+          -41.25
+        ],
+        [
+          10.5,
+          6,
+          41.25
+        ]
+      ],
+      "goalGapHorizontal": 85.131,
+      "goalGap3D": 85.131,
+      "resources": [
+        {
+          "index": 0,
+          "xyz": [
+            21.75,
+            6,
+            24.5
+          ],
+          "toTeamBasket": [
+            73.233,
+            20.177
+          ],
+          "toSpawn": [
+            44.388,
+            94.659
+          ],
+          "nearestOther": 12.104
+        },
+        {
+          "index": 1,
+          "xyz": [
+            12.25,
+            1.5,
+            17
+          ],
+          "toTeamBasket": [
+            62.535,
+            24.313
+          ],
+          "toSpawn": [
+            49.397,
+            84.983
+          ],
+          "nearestOther": 7.28
+        },
+        {
+          "index": 2,
+          "xyz": [
+            -4.25,
+            3,
+            8.25
+          ],
+          "toTeamBasket": [
+            49.893,
+            36.146
+          ],
+          "toSpawn": [
+            58.653,
+            74.271
+          ],
+          "nearestOther": 5.9
+        },
+        {
+          "index": 3,
+          "xyz": [
+            -8,
+            3,
+            23.75
+          ],
+          "toTeamBasket": [
+            65.048,
+            25.466
+          ],
+          "toSpawn": [
+            44.509,
+            89.772
+          ],
+          "nearestOther": 12.042
+        },
+        {
+          "index": 4,
+          "xyz": [
+            5.25,
+            3,
+            15
+          ],
+          "toTeamBasket": [
+            58.413,
+            26.77
+          ],
+          "toSpawn": [
+            51.006,
+            81.778
+          ],
+          "nearestOther": 7.28
+        },
+        {
+          "index": 5,
+          "xyz": [
+            20.25,
+            6,
+            -0.5
+          ],
+          "toTeamBasket": [
+            51.05,
+            42.873
+          ],
+          "toSpawn": [
+            68.01,
+            70.564
+          ],
+          "nearestOther": 9.5
+        },
+        {
+          "index": 6,
+          "xyz": [
+            20.25,
+            6,
+            9
+          ],
+          "toTeamBasket": [
+            58.912,
+            33.692
+          ],
+          "toSpawn": [
+            58.754,
+            79.461
+          ],
+          "nearestOther": 8
+        },
+        {
+          "index": 7,
+          "xyz": [
+            6.75,
+            6,
+            38.25
+          ],
+          "toTeamBasket": [
+            81.35,
+            4.802
+          ],
+          "toSpawn": [
+            27.76,
+            105.027
+          ],
+          "nearestOther": 20.349
+        },
+        {
+          "index": 8,
+          "xyz": [
+            10,
+            7.5,
+            -0.5
+          ],
+          "toTeamBasket": [
+            45.616,
+            41.753
+          ],
+          "toSpawn": [
+            66.62,
+            67.426
+          ],
+          "nearestOther": 4.912
+        },
+        {
+          "index": 9,
+          "xyz": [
+            5.25,
+            4.5,
+            0.75
+          ],
+          "toTeamBasket": [
+            44.856,
+            40.839
+          ],
+          "toSpawn": [
+            65.254,
+            67.691
+          ],
+          "nearestOther": 4.912
+        },
+        {
+          "index": 10,
+          "xyz": [
+            12.25,
+            5.25,
+            9
+          ],
+          "toTeamBasket": [
+            55.16,
+            32.297
+          ],
+          "toSpawn": [
+            57.342,
+            77.188
+          ],
+          "nearestOther": 8
+        },
+        {
+          "index": 11,
+          "xyz": [
+            -9,
+            3,
+            11.75
+          ],
+          "toTeamBasket": [
+            53.021,
+            35.362
+          ],
+          "toSpawn": [
+            56.286,
+            77.808
+          ],
+          "nearestOther": 5.9
+        },
+        {
+          "index": 12,
+          "xyz": [
+            -21.75,
+            6,
+            -24.5
+          ],
+          "toTeamBasket": [
+            20.177,
+            73.233
+          ],
+          "toSpawn": [
+            94.659,
+            44.388
+          ],
+          "nearestOther": 12.104
+        },
+        {
+          "index": 13,
+          "xyz": [
+            -12.25,
+            1.5,
+            -17
+          ],
+          "toTeamBasket": [
+            24.313,
+            62.535
+          ],
+          "toSpawn": [
+            84.983,
+            49.397
+          ],
+          "nearestOther": 7.28
+        },
+        {
+          "index": 14,
+          "xyz": [
+            4.25,
+            3,
+            -8.25
+          ],
+          "toTeamBasket": [
+            36.146,
+            49.893
+          ],
+          "toSpawn": [
+            74.271,
+            58.653
+          ],
+          "nearestOther": 5.9
+        },
+        {
+          "index": 15,
+          "xyz": [
+            8,
+            3,
+            -23.75
+          ],
+          "toTeamBasket": [
+            25.466,
+            65.048
+          ],
+          "toSpawn": [
+            89.772,
+            44.509
+          ],
+          "nearestOther": 12.042
+        },
+        {
+          "index": 16,
+          "xyz": [
+            -5.25,
+            3,
+            -15
+          ],
+          "toTeamBasket": [
+            26.77,
+            58.413
+          ],
+          "toSpawn": [
+            81.778,
+            51.006
+          ],
+          "nearestOther": 7.28
+        },
+        {
+          "index": 17,
+          "xyz": [
+            -20.25,
+            6,
+            0.5
+          ],
+          "toTeamBasket": [
+            42.873,
+            51.05
+          ],
+          "toSpawn": [
+            70.564,
+            68.01
+          ],
+          "nearestOther": 9.5
+        },
+        {
+          "index": 18,
+          "xyz": [
+            -20.25,
+            6,
+            -9
+          ],
+          "toTeamBasket": [
+            33.692,
+            58.912
+          ],
+          "toSpawn": [
+            79.461,
+            58.754
+          ],
+          "nearestOther": 8
+        },
+        {
+          "index": 19,
+          "xyz": [
+            -6.75,
+            6,
+            -38.25
+          ],
+          "toTeamBasket": [
+            4.802,
+            81.35
+          ],
+          "toSpawn": [
+            105.027,
+            27.76
+          ],
+          "nearestOther": 20.349
+        },
+        {
+          "index": 20,
+          "xyz": [
+            -10,
+            7.5,
+            0.5
+          ],
+          "toTeamBasket": [
+            41.753,
+            45.616
+          ],
+          "toSpawn": [
+            67.426,
+            66.62
+          ],
+          "nearestOther": 4.912
+        },
+        {
+          "index": 21,
+          "xyz": [
+            -5.25,
+            4.5,
+            -0.75
+          ],
+          "toTeamBasket": [
+            40.839,
+            44.856
+          ],
+          "toSpawn": [
+            67.691,
+            65.254
+          ],
+          "nearestOther": 4.912
+        },
+        {
+          "index": 22,
+          "xyz": [
+            -12.25,
+            5.25,
+            -9
+          ],
+          "toTeamBasket": [
+            32.297,
+            55.16
+          ],
+          "toSpawn": [
+            77.188,
+            57.342
+          ],
+          "nearestOther": 8
+        },
+        {
+          "index": 23,
+          "xyz": [
+            9,
+            3,
+            -11.75
+          ],
+          "toTeamBasket": [
+            35.362,
+            53.021
+          ],
+          "toSpawn": [
+            77.808,
+            56.286
+          ],
+          "nearestOther": 5.9
+        }
+      ],
+      "initialAreas": [
+        {
+          "index": 0,
+          "weight": 3,
+          "center": [
+            13.75,
+            8,
+            38.75
+          ],
+          "dimensions": [
+            15,
+            1,
+            9
+          ]
+        },
+        {
+          "index": 1,
+          "weight": 1,
+          "center": [
+            15.25,
+            12,
+            0
+          ],
+          "dimensions": [
+            6,
+            1,
+            6
+          ]
+        },
+        {
+          "index": 2,
+          "weight": 4,
+          "center": [
+            0,
+            3,
+            33.5
+          ],
+          "dimensions": [
+            4,
+            1,
+            21
+          ]
+        },
+        {
+          "index": 3,
+          "weight": 1,
+          "center": [
+            -9,
+            6.75,
+            15.5
+          ],
+          "dimensions": [
+            3,
+            1,
+            4.5
+          ]
+        },
+        {
+          "index": 4,
+          "weight": 2,
+          "center": [
+            4,
+            6.75,
+            18
+          ],
+          "dimensions": [
+            7.5,
+            1,
+            7.5
+          ]
+        },
+        {
+          "index": 5,
+          "weight": 1,
+          "center": [
+            16.5,
+            12,
+            8.5
+          ],
+          "dimensions": [
+            6,
+            1,
+            6
+          ]
+        },
+        {
+          "index": 6,
+          "weight": 3,
+          "center": [
+            -13.75,
+            8,
+            -38.75
+          ],
+          "dimensions": [
+            15,
+            1,
+            9
+          ]
+        },
+        {
+          "index": 7,
+          "weight": 1,
+          "center": [
+            -15.25,
+            12,
+            0
+          ],
+          "dimensions": [
+            6,
+            1,
+            6
+          ]
+        },
+        {
+          "index": 8,
+          "weight": 4,
+          "center": [
+            0,
+            3,
+            -33.5
+          ],
+          "dimensions": [
+            4,
+            1,
+            21
+          ]
+        },
+        {
+          "index": 9,
+          "weight": 1,
+          "center": [
+            9,
+            6.75,
+            -15.5
+          ],
+          "dimensions": [
+            3,
+            1,
+            4.5
+          ]
+        },
+        {
+          "index": 10,
+          "weight": 2,
+          "center": [
+            -4,
+            6.75,
+            -18
+          ],
+          "dimensions": [
+            7.5,
+            1,
+            7.5
+          ]
+        },
+        {
+          "index": 11,
+          "weight": 1,
+          "center": [
+            -16.5,
+            12,
+            -8.5
+          ],
+          "dimensions": [
+            6,
+            1,
+            6
+          ]
+        }
+      ],
+      "resourceHeightSpan": 6,
+      "bunkerCount": 7,
+      "spongeCount": 2,
+      "railCount": 2
+    },
+    {
+      "id": "M20-C",
+      "sendouId": 20,
+      "path": "app/features/map-planner/maps/20-CB.json",
+      "blob": "911cf85fe41a76950de70d01b9ed4749dbbc0d0d",
+      "coordinateUnit": "game world units; y up; 5 units/test line",
+      "spawn": [
+        [
+          17,
+          15,
+          68.757
+        ],
+        [
+          -17,
+          15,
+          -68.757
+        ]
+      ],
+      "baskets": [
+        [
+          -13,
+          9,
+          -43
+        ],
+        [
+          13,
+          9,
+          43
+        ]
+      ],
+      "goalGapHorizontal": 89.844,
+      "goalGap3D": 89.844,
+      "resources": [
+        {
+          "index": 0,
+          "xyz": [
+            27.793,
+            9,
+            31.305
+          ],
+          "toTeamBasket": [
+            84.766,
+            18.858
+          ],
+          "toSpawn": [
+            38.976,
+            109.63
+          ],
+          "nearestOther": 20.976
+        },
+        {
+          "index": 1,
+          "xyz": [
+            -17.433,
+            9,
+            36.604
+          ],
+          "toTeamBasket": [
+            79.727,
+            31.098
+          ],
+          "toSpawn": [
+            47.111,
+            105.362
+          ],
+          "nearestOther": 27.727
+        },
+        {
+          "index": 2,
+          "xyz": [
+            11.861,
+            3,
+            -9.443
+          ],
+          "toTeamBasket": [
+            41.763,
+            52.455
+          ],
+          "toSpawn": [
+            78.369,
+            65.963
+          ],
+          "nearestOther": 10.704
+        },
+        {
+          "index": 3,
+          "xyz": [
+            -3.858,
+            8,
+            -11.031
+          ],
+          "toTeamBasket": [
+            33.25,
+            56.6
+          ],
+          "toSpawn": [
+            82.469,
+            59.203
+          ],
+          "nearestOther": 5.632
+        },
+        {
+          "index": 4,
+          "xyz": [
+            6.971,
+            3,
+            0.079
+          ],
+          "toTeamBasket": [
+            47.483,
+            43.342
+          ],
+          "toSpawn": [
+            69.406,
+            72.89
+          ],
+          "nearestOther": 10.704
+        },
+        {
+          "index": 5,
+          "xyz": [
+            24.364,
+            3,
+            10.611
+          ],
+          "toTeamBasket": [
+            65.347,
+            34.325
+          ],
+          "toSpawn": [
+            58.61,
+            89.5
+          ],
+          "nearestOther": 15.788
+        },
+        {
+          "index": 6,
+          "xyz": [
+            8.864,
+            3,
+            13.611
+          ],
+          "toTeamBasket": [
+            60.686,
+            29.679
+          ],
+          "toSpawn": [
+            55.743,
+            86.333
+          ],
+          "nearestOther": 5.632
+        },
+        {
+          "index": 7,
+          "xyz": [
+            -27.793,
+            9,
+            -31.304
+          ],
+          "toTeamBasket": [
+            18.858,
+            84.765
+          ],
+          "toSpawn": [
+            109.629,
+            38.977
+          ],
+          "nearestOther": 20.975
+        },
+        {
+          "index": 8,
+          "xyz": [
+            17.433,
+            9,
+            -36.604
+          ],
+          "toTeamBasket": [
+            31.098,
+            79.727
+          ],
+          "toSpawn": [
+            105.362,
+            47.111
+          ],
+          "nearestOther": 27.727
+        },
+        {
+          "index": 9,
+          "xyz": [
+            -11.861,
+            3,
+            9.443
+          ],
+          "toTeamBasket": [
+            52.455,
+            41.763
+          ],
+          "toSpawn": [
+            65.963,
+            78.369
+          ],
+          "nearestOther": 10.704
+        },
+        {
+          "index": 10,
+          "xyz": [
+            3.858,
+            8,
+            11.031
+          ],
+          "toTeamBasket": [
+            56.6,
+            33.25
+          ],
+          "toSpawn": [
+            59.203,
+            82.469
+          ],
+          "nearestOther": 5.632
+        },
+        {
+          "index": 11,
+          "xyz": [
+            -6.971,
+            3,
+            -0.079
+          ],
+          "toTeamBasket": [
+            43.342,
+            47.483
+          ],
+          "toSpawn": [
+            72.89,
+            69.406
+          ],
+          "nearestOther": 10.704
+        },
+        {
+          "index": 12,
+          "xyz": [
+            -24.364,
+            3,
+            -10.611
+          ],
+          "toTeamBasket": [
+            34.325,
+            65.347
+          ],
+          "toSpawn": [
+            89.5,
+            58.61
+          ],
+          "nearestOther": 15.788
+        },
+        {
+          "index": 13,
+          "xyz": [
+            -8.864,
+            3,
+            -13.611
+          ],
+          "toTeamBasket": [
+            29.679,
+            60.686
+          ],
+          "toSpawn": [
+            86.333,
+            55.743
+          ],
+          "nearestOther": 5.632
+        }
+      ],
+      "initialAreas": [
+        {
+          "index": 0,
+          "weight": 4,
+          "center": [
+            0,
+            9,
+            0
+          ],
+          "dimensions": [
+            9,
+            1,
+            6
+          ]
+        },
+        {
+          "index": 1,
+          "weight": 3,
+          "center": [
+            -14.25,
+            15,
+            33.5
+          ],
+          "dimensions": [
+            12,
+            1,
+            12
+          ]
+        },
+        {
+          "index": 2,
+          "weight": 3,
+          "center": [
+            12,
+            15,
+            33
+          ],
+          "dimensions": [
+            10.5,
+            1,
+            12
+          ]
+        },
+        {
+          "index": 3,
+          "weight": 4,
+          "center": [
+            17.25,
+            9,
+            6
+          ],
+          "dimensions": [
+            15,
+            1,
+            12
+          ]
+        },
+        {
+          "index": 4,
+          "weight": 3,
+          "center": [
+            14.25,
+            15,
+            -33.5
+          ],
+          "dimensions": [
+            12,
+            1,
+            12
+          ]
+        },
+        {
+          "index": 5,
+          "weight": 3,
+          "center": [
+            -12,
+            15,
+            -33
+          ],
+          "dimensions": [
+            10.5,
+            1,
+            12
+          ]
+        },
+        {
+          "index": 6,
+          "weight": 4,
+          "center": [
+            -17.25,
+            9,
+            -6
+          ],
+          "dimensions": [
+            15,
+            1,
+            12
+          ]
+        }
+      ],
+      "resourceHeightSpan": 6,
+      "bunkerCount": 5,
+      "spongeCount": 0,
+      "railCount": 2
+    },
+    {
+      "id": "M13-C",
+      "sendouId": 21,
+      "path": "app/features/map-planner/maps/21-CB.json",
+      "blob": "b86afa38f57b80c161b5380d07f4cbbe91408db3",
+      "coordinateUnit": "game world units; y up; 5 units/test line",
+      "spawn": [
+        [
+          66.901,
+          10.5,
+          -24.129
+        ],
+        [
+          -66.901,
+          10.5,
+          24.129
+        ]
+      ],
+      "baskets": [
+        [
+          -38.75,
+          4.5,
+          25
+        ],
+        [
+          38.75,
+          4.5,
+          -25
+        ]
+      ],
+      "goalGapHorizontal": 92.229,
+      "goalGap3D": 92.229,
+      "resources": [
+        {
+          "index": 0,
+          "xyz": [
+            7.25,
+            4.5,
+            1
+          ],
+          "toTeamBasket": [
+            51.884,
+            40.844
+          ],
+          "toSpawn": [
+            64.728,
+            77.674
+          ],
+          "nearestOther": 9.862
+        },
+        {
+          "index": 1,
+          "xyz": [
+            -2.25,
+            6,
+            -9.5
+          ],
+          "toTeamBasket": [
+            50.224,
+            43.832
+          ],
+          "toSpawn": [
+            70.681,
+            72.874
+          ],
+          "nearestOther": 9.862
+        },
+        {
+          "index": 2,
+          "xyz": [
+            28,
+            7.5,
+            -9
+          ],
+          "toTeamBasket": [
+            74.91,
+            19.276
+          ],
+          "toSpawn": [
+            41.739,
+            100.517
+          ],
+          "nearestOther": 16.651
+        },
+        {
+          "index": 3,
+          "xyz": [
+            8.75,
+            7.5,
+            -18.5
+          ],
+          "toTeamBasket": [
+            64.409,
+            30.696
+          ],
+          "toSpawn": [
+            58.423,
+            86.835
+          ],
+          "nearestOther": 8.779
+        },
+        {
+          "index": 4,
+          "xyz": [
+            14,
+            1.5,
+            15
+          ],
+          "toTeamBasket": [
+            53.69,
+            47.038
+          ],
+          "toSpawn": [
+            65.8,
+            81.414
+          ],
+          "nearestOther": 12.974
+        },
+        {
+          "index": 5,
+          "xyz": [
+            17,
+            -1.5,
+            -21.5
+          ],
+          "toTeamBasket": [
+            72.597,
+            22.03
+          ],
+          "toSpawn": [
+            49.97,
+            95.506
+          ],
+          "nearestOther": 8.779
+        },
+        {
+          "index": 6,
+          "xyz": [
+            -7.25,
+            4.5,
+            -1
+          ],
+          "toTeamBasket": [
+            40.844,
+            51.884
+          ],
+          "toSpawn": [
+            77.674,
+            64.728
+          ],
+          "nearestOther": 9.862
+        },
+        {
+          "index": 7,
+          "xyz": [
+            2.25,
+            6,
+            9.5
+          ],
+          "toTeamBasket": [
+            43.832,
+            50.224
+          ],
+          "toSpawn": [
+            72.874,
+            70.681
+          ],
+          "nearestOther": 9.862
+        },
+        {
+          "index": 8,
+          "xyz": [
+            -28,
+            7.5,
+            9
+          ],
+          "toTeamBasket": [
+            19.276,
+            74.91
+          ],
+          "toSpawn": [
+            100.517,
+            41.739
+          ],
+          "nearestOther": 16.651
+        },
+        {
+          "index": 9,
+          "xyz": [
+            -8.75,
+            7.5,
+            18.5
+          ],
+          "toTeamBasket": [
+            30.696,
+            64.409
+          ],
+          "toSpawn": [
+            86.835,
+            58.423
+          ],
+          "nearestOther": 8.779
+        },
+        {
+          "index": 10,
+          "xyz": [
+            -14,
+            1.5,
+            -15
+          ],
+          "toTeamBasket": [
+            47.038,
+            53.69
+          ],
+          "toSpawn": [
+            81.414,
+            65.8
+          ],
+          "nearestOther": 12.974
+        },
+        {
+          "index": 11,
+          "xyz": [
+            -17,
+            -1.5,
+            21.5
+          ],
+          "toTeamBasket": [
+            22.03,
+            72.597
+          ],
+          "toSpawn": [
+            95.506,
+            49.97
+          ],
+          "nearestOther": 8.779
+        }
+      ],
+      "initialAreas": [
+        {
+          "index": 0,
+          "weight": 4,
+          "center": [
+            30,
+            11.25,
+            -18.75
+          ],
+          "dimensions": [
+            15,
+            1,
+            15
+          ]
+        },
+        {
+          "index": 1,
+          "weight": 1,
+          "center": [
+            44,
+            6.75,
+            0.25
+          ],
+          "dimensions": [
+            3,
+            1,
+            3
+          ]
+        },
+        {
+          "index": 2,
+          "weight": 2,
+          "center": [
+            22.75,
+            3.5,
+            4.25
+          ],
+          "dimensions": [
+            9,
+            1,
+            9
+          ]
+        },
+        {
+          "index": 3,
+          "weight": 1,
+          "center": [
+            37,
+            5.75,
+            8.5
+          ],
+          "dimensions": [
+            3,
+            1,
+            3
+          ]
+        },
+        {
+          "index": 4,
+          "weight": 4,
+          "center": [
+            7.75,
+            8.5,
+            -1.75
+          ],
+          "dimensions": [
+            6,
+            1,
+            36
+          ]
+        },
+        {
+          "index": 5,
+          "weight": 4,
+          "center": [
+            -30,
+            11.25,
+            18.75
+          ],
+          "dimensions": [
+            15,
+            1,
+            15
+          ]
+        },
+        {
+          "index": 6,
+          "weight": 1,
+          "center": [
+            -44,
+            6.75,
+            -0.25
+          ],
+          "dimensions": [
+            3,
+            1,
+            3
+          ]
+        },
+        {
+          "index": 7,
+          "weight": 2,
+          "center": [
+            -22.75,
+            3.5,
+            -4.25
+          ],
+          "dimensions": [
+            9,
+            1,
+            9
+          ]
+        },
+        {
+          "index": 8,
+          "weight": 1,
+          "center": [
+            -37,
+            5.75,
+            -8.5
+          ],
+          "dimensions": [
+            3,
+            1,
+            3
+          ]
+        },
+        {
+          "index": 9,
+          "weight": 4,
+          "center": [
+            -7.75,
+            8.5,
+            1.75
+          ],
+          "dimensions": [
+            6,
+            1,
+            36
+          ]
+        }
+      ],
+      "resourceHeightSpan": 9,
+      "bunkerCount": 2,
+      "spongeCount": 0,
+      "railCount": 0
+    },
+    {
+      "id": "M19-C",
+      "sendouId": 22,
+      "path": "app/features/map-planner/maps/22-CB.json",
+      "blob": "b6f65b4bb0bb8b508a18c3493b2a925ca26a8441",
+      "coordinateUnit": "game world units; y up; 5 units/test line",
+      "spawn": [
+        [
+          45.448,
+          13.5,
+          66.438
+        ],
+        [
+          -45.448,
+          13.5,
+          -66.438
+        ]
+      ],
+      "baskets": [
+        [
+          -16.183,
+          7.5,
+          -39.055
+        ],
+        [
+          16.183,
+          7.5,
+          39.055
+        ]
+      ],
+      "goalGapHorizontal": 84.55,
+      "goalGap3D": 84.55,
+      "resources": [
+        {
+          "index": 0,
+          "xyz": [
+            7.5,
+            4.5,
+            5.75
+          ],
+          "toTeamBasket": [
+            50.679,
+            34.418
+          ],
+          "toSpawn": [
+            71.576,
+            89.524
+          ],
+          "nearestOther": 12.01
+        },
+        {
+          "index": 1,
+          "xyz": [
+            -26.5,
+            1.5,
+            -1.5
+          ],
+          "toTeamBasket": [
+            38.946,
+            58.877
+          ],
+          "toSpawn": [
+            98.955,
+            67.646
+          ],
+          "nearestOther": 10.966
+        },
+        {
+          "index": 2,
+          "xyz": [
+            -2.75,
+            3,
+            15
+          ],
+          "toTeamBasket": [
+            55.699,
+            30.612
+          ],
+          "toSpawn": [
+            70.491,
+            91.953
+          ],
+          "nearestOther": 9.728
+        },
+        {
+          "index": 3,
+          "xyz": [
+            -7,
+            4.5,
+            6.25
+          ],
+          "toTeamBasket": [
+            46.226,
+            40.17
+          ],
+          "toSpawn": [
+            79.834,
+            82.23
+          ],
+          "nearestOther": 9.728
+        },
+        {
+          "index": 4,
+          "xyz": [
+            13.75,
+            7.5,
+            29
+          ],
+          "toTeamBasket": [
+            74.347,
+            10.345
+          ],
+          "toSpawn": [
+            49.055,
+            112.307
+          ],
+          "nearestOther": 20.194
+        },
+        {
+          "index": 5,
+          "xyz": [
+            -18.75,
+            5.25,
+            14
+          ],
+          "toTeamBasket": [
+            53.117,
+            42.989
+          ],
+          "toSpawn": [
+            82.892,
+            84.753
+          ],
+          "nearestOther": 14.076
+        },
+        {
+          "index": 6,
+          "xyz": [
+            19,
+            4.5,
+            9.5
+          ],
+          "toTeamBasket": [
+            59.962,
+            29.689
+          ],
+          "toSpawn": [
+            62.781,
+            99.6
+          ],
+          "nearestOther": 10.966
+        },
+        {
+          "index": 7,
+          "xyz": [
+            -7.5,
+            4.5,
+            -5.75
+          ],
+          "toTeamBasket": [
+            34.418,
+            50.679
+          ],
+          "toSpawn": [
+            89.524,
+            71.576
+          ],
+          "nearestOther": 12.01
+        },
+        {
+          "index": 8,
+          "xyz": [
+            26.5,
+            1.5,
+            1.5
+          ],
+          "toTeamBasket": [
+            58.877,
+            38.946
+          ],
+          "toSpawn": [
+            67.646,
+            98.955
+          ],
+          "nearestOther": 10.966
+        },
+        {
+          "index": 9,
+          "xyz": [
+            2.75,
+            3,
+            -15
+          ],
+          "toTeamBasket": [
+            30.612,
+            55.699
+          ],
+          "toSpawn": [
+            91.953,
+            70.491
+          ],
+          "nearestOther": 9.728
+        },
+        {
+          "index": 10,
+          "xyz": [
+            7,
+            4.5,
+            -6.25
+          ],
+          "toTeamBasket": [
+            40.17,
+            46.226
+          ],
+          "toSpawn": [
+            82.23,
+            79.834
+          ],
+          "nearestOther": 9.728
+        },
+        {
+          "index": 11,
+          "xyz": [
+            -13.75,
+            7.5,
+            -29
+          ],
+          "toTeamBasket": [
+            10.345,
+            74.347
+          ],
+          "toSpawn": [
+            112.307,
+            49.055
+          ],
+          "nearestOther": 20.194
+        },
+        {
+          "index": 12,
+          "xyz": [
+            18.75,
+            5.25,
+            -14
+          ],
+          "toTeamBasket": [
+            42.989,
+            53.117
+          ],
+          "toSpawn": [
+            84.753,
+            82.892
+          ],
+          "nearestOther": 14.076
+        },
+        {
+          "index": 13,
+          "xyz": [
+            -19,
+            4.5,
+            -9.5
+          ],
+          "toTeamBasket": [
+            29.689,
+            59.962
+          ],
+          "toSpawn": [
+            99.6,
+            62.781
+          ],
+          "nearestOther": 10.966
+        }
+      ],
+      "initialAreas": [
+        {
+          "index": 0,
+          "weight": 4,
+          "center": [
+            0,
+            10.5,
+            0
+          ],
+          "dimensions": [
+            5.5,
+            1,
+            15
+          ]
+        },
+        {
+          "index": 1,
+          "weight": 2,
+          "center": [
+            9.003,
+            10.5,
+            28.25
+          ],
+          "dimensions": [
+            11.5,
+            1,
+            4
+          ]
+        },
+        {
+          "index": 2,
+          "weight": 2,
+          "center": [
+            10.5,
+            10.5,
+            1.25
+          ],
+          "dimensions": [
+            5.5,
+            1,
+            12
+          ]
+        },
+        {
+          "index": 3,
+          "weight": 2,
+          "center": [
+            -18.5,
+            10.5,
+            18
+          ],
+          "dimensions": [
+            3,
+            1,
+            11.5
+          ]
+        },
+        {
+          "index": 4,
+          "weight": 2,
+          "center": [
+            -6,
+            10.5,
+            20.25
+          ],
+          "dimensions": [
+            11.5,
+            1,
+            7
+          ]
+        },
+        {
+          "index": 5,
+          "weight": 2,
+          "center": [
+            6.625,
+            10.5,
+            18.25
+          ],
+          "dimensions": [
+            9,
+            1,
+            7
+          ]
+        },
+        {
+          "index": 6,
+          "weight": 2,
+          "center": [
+            -9.003,
+            10.5,
+            -28.25
+          ],
+          "dimensions": [
+            11.5,
+            1,
+            4
+          ]
+        },
+        {
+          "index": 7,
+          "weight": 2,
+          "center": [
+            -10.5,
+            10.5,
+            -1.25
+          ],
+          "dimensions": [
+            5.5,
+            1,
+            12
+          ]
+        },
+        {
+          "index": 8,
+          "weight": 2,
+          "center": [
+            18.5,
+            10.5,
+            -18
+          ],
+          "dimensions": [
+            3,
+            1,
+            11.5
+          ]
+        },
+        {
+          "index": 9,
+          "weight": 2,
+          "center": [
+            6,
+            10.5,
+            -20.25
+          ],
+          "dimensions": [
+            11.5,
+            1,
+            7
+          ]
+        },
+        {
+          "index": 10,
+          "weight": 2,
+          "center": [
+            -6.625,
+            10.5,
+            -18.25
+          ],
+          "dimensions": [
+            9,
+            1,
+            7
+          ]
+        }
+      ],
+      "resourceHeightSpan": 6,
+      "bunkerCount": 4,
+      "spongeCount": 2,
+      "railCount": 2
+    },
+    {
+      "id": "M11-C",
+      "sendouId": 23,
+      "path": "app/features/map-planner/maps/23-CB.json",
+      "blob": "1a9b50a8fbf34d264d5fc1ae4446e99ca1cc1759",
+      "coordinateUnit": "game world units; y up; 5 units/test line",
+      "spawn": [
+        [
+          42,
+          9.75,
+          33.75
+        ],
+        [
+          42,
+          9.75,
+          -33.75
+        ]
+      ],
+      "baskets": [
+        [
+          7.5,
+          3.75,
+          -44.25
+        ],
+        [
+          7.5,
+          3.75,
+          44.25
+        ]
+      ],
+      "goalGapHorizontal": 88.5,
+      "goalGap3D": 88.5,
+      "resources": [
+        {
+          "index": 0,
+          "xyz": [
+            -33,
+            2.25,
+            8.25
+          ],
+          "toTeamBasket": [
+            66.306,
+            54.187
+          ],
+          "toSpawn": [
+            79.216,
+            85.959
+          ],
+          "nearestOther": 8.385
+        },
+        {
+          "index": 1,
+          "xyz": [
+            -32,
+            0.75,
+            34
+          ],
+          "toTeamBasket": [
+            87.655,
+            40.808
+          ],
+          "toSpawn": [
+            74,
+            100.33
+          ],
+          "nearestOther": 17.507
+        },
+        {
+          "index": 2,
+          "xyz": [
+            -12,
+            0.75,
+            29.75
+          ],
+          "toTeamBasket": [
+            76.526,
+            24.3
+          ],
+          "toSpawn": [
+            54.148,
+            83.356
+          ],
+          "nearestOther": 15.104
+        },
+        {
+          "index": 3,
+          "xyz": [
+            -23.25,
+            -2.25,
+            -6
+          ],
+          "toTeamBasket": [
+            49.078,
+            58.912
+          ],
+          "toSpawn": [
+            76.404,
+            70.906
+          ],
+          "nearestOther": 10.006
+        },
+        {
+          "index": 4,
+          "xyz": [
+            -12,
+            0.75,
+            -29.75
+          ],
+          "toTeamBasket": [
+            24.3,
+            76.526
+          ],
+          "toSpawn": [
+            83.356,
+            54.148
+          ],
+          "nearestOther": 15.104
+        },
+        {
+          "index": 5,
+          "xyz": [
+            -32,
+            0.75,
+            -34
+          ],
+          "toTeamBasket": [
+            40.808,
+            87.655
+          ],
+          "toSpawn": [
+            100.33,
+            74
+          ],
+          "nearestOther": 17.507
+        },
+        {
+          "index": 6,
+          "xyz": [
+            -31.5,
+            -2.25,
+            16.5
+          ],
+          "toTeamBasket": [
+            72.191,
+            47.865
+          ],
+          "toSpawn": [
+            75.497,
+            89.035
+          ],
+          "nearestOther": 8.385
+        },
+        {
+          "index": 7,
+          "xyz": [
+            -31.5,
+            -2.25,
+            -16.5
+          ],
+          "toTeamBasket": [
+            47.865,
+            72.191
+          ],
+          "toSpawn": [
+            89.035,
+            75.497
+          ],
+          "nearestOther": 8.385
+        },
+        {
+          "index": 8,
+          "xyz": [
+            -19.25,
+            -2.25,
+            16.5
+          ],
+          "toTeamBasket": [
+            66.379,
+            38.544
+          ],
+          "toSpawn": [
+            63.633,
+            79.225
+          ],
+          "nearestOther": 11.236
+        },
+        {
+          "index": 9,
+          "xyz": [
+            -19.25,
+            -2.25,
+            -16.5
+          ],
+          "toTeamBasket": [
+            38.544,
+            66.379
+          ],
+          "toSpawn": [
+            79.225,
+            63.633
+          ],
+          "nearestOther": 11.236
+        },
+        {
+          "index": 10,
+          "xyz": [
+            -23.25,
+            -2.25,
+            6
+          ],
+          "toTeamBasket": [
+            58.912,
+            49.078
+          ],
+          "toSpawn": [
+            70.906,
+            76.404
+          ],
+          "nearestOther": 10.006
+        },
+        {
+          "index": 11,
+          "xyz": [
+            -33,
+            2.25,
+            -8.25
+          ],
+          "toTeamBasket": [
+            54.187,
+            66.306
+          ],
+          "toSpawn": [
+            85.959,
+            79.216
+          ],
+          "nearestOther": 8.385
+        },
+        {
+          "index": 12,
+          "xyz": [
+            -6,
+            0.75,
+            9
+          ],
+          "toTeamBasket": [
+            54.935,
+            37.747
+          ],
+          "toSpawn": [
+            54.005,
+            64.277
+          ],
+          "nearestOther": 15.225
+        },
+        {
+          "index": 13,
+          "xyz": [
+            -6,
+            0.75,
+            -9
+          ],
+          "toTeamBasket": [
+            37.747,
+            54.935
+          ],
+          "toSpawn": [
+            64.277,
+            54.005
+          ],
+          "nearestOther": 15.225
+        }
+      ],
+      "initialAreas": [
+        {
+          "index": 0,
+          "weight": 3,
+          "center": [
+            7.75,
+            3.75,
+            -26
+          ],
+          "dimensions": [
+            4.5,
+            1,
+            12
+          ]
+        },
+        {
+          "index": 1,
+          "weight": 3,
+          "center": [
+            7.75,
+            3.75,
+            26
+          ],
+          "dimensions": [
+            4.5,
+            1,
+            12
+          ]
+        },
+        {
+          "index": 2,
+          "weight": 3,
+          "center": [
+            -22,
+            6.75,
+            -37.5
+          ],
+          "dimensions": [
+            9,
+            1,
+            9
+          ]
+        },
+        {
+          "index": 3,
+          "weight": 3,
+          "center": [
+            -22,
+            6.75,
+            37.5
+          ],
+          "dimensions": [
+            9,
+            1,
+            9
+          ]
+        },
+        {
+          "index": 4,
+          "weight": 3,
+          "center": [
+            -22,
+            2.25,
+            -16.5
+          ],
+          "dimensions": [
+            12,
+            1,
+            9
+          ]
+        },
+        {
+          "index": 5,
+          "weight": 3,
+          "center": [
+            -22,
+            2.25,
+            16.5
+          ],
+          "dimensions": [
+            12,
+            1,
+            9
+          ]
+        },
+        {
+          "index": 6,
+          "weight": 1,
+          "center": [
+            -33,
+            4.5,
+            -7.5
+          ],
+          "dimensions": [
+            4.5,
+            1,
+            4.5
+          ]
+        },
+        {
+          "index": 7,
+          "weight": 2,
+          "center": [
+            -32.75,
+            0.75,
+            -27.5
+          ],
+          "dimensions": [
+            4.5,
+            1,
+            9
+          ]
+        },
+        {
+          "index": 8,
+          "weight": 2,
+          "center": [
+            -32.75,
+            0.75,
+            27.5
+          ],
+          "dimensions": [
+            4.5,
+            1,
+            9
+          ]
+        },
+        {
+          "index": 9,
+          "weight": 1,
+          "center": [
+            -33,
+            4.5,
+            7.5
+          ],
+          "dimensions": [
+            4.5,
+            1,
+            4.5
+          ]
+        }
+      ],
+      "resourceHeightSpan": 4.5,
+      "bunkerCount": 7,
+      "spongeCount": 0,
+      "railCount": 2
+    },
+    {
+      "id": "M12-C",
+      "sendouId": 24,
+      "path": "app/features/map-planner/maps/24-CB.json",
+      "blob": "bca3902e5c13f7662a999d53d45c0130fb9776b6",
+      "coordinateUnit": "game world units; y up; 5 units/test line",
+      "spawn": [
+        [
+          99.5,
+          17.5,
+          -18.125
+        ],
+        [
+          -99.5,
+          17.5,
+          18.125
+        ]
+      ],
+      "baskets": [
+        [
+          -48.5,
+          2,
+          16
+        ],
+        [
+          48.5,
+          2,
+          -16
+        ]
+      ],
+      "goalGapHorizontal": 102.142,
+      "goalGap3D": 102.142,
+      "resources": [
+        {
+          "index": 0,
+          "xyz": [
+            26,
+            3,
+            0.5
+          ],
+          "toTeamBasket": [
+            76.095,
+            27.902
+          ],
+          "toSpawn": [
+            75.823,
+            126.732
+          ],
+          "nearestOther": 14.116
+        },
+        {
+          "index": 1,
+          "xyz": [
+            11.5,
+            3,
+            2.25
+          ],
+          "toTeamBasket": [
+            61.555,
+            41.256
+          ],
+          "toSpawn": [
+            90.328,
+            112.129
+          ],
+          "nearestOther": 13.886
+        },
+        {
+          "index": 2,
+          "xyz": [
+            15.5,
+            7,
+            31.5
+          ],
+          "toTeamBasket": [
+            65.85,
+            57.838
+          ],
+          "toSpawn": [
+            97.564,
+            115.775
+          ],
+          "nearestOther": 14.904
+        },
+        {
+          "index": 3,
+          "xyz": [
+            1.25,
+            0,
+            -7.75
+          ],
+          "toTeamBasket": [
+            55.128,
+            47.965
+          ],
+          "toSpawn": [
+            98.796,
+            104.02
+          ],
+          "nearestOther": 10.92
+        },
+        {
+          "index": 4,
+          "xyz": [
+            20.5,
+            5.571,
+            13.5
+          ],
+          "toTeamBasket": [
+            69.045,
+            40.672
+          ],
+          "toSpawn": [
+            85.095,
+            120.089
+          ],
+          "nearestOther": 11.56
+        },
+        {
+          "index": 5,
+          "xyz": [
+            4.25,
+            0,
+            -18.25
+          ],
+          "toTeamBasket": [
+            62.894,
+            44.307
+          ],
+          "toSpawn": [
+            95.25,
+            109.942
+          ],
+          "nearestOther": 7.433
+        },
+        {
+          "index": 6,
+          "xyz": [
+            9.75,
+            2.25,
+            17.75
+          ],
+          "toTeamBasket": [
+            58.276,
+            51.387
+          ],
+          "toSpawn": [
+            96.654,
+            109.251
+          ],
+          "nearestOther": 11.56
+        },
+        {
+          "index": 7,
+          "xyz": [
+            11.25,
+            0,
+            -20.75
+          ],
+          "toTeamBasket": [
+            70.147,
+            37.552
+          ],
+          "toSpawn": [
+            88.289,
+            117.375
+          ],
+          "nearestOther": 7.433
+        },
+        {
+          "index": 8,
+          "xyz": [
+            36,
+            2,
+            -20.25
+          ],
+          "toTeamBasket": [
+            91.947,
+            13.203
+          ],
+          "toSpawn": [
+            63.536,
+            140.829
+          ],
+          "nearestOther": 23.034
+        },
+        {
+          "index": 9,
+          "xyz": [
+            -26,
+            3,
+            -0.5
+          ],
+          "toTeamBasket": [
+            27.902,
+            76.095
+          ],
+          "toSpawn": [
+            126.732,
+            75.823
+          ],
+          "nearestOther": 14.116
+        },
+        {
+          "index": 10,
+          "xyz": [
+            -11.5,
+            3,
+            -2.25
+          ],
+          "toTeamBasket": [
+            41.256,
+            61.555
+          ],
+          "toSpawn": [
+            112.129,
+            90.328
+          ],
+          "nearestOther": 13.886
+        },
+        {
+          "index": 11,
+          "xyz": [
+            -15.5,
+            7,
+            -31.5
+          ],
+          "toTeamBasket": [
+            57.838,
+            65.85
+          ],
+          "toSpawn": [
+            115.775,
+            97.564
+          ],
+          "nearestOther": 14.904
+        },
+        {
+          "index": 12,
+          "xyz": [
+            -1.25,
+            0,
+            7.75
+          ],
+          "toTeamBasket": [
+            47.965,
+            55.128
+          ],
+          "toSpawn": [
+            104.02,
+            98.796
+          ],
+          "nearestOther": 10.92
+        },
+        {
+          "index": 13,
+          "xyz": [
+            -20.5,
+            5.571,
+            -13.5
+          ],
+          "toTeamBasket": [
+            40.672,
+            69.045
+          ],
+          "toSpawn": [
+            120.089,
+            85.095
+          ],
+          "nearestOther": 11.56
+        },
+        {
+          "index": 14,
+          "xyz": [
+            -4.25,
+            0,
+            18.25
+          ],
+          "toTeamBasket": [
+            44.307,
+            62.894
+          ],
+          "toSpawn": [
+            109.942,
+            95.25
+          ],
+          "nearestOther": 7.433
+        },
+        {
+          "index": 15,
+          "xyz": [
+            -9.75,
+            2.25,
+            -17.75
+          ],
+          "toTeamBasket": [
+            51.387,
+            58.276
+          ],
+          "toSpawn": [
+            109.251,
+            96.654
+          ],
+          "nearestOther": 11.56
+        },
+        {
+          "index": 16,
+          "xyz": [
+            -11.25,
+            0,
+            20.75
+          ],
+          "toTeamBasket": [
+            37.552,
+            70.147
+          ],
+          "toSpawn": [
+            117.375,
+            88.289
+          ],
+          "nearestOther": 7.433
+        },
+        {
+          "index": 17,
+          "xyz": [
+            -36,
+            2,
+            20.25
+          ],
+          "toTeamBasket": [
+            13.203,
+            91.947
+          ],
+          "toSpawn": [
+            140.829,
+            63.536
+          ],
+          "nearestOther": 23.034
+        }
+      ],
+      "initialAreas": [
+        {
+          "index": 0,
+          "weight": 3,
+          "center": [
+            21.75,
+            9.75,
+            9.75
+          ],
+          "dimensions": [
+            21,
+            1,
+            10.5
+          ]
+        },
+        {
+          "index": 1,
+          "weight": 1,
+          "center": [
+            36.25,
+            2,
+            -12.75
+          ],
+          "dimensions": [
+            3,
+            1,
+            3
+          ]
+        },
+        {
+          "index": 2,
+          "weight": 2,
+          "center": [
+            -0.5,
+            0,
+            8
+          ],
+          "dimensions": [
+            9,
+            1,
+            7.5
+          ]
+        },
+        {
+          "index": 3,
+          "weight": 1,
+          "center": [
+            10.25,
+            3,
+            -1.25
+          ],
+          "dimensions": [
+            4.5,
+            1,
+            4.5
+          ]
+        },
+        {
+          "index": 4,
+          "weight": 2,
+          "center": [
+            43.5,
+            2,
+            -10
+          ],
+          "dimensions": [
+            6,
+            1,
+            6
+          ]
+        },
+        {
+          "index": 5,
+          "weight": 3,
+          "center": [
+            23.75,
+            3,
+            0.25
+          ],
+          "dimensions": [
+            19,
+            1,
+            3
+          ]
+        },
+        {
+          "index": 6,
+          "weight": 3,
+          "center": [
+            -21.75,
+            9.75,
+            -9.75
+          ],
+          "dimensions": [
+            21,
+            1,
+            10.5
+          ]
+        },
+        {
+          "index": 7,
+          "weight": 1,
+          "center": [
+            -36.25,
+            2,
+            12.75
+          ],
+          "dimensions": [
+            3,
+            1,
+            3
+          ]
+        },
+        {
+          "index": 8,
+          "weight": 2,
+          "center": [
+            0.5,
+            0,
+            -8
+          ],
+          "dimensions": [
+            9,
+            1,
+            7.5
+          ]
+        },
+        {
+          "index": 9,
+          "weight": 1,
+          "center": [
+            -10.25,
+            3,
+            1.25
+          ],
+          "dimensions": [
+            4.5,
+            1,
+            4.5
+          ]
+        },
+        {
+          "index": 10,
+          "weight": 2,
+          "center": [
+            -43.5,
+            2,
+            10
+          ],
+          "dimensions": [
+            6,
+            1,
+            6
+          ]
+        },
+        {
+          "index": 11,
+          "weight": 3,
+          "center": [
+            -23.75,
+            3,
+            -0.25
+          ],
+          "dimensions": [
+            19,
+            1,
+            3
+          ]
+        }
+      ],
+      "resourceHeightSpan": 7,
+      "bunkerCount": 12,
+      "spongeCount": 4,
+      "railCount": 0
+    }
+  ]
+}
