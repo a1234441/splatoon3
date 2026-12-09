@@ -1,0 +1,1380 @@
+{
+  "scope": "Screen-space zone polygon measurements; not world zone area. anchor third component is icon height in pixels, not world y (verified ZoneLayer.ts). World spawns and known bunker heights from source; bunker reconstruction approximate, not complete collision mesh.",
+  "source": "https://github.com/sendou-ink/sendou.ink/tree/main/app/features/map-planner/maps",
+  "rows": [
+    {
+      "id": "M01-Z",
+      "sendouId": 0,
+      "path": "app/features/map-planner/maps/0-SZ.json",
+      "blob": "1ccc2cafbe096a6a939b4b89c6eab7f5df0f2441",
+      "projection": {
+        "scale": 7.2,
+        "yaw": 335,
+        "tilt": 25,
+        "origin": [
+          960,
+          558.2
+        ]
+      },
+      "spawn": [
+        [
+          -22,
+          11,
+          76.5
+        ],
+        [
+          22,
+          11,
+          -76.5
+        ]
+      ],
+      "spawnGapHorizontal": 159.201,
+      "zones": [
+        {
+          "index": 0,
+          "iconXY": [
+            960,
+            546.6
+          ],
+          "iconHeightPixels": 52.6,
+          "polygonScreenAreaPx2": 24178.035,
+          "boundsPx": [
+            844,
+            457.7,
+            1072.5,
+            640.5
+          ]
+        }
+      ],
+      "markCounts": {
+        "bunker": 2,
+        "sponge": 0,
+        "rail": 0
+      },
+      "bunkerHeights": [
+        {
+          "index": 2,
+          "xyz": [
+            -21.75,
+            3.05,
+            39.25
+          ],
+          "baseY": 3.04,
+          "topY": 6.28
+        },
+        {
+          "index": 3,
+          "xyz": [
+            21.75,
+            3.05,
+            -39.25
+          ],
+          "baseY": 3.04,
+          "topY": 6.28
+        }
+      ],
+      "railLengths": []
+    },
+    {
+      "id": "M02-Z",
+      "sendouId": 1,
+      "path": "app/features/map-planner/maps/1-SZ.json",
+      "blob": "5ef8f91eb9fef4b48f81e65ae38919b67ceebd9a",
+      "projection": {
+        "scale": 5.9341,
+        "yaw": 315,
+        "tilt": 15,
+        "origin": [
+          971.87,
+          566.27
+        ]
+      },
+      "spawn": [
+        [
+          5,
+          15,
+          90
+        ],
+        [
+          -5,
+          15,
+          -90
+        ]
+      ],
+      "spawnGapHorizontal": 180.278,
+      "zones": [
+        {
+          "index": 0,
+          "iconXY": [
+            971.9,
+            553.5
+          ],
+          "iconHeightPixels": 43.3,
+          "polygonScreenAreaPx2": 16489.2,
+          "boundsPx": [
+            877.6,
+            465.9,
+            1066,
+            648.1
+          ]
+        }
+      ],
+      "markCounts": {
+        "bunker": 6,
+        "sponge": 2,
+        "rail": 0
+      },
+      "bunkerHeights": [
+        {
+          "index": 1,
+          "xyz": [
+            10.5,
+            9,
+            30
+          ],
+          "baseY": 9,
+          "topY": 12.06
+        },
+        {
+          "index": 2,
+          "xyz": [
+            2.3,
+            6,
+            15.25
+          ],
+          "baseY": 5.99,
+          "topY": 9.23
+        },
+        {
+          "index": 4,
+          "xyz": [
+            -9.25,
+            6,
+            17
+          ],
+          "baseY": 6,
+          "topY": 9.06
+        },
+        {
+          "index": 6,
+          "xyz": [
+            -10.5,
+            9,
+            -30
+          ],
+          "baseY": 9,
+          "topY": 12.06
+        },
+        {
+          "index": 7,
+          "xyz": [
+            -2.3,
+            6,
+            -15.25
+          ],
+          "baseY": 5.99,
+          "topY": 9.23
+        },
+        {
+          "index": 9,
+          "xyz": [
+            9.25,
+            6,
+            -17
+          ],
+          "baseY": 6,
+          "topY": 9.06
+        }
+      ],
+      "railLengths": []
+    },
+    {
+      "id": "M03-Z",
+      "sendouId": 2,
+      "path": "app/features/map-planner/maps/2-SZ.json",
+      "blob": "ca70244f2eedb70a8641f008d4fc2c91d95c9e13",
+      "projection": {
+        "scale": 7.3973,
+        "yaw": 300,
+        "tilt": 25,
+        "origin": [
+          937.81,
+          580.98
+        ]
+      },
+      "spawn": [
+        [
+          6,
+          13.5,
+          74.25
+        ],
+        [
+          -6,
+          13.5,
+          -74.25
+        ]
+      ],
+      "spawnGapHorizontal": 148.984,
+      "zones": [
+        {
+          "index": 0,
+          "iconXY": [
+            937.8,
+            550.3
+          ],
+          "iconHeightPixels": 54,
+          "polygonScreenAreaPx2": 14125.81,
+          "boundsPx": [
+            856.9,
+            489,
+            1014.1,
+            644.4
+          ]
+        }
+      ],
+      "markCounts": {
+        "bunker": 4,
+        "sponge": 6,
+        "rail": 2
+      },
+      "bunkerHeights": [
+        {
+          "index": 4,
+          "xyz": [
+            -12.25,
+            6,
+            28
+          ],
+          "baseY": 6,
+          "topY": 9.06
+        },
+        {
+          "index": 6,
+          "xyz": [
+            4.5,
+            8.25,
+            41.75
+          ],
+          "baseY": 8.25,
+          "topY": 11.31
+        },
+        {
+          "index": 11,
+          "xyz": [
+            12.25,
+            6,
+            -28
+          ],
+          "baseY": 6,
+          "topY": 9.06
+        },
+        {
+          "index": 13,
+          "xyz": [
+            -4.5,
+            8.25,
+            -41.75
+          ],
+          "baseY": 8.25,
+          "topY": 11.31
+        }
+      ],
+      "railLengths": [
+        {
+          "index": 0,
+          "xyz": [
+            -3,
+            12.2,
+            50
+          ],
+          "segmentSum3D": 15.152
+        },
+        {
+          "index": 7,
+          "xyz": [
+            3,
+            12.2,
+            -50
+          ],
+          "segmentSum3D": 15.152
+        }
+      ]
+    },
+    {
+      "id": "M04-Z",
+      "sendouId": 3,
+      "path": "app/features/map-planner/maps/3-SZ.json",
+      "blob": "5b6272b9840cf832b802f3befc6abb6c564b0243",
+      "projection": {
+        "scale": 6.75,
+        "yaw": 320,
+        "tilt": 20,
+        "origin": [
+          960,
+          570.35
+        ]
+      },
+      "spawn": [
+        [
+          -26.408,
+          10.55,
+          60.408
+        ],
+        [
+          26.408,
+          10.55,
+          -60.408
+        ]
+      ],
+      "spawnGapHorizontal": 131.856,
+      "zones": [
+        {
+          "index": 0,
+          "iconXY": [
+            897.8,
+            549.9
+          ],
+          "iconHeightPixels": 49.3,
+          "polygonScreenAreaPx2": 3495.525,
+          "boundsPx": [
+            846.9,
+            532.9,
+            948.5,
+            582.6
+          ]
+        },
+        {
+          "index": 1,
+          "iconXY": [
+            1022.2,
+            573.3
+          ],
+          "iconHeightPixels": 49.3,
+          "polygonScreenAreaPx2": 5308.18,
+          "boundsPx": [
+            969.5,
+            523.3,
+            1075,
+            623.5
+          ]
+        }
+      ],
+      "markCounts": {
+        "bunker": 4,
+        "sponge": 2,
+        "rail": 0
+      },
+      "bunkerHeights": [
+        {
+          "index": 3,
+          "xyz": [
+            -10.5,
+            3,
+            21.5
+          ],
+          "baseY": 3,
+          "topY": 6.06
+        },
+        {
+          "index": 4,
+          "xyz": [
+            -2.68,
+            4.49,
+            31.95
+          ],
+          "baseY": 4.49,
+          "topY": 7.55
+        },
+        {
+          "index": 6,
+          "xyz": [
+            10.5,
+            3,
+            -21.5
+          ],
+          "baseY": 3,
+          "topY": 6.06
+        },
+        {
+          "index": 7,
+          "xyz": [
+            2.68,
+            4.49,
+            -31.95
+          ],
+          "baseY": 4.49,
+          "topY": 7.55
+        }
+      ],
+      "railLengths": []
+    },
+    {
+      "id": "M05-Z",
+      "sendouId": 4,
+      "path": "app/features/map-planner/maps/4-SZ.json",
+      "blob": "1d849ed04c077e0fc215bbd0e6e05d056703057f",
+      "projection": {
+        "scale": 6.8748,
+        "yaw": 320,
+        "tilt": 30,
+        "origin": [
+          960,
+          591.6
+        ]
+      },
+      "spawn": [
+        [
+          10.5,
+          12.25,
+          67.5
+        ],
+        [
+          -10.5,
+          12.25,
+          -67.5
+        ]
+      ],
+      "spawnGapHorizontal": 136.624,
+      "zones": [
+        {
+          "index": 0,
+          "iconXY": [
+            960,
+            583.7
+          ],
+          "iconHeightPixels": 50.2,
+          "polygonScreenAreaPx2": 9528.015,
+          "boundsPx": [
+            889,
+            525.9,
+            1030.8,
+            650.5
+          ]
+        }
+      ],
+      "markCounts": {
+        "bunker": 8,
+        "sponge": 2,
+        "rail": 0
+      },
+      "bunkerHeights": [
+        {
+          "index": 2,
+          "xyz": [
+            6.75,
+            9,
+            51
+          ],
+          "baseY": 8.99,
+          "topY": 12.23
+        },
+        {
+          "index": 3,
+          "xyz": [
+            15,
+            6,
+            26.5
+          ],
+          "baseY": 6,
+          "topY": 9.06
+        },
+        {
+          "index": 4,
+          "xyz": [
+            -16.5,
+            3,
+            24
+          ],
+          "baseY": 3,
+          "topY": 6.06
+        },
+        {
+          "index": 6,
+          "xyz": [
+            -6,
+            1.55,
+            15.4
+          ],
+          "baseY": 1.55,
+          "topY": 4.61
+        },
+        {
+          "index": 7,
+          "xyz": [
+            -6.75,
+            9,
+            -51
+          ],
+          "baseY": 8.99,
+          "topY": 12.23
+        },
+        {
+          "index": 8,
+          "xyz": [
+            -15,
+            6,
+            -26.5
+          ],
+          "baseY": 6,
+          "topY": 9.06
+        },
+        {
+          "index": 9,
+          "xyz": [
+            16.5,
+            3,
+            -24
+          ],
+          "baseY": 3,
+          "topY": 6.06
+        },
+        {
+          "index": 11,
+          "xyz": [
+            6,
+            1.55,
+            -15.4
+          ],
+          "baseY": 1.55,
+          "topY": 4.61
+        }
+      ],
+      "railLengths": []
+    },
+    {
+      "id": "M08-Z",
+      "sendouId": 5,
+      "path": "app/features/map-planner/maps/5-SZ.json",
+      "blob": "90a5a10a7eba828364083255c4e3d3a79ce8cbdb",
+      "projection": {
+        "scale": 5.567,
+        "yaw": 320,
+        "tilt": 14,
+        "origin": [
+          993.4,
+          564.44
+        ]
+      },
+      "spawn": [
+        [
+          0,
+          22,
+          94.5
+        ],
+        [
+          0,
+          22,
+          -94.5
+        ]
+      ],
+      "spawnGapHorizontal": 189,
+      "zones": [
+        {
+          "index": 0,
+          "iconXY": [
+            993.4,
+            545.8
+          ],
+          "iconHeightPixels": 40.6,
+          "polygonScreenAreaPx2": 10051.765,
+          "boundsPx": [
+            927.2,
+            484.4,
+            1061,
+            617.5
+          ]
+        }
+      ],
+      "markCounts": {
+        "bunker": 8,
+        "sponge": 4,
+        "rail": 0
+      },
+      "bunkerHeights": [
+        {
+          "index": 2,
+          "xyz": [
+            6.8,
+            11.5,
+            16.25
+          ],
+          "baseY": 11.49,
+          "topY": 14.73
+        },
+        {
+          "index": 4,
+          "xyz": [
+            -10.1,
+            14.5,
+            36.5
+          ],
+          "baseY": 14.5,
+          "topY": 17.56
+        },
+        {
+          "index": 5,
+          "xyz": [
+            -1,
+            19,
+            65.5
+          ],
+          "baseY": 19,
+          "topY": 22.06
+        },
+        {
+          "index": 6,
+          "xyz": [
+            -10.5,
+            11.5,
+            9.5
+          ],
+          "baseY": 11.5,
+          "topY": 14.56
+        },
+        {
+          "index": 9,
+          "xyz": [
+            -6.8,
+            11.5,
+            -16.25
+          ],
+          "baseY": 11.49,
+          "topY": 14.73
+        },
+        {
+          "index": 11,
+          "xyz": [
+            10.1,
+            14.5,
+            -36.5
+          ],
+          "baseY": 14.5,
+          "topY": 17.56
+        },
+        {
+          "index": 12,
+          "xyz": [
+            1,
+            19,
+            -65.5
+          ],
+          "baseY": 19,
+          "topY": 22.06
+        },
+        {
+          "index": 13,
+          "xyz": [
+            10.5,
+            11.5,
+            -9.5
+          ],
+          "baseY": 11.5,
+          "topY": 14.56
+        }
+      ],
+      "railLengths": []
+    },
+    {
+      "id": "M10-Z",
+      "sendouId": 6,
+      "path": "app/features/map-planner/maps/6-SZ.json",
+      "blob": "68d483f8fde6e5565c1bd7ae2e7a5d51ca9076ac",
+      "projection": {
+        "scale": 8.3077,
+        "yaw": 250,
+        "tilt": 25,
+        "origin": [
+          960,
+          578.14
+        ]
+      },
+      "spawn": [
+        [
+          59.501,
+          15,
+          46.69
+        ],
+        [
+          -59.501,
+          15,
+          -46.69
+        ]
+      ],
+      "spawnGapHorizontal": 151.266,
+      "zones": [
+        {
+          "index": 0,
+          "iconXY": [
+            960,
+            561.3
+          ],
+          "iconHeightPixels": 60.6,
+          "polygonScreenAreaPx2": 22153.9,
+          "boundsPx": [
+            863.4,
+            476,
+            1055.3,
+            652.2
+          ]
+        }
+      ],
+      "markCounts": {
+        "bunker": 4,
+        "sponge": 6,
+        "rail": 0
+      },
+      "bunkerHeights": [
+        {
+          "index": 4,
+          "xyz": [
+            11,
+            7,
+            26
+          ],
+          "baseY": 7,
+          "topY": 10.06
+        },
+        {
+          "index": 5,
+          "xyz": [
+            -6,
+            7,
+            15.25
+          ],
+          "baseY": 6.99,
+          "topY": 10.23
+        },
+        {
+          "index": 8,
+          "xyz": [
+            -11,
+            7,
+            -26
+          ],
+          "baseY": 7,
+          "topY": 10.06
+        },
+        {
+          "index": 9,
+          "xyz": [
+            6,
+            7,
+            -15.25
+          ],
+          "baseY": 6.99,
+          "topY": 10.23
+        }
+      ],
+      "railLengths": []
+    },
+    {
+      "id": "M15-Z",
+      "sendouId": 7,
+      "path": "app/features/map-planner/maps/7-SZ.json",
+      "blob": "d1d5835d5673719d079937f0ebf45c9375c301b6",
+      "projection": {
+        "scale": 7.7143,
+        "yaw": 230,
+        "tilt": 25,
+        "origin": [
+          960,
+          613.74
+        ]
+      },
+      "spawn": [
+        [
+          70.062,
+          19.501,
+          25.698
+        ],
+        [
+          -70.062,
+          19.501,
+          -25.698
+        ]
+      ],
+      "spawnGapHorizontal": 149.252,
+      "zones": [
+        {
+          "index": 0,
+          "iconXY": [
+            960,
+            568.8
+          ],
+          "iconHeightPixels": 56.3,
+          "polygonScreenAreaPx2": 14119.095,
+          "boundsPx": [
+            875.8,
+            494.9,
+            1044.2,
+            647.8
+          ]
+        }
+      ],
+      "markCounts": {
+        "bunker": 4,
+        "sponge": 2,
+        "rail": 2
+      },
+      "bunkerHeights": [
+        {
+          "index": 4,
+          "xyz": [
+            -0.75,
+            13,
+            10
+          ],
+          "baseY": 13,
+          "topY": 16.06
+        },
+        {
+          "index": 5,
+          "xyz": [
+            16,
+            13,
+            8
+          ],
+          "baseY": 13,
+          "topY": 16.06
+        },
+        {
+          "index": 6,
+          "xyz": [
+            0.75,
+            13,
+            -10
+          ],
+          "baseY": 13,
+          "topY": 16.06
+        },
+        {
+          "index": 7,
+          "xyz": [
+            -16,
+            13,
+            -8
+          ],
+          "baseY": 13,
+          "topY": 16.06
+        }
+      ],
+      "railLengths": [
+        {
+          "index": 1,
+          "xyz": [
+            39,
+            17.7,
+            9
+          ],
+          "segmentSum3D": 14.824
+        },
+        {
+          "index": 3,
+          "xyz": [
+            -39,
+            17.7,
+            -9
+          ],
+          "segmentSum3D": 14.824
+        }
+      ]
+    },
+    {
+      "id": "M24-Z",
+      "sendouId": 8,
+      "path": "app/features/map-planner/maps/8-SZ.json",
+      "blob": "e269303ed2c145e6067d49445e28b22d1fad8d3b",
+      "projection": {
+        "scale": 7.5,
+        "yaw": 343,
+        "tilt": 25,
+        "origin": [
+          960,
+          596.6
+        ]
+      },
+      "spawn": [
+        [
+          -43.67,
+          20.61,
+          63.009
+        ],
+        [
+          43.67,
+          20.61,
+          -63.009
+        ]
+      ],
+      "spawnGapHorizontal": 153.326,
+      "zones": [
+        {
+          "index": 0,
+          "iconXY": [
+            960,
+            581.4
+          ],
+          "iconHeightPixels": 54.8,
+          "polygonScreenAreaPx2": 16130.27,
+          "boundsPx": [
+            861.5,
+            505.5,
+            1058.4,
+            662.4
+          ]
+        }
+      ],
+      "markCounts": {
+        "bunker": 2,
+        "sponge": 0,
+        "rail": 0
+      },
+      "bunkerHeights": [
+        {
+          "index": 2,
+          "xyz": [
+            -20,
+            10,
+            32
+          ],
+          "baseY": 9.99,
+          "topY": 13.23
+        },
+        {
+          "index": 3,
+          "xyz": [
+            20,
+            10,
+            -32
+          ],
+          "baseY": 9.99,
+          "topY": 13.23
+        }
+      ],
+      "railLengths": []
+    },
+    {
+      "id": "M17-Z",
+      "sendouId": 9,
+      "path": "app/features/map-planner/maps/9-SZ.json",
+      "blob": "d8edf7fdca8105b54db2a6f1471970b3a13d48f4",
+      "projection": {
+        "scale": 7.1505,
+        "yaw": 300,
+        "tilt": 25,
+        "origin": [
+          960,
+          572.35
+        ]
+      },
+      "spawn": [
+        [
+          20.75,
+          13.5,
+          78.5
+        ],
+        [
+          -20.75,
+          13.5,
+          -78.5
+        ]
+      ],
+      "spawnGapHorizontal": 162.392,
+      "zones": [
+        {
+          "index": 0,
+          "iconXY": [
+            960,
+            542.7
+          ],
+          "iconHeightPixels": 52.2,
+          "polygonScreenAreaPx2": 14733.06,
+          "boundsPx": [
+            882.5,
+            461.8,
+            1039.8,
+            652.3
+          ]
+        }
+      ],
+      "markCounts": {
+        "bunker": 1,
+        "sponge": 2,
+        "rail": 0
+      },
+      "bunkerHeights": [
+        {
+          "index": 0,
+          "xyz": [
+            0,
+            2,
+            0
+          ],
+          "baseY": 1.99,
+          "topY": 5.23
+        }
+      ],
+      "railLengths": []
+    },
+    {
+      "id": "M16-Z",
+      "sendouId": 10,
+      "path": "app/features/map-planner/maps/10-SZ.json",
+      "blob": "6eae639cef34b66bed84b3b1cc14d50708ce7ef3",
+      "projection": {
+        "scale": 7.1505,
+        "yaw": 315,
+        "tilt": 25,
+        "origin": [
+          960,
+          608.11
+        ]
+      },
+      "spawn": [
+        [
+          12,
+          14,
+          57.25
+        ],
+        [
+          -12,
+          14,
+          -57.25
+        ]
+      ],
+      "spawnGapHorizontal": 116.988,
+      "zones": [
+        {
+          "index": 0,
+          "iconXY": [
+            960,
+            572.4
+          ],
+          "iconHeightPixels": 52.2,
+          "polygonScreenAreaPx2": 15128.985,
+          "boundsPx": [
+            890.8,
+            490.5,
+            1028.9,
+            674.1
+          ]
+        }
+      ],
+      "markCounts": {
+        "bunker": 3,
+        "sponge": 2,
+        "rail": 2
+      },
+      "bunkerHeights": [
+        {
+          "index": 0,
+          "xyz": [
+            0,
+            11,
+            0
+          ],
+          "baseY": 10.99,
+          "topY": 14.23
+        },
+        {
+          "index": 2,
+          "xyz": [
+            24,
+            8,
+            0.5
+          ],
+          "baseY": 8,
+          "topY": 11.06
+        },
+        {
+          "index": 6,
+          "xyz": [
+            -24,
+            8,
+            -0.5
+          ],
+          "baseY": 8,
+          "topY": 11.06
+        }
+      ],
+      "railLengths": [
+        {
+          "index": 3,
+          "xyz": [
+            -2,
+            14.25,
+            49.5
+          ],
+          "segmentSum3D": 31.117
+        },
+        {
+          "index": 7,
+          "xyz": [
+            2,
+            14.25,
+            -49.5
+          ],
+          "segmentSum3D": 31.117
+        }
+      ]
+    },
+    {
+      "id": "M09-Z",
+      "sendouId": 11,
+      "path": "app/features/map-planner/maps/11-SZ.json",
+      "blob": "bebf15d41e107428e36947f4a6bd706f33ed030e",
+      "projection": {
+        "scale": 6.6967,
+        "yaw": 45,
+        "tilt": 25,
+        "origin": [
+          960,
+          549.99
+        ]
+      },
+      "spawn": [
+        [
+          -84,
+          18,
+          -3
+        ],
+        [
+          84,
+          18,
+          3
+        ]
+      ],
+      "spawnGapHorizontal": 168.107,
+      "zones": [
+        {
+          "index": 0,
+          "iconXY": [
+            960,
+            510.9
+          ],
+          "iconHeightPixels": 48.9,
+          "polygonScreenAreaPx2": 11504.915,
+          "boundsPx": [
+            891.2,
+            450.5,
+            1028.8,
+            575.9
+          ]
+        }
+      ],
+      "markCounts": {
+        "bunker": 2,
+        "sponge": 0,
+        "rail": 2
+      },
+      "bunkerHeights": [
+        {
+          "index": 4,
+          "xyz": [
+            -12.97,
+            13,
+            -16.67
+          ],
+          "baseY": 12.99,
+          "topY": 16.23
+        },
+        {
+          "index": 5,
+          "xyz": [
+            12.97,
+            13,
+            16.67
+          ],
+          "baseY": 12.99,
+          "topY": 16.23
+        }
+      ],
+      "railLengths": [
+        {
+          "index": 0,
+          "xyz": [
+            -34,
+            14.88,
+            24.7
+          ],
+          "segmentSum3D": 11.011
+        },
+        {
+          "index": 2,
+          "xyz": [
+            34,
+            14.88,
+            -24.7
+          ],
+          "segmentSum3D": 11.011
+        }
+      ]
+    },
+    {
+      "id": "M07-Z",
+      "sendouId": 12,
+      "path": "app/features/map-planner/maps/12-SZ.json",
+      "blob": "bfc1bc99f501241c65ec0adb464b862cc99232ba",
+      "projection": {
+        "scale": 7.3663,
+        "yaw": 335,
+        "tilt": 20,
+        "origin": [
+          960,
+          536.6
+        ]
+      },
+      "spawn": [
+        [
+          -26.25,
+          12,
+          79.75
+        ],
+        [
+          26.25,
+          12,
+          -79.75
+        ]
+      ],
+      "spawnGapHorizontal": 167.918,
+      "zones": [
+        {
+          "index": 0,
+          "iconXY": [
+            850.1,
+            456.3
+          ],
+          "iconHeightPixels": 53.8,
+          "polygonScreenAreaPx2": 6484.385,
+          "boundsPx": [
+            796.5,
+            419.8,
+            905.9,
+            507.8
+          ]
+        },
+        {
+          "index": 1,
+          "iconXY": [
+            1069.9,
+            537.3
+          ],
+          "iconHeightPixels": 53.8,
+          "polygonScreenAreaPx2": 6060.945,
+          "boundsPx": [
+            1013.8,
+            489.8,
+            1121.7,
+            576.4
+          ]
+        }
+      ],
+      "markCounts": {
+        "bunker": 8,
+        "sponge": 0,
+        "rail": 2
+      },
+      "bunkerHeights": [
+        {
+          "index": 0,
+          "xyz": [
+            -29.25,
+            6,
+            35.5
+          ],
+          "baseY": 6,
+          "topY": 9.06
+        },
+        {
+          "index": 1,
+          "xyz": [
+            -5.75,
+            6.005,
+            17.2
+          ],
+          "baseY": 5.995,
+          "topY": 9.235
+        },
+        {
+          "index": 2,
+          "xyz": [
+            -2.495,
+            11.005,
+            2.9
+          ],
+          "baseY": 11.005,
+          "topY": 14.065
+        },
+        {
+          "index": 4,
+          "xyz": [
+            -14.25,
+            13.505,
+            8.2
+          ],
+          "baseY": 13.495,
+          "topY": 16.735
+        },
+        {
+          "index": 6,
+          "xyz": [
+            29.25,
+            6,
+            -35.5
+          ],
+          "baseY": 6,
+          "topY": 9.06
+        },
+        {
+          "index": 7,
+          "xyz": [
+            5.75,
+            6.005,
+            -17.2
+          ],
+          "baseY": 5.995,
+          "topY": 9.235
+        },
+        {
+          "index": 8,
+          "xyz": [
+            2.495,
+            11.005,
+            -2.9
+          ],
+          "baseY": 11.005,
+          "topY": 14.065
+        },
+        {
+          "index": 10,
+          "xyz": [
+            14.25,
+            13.505,
+            -8.2
+          ],
+          "baseY": 13.495,
+          "topY": 16.735
+        }
+      ],
+      "railLengths": [
+        {
+          "index": 3,
+          "xyz": [
+            -12.25,
+            11.75,
+            30.25
+          ],
+          "segmentSum3D": 16.66
+        },
+        {
+          "index": 9,
+          "xyz": [
+            12.25,
+            11.75,
+            -30.25
+          ],
+          "segmentSum3D": 16.66
+        }
+      ]
+    }
+  ]
+}
