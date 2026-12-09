@@ -1,0 +1,533 @@
+{
+  "scope": "Mathematical checks, no game validation.",
+  "checks": [
+    {
+      "type": "legacy",
+      "w": "EX",
+      "t": 0,
+      "pass": true
+    },
+    {
+      "type": "legacy",
+      "w": "EX",
+      "t": 1,
+      "pass": true
+    },
+    {
+      "type": "legacy",
+      "w": "EX",
+      "t": 5,
+      "pass": true
+    },
+    {
+      "type": "legacy",
+      "w": "EX",
+      "t": 8,
+      "pass": true
+    },
+    {
+      "type": "legacy",
+      "w": "EX",
+      "t": 9,
+      "pass": true
+    },
+    {
+      "type": "legacy",
+      "w": "EX",
+      "t": 30,
+      "pass": true
+    },
+    {
+      "type": "legacy",
+      "w": "EX",
+      "t": 90,
+      "pass": true
+    },
+    {
+      "type": "legacy",
+      "w": "EX",
+      "t": 180,
+      "pass": true
+    },
+    {
+      "type": "ceiling",
+      "w": "EX",
+      "stance": "ground",
+      "brake": false,
+      "ceiling": 21.62766666666667,
+      "last": 21.62766666666667,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "EX",
+      "stance": "ground",
+      "brake": false,
+      "ang": -15,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "EX",
+      "stance": "ground",
+      "brake": false,
+      "ang": 0,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "EX",
+      "stance": "ground",
+      "brake": false,
+      "ang": 20,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "EX",
+      "stance": "ground",
+      "brake": false,
+      "ang": 45,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "EX",
+      "stance": "ground",
+      "brake": false,
+      "ang": 60,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "ceiling",
+      "w": "EX",
+      "stance": "ground",
+      "brake": true,
+      "ceiling": 21.862750000000002,
+      "last": 21.862750000000005,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "EX",
+      "stance": "ground",
+      "brake": true,
+      "ang": -15,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "EX",
+      "stance": "ground",
+      "brake": true,
+      "ang": 0,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "EX",
+      "stance": "ground",
+      "brake": true,
+      "ang": 20,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "EX",
+      "stance": "ground",
+      "brake": true,
+      "ang": 45,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "EX",
+      "stance": "ground",
+      "brake": true,
+      "ang": 60,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "ceiling",
+      "w": "EX",
+      "stance": "air",
+      "brake": false,
+      "ceiling": 21.3095,
+      "last": 21.30950000000005,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "EX",
+      "stance": "air",
+      "brake": false,
+      "ang": -15,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "EX",
+      "stance": "air",
+      "brake": false,
+      "ang": 0,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "EX",
+      "stance": "air",
+      "brake": false,
+      "ang": 20,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "EX",
+      "stance": "air",
+      "brake": false,
+      "ang": 45,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "EX",
+      "stance": "air",
+      "brake": false,
+      "ang": 60,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "ceiling",
+      "w": "EX",
+      "stance": "air",
+      "brake": true,
+      "ceiling": 21.541125,
+      "last": 21.541124999999997,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "EX",
+      "stance": "air",
+      "brake": true,
+      "ang": -15,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "EX",
+      "stance": "air",
+      "brake": true,
+      "ang": 0,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "EX",
+      "stance": "air",
+      "brake": true,
+      "ang": 20,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "EX",
+      "stance": "air",
+      "brake": true,
+      "ang": 45,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "EX",
+      "stance": "air",
+      "brake": true,
+      "ang": 60,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "legacy",
+      "w": "SC",
+      "t": 0,
+      "pass": true
+    },
+    {
+      "type": "legacy",
+      "w": "SC",
+      "t": 1,
+      "pass": true
+    },
+    {
+      "type": "legacy",
+      "w": "SC",
+      "t": 5,
+      "pass": true
+    },
+    {
+      "type": "legacy",
+      "w": "SC",
+      "t": 8,
+      "pass": true
+    },
+    {
+      "type": "legacy",
+      "w": "SC",
+      "t": 9,
+      "pass": true
+    },
+    {
+      "type": "legacy",
+      "w": "SC",
+      "t": 30,
+      "pass": true
+    },
+    {
+      "type": "legacy",
+      "w": "SC",
+      "t": 90,
+      "pass": true
+    },
+    {
+      "type": "legacy",
+      "w": "SC",
+      "t": 180,
+      "pass": true
+    },
+    {
+      "type": "ceiling",
+      "w": "SC",
+      "stance": "ground",
+      "brake": false,
+      "ceiling": 15.105425,
+      "last": 15.105425000000006,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "SC",
+      "stance": "ground",
+      "brake": false,
+      "ang": -15,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "SC",
+      "stance": "ground",
+      "brake": false,
+      "ang": 0,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "SC",
+      "stance": "ground",
+      "brake": false,
+      "ang": 20,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "SC",
+      "stance": "ground",
+      "brake": false,
+      "ang": 45,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "SC",
+      "stance": "ground",
+      "brake": false,
+      "ang": 60,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "ceiling",
+      "w": "SC",
+      "stance": "ground",
+      "brake": true,
+      "ceiling": 15.6580625,
+      "last": 15.6580625,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "SC",
+      "stance": "ground",
+      "brake": true,
+      "ang": -15,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "SC",
+      "stance": "ground",
+      "brake": true,
+      "ang": 0,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "SC",
+      "stance": "ground",
+      "brake": true,
+      "ang": 20,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "SC",
+      "stance": "ground",
+      "brake": true,
+      "ang": 45,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "SC",
+      "stance": "ground",
+      "brake": true,
+      "ang": 60,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "ceiling",
+      "w": "SC",
+      "stance": "air",
+      "brake": false,
+      "ceiling": 14.927074999999999,
+      "last": 14.927074999999988,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "SC",
+      "stance": "air",
+      "brake": false,
+      "ang": -15,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "SC",
+      "stance": "air",
+      "brake": false,
+      "ang": 0,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "SC",
+      "stance": "air",
+      "brake": false,
+      "ang": 20,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "SC",
+      "stance": "air",
+      "brake": false,
+      "ang": 45,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "SC",
+      "stance": "air",
+      "brake": false,
+      "ang": 60,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "ceiling",
+      "w": "SC",
+      "stance": "air",
+      "brake": true,
+      "ceiling": 15.4731875,
+      "last": 15.473187499999995,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "SC",
+      "stance": "air",
+      "brake": true,
+      "ang": -15,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "SC",
+      "stance": "air",
+      "brake": true,
+      "ang": 0,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "SC",
+      "stance": "air",
+      "brake": true,
+      "ang": 20,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "SC",
+      "stance": "air",
+      "brake": true,
+      "ang": 45,
+      "t": 12.37,
+      "pass": true
+    },
+    {
+      "type": "inverse",
+      "w": "SC",
+      "stance": "air",
+      "brake": true,
+      "ang": 60,
+      "t": 12.37,
+      "pass": true
+    }
+  ]
+}
