@@ -5,6 +5,14 @@
 ## 使用ブキ（現行）
 エクスプロッシャー無印（暫定）・スクリュースロッシャーネオの2ブキ。キャンピングシェルターは敵/味方対策のみ。[詳細と履歴の扱い](knowledge/weapon-scope.md)。
 
+## 地形・目的地点の公開データ分析 v31–v32（最新補遺）
+- [v32 地形・関門時間の分析結果](research/landmark-progress-v32.md)・[関門時間・ホコ候補台帳](research/objective-timing-v32.json)
+- [エリア高さ感度 前半](research/zone-height-screen-v32-a.json)・[中間](research/zone-height-screen-v32-b.json)・[後半](research/zone-height-screen-v32-c.json)
+- [v31計算報告](research/landmark-progress-v31.md)・[100地形・1200旧ID索引](research/landmark-index-v31.json)
+- [アサリ](research/landmark-analysis-v31-clam.json)・[ヤグラ](research/landmark-analysis-v31-tower.json)・[ホコ](research/landmark-analysis-v31-rainmaker.json)・[エリア](research/landmark-analysis-v31-zones.json)
+
+v31は1190参照点・2940距離組・324投影組・16112弾道条件。v32はエリア25地形1620高さ仮定、距離下界改善311/324組。ヤグラ23地形の旧時間と関門値を照合し一致18、相違5、資料なし2。102関門の条件付き時間モデル。ホコ50側の距離候補比較。旧P/L/R登録は未確認、実効射線0/400・移動0/600・目的地点0/200・E3=0を維持。実測とは区別する。
+
 ## 統合実戦教科書 v30（現行）
 - **[実戦用攻略教科書 v30](knowledge/field-handbook-v30.md)**
 - [735原文・65クラスタ・25判断原理の統合台帳](research/operational-integration-v30.json)
