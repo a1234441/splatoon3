@@ -1,0 +1,971 @@
+{
+  "scope": "Hypothetical center-line segment between two clam spawn coordinates + same arbitrary y offsets, horizontal separation <=40 world units. Bunker model intersection only; no character standability, full stage surfaces, projectile width, actual muzzle/target heights, or actual weapon behavior. Non-intersection is UNKNOWN, not clear line of sight. Symmetric unordered pairs; not original L/P verification IDs.",
+  "rows": [
+    {
+      "id": "M01-C",
+      "sendouId": 0,
+      "blob": "6249e994559e0cebff16811ef083905dafe489f8",
+      "path": "app/features/map-planner/maps/0-CB.json",
+      "bunkerCount": 6,
+      "pointCount": 11,
+      "pairCount": 44,
+      "offsets": [
+        0.75,
+        1.2,
+        1.8
+      ],
+      "blockedCounts": [
+        0,
+        0,
+        0
+      ],
+      "blockedAtAnyOffset": 0,
+      "blockedAtAllOffsets": 0,
+      "blockedPairs": []
+    },
+    {
+      "id": "M02-C",
+      "sendouId": 1,
+      "blob": "1a8e05bfc023739933a081aad9e100a8a32d9937",
+      "path": "app/features/map-planner/maps/1-CB.json",
+      "bunkerCount": 4,
+      "pointCount": 10,
+      "pairCount": 40,
+      "offsets": [
+        0.75,
+        1.2,
+        1.8
+      ],
+      "blockedCounts": [
+        0,
+        0,
+        0
+      ],
+      "blockedAtAnyOffset": 0,
+      "blockedAtAllOffsets": 0,
+      "blockedPairs": []
+    },
+    {
+      "id": "M03-C",
+      "sendouId": 2,
+      "blob": "a5de2a45ae60267164923eb3d9993efebed2e83e",
+      "path": "app/features/map-planner/maps/2-CB.json",
+      "bunkerCount": 2,
+      "pointCount": 14,
+      "pairCount": 80,
+      "offsets": [
+        0.75,
+        1.2,
+        1.8
+      ],
+      "blockedCounts": [
+        0,
+        0,
+        0
+      ],
+      "blockedAtAnyOffset": 0,
+      "blockedAtAllOffsets": 0,
+      "blockedPairs": []
+    },
+    {
+      "id": "M04-C",
+      "sendouId": 3,
+      "blob": "8f5fbf623b84559ea2a49121111253c8d52f8604",
+      "path": "app/features/map-planner/maps/3-CB.json",
+      "bunkerCount": 2,
+      "pointCount": 10,
+      "pairCount": 40,
+      "offsets": [
+        0.75,
+        1.2,
+        1.8
+      ],
+      "blockedCounts": [
+        0,
+        0,
+        0
+      ],
+      "blockedAtAnyOffset": 0,
+      "blockedAtAllOffsets": 0,
+      "blockedPairs": []
+    },
+    {
+      "id": "M05-C",
+      "sendouId": 4,
+      "blob": "450473ede69964b67ece3b683e67cf304aa4c2d1",
+      "path": "app/features/map-planner/maps/4-CB.json",
+      "bunkerCount": 6,
+      "pointCount": 16,
+      "pairCount": 107,
+      "offsets": [
+        0.75,
+        1.2,
+        1.8
+      ],
+      "blockedCounts": [
+        2,
+        0,
+        0
+      ],
+      "blockedAtAnyOffset": 2,
+      "blockedAtAllOffsets": 0,
+      "blockedPairs": [
+        {
+          "a": 0,
+          "b": 4,
+          "horizontal": 12.619,
+          "deltaY": 4.5,
+          "bunkersByOffset": [
+            [
+              2
+            ],
+            [],
+            []
+          ]
+        },
+        {
+          "a": 8,
+          "b": 12,
+          "horizontal": 12.619,
+          "deltaY": 4.5,
+          "bunkersByOffset": [
+            [
+              6
+            ],
+            [],
+            []
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M08-C",
+      "sendouId": 5,
+      "blob": "c6fa51f96c04f55fc3dfaed6ac0ba49a807adabe",
+      "path": "app/features/map-planner/maps/5-CB.json",
+      "bunkerCount": 8,
+      "pointCount": 16,
+      "pairCount": 96,
+      "offsets": [
+        0.75,
+        1.2,
+        1.8
+      ],
+      "blockedCounts": [
+        4,
+        4,
+        6
+      ],
+      "blockedAtAnyOffset": 6,
+      "blockedAtAllOffsets": 4,
+      "blockedPairs": [
+        {
+          "a": 1,
+          "b": 12,
+          "horizontal": 35.897,
+          "deltaY": -3,
+          "bunkersByOffset": [
+            [],
+            [],
+            [
+              3
+            ]
+          ]
+        },
+        {
+          "a": 2,
+          "b": 11,
+          "horizontal": 16.441,
+          "deltaY": -1.5,
+          "bunkersByOffset": [
+            [
+              3
+            ],
+            [
+              3
+            ],
+            [
+              3
+            ]
+          ]
+        },
+        {
+          "a": 2,
+          "b": 15,
+          "horizontal": 25.605,
+          "deltaY": -1.5,
+          "bunkersByOffset": [
+            [
+              3
+            ],
+            [
+              3
+            ],
+            [
+              3
+            ]
+          ]
+        },
+        {
+          "a": 3,
+          "b": 10,
+          "horizontal": 16.441,
+          "deltaY": 1.5,
+          "bunkersByOffset": [
+            [
+              10
+            ],
+            [
+              10
+            ],
+            [
+              10
+            ]
+          ]
+        },
+        {
+          "a": 4,
+          "b": 9,
+          "horizontal": 35.897,
+          "deltaY": 3,
+          "bunkersByOffset": [
+            [],
+            [],
+            [
+              10
+            ]
+          ]
+        },
+        {
+          "a": 7,
+          "b": 10,
+          "horizontal": 25.605,
+          "deltaY": 1.5,
+          "bunkersByOffset": [
+            [
+              10
+            ],
+            [
+              10
+            ],
+            [
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M10-C",
+      "sendouId": 6,
+      "blob": "9237803e18ff02502bb657a489ae091fddfdab96",
+      "path": "app/features/map-planner/maps/6-CB.json",
+      "bunkerCount": 4,
+      "pointCount": 17,
+      "pairCount": 121,
+      "offsets": [
+        0.75,
+        1.2,
+        1.8
+      ],
+      "blockedCounts": [
+        4,
+        6,
+        6
+      ],
+      "blockedAtAnyOffset": 6,
+      "blockedAtAllOffsets": 4,
+      "blockedPairs": [
+        {
+          "a": 1,
+          "b": 8,
+          "horizontal": 15.443,
+          "deltaY": 4.5,
+          "bunkersByOffset": [
+            [],
+            [
+              7
+            ],
+            [
+              7
+            ]
+          ]
+        },
+        {
+          "a": 2,
+          "b": 7,
+          "horizontal": 27.559,
+          "deltaY": -7,
+          "bunkersByOffset": [
+            [
+              7
+            ],
+            [
+              7
+            ],
+            [
+              7
+            ]
+          ]
+        },
+        {
+          "a": 5,
+          "b": 6,
+          "horizontal": 22.381,
+          "deltaY": -3,
+          "bunkersByOffset": [
+            [
+              7
+            ],
+            [
+              7
+            ],
+            [
+              7
+            ]
+          ]
+        },
+        {
+          "a": 9,
+          "b": 16,
+          "horizontal": 15.443,
+          "deltaY": 4.5,
+          "bunkersByOffset": [
+            [],
+            [
+              11
+            ],
+            [
+              11
+            ]
+          ]
+        },
+        {
+          "a": 10,
+          "b": 15,
+          "horizontal": 27.559,
+          "deltaY": -7,
+          "bunkersByOffset": [
+            [
+              11
+            ],
+            [
+              11
+            ],
+            [
+              11
+            ]
+          ]
+        },
+        {
+          "a": 13,
+          "b": 14,
+          "horizontal": 22.381,
+          "deltaY": -3,
+          "bunkersByOffset": [
+            [
+              11
+            ],
+            [
+              11
+            ],
+            [
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M15-C",
+      "sendouId": 7,
+      "blob": "31ec27eba35c1ca64f49956df41067cae9e2babe",
+      "path": "app/features/map-planner/maps/7-CB.json",
+      "bunkerCount": 6,
+      "pointCount": 12,
+      "pairCount": 53,
+      "offsets": [
+        0.75,
+        1.2,
+        1.8
+      ],
+      "blockedCounts": [
+        0,
+        0,
+        0
+      ],
+      "blockedAtAnyOffset": 0,
+      "blockedAtAllOffsets": 0,
+      "blockedPairs": []
+    },
+    {
+      "id": "M24-C",
+      "sendouId": 8,
+      "blob": "f4f113b5408d074e0d4da8b774b8b82321921529",
+      "path": "app/features/map-planner/maps/8-CB.json",
+      "bunkerCount": 1,
+      "pointCount": 20,
+      "pairCount": 146,
+      "offsets": [
+        0.75,
+        1.2,
+        1.8
+      ],
+      "blockedCounts": [
+        8,
+        8,
+        8
+      ],
+      "blockedAtAnyOffset": 8,
+      "blockedAtAllOffsets": 8,
+      "blockedPairs": [
+        {
+          "a": 2,
+          "b": 19,
+          "horizontal": 25.057,
+          "deltaY": -3,
+          "bunkersByOffset": [
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "a": 3,
+          "b": 13,
+          "horizontal": 39.953,
+          "deltaY": 0,
+          "bunkersByOffset": [
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "a": 3,
+          "b": 19,
+          "horizontal": 25.521,
+          "deltaY": 0,
+          "bunkersByOffset": [
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "a": 6,
+          "b": 16,
+          "horizontal": 38.448,
+          "deltaY": 0,
+          "bunkersByOffset": [
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "a": 8,
+          "b": 18,
+          "horizontal": 15.558,
+          "deltaY": 0,
+          "bunkersByOffset": [
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "a": 9,
+          "b": 12,
+          "horizontal": 25.057,
+          "deltaY": 3,
+          "bunkersByOffset": [
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "a": 9,
+          "b": 13,
+          "horizontal": 25.521,
+          "deltaY": 0,
+          "bunkersByOffset": [
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "a": 9,
+          "b": 19,
+          "horizontal": 11.576,
+          "deltaY": 0,
+          "bunkersByOffset": [
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M17-C",
+      "sendouId": 9,
+      "blob": "64166f8b02e03cde775181937dad5539b5d1147b",
+      "path": "app/features/map-planner/maps/9-CB.json",
+      "bunkerCount": 0,
+      "pointCount": 16,
+      "pairCount": 100,
+      "offsets": [
+        0.75,
+        1.2,
+        1.8
+      ],
+      "blockedCounts": [
+        0,
+        0,
+        0
+      ],
+      "blockedAtAnyOffset": 0,
+      "blockedAtAllOffsets": 0,
+      "blockedPairs": []
+    },
+    {
+      "id": "M16-C",
+      "sendouId": 10,
+      "blob": "8b495fa58f55c3b65e2012416a284401f0601c18",
+      "path": "app/features/map-planner/maps/10-CB.json",
+      "bunkerCount": 6,
+      "pointCount": 15,
+      "pairCount": 86,
+      "offsets": [
+        0.75,
+        1.2,
+        1.8
+      ],
+      "blockedCounts": [
+        0,
+        0,
+        0
+      ],
+      "blockedAtAnyOffset": 0,
+      "blockedAtAllOffsets": 0,
+      "blockedPairs": []
+    },
+    {
+      "id": "M09-C",
+      "sendouId": 11,
+      "blob": "2ca77be520d139ca2874e0e8ece65c832d81f720",
+      "path": "app/features/map-planner/maps/11-CB.json",
+      "bunkerCount": 6,
+      "pointCount": 14,
+      "pairCount": 80,
+      "offsets": [
+        0.75,
+        1.2,
+        1.8
+      ],
+      "blockedCounts": [
+        6,
+        6,
+        8
+      ],
+      "blockedAtAnyOffset": 8,
+      "blockedAtAllOffsets": 6,
+      "blockedPairs": [
+        {
+          "a": 0,
+          "b": 4,
+          "horizontal": 15.391,
+          "deltaY": -7.25,
+          "bunkersByOffset": [
+            [],
+            [],
+            [
+              7
+            ]
+          ]
+        },
+        {
+          "a": 0,
+          "b": 6,
+          "horizontal": 32.052,
+          "deltaY": -5.75,
+          "bunkersByOffset": [
+            [
+              6
+            ],
+            [
+              6
+            ],
+            [
+              6
+            ]
+          ]
+        },
+        {
+          "a": 0,
+          "b": 8,
+          "horizontal": 30.141,
+          "deltaY": -1.75,
+          "bunkersByOffset": [
+            [
+              7
+            ],
+            [
+              7
+            ],
+            [
+              7
+            ]
+          ]
+        },
+        {
+          "a": 0,
+          "b": 12,
+          "horizontal": 24.965,
+          "deltaY": -0.75,
+          "bunkersByOffset": [
+            [
+              7
+            ],
+            [
+              7
+            ],
+            [
+              7
+            ]
+          ]
+        },
+        {
+          "a": 1,
+          "b": 7,
+          "horizontal": 30.141,
+          "deltaY": 1.75,
+          "bunkersByOffset": [
+            [
+              11
+            ],
+            [
+              11
+            ],
+            [
+              11
+            ]
+          ]
+        },
+        {
+          "a": 5,
+          "b": 7,
+          "horizontal": 24.965,
+          "deltaY": 0.75,
+          "bunkersByOffset": [
+            [
+              11
+            ],
+            [
+              11
+            ],
+            [
+              11
+            ]
+          ]
+        },
+        {
+          "a": 7,
+          "b": 11,
+          "horizontal": 15.391,
+          "deltaY": -7.25,
+          "bunkersByOffset": [
+            [],
+            [],
+            [
+              11
+            ]
+          ]
+        },
+        {
+          "a": 7,
+          "b": 13,
+          "horizontal": 32.052,
+          "deltaY": -5.75,
+          "bunkersByOffset": [
+            [
+              10
+            ],
+            [
+              10
+            ],
+            [
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M07-C",
+      "sendouId": 12,
+      "blob": "8ee923e4ac0173697e7c73c738296f285217cdff",
+      "path": "app/features/map-planner/maps/12-CB.json",
+      "bunkerCount": 4,
+      "pointCount": 18,
+      "pairCount": 99,
+      "offsets": [
+        0.75,
+        1.2,
+        1.8
+      ],
+      "blockedCounts": [
+        8,
+        10,
+        12
+      ],
+      "blockedAtAnyOffset": 12,
+      "blockedAtAllOffsets": 8,
+      "blockedPairs": [
+        {
+          "a": 0,
+          "b": 2,
+          "horizontal": 34.54,
+          "deltaY": -5,
+          "bunkersByOffset": [
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "a": 0,
+          "b": 8,
+          "horizontal": 22.059,
+          "deltaY": -3.75,
+          "bunkersByOffset": [
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "a": 0,
+          "b": 10,
+          "horizontal": 34.54,
+          "deltaY": -5,
+          "bunkersByOffset": [
+            [
+              7
+            ],
+            [
+              7
+            ],
+            [
+              7
+            ]
+          ]
+        },
+        {
+          "a": 0,
+          "b": 16,
+          "horizontal": 22.059,
+          "deltaY": -3.75,
+          "bunkersByOffset": [
+            [
+              7
+            ],
+            [
+              7
+            ],
+            [
+              7
+            ]
+          ]
+        },
+        {
+          "a": 1,
+          "b": 8,
+          "horizontal": 22.059,
+          "deltaY": 2.25,
+          "bunkersByOffset": [
+            [],
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "a": 1,
+          "b": 16,
+          "horizontal": 22.059,
+          "deltaY": 2.25,
+          "bunkersByOffset": [
+            [],
+            [
+              7
+            ],
+            [
+              7
+            ]
+          ]
+        },
+        {
+          "a": 3,
+          "b": 16,
+          "horizontal": 35.407,
+          "deltaY": 7.227,
+          "bunkersByOffset": [
+            [],
+            [],
+            [
+              7
+            ]
+          ]
+        },
+        {
+          "a": 5,
+          "b": 6,
+          "horizontal": 19.788,
+          "deltaY": -7.579999999999998,
+          "bunkersByOffset": [
+            [
+              4
+            ],
+            [
+              4
+            ],
+            [
+              4
+            ]
+          ]
+        },
+        {
+          "a": 8,
+          "b": 11,
+          "horizontal": 35.407,
+          "deltaY": -7.227,
+          "bunkersByOffset": [
+            [],
+            [],
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "a": 8,
+          "b": 17,
+          "horizontal": 37.733,
+          "deltaY": 1.75,
+          "bunkersByOffset": [
+            [
+              2
+            ],
+            [
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "a": 9,
+          "b": 16,
+          "horizontal": 37.733,
+          "deltaY": -1.75,
+          "bunkersByOffset": [
+            [
+              7
+            ],
+            [
+              7
+            ],
+            [
+              7
+            ]
+          ]
+        },
+        {
+          "a": 13,
+          "b": 14,
+          "horizontal": 19.788,
+          "deltaY": -7.579999999999998,
+          "bunkersByOffset": [
+            [
+              9
+            ],
+            [
+              9
+            ],
+            [
+              9
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
