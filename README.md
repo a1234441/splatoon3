@@ -5,7 +5,17 @@
 ## 使用ブキ（現行）
 エクスプロッシャー無印（暫定）・スクリュースロッシャーネオの2ブキ。キャンピングシェルターは敵/味方対策のみ。[詳細と履歴の扱い](knowledge/weapon-scope.md)。
 
-## 弾道・時間窓の検証 v9（最新）
+## 実戦判断教科書・横断監査 v10（最新）
+- [実戦判断教科書 v10（暫定統合版）](knowledge/field-handbook-v10.md)
+- [9研究項目の完了・未完台帳](research/completion-status-v10.md)
+- [全200攻略カードの図面参照統合](knowledge/maps/anchored-cards-v10.json) / [実効射線400・経路600・目的地点200の未検証台帳](research/field-validation-queue-v10.json)
+- [縮尺付き6地形・24水平距離](research/blueprint-distances-v10.json)
+- [735規則・100地形・200カードの構造監査](research/structural-audit-v10.json) / [63規則の個別再監査](research/flagged-rule-audit-v10.md)
+- [敵3応答の行動判定コード](tools/decision_branch_v10.js) / [64仮定条件検査](research/decision-branch-tests-v10.json)
+
+735原文ID突合、重複ID0、63規則の観測・適用範囲修正、100地形・200カードの参照統合、ホコ6図面の24区間水平距離概算、2ブキ×4ルール×8ケースの論理検査64/64。実効射線0/400、経路実測0/600、目的地点検証0/200、映像観察E3=0。縮尺図残94・現行地形照合・全規則の出典と意味同値性・映像・3D衝突情報は未完。暫定教科書であり実戦最適性・XPを保証しない。
+
+## 弾道・時間窓の検証 v9（保持する計算モデル）
 - [内部パラメータと弾道・射撃判断・公開解説の照合](research/projectile-tactics-v9.md)
 - [弾道計算コード](tools/projectile_model_v9.js) / [計算78条件・21検査](research/projectile-model-results-v9.json)
 
