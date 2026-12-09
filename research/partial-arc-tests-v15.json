@@ -1,0 +1,232 @@
+{
+  "scope": "Synthetic tests only",
+  "tests": [
+    {
+      "name": "no obstacles",
+      "r": {
+        "distance": 12,
+        "deltaY": 0,
+        "offset": 1.2,
+        "direct": [],
+        "roots": [
+          {
+            "angle": 0,
+            "flight": 6,
+            "inputToImpact": 22,
+            "centerHits": [],
+            "expandedBoxHits": [],
+            "clearOfListedExpandedBoxes": true,
+            "within45F45deg": true,
+            "within60F60deg": true,
+            "peakAboveMuzzle": 0,
+            "pointError": 0
+          },
+          {
+            "angle": 66.964,
+            "flight": 83.061,
+            "inputToImpact": 99.061,
+            "centerHits": [],
+            "expandedBoxHits": [],
+            "clearOfListedExpandedBoxes": true,
+            "within45F45deg": false,
+            "within60F60deg": false,
+            "peakAboveMuzzle": 22.719,
+            "pointError": 5.684407996617892e-15
+          }
+        ],
+        "fastestClear": {
+          "angle": 0,
+          "flight": 6,
+          "inputToImpact": 22,
+          "centerHits": [],
+          "expandedBoxHits": [],
+          "clearOfListedExpandedBoxes": true,
+          "within45F45deg": true,
+          "within60F60deg": true,
+          "peakAboveMuzzle": 0,
+          "pointError": 0
+        },
+        "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+      },
+      "passed": true
+    },
+    {
+      "name": "wall between",
+      "r": {
+        "distance": 12,
+        "deltaY": 0,
+        "offset": 1.2,
+        "direct": [
+          0
+        ],
+        "roots": [
+          {
+            "angle": 0,
+            "flight": 6,
+            "inputToImpact": 22,
+            "centerHits": [
+              0
+            ],
+            "expandedBoxHits": [
+              0
+            ],
+            "clearOfListedExpandedBoxes": false,
+            "within45F45deg": true,
+            "within60F60deg": true,
+            "peakAboveMuzzle": 0,
+            "pointError": 0
+          },
+          {
+            "angle": 66.964,
+            "flight": 83.061,
+            "inputToImpact": 99.061,
+            "centerHits": [],
+            "expandedBoxHits": [],
+            "clearOfListedExpandedBoxes": true,
+            "within45F45deg": false,
+            "within60F60deg": false,
+            "peakAboveMuzzle": 22.719,
+            "pointError": 5.684407996617892e-15
+          }
+        ],
+        "fastestClear": {
+          "angle": 66.964,
+          "flight": 83.061,
+          "inputToImpact": 99.061,
+          "centerHits": [],
+          "expandedBoxHits": [],
+          "clearOfListedExpandedBoxes": true,
+          "within45F45deg": false,
+          "within60F60deg": false,
+          "peakAboveMuzzle": 22.719,
+          "pointError": 5.684407996617892e-15
+        },
+        "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+      },
+      "passed": true
+    },
+    {
+      "name": "high wall",
+      "r": {
+        "distance": 12,
+        "deltaY": 0,
+        "offset": 1.2,
+        "direct": [
+          0
+        ],
+        "roots": [
+          {
+            "angle": 0,
+            "flight": 6,
+            "inputToImpact": 22,
+            "centerHits": [
+              0
+            ],
+            "expandedBoxHits": [
+              0
+            ],
+            "clearOfListedExpandedBoxes": false,
+            "within45F45deg": true,
+            "within60F60deg": true,
+            "peakAboveMuzzle": 0,
+            "pointError": 0
+          },
+          {
+            "angle": 66.964,
+            "flight": 83.061,
+            "inputToImpact": 99.061,
+            "centerHits": [
+              0
+            ],
+            "expandedBoxHits": [
+              0
+            ],
+            "clearOfListedExpandedBoxes": false,
+            "within45F45deg": false,
+            "within60F60deg": false,
+            "peakAboveMuzzle": 22.719,
+            "pointError": 5.684407996617892e-15
+          }
+        ],
+        "fastestClear": null,
+        "status": "NO_ROOT_CLEAR_OF_EXPANDED_BOXES"
+      },
+      "passed": true
+    },
+    {
+      "name": "beyond range",
+      "r": {
+        "distance": 40,
+        "deltaY": 0,
+        "offset": 1.2,
+        "direct": [],
+        "roots": [],
+        "fastestClear": null,
+        "status": "NO_CENTER_ROOT_IN_MODEL"
+      },
+      "passed": true
+    },
+    {
+      "name": "vertical",
+      "r": {
+        "status": "VERTICAL_NOT_MODELED"
+      },
+      "passed": true
+    },
+    {
+      "name": "rotated same scene",
+      "r": {
+        "distance": 12,
+        "deltaY": 0,
+        "offset": 1.2,
+        "direct": [
+          0
+        ],
+        "roots": [
+          {
+            "angle": 0,
+            "flight": 6,
+            "inputToImpact": 22,
+            "centerHits": [
+              0
+            ],
+            "expandedBoxHits": [
+              0
+            ],
+            "clearOfListedExpandedBoxes": false,
+            "within45F45deg": true,
+            "within60F60deg": true,
+            "peakAboveMuzzle": 0,
+            "pointError": 0
+          },
+          {
+            "angle": 66.964,
+            "flight": 83.061,
+            "inputToImpact": 99.061,
+            "centerHits": [],
+            "expandedBoxHits": [],
+            "clearOfListedExpandedBoxes": true,
+            "within45F45deg": false,
+            "within60F60deg": false,
+            "peakAboveMuzzle": 22.719,
+            "pointError": 5.684407996617892e-15
+          }
+        ],
+        "fastestClear": {
+          "angle": 66.964,
+          "flight": 83.061,
+          "inputToImpact": 99.061,
+          "centerHits": [],
+          "expandedBoxHits": [],
+          "clearOfListedExpandedBoxes": true,
+          "within45F45deg": false,
+          "within60F60deg": false,
+          "peakAboveMuzzle": 22.719,
+          "pointError": 5.684407996617892e-15
+        },
+        "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+      },
+      "passed": true
+    }
+  ]
+}
