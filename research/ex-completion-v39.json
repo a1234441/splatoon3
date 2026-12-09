@@ -1,0 +1,83 @@
+{
+  "version": 39,
+  "scope": "User deferred 7/8/9; 4 excluded; EX only",
+  "items": [
+    {
+      "id": 1,
+      "state": "PREVALIDATION_DESIGN_DONE",
+      "remaining": "実際の雨到達、遮蔽、前線変化"
+    },
+    {
+      "id": 2,
+      "state": "PREVALIDATION_DESIGN_DONE",
+      "remaining": "実際の弾道、照準、命中、硬直"
+    },
+    {
+      "id": 3,
+      "state": "PREVALIDATION_DESIGN_DONE",
+      "remaining": "実際の投擲・索敵結果と行動改善"
+    },
+    {
+      "id": 5,
+      "state": "100_LAYOUT_PREVALIDATION_CARDS_DONE",
+      "remaining": "P/L/R同定、現行版・実効射線・経路・目的。資料上も世界参照対なしの地形あり。実機で確定"
+    },
+    {
+      "id": 6,
+      "state": "PREVALIDATION_DESIGN_DONE",
+      "remaining": "相手反応・反例の映像/実機観察"
+    },
+    {
+      "id": 7,
+      "state": "DEFERRED_BY_USER",
+      "remaining": "上位帯映像分析"
+    },
+    {
+      "id": 8,
+      "state": "DEFERRED_BY_USER",
+      "remaining": "0/1200実機"
+    },
+    {
+      "id": 9,
+      "state": "DEFERRED_BY_USER",
+      "remaining": "最終統合"
+    }
+  ],
+  "excluded": [
+    4
+  ],
+  "verified": {
+    "attack": 0,
+    "routes": 0,
+    "objectives": 0,
+    "E3": 0
+  },
+  "counts": {
+    "layouts": 100,
+    "phaseCards": 700,
+    "enemyScenarios": 600,
+    "referencePairs": 544,
+    "rainTimingComparisons": 104448,
+    "fullBreakout": 92,
+    "fullHold": 92,
+    "withReferencePairs": 92,
+    "missingReferencePairs": [
+      "M01-Z",
+      "M06-Z",
+      "M09-Z",
+      "M17-Z",
+      "M18-Z",
+      "M21-Z",
+      "M24-Z",
+      "M25-Z"
+    ],
+    "dynamicStates": 4,
+    "byMode": {
+      "アサリ": 25,
+      "ホコ": 25,
+      "ヤグラ": 25,
+      "エリア": 25
+    }
+  },
+  "notes": "No empirical completion; no final integration. Geometry and semantic equivalence remain open."
+}

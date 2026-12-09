@@ -5,7 +5,14 @@
 ## 使用ブキ（現行）
 エクスプロッシャー無印のみ（v37から一旦集中）。スクネオの自操作研究は休止、既存資料は履歴保持。キャンピングシェルターは敵/味方対策のみ。[詳細と履歴の扱い](knowledge/weapon-scope.md)。
 
-## EX専用残8項目の統合 v38（現行）
+## EX専用・検証前5項目 v39（現行研究補遺）
+- [検証前研究報告](research/ex-prevalidation-v39.md)・[100地形の7局面・6条件](knowledge/maps/ex-prevalidation-v39.json)
+- [エリア](knowledge/maps/ex-zones-v39.md)・[ヤグラ](knowledge/maps/ex-tower-v39.md)・[ホコ](knowledge/maps/ex-rainmaker-v39.md)・[アサリ](knowledge/maps/ex-clam-v39.md)
+- [偏差計算](research/ex-aim-v39.json)・[再現コード](tools/ex_prevalidation_v39.js)・[進捗](research/ex-completion-v39.json)
+
+雨は打開・抑えの領域制御。ギア研究除外。①②③⑤⑥の検証前設計を作成。実機・上位帯映像・最終統合はユーザー指定で後工程。E3=0、実機0/1200。安全・射線・現行地形・最適性の実証ではない。
+
+## EX専用残8項目の統合 v38（暫定教科書・履歴）
 - **[EX専用実戦教科書 v38](knowledge/ex-handbook-v38.md)**
 - [研究報告](research/ex-remaining-v38.md)・[全100地形](knowledge/maps/ex-stage-index-v38.json)・[実機1200 ID](research/field-validation-ex-v38.json)・[114根拠不足の区分](research/ex-evidence-disposition-v38.json)・[進捗](research/ex-completion-v38.json)
 - [雨・メイン計算](research/ex-weapon-models-v38.json)・[再現コード](tools/ex_remaining_v38.js)
