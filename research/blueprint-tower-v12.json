@@ -1,0 +1,2367 @@
+{
+  "scope": "Manual readings of 28 rendered third-party PDF sheets; 25 distinct Tower Control layouts. 0..7 ruler =35 internal m assumption retained from v11. Left-side destination selected arbitrarily; tower centerline between checkpoints curves; chord sum is not path length or time. Source dates and stage current version not verified. Old M15 not current. No validated attack/route/standing positions.",
+  "sourcePages": [
+    "https://note.com/sunfish3/n/na5160d5eb52f",
+    "https://note.com/sunfish3/n/ncbb76edd54ce",
+    "https://note.com/sunfish3/n/n587091530191",
+    "https://note.com/sunfish3/n/n64a1c296e97d"
+  ],
+  "rows": [
+    {
+      "id": "M01-Y",
+      "url": "https://note.com/api/v2/attachments/download/a46fe0c6549bfc3b8fec3224aa587e90",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        94,
+        353
+      ],
+      "meters_per_pixel": 0.13513513513513514,
+      "S": [
+        723,
+        512
+      ],
+      "spawn_marker": [
+        125,
+        324
+      ],
+      "checkpoints": [
+        {
+          "number": 1,
+          "px": [
+            697,
+            432
+          ],
+          "printed_count": [
+            79,
+            67
+          ]
+        },
+        {
+          "number": 2,
+          "px": [
+            697,
+            275
+          ],
+          "printed_count": [
+            53,
+            43
+          ]
+        },
+        {
+          "number": 3,
+          "px": [
+            485,
+            374
+          ],
+          "printed_count": [
+            12,
+            6
+          ]
+        }
+      ],
+      "G": [
+        401,
+        374
+      ],
+      "spawn_to_S_m": 84.71,
+      "legs": [
+        {
+          "from": "S",
+          "to": "CP1",
+          "chord_m": 11.37
+        },
+        {
+          "from": "CP1",
+          "to": "CP2",
+          "chord_m": 21.22
+        },
+        {
+          "from": "CP2",
+          "to": "CP3",
+          "chord_m": 31.62
+        },
+        {
+          "from": "CP3",
+          "to": "G",
+          "chord_m": 11.35
+        }
+      ],
+      "checkpoint_chord_sum_m": 75.55,
+      "count_order_consistent": true,
+      "note": "中央台→折れ→外側関門。"
+    },
+    {
+      "id": "M02-Y",
+      "url": "https://note.com/api/v2/attachments/download/c6a782ab82fad46071931293b381dd6e",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        123,
+        348
+      ],
+      "meters_per_pixel": 0.15555555555555556,
+      "S": [
+        723,
+        512
+      ],
+      "spawn_marker": [
+        138,
+        539
+      ],
+      "checkpoints": [
+        {
+          "number": 1,
+          "px": [
+            695,
+            512
+          ],
+          "printed_count": [
+            96,
+            88
+          ]
+        },
+        {
+          "number": 2,
+          "px": [
+            555,
+            483
+          ],
+          "printed_count": [
+            63,
+            51
+          ]
+        },
+        {
+          "number": 3,
+          "px": [
+            507,
+            566
+          ],
+          "printed_count": [
+            29,
+            17
+          ]
+        }
+      ],
+      "G": [
+        378,
+        566
+      ],
+      "spawn_to_S_m": 91.1,
+      "legs": [
+        {
+          "from": "S",
+          "to": "CP1",
+          "chord_m": 4.36
+        },
+        {
+          "from": "CP1",
+          "to": "CP2",
+          "chord_m": 22.24
+        },
+        {
+          "from": "CP2",
+          "to": "CP3",
+          "chord_m": 14.91
+        },
+        {
+          "from": "CP3",
+          "to": "G",
+          "chord_m": 20.07
+        }
+      ],
+      "checkpoint_chord_sum_m": 61.58,
+      "count_order_consistent": true,
+      "note": "橋と下層の区別。"
+    },
+    {
+      "id": "M03-Y",
+      "url": "https://note.com/api/v2/attachments/download/9529ea3b781503b580fccd9a0cfda76e",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        94,
+        353
+      ],
+      "meters_per_pixel": 0.13513513513513514,
+      "S": [
+        723,
+        512
+      ],
+      "spawn_marker": [
+        160,
+        535
+      ],
+      "checkpoints": [
+        {
+          "number": 1,
+          "px": [
+            604,
+            330
+          ],
+          "printed_count": [
+            73,
+            61
+          ]
+        },
+        {
+          "number": 2,
+          "px": [
+            482,
+            412
+          ],
+          "printed_count": [
+            40,
+            30
+          ]
+        },
+        {
+          "number": 3,
+          "px": [
+            435,
+            488
+          ],
+          "printed_count": [
+            18,
+            8
+          ]
+        }
+      ],
+      "G": [
+        435,
+        570
+      ],
+      "spawn_to_S_m": 76.14,
+      "legs": [
+        {
+          "from": "S",
+          "to": "CP1",
+          "chord_m": 29.39
+        },
+        {
+          "from": "CP1",
+          "to": "CP2",
+          "chord_m": 19.86
+        },
+        {
+          "from": "CP2",
+          "to": "CP3",
+          "chord_m": 12.08
+        },
+        {
+          "from": "CP3",
+          "to": "G",
+          "chord_m": 11.08
+        }
+      ],
+      "checkpoint_chord_sum_m": 72.41,
+      "count_order_consistent": true,
+      "note": "第1関門まで複数の折れ。"
+    },
+    {
+      "id": "M04-Y",
+      "url": "https://note.com/api/v2/attachments/download/6fdc2b1429252a20473c5db496da3e6d",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        123,
+        403
+      ],
+      "meters_per_pixel": 0.125,
+      "S": [
+        723,
+        512
+      ],
+      "spawn_marker": [
+        226,
+        267
+      ],
+      "checkpoints": [
+        {
+          "number": 1,
+          "px": [
+            676,
+            512
+          ],
+          "printed_count": [
+            96,
+            86
+          ]
+        },
+        {
+          "number": 2,
+          "px": [
+            554,
+            645
+          ],
+          "printed_count": [
+            59,
+            47
+          ]
+        },
+        {
+          "number": 3,
+          "px": [
+            484,
+            502
+          ],
+          "printed_count": [
+            24,
+            12
+          ]
+        }
+      ],
+      "G": [
+        484,
+        395
+      ],
+      "spawn_to_S_m": 69.26,
+      "legs": [
+        {
+          "from": "S",
+          "to": "CP1",
+          "chord_m": 5.88
+        },
+        {
+          "from": "CP1",
+          "to": "CP2",
+          "chord_m": 22.56
+        },
+        {
+          "from": "CP2",
+          "to": "CP3",
+          "chord_m": 19.9
+        },
+        {
+          "from": "CP3",
+          "to": "G",
+          "chord_m": 13.38
+        }
+      ],
+      "checkpoint_chord_sum_m": 61.71,
+      "count_order_consistent": true,
+      "note": "中央から第1関門は近い。水・金網は別判定。"
+    },
+    {
+      "id": "M05-Y",
+      "url": "https://note.com/api/v2/attachments/download/2aec3a3e59a563f7597adbfe0db828f8",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        1050,
+        1323
+      ],
+      "meters_per_pixel": 0.1282051282051282,
+      "S": [
+        723,
+        512
+      ],
+      "spawn_marker": [
+        172,
+        587
+      ],
+      "checkpoints": [
+        {
+          "number": 1,
+          "px": [
+            681,
+            604
+          ],
+          "printed_count": [
+            90,
+            80
+          ]
+        },
+        {
+          "number": 2,
+          "px": [
+            531,
+            357
+          ],
+          "printed_count": [
+            46,
+            36
+          ]
+        },
+        {
+          "number": 3,
+          "px": [
+            389,
+            389
+          ],
+          "printed_count": [
+            21,
+            11
+          ]
+        }
+      ],
+      "G": [
+        389,
+        532
+      ],
+      "spawn_to_S_m": 71.29,
+      "legs": [
+        {
+          "from": "S",
+          "to": "CP1",
+          "chord_m": 12.97
+        },
+        {
+          "from": "CP1",
+          "to": "CP2",
+          "chord_m": 37.05
+        },
+        {
+          "from": "CP2",
+          "to": "CP3",
+          "chord_m": 18.66
+        },
+        {
+          "from": "CP3",
+          "to": "G",
+          "chord_m": 18.33
+        }
+      ],
+      "checkpoint_chord_sum_m": 87.01,
+      "count_order_consistent": true,
+      "note": "第1から第2関門への進行線が大きく折れる。"
+    },
+    {
+      "id": "M08-Y",
+      "url": "https://note.com/api/v2/attachments/download/e726fd4b02078cb7a578d2cbe1a869cd",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        150,
+        372
+      ],
+      "meters_per_pixel": 0.15765765765765766,
+      "S": [
+        723,
+        512
+      ],
+      "spawn_marker": [
+        141,
+        496
+      ],
+      "checkpoints": [
+        {
+          "number": 1,
+          "px": [
+            682,
+            556
+          ],
+          "printed_count": [
+            90,
+            80
+          ]
+        },
+        {
+          "number": 2,
+          "px": [
+            541,
+            586
+          ],
+          "printed_count": [
+            56,
+            44
+          ]
+        },
+        {
+          "number": 3,
+          "px": [
+            491,
+            483
+          ],
+          "printed_count": [
+            26,
+            14
+          ]
+        }
+      ],
+      "G": [
+        386,
+        483
+      ],
+      "spawn_to_S_m": 91.79,
+      "legs": [
+        {
+          "from": "S",
+          "to": "CP1",
+          "chord_m": 9.48
+        },
+        {
+          "from": "CP1",
+          "to": "CP2",
+          "chord_m": 22.73
+        },
+        {
+          "from": "CP2",
+          "to": "CP3",
+          "chord_m": 18.05
+        },
+        {
+          "from": "CP3",
+          "to": "G",
+          "chord_m": 16.55
+        }
+      ],
+      "checkpoint_chord_sum_m": 66.81,
+      "count_order_consistent": true,
+      "note": "長い直線区間と折れ。"
+    },
+    {
+      "id": "M10-Y",
+      "url": "https://note.com/api/v2/attachments/download/2795957db17cde166cece0be6694ee72",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        108,
+        338
+      ],
+      "meters_per_pixel": 0.15217391304347827,
+      "S": [
+        723,
+        512
+      ],
+      "spawn_marker": [
+        318,
+        173
+      ],
+      "checkpoints": [
+        {
+          "number": 1,
+          "px": [
+            820,
+            489
+          ],
+          "printed_count": [
+            85,
+            77
+          ]
+        },
+        {
+          "number": 2,
+          "px": [
+            789,
+            385
+          ],
+          "printed_count": [
+            53,
+            41
+          ]
+        },
+        {
+          "number": 3,
+          "px": [
+            677,
+            268
+          ],
+          "printed_count": [
+            18,
+            12
+          ]
+        }
+      ],
+      "G": [
+        612,
+        317
+      ],
+      "spawn_to_S_m": 80.37,
+      "legs": [
+        {
+          "from": "S",
+          "to": "CP1",
+          "chord_m": 15.17
+        },
+        {
+          "from": "CP1",
+          "to": "CP2",
+          "chord_m": 16.51
+        },
+        {
+          "from": "CP2",
+          "to": "CP3",
+          "chord_m": 24.65
+        },
+        {
+          "from": "CP3",
+          "to": "G",
+          "chord_m": 12.39
+        }
+      ],
+      "checkpoint_chord_sum_m": 68.72,
+      "count_order_consistent": true,
+      "note": "回転台と曲線経路。"
+    },
+    {
+      "id": "M15-Y",
+      "url": "https://note.com/api/v2/attachments/download/8430081f78566cd96f321c3c3edef463",
+      "state": "old_high_water",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        137,
+        416
+      ],
+      "meters_per_pixel": 0.12544802867383512,
+      "S": [
+        723,
+        512
+      ],
+      "spawn_marker": [
+        160,
+        287
+      ],
+      "checkpoints": [
+        {
+          "number": 1,
+          "px": [
+            723,
+            586
+          ],
+          "printed_count": [
+            89,
+            83
+          ]
+        },
+        {
+          "number": 2,
+          "px": [
+            586,
+            586
+          ],
+          "printed_count": [
+            65,
+            51
+          ]
+        },
+        {
+          "number": 3,
+          "px": [
+            401,
+            551
+          ],
+          "printed_count": [
+            21,
+            13
+          ]
+        }
+      ],
+      "G": [
+        329,
+        517
+      ],
+      "spawn_to_S_m": 76.06,
+      "legs": [
+        {
+          "from": "S",
+          "to": "CP1",
+          "chord_m": 9.28
+        },
+        {
+          "from": "CP1",
+          "to": "CP2",
+          "chord_m": 17.19
+        },
+        {
+          "from": "CP2",
+          "to": "CP3",
+          "chord_m": 23.62
+        },
+        {
+          "from": "CP3",
+          "to": "G",
+          "chord_m": 9.99
+        }
+      ],
+      "checkpoint_chord_sum_m": 60.08,
+      "count_order_consistent": true,
+      "note": "2023-01-15旧版。水没区間あり、現行転用不可。"
+    },
+    {
+      "id": "M15-Y",
+      "url": "https://note.com/api/v2/attachments/download/bf499d4954d4caa3a89a0d170499e7e8",
+      "state": "old_low_water",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        137,
+        416
+      ],
+      "meters_per_pixel": 0.12544802867383512,
+      "S": [
+        723,
+        512
+      ],
+      "spawn_marker": [
+        160,
+        287
+      ],
+      "checkpoints": [
+        {
+          "number": 1,
+          "px": [
+            723,
+            586
+          ],
+          "printed_count": [
+            89,
+            83
+          ]
+        },
+        {
+          "number": 2,
+          "px": [
+            586,
+            586
+          ],
+          "printed_count": [
+            65,
+            51
+          ]
+        },
+        {
+          "number": 3,
+          "px": [
+            401,
+            551
+          ],
+          "printed_count": [
+            21,
+            13
+          ]
+        }
+      ],
+      "G": [
+        329,
+        517
+      ],
+      "spawn_to_S_m": 76.06,
+      "legs": [
+        {
+          "from": "S",
+          "to": "CP1",
+          "chord_m": 9.28
+        },
+        {
+          "from": "CP1",
+          "to": "CP2",
+          "chord_m": 17.19
+        },
+        {
+          "from": "CP2",
+          "to": "CP3",
+          "chord_m": 23.62
+        },
+        {
+          "from": "CP3",
+          "to": "G",
+          "chord_m": 9.99
+        }
+      ],
+      "checkpoint_chord_sum_m": 60.08,
+      "count_order_consistent": true,
+      "note": "2023-01-15旧版。水位差で通行条件が変わる。"
+    },
+    {
+      "id": "M24-Y",
+      "url": "https://note.com/api/v2/attachments/download/8a3dff1ff70c0b1106e2f27bc2d7f4f6",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        189,
+        455
+      ],
+      "meters_per_pixel": 0.13157894736842105,
+      "S": [
+        723,
+        512
+      ],
+      "spawn_marker": [
+        235,
+        167
+      ],
+      "checkpoints": [
+        {
+          "number": 1,
+          "px": [
+            665,
+            610
+          ],
+          "printed_count": [
+            86,
+            76
+          ]
+        },
+        {
+          "number": 2,
+          "px": [
+            527,
+            594
+          ],
+          "printed_count": [
+            20,
+            12
+          ]
+        },
+        {
+          "number": 3,
+          "px": [
+            502,
+            445
+          ],
+          "printed_count": [
+            55,
+            45
+          ]
+        }
+      ],
+      "G": [
+        502,
+        309
+      ],
+      "spawn_to_S_m": 78.64,
+      "legs": [
+        {
+          "from": "S",
+          "to": "CP1",
+          "chord_m": 14.98
+        },
+        {
+          "from": "CP1",
+          "to": "CP2",
+          "chord_m": 18.28
+        },
+        {
+          "from": "CP2",
+          "to": "CP3",
+          "chord_m": 19.88
+        },
+        {
+          "from": "CP3",
+          "to": "G",
+          "chord_m": 17.89
+        }
+      ],
+      "checkpoint_chord_sum_m": 71.04,
+      "count_order_consistent": false,
+      "note": "図面の第2/3関門カウントが進行順と矛盾。修正値を推測せず保留。"
+    },
+    {
+      "id": "M17-Y",
+      "url": "https://note.com/api/v2/attachments/download/de116479cfe6298a6ae4f8eac0dc4655",
+      "state": "state1",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        1068,
+        1323
+      ],
+      "meters_per_pixel": 0.13725490196078433,
+      "S": [
+        723,
+        512
+      ],
+      "spawn_marker": [
+        162,
+        643
+      ],
+      "checkpoints": [
+        {
+          "number": 1,
+          "px": [
+            671,
+            394
+          ],
+          "printed_count": [
+            76,
+            64
+          ]
+        },
+        {
+          "number": 2,
+          "px": [
+            537,
+            482
+          ],
+          "printed_count": [
+            33,
+            23
+          ]
+        }
+      ],
+      "G": [
+        385,
+        455
+      ],
+      "spawn_to_S_m": 79.07,
+      "legs": [
+        {
+          "from": "S",
+          "to": "CP1",
+          "chord_m": 17.7
+        },
+        {
+          "from": "CP1",
+          "to": "CP2",
+          "chord_m": 22
+        },
+        {
+          "from": "CP2",
+          "to": "G",
+          "chord_m": 21.19
+        }
+      ],
+      "checkpoint_chord_sum_m": 60.89,
+      "count_order_consistent": true,
+      "note": "中央の可動床あり。"
+    },
+    {
+      "id": "M17-Y",
+      "url": "https://note.com/api/v2/attachments/download/77439c11c225b765ca07ca520c5187c7",
+      "state": "state2",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        1068,
+        1323
+      ],
+      "meters_per_pixel": 0.13725490196078433,
+      "S": [
+        723,
+        512
+      ],
+      "spawn_marker": [
+        162,
+        643
+      ],
+      "checkpoints": [
+        {
+          "number": 1,
+          "px": [
+            671,
+            394
+          ],
+          "printed_count": [
+            76,
+            64
+          ]
+        },
+        {
+          "number": 2,
+          "px": [
+            537,
+            482
+          ],
+          "printed_count": [
+            33,
+            23
+          ]
+        }
+      ],
+      "G": [
+        385,
+        455
+      ],
+      "spawn_to_S_m": 79.07,
+      "legs": [
+        {
+          "from": "S",
+          "to": "CP1",
+          "chord_m": 17.7
+        },
+        {
+          "from": "CP1",
+          "to": "CP2",
+          "chord_m": 22
+        },
+        {
+          "from": "CP2",
+          "to": "G",
+          "chord_m": 21.19
+        }
+      ],
+      "checkpoint_chord_sum_m": 60.89,
+      "count_order_consistent": true,
+      "note": "中央左右の水域が出現。"
+    },
+    {
+      "id": "M16-Y",
+      "url": "https://note.com/api/v2/attachments/download/4b6786a20948cbdf99fb26c44b219f06",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        123,
+        397
+      ],
+      "meters_per_pixel": 0.12773722627737227,
+      "S": [
+        723,
+        512
+      ],
+      "spawn_marker": [
+        270,
+        585
+      ],
+      "checkpoints": [
+        {
+          "number": 1,
+          "px": [
+            670,
+            620
+          ],
+          "printed_count": [
+            83,
+            73
+          ]
+        },
+        {
+          "number": 2,
+          "px": [
+            532,
+            484
+          ],
+          "printed_count": [
+            39,
+            31
+          ]
+        },
+        {
+          "number": 3,
+          "px": [
+            494,
+            365
+          ],
+          "printed_count": [
+            15,
+            9
+          ]
+        }
+      ],
+      "G": [
+        411,
+        365
+      ],
+      "spawn_to_S_m": 58.61,
+      "legs": [
+        {
+          "from": "S",
+          "to": "CP1",
+          "chord_m": 15.37
+        },
+        {
+          "from": "CP1",
+          "to": "CP2",
+          "chord_m": 24.75
+        },
+        {
+          "from": "CP2",
+          "to": "CP3",
+          "chord_m": 15.96
+        },
+        {
+          "from": "CP3",
+          "to": "G",
+          "chord_m": 10.6
+        }
+      ],
+      "checkpoint_chord_sum_m": 66.68,
+      "count_order_consistent": true,
+      "note": "陳列台とレールを区別。"
+    },
+    {
+      "id": "M09-Y",
+      "url": "https://note.com/api/v2/attachments/download/b99d36c4b96f1c8e04d0f3d17178be14",
+      "state": "timed",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        123,
+        349
+      ],
+      "meters_per_pixel": 0.15486725663716813,
+      "S": [
+        723,
+        512
+      ],
+      "spawn_marker": [
+        147,
+        469
+      ],
+      "checkpoints": [
+        {
+          "number": 1,
+          "px": [
+            634,
+            524
+          ],
+          "printed_count": [
+            84,
+            72
+          ]
+        },
+        {
+          "number": 2,
+          "px": [
+            539,
+            661
+          ],
+          "printed_count": [
+            42,
+            34
+          ]
+        },
+        {
+          "number": 3,
+          "px": [
+            395,
+            643
+          ],
+          "printed_count": [
+            12,
+            6
+          ]
+        }
+      ],
+      "G": [
+        395,
+        576
+      ],
+      "spawn_to_S_m": 89.45,
+      "legs": [
+        {
+          "from": "S",
+          "to": "CP1",
+          "chord_m": 13.91
+        },
+        {
+          "from": "CP1",
+          "to": "CP2",
+          "chord_m": 25.82
+        },
+        {
+          "from": "CP2",
+          "to": "CP3",
+          "chord_m": 22.47
+        },
+        {
+          "from": "CP3",
+          "to": "G",
+          "chord_m": 10.38
+        }
+      ],
+      "checkpoint_chord_sum_m": 72.58,
+      "count_order_consistent": true,
+      "note": "床0–7秒閉じるまで、7–30閉、30–37突出、37–60停止と図面表記。起点・現行未検証。"
+    },
+    {
+      "id": "M06-Y",
+      "url": "https://note.com/api/v2/attachments/download/3ef806de504029847dac83d2ca2e91ce",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        1030,
+        1305
+      ],
+      "meters_per_pixel": 0.12727272727272726,
+      "S": [
+        723,
+        512
+      ],
+      "spawn_marker": [
+        230,
+        703
+      ],
+      "checkpoints": [
+        {
+          "number": 1,
+          "px": [
+            806,
+            529
+          ],
+          "printed_count": [
+            90,
+            80
+          ]
+        },
+        {
+          "number": 2,
+          "px": [
+            784,
+            684
+          ],
+          "printed_count": [
+            61,
+            48
+          ]
+        },
+        {
+          "number": 3,
+          "px": [
+            530,
+            638
+          ],
+          "printed_count": [
+            16,
+            8
+          ]
+        }
+      ],
+      "G": [
+        514,
+        676
+      ],
+      "spawn_to_S_m": 67.29,
+      "legs": [
+        {
+          "from": "S",
+          "to": "CP1",
+          "chord_m": 10.78
+        },
+        {
+          "from": "CP1",
+          "to": "CP2",
+          "chord_m": 19.92
+        },
+        {
+          "from": "CP2",
+          "to": "CP3",
+          "chord_m": 32.85
+        },
+        {
+          "from": "CP3",
+          "to": "G",
+          "chord_m": 5.25
+        }
+      ],
+      "checkpoint_chord_sum_m": 68.81,
+      "count_order_consistent": true,
+      "note": "第2関門から第3関門で長い横移動。"
+    },
+    {
+      "id": "M07-Y",
+      "url": "https://note.com/api/v2/attachments/download/d60251b2f7c3830dbb0003ebd597db3f",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        123,
+        365
+      ],
+      "meters_per_pixel": 0.1446280991735537,
+      "S": [
+        723,
+        512
+      ],
+      "spawn_marker": [
+        155,
+        305
+      ],
+      "checkpoints": [
+        {
+          "number": 1,
+          "px": [
+            723,
+            394
+          ],
+          "printed_count": [
+            88,
+            78
+          ]
+        },
+        {
+          "number": 2,
+          "px": [
+            646,
+            321
+          ],
+          "printed_count": [
+            60,
+            47
+          ]
+        },
+        {
+          "number": 3,
+          "px": [
+            538,
+            273
+          ],
+          "printed_count": [
+            31,
+            19
+          ]
+        }
+      ],
+      "G": [
+        420,
+        318
+      ],
+      "spawn_to_S_m": 87.43,
+      "legs": [
+        {
+          "from": "S",
+          "to": "CP1",
+          "chord_m": 17.07
+        },
+        {
+          "from": "CP1",
+          "to": "CP2",
+          "chord_m": 15.35
+        },
+        {
+          "from": "CP2",
+          "to": "CP3",
+          "chord_m": 17.09
+        },
+        {
+          "from": "CP3",
+          "to": "G",
+          "chord_m": 18.26
+        }
+      ],
+      "checkpoint_chord_sum_m": 67.77,
+      "count_order_consistent": true,
+      "note": "屋上と段差、中央金網。"
+    },
+    {
+      "id": "M14-Y",
+      "url": "https://note.com/api/v2/attachments/download/441334c553feb0930345ce1a30a18582",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        934,
+        1202
+      ],
+      "meters_per_pixel": 0.13059701492537312,
+      "S": [
+        723,
+        512
+      ],
+      "spawn_marker": [
+        172,
+        799
+      ],
+      "checkpoints": [
+        {
+          "number": 1,
+          "px": [
+            655,
+            512
+          ],
+          "printed_count": [
+            92,
+            82
+          ]
+        },
+        {
+          "number": 2,
+          "px": [
+            585,
+            621
+          ],
+          "printed_count": [
+            58,
+            44
+          ]
+        },
+        {
+          "number": 3,
+          "px": [
+            469,
+            665
+          ],
+          "printed_count": [
+            20,
+            12
+          ]
+        }
+      ],
+      "G": [
+        378,
+        665
+      ],
+      "spawn_to_S_m": 81.14,
+      "legs": [
+        {
+          "from": "S",
+          "to": "CP1",
+          "chord_m": 8.88
+        },
+        {
+          "from": "CP1",
+          "to": "CP2",
+          "chord_m": 16.92
+        },
+        {
+          "from": "CP2",
+          "to": "CP3",
+          "chord_m": 16.2
+        },
+        {
+          "from": "CP3",
+          "to": "G",
+          "chord_m": 11.88
+        }
+      ],
+      "checkpoint_chord_sum_m": 53.89,
+      "count_order_consistent": true,
+      "note": "円形床の縁・外側関門。"
+    },
+    {
+      "id": "M18-Y",
+      "url": "https://note.com/api/v2/attachments/download/079eb5e34d1c5f8eb830d378096376f4",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        907,
+        1195
+      ],
+      "meters_per_pixel": 0.12152777777777778,
+      "S": [
+        723,
+        512
+      ],
+      "spawn_marker": [
+        85,
+        558
+      ],
+      "checkpoints": [
+        {
+          "number": 1,
+          "px": [
+            697,
+            595
+          ],
+          "printed_count": [
+            89,
+            79
+          ]
+        },
+        {
+          "number": 2,
+          "px": [
+            498,
+            594
+          ],
+          "printed_count": [
+            58,
+            48
+          ]
+        },
+        {
+          "number": 3,
+          "px": [
+            380,
+            456
+          ],
+          "printed_count": [
+            17,
+            9
+          ]
+        }
+      ],
+      "G": [
+        306,
+        456
+      ],
+      "spawn_to_S_m": 77.74,
+      "legs": [
+        {
+          "from": "S",
+          "to": "CP1",
+          "chord_m": 10.57
+        },
+        {
+          "from": "CP1",
+          "to": "CP2",
+          "chord_m": 24.18
+        },
+        {
+          "from": "CP2",
+          "to": "CP3",
+          "chord_m": 22.07
+        },
+        {
+          "from": "CP3",
+          "to": "G",
+          "chord_m": 8.99
+        }
+      ],
+      "checkpoint_chord_sum_m": 65.81,
+      "count_order_consistent": true,
+      "note": "マスト金網と外側通路。"
+    },
+    {
+      "id": "M21-Y",
+      "url": "https://note.com/api/v2/attachments/download/369ad189914b082c4993a628ec2f57fb",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        914,
+        1202
+      ],
+      "meters_per_pixel": 0.12152777777777778,
+      "S": [
+        723,
+        512
+      ],
+      "spawn_marker": [
+        145,
+        710
+      ],
+      "checkpoints": [
+        {
+          "number": 1,
+          "px": [
+            723,
+            604
+          ],
+          "printed_count": [
+            31,
+            23
+          ]
+        },
+        {
+          "number": 2,
+          "px": [
+            591,
+            632
+          ],
+          "printed_count": [
+            61,
+            49
+          ]
+        },
+        {
+          "number": 3,
+          "px": [
+            516,
+            718
+          ],
+          "printed_count": [
+            90,
+            78
+          ]
+        }
+      ],
+      "G": [
+        397,
+        777
+      ],
+      "spawn_to_S_m": 74.25,
+      "legs": [
+        {
+          "from": "S",
+          "to": "CP1",
+          "chord_m": 11.18
+        },
+        {
+          "from": "CP1",
+          "to": "CP2",
+          "chord_m": 16.4
+        },
+        {
+          "from": "CP2",
+          "to": "CP3",
+          "chord_m": 13.87
+        },
+        {
+          "from": "CP3",
+          "to": "G",
+          "chord_m": 16.14
+        }
+      ],
+      "checkpoint_chord_sum_m": 57.59,
+      "count_order_consistent": false,
+      "note": "第1/3関門カウントが進行順と逆。図面値のみ保持。"
+    },
+    {
+      "id": "M25-Y",
+      "url": "https://note.com/api/v2/attachments/download/6da8ec0101366465c7121edf12afba69",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        59,
+        388
+      ],
+      "meters_per_pixel": 0.10638297872340426,
+      "S": [
+        723,
+        512
+      ],
+      "spawn_marker": [
+        232,
+        476
+      ],
+      "checkpoints": [
+        {
+          "number": 1,
+          "px": [
+            696,
+            383
+          ],
+          "printed_count": [
+            86,
+            74
+          ]
+        },
+        {
+          "number": 2,
+          "px": [
+            609,
+            530
+          ],
+          "printed_count": [
+            51,
+            41
+          ]
+        },
+        {
+          "number": 3,
+          "px": [
+            520,
+            642
+          ],
+          "printed_count": [
+            19,
+            11
+          ]
+        }
+      ],
+      "G": [
+        436,
+        646
+      ],
+      "spawn_to_S_m": 52.37,
+      "legs": [
+        {
+          "from": "S",
+          "to": "CP1",
+          "chord_m": 14.02
+        },
+        {
+          "from": "CP1",
+          "to": "CP2",
+          "chord_m": 18.17
+        },
+        {
+          "from": "CP2",
+          "to": "CP3",
+          "chord_m": 15.22
+        },
+        {
+          "from": "CP3",
+          "to": "G",
+          "chord_m": 8.95
+        }
+      ],
+      "checkpoint_chord_sum_m": 56.36,
+      "count_order_consistent": true,
+      "note": "曲線と起伏のため弦長は経路長より短い。"
+    },
+    {
+      "id": "M22-Y",
+      "url": "https://note.com/api/v2/attachments/download/abaa02c6e285f053dec5564c2ae3f7c5",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        123,
+        419
+      ],
+      "meters_per_pixel": 0.11824324324324324,
+      "S": [
+        723,
+        512
+      ],
+      "spawn_marker": [
+        209,
+        324
+      ],
+      "checkpoints": [
+        {
+          "number": 1,
+          "px": [
+            607,
+            501
+          ],
+          "printed_count": [
+            90,
+            78
+          ]
+        },
+        {
+          "number": 2,
+          "px": [
+            741,
+            387
+          ],
+          "printed_count": [
+            50,
+            35
+          ]
+        },
+        {
+          "number": 3,
+          "px": [
+            609,
+            318
+          ],
+          "printed_count": [
+            17,
+            9
+          ]
+        }
+      ],
+      "G": [
+        499,
+        318
+      ],
+      "spawn_to_S_m": 64.71,
+      "legs": [
+        {
+          "from": "S",
+          "to": "CP1",
+          "chord_m": 13.78
+        },
+        {
+          "from": "CP1",
+          "to": "CP2",
+          "chord_m": 20.8
+        },
+        {
+          "from": "CP2",
+          "to": "CP3",
+          "chord_m": 17.61
+        },
+        {
+          "from": "CP3",
+          "to": "G",
+          "chord_m": 13.01
+        }
+      ],
+      "checkpoint_chord_sum_m": 65.2,
+      "count_order_consistent": true,
+      "note": "金網と回り込む進行線。"
+    },
+    {
+      "id": "M23-Y",
+      "url": "https://note.com/api/v2/attachments/download/47677b4f6dde2ba9bbf3603bcd35c3f7",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        927,
+        1198
+      ],
+      "meters_per_pixel": 0.12915129151291513,
+      "S": [
+        723,
+        512
+      ],
+      "spawn_marker": [
+        196,
+        544
+      ],
+      "checkpoints": [
+        {
+          "number": 1,
+          "px": [
+            674,
+            670
+          ],
+          "printed_count": [
+            78,
+            63
+          ]
+        },
+        {
+          "number": 2,
+          "px": [
+            510,
+            433
+          ],
+          "printed_count": [
+            28,
+            18
+          ]
+        }
+      ],
+      "G": [
+        401,
+        522
+      ],
+      "spawn_to_S_m": 68.19,
+      "legs": [
+        {
+          "from": "S",
+          "to": "CP1",
+          "chord_m": 21.36
+        },
+        {
+          "from": "CP1",
+          "to": "CP2",
+          "chord_m": 37.22
+        },
+        {
+          "from": "CP2",
+          "to": "G",
+          "chord_m": 18.17
+        }
+      ],
+      "checkpoint_chord_sum_m": 76.76,
+      "count_order_consistent": true,
+      "note": "2関門。長い折れ線。"
+    },
+    {
+      "id": "M13-Y",
+      "url": "https://note.com/api/v2/attachments/download/5b0d476041a3f9f904a296283ff3288c",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        1045,
+        1323
+      ],
+      "meters_per_pixel": 0.12589928057553956,
+      "S": [
+        723,
+        512
+      ],
+      "spawn_marker": [
+        194,
+        683
+      ],
+      "checkpoints": [
+        {
+          "number": 1,
+          "px": [
+            665,
+            619
+          ],
+          "printed_count": [
+            84,
+            74
+          ]
+        },
+        {
+          "number": 2,
+          "px": [
+            628,
+            697
+          ],
+          "printed_count": [
+            59,
+            50
+          ]
+        },
+        {
+          "number": 3,
+          "px": [
+            542,
+            444
+          ],
+          "printed_count": [
+            17,
+            9
+          ]
+        }
+      ],
+      "G": [
+        477,
+        444
+      ],
+      "spawn_to_S_m": 69.99,
+      "legs": [
+        {
+          "from": "S",
+          "to": "CP1",
+          "chord_m": 15.32
+        },
+        {
+          "from": "CP1",
+          "to": "CP2",
+          "chord_m": 10.87
+        },
+        {
+          "from": "CP2",
+          "to": "CP3",
+          "chord_m": 33.64
+        },
+        {
+          "from": "CP3",
+          "to": "G",
+          "chord_m": 8.18
+        }
+      ],
+      "checkpoint_chord_sum_m": 68.02,
+      "count_order_consistent": true,
+      "note": "中央斜面と層差。"
+    },
+    {
+      "id": "M20-Y",
+      "url": "https://note.com/api/v2/attachments/download/a399ab05494405b7b71d1da08f3a7a2d",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        1054,
+        1323
+      ],
+      "meters_per_pixel": 0.13011152416356878,
+      "S": [
+        723,
+        512
+      ],
+      "spawn_marker": [
+        149,
+        640
+      ],
+      "checkpoints": [
+        {
+          "number": 1,
+          "px": [
+            702,
+            596
+          ],
+          "printed_count": [
+            88,
+            73
+          ]
+        },
+        {
+          "number": 2,
+          "px": [
+            567,
+            715
+          ],
+          "printed_count": [
+            41,
+            29
+          ]
+        }
+      ],
+      "G": [
+        400,
+        607
+      ],
+      "spawn_to_S_m": 76.52,
+      "legs": [
+        {
+          "from": "S",
+          "to": "CP1",
+          "chord_m": 11.27
+        },
+        {
+          "from": "CP1",
+          "to": "CP2",
+          "chord_m": 23.42
+        },
+        {
+          "from": "CP2",
+          "to": "G",
+          "chord_m": 25.88
+        }
+      ],
+      "checkpoint_chord_sum_m": 60.56,
+      "count_order_consistent": true,
+      "note": "EV4箇所、水域を跨ぐヤグラ。"
+    },
+    {
+      "id": "M19-Y",
+      "url": "https://note.com/api/v2/attachments/download/3185aacac3d09d2f93f430fcc5da8185",
+      "state": "lift1",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        1081,
+        1320
+      ],
+      "meters_per_pixel": 0.14644351464435146,
+      "S": [
+        723,
+        512
+      ],
+      "spawn_marker": [
+        254,
+        813
+      ],
+      "checkpoints": [
+        {
+          "number": 1,
+          "px": [
+            665,
+            481
+          ],
+          "printed_count": [
+            91,
+            77
+          ]
+        },
+        {
+          "number": 2,
+          "px": [
+            499,
+            545
+          ],
+          "printed_count": [
+            49,
+            37
+          ]
+        },
+        {
+          "number": 3,
+          "px": [
+            372,
+            545
+          ],
+          "printed_count": [
+            24,
+            14
+          ]
+        }
+      ],
+      "G": [
+        351,
+        653
+      ],
+      "spawn_to_S_m": 81.61,
+      "legs": [
+        {
+          "from": "S",
+          "to": "CP1",
+          "chord_m": 9.63
+        },
+        {
+          "from": "CP1",
+          "to": "CP2",
+          "chord_m": 26.05
+        },
+        {
+          "from": "CP2",
+          "to": "CP3",
+          "chord_m": 18.6
+        },
+        {
+          "from": "CP3",
+          "to": "G",
+          "chord_m": 16.11
+        }
+      ],
+      "checkpoint_chord_sum_m": 70.4,
+      "count_order_consistent": true,
+      "note": "中央側水色。"
+    },
+    {
+      "id": "M19-Y",
+      "url": "https://note.com/api/v2/attachments/download/086b2953d4a99deb2fbc96f2c6afe7d5",
+      "state": "lift2",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        1081,
+        1320
+      ],
+      "meters_per_pixel": 0.14644351464435146,
+      "S": [
+        723,
+        512
+      ],
+      "spawn_marker": [
+        254,
+        813
+      ],
+      "checkpoints": [
+        {
+          "number": 1,
+          "px": [
+            665,
+            481
+          ],
+          "printed_count": [
+            91,
+            77
+          ]
+        },
+        {
+          "number": 2,
+          "px": [
+            499,
+            545
+          ],
+          "printed_count": [
+            49,
+            37
+          ]
+        },
+        {
+          "number": 3,
+          "px": [
+            372,
+            545
+          ],
+          "printed_count": [
+            24,
+            14
+          ]
+        }
+      ],
+      "G": [
+        351,
+        653
+      ],
+      "spawn_to_S_m": 81.61,
+      "legs": [
+        {
+          "from": "S",
+          "to": "CP1",
+          "chord_m": 9.63
+        },
+        {
+          "from": "CP1",
+          "to": "CP2",
+          "chord_m": 26.05
+        },
+        {
+          "from": "CP2",
+          "to": "CP3",
+          "chord_m": 18.6
+        },
+        {
+          "from": "CP3",
+          "to": "G",
+          "chord_m": 16.11
+        }
+      ],
+      "checkpoint_chord_sum_m": 70.4,
+      "count_order_consistent": true,
+      "note": "外側灰色リフト表示。"
+    },
+    {
+      "id": "M11-Y",
+      "url": "https://note.com/api/v2/attachments/download/6a6d0893edf9e52ee942d295b47d0619",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        1095,
+        1392
+      ],
+      "meters_per_pixel": 0.11784511784511785,
+      "S": [
+        723,
+        196
+      ],
+      "spawn_marker": [
+        411,
+        832
+      ],
+      "checkpoints": [
+        {
+          "number": 1,
+          "px": [
+            615,
+            196
+          ],
+          "printed_count": [
+            88,
+            76
+          ]
+        },
+        {
+          "number": 2,
+          "px": [
+            437,
+            311
+          ],
+          "printed_count": [
+            50,
+            38
+          ]
+        },
+        {
+          "number": 3,
+          "px": [
+            462,
+            498
+          ],
+          "printed_count": [
+            18,
+            9
+          ]
+        }
+      ],
+      "G": [
+        462,
+        583
+      ],
+      "spawn_to_S_m": 83.48,
+      "legs": [
+        {
+          "from": "S",
+          "to": "CP1",
+          "chord_m": 12.73
+        },
+        {
+          "from": "CP1",
+          "to": "CP2",
+          "chord_m": 24.97
+        },
+        {
+          "from": "CP2",
+          "to": "CP3",
+          "chord_m": 22.23
+        },
+        {
+          "from": "CP3",
+          "to": "G",
+          "chord_m": 10.02
+        }
+      ],
+      "checkpoint_chord_sum_m": 69.95,
+      "count_order_consistent": true,
+      "note": "左右対称。移動床・長い中央斜面。"
+    },
+    {
+      "id": "M12-Y",
+      "url": "https://note.com/api/v2/attachments/download/f5cd573c5ee6218ac2732d575413635d",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        1054,
+        1258
+      ],
+      "meters_per_pixel": 0.1715686274509804,
+      "S": [
+        723,
+        512
+      ],
+      "spawn_marker": [
+        98,
+        606
+      ],
+      "checkpoints": [
+        {
+          "number": 1,
+          "px": [
+            662,
+            437
+          ],
+          "printed_count": [
+            81,
+            66
+          ]
+        },
+        {
+          "number": 2,
+          "px": [
+            428,
+            449
+          ],
+          "printed_count": [
+            37,
+            27
+          ]
+        }
+      ],
+      "G": [
+        372,
+        607
+      ],
+      "spawn_to_S_m": 108.44,
+      "legs": [
+        {
+          "from": "S",
+          "to": "CP1",
+          "chord_m": 16.59
+        },
+        {
+          "from": "CP1",
+          "to": "CP2",
+          "chord_m": 40.2
+        },
+        {
+          "from": "CP2",
+          "to": "G",
+          "chord_m": 28.76
+        }
+      ],
+      "checkpoint_chord_sum_m": 85.55,
+      "count_order_consistent": true,
+      "note": "2関門。水面囲いと折れ線。"
+    }
+  ]
+}
