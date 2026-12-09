@@ -5,7 +5,15 @@
 ## 使用ブキ（現行）
 エクスプロッシャー無印（暫定）・スクリュースロッシャーネオの2ブキ。キャンピングシェルターは敵/味方対策のみ。[詳細と履歴の扱い](knowledge/weapon-scope.md)。
 
-## 全710規則の個別外部照合完了 v29（最新補遺）
+## 統合実戦教科書 v30（現行）
+- **[実戦用攻略教科書 v30](knowledge/field-handbook-v30.md)**
+- [735原文・65クラスタ・25判断原理の統合台帳](research/operational-integration-v30.json)
+- [36競合・誤用防止の条件](research/decision-conflicts-v30.json)
+- [統合報告・根拠不足の採否・範囲](research/integration-review-v30.md)
+
+v21〜v29の修正を本体に反映。根拠不足114件の採否を個別記録（仮説86、条件への修正22、対象外6）。旧休止25＋追加自操作除外10、残700件は対象・限定参照（うち21限定、7既存ビーコン対策）。歴史上の外部照合710/710を維持。65クラスタ→25原理は編集上の統合であり全意味同値性の証明ではない。実戦効果未実証、E3=0、射線0/400・移動0/600・目的地点0/200。
+
+## 全710規則の個別外部照合完了 v29（履歴）
 - [全735 IDの統合根拠索引](research/rule-evidence-consolidated-v29.json)
 - [v28 A/B群118件](research/rule-evidence-audit-v28.json)・[v29 C群79件](research/rule-evidence-audit-v29.json)
 - [全体結果・修正事項・残工程](research/evidence-review-v28-v29.md)
@@ -66,8 +74,8 @@ v20の40 IDに新規54 IDの部分照合を追加、累計94/710・残616・自�
 
 公開本文10限定照合、曲射20方向の既存モデルの再選別、全1200 IDの地形別束ね。実効射線0/400・移動0/600・目的地点0/200、映像E3=0。実戦用教科書本体はv18。
 
-## 実戦用教科書・意味統合 v18
-- **[実戦用教科書：5問で一手を決める](knowledge/field-handbook-v18.md)**
+## 実戦用教科書・意味統合 v18（履歴、v30を優先）
+- [旧実戦用教科書：5問で一手を決める](knowledge/field-handbook-v18.md)
 - [65クラスタ→10判断体系の索引](research/semantic-cluster-index-v18.json)
 - [735規則の原文・個別注記対応 A75](research/semantic-rule-index-v18-a.json) / [B150](research/semantic-rule-index-v18-b.json) / [C220](research/semantic-rule-index-v18-c.json) / [D76](research/semantic-rule-index-v18-d.json) / [E92](research/semantic-rule-index-v18-e.json) / [F122](research/semantic-rule-index-v18-f.json)
 - [24判断競合・観測条件・解決・例外](research/decision-conflicts-v18.json)
