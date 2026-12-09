@@ -1,0 +1,1654 @@
+{
+  "version": 27,
+  "date": "2026-12-09",
+  "scope": "F群の未照合全72件の個別外部照合。支持確定・実測ではない。",
+  "baseBlobs": {
+    "research/semantic-rule-index-v18-f.json": "46932bd0b275dceeb533be57221ba7613a1d87e9",
+    "research/rule-evidence-index-v20.json": "6211d2a4499c5372530559e217825d918310a89a",
+    "research/rule-evidence-audit-v21.json": "2b2d1cd5b254af558c562de2a99fe077f4b256e5",
+    "research/rule-evidence-audit-v22.json": "3fdb4b022bfd247989d96670fd2f6d0a02a5ac28",
+    "research/rule-evidence-audit-v23.json": "eed8a11babb1c3e96ddf7138e6b5e24545c2e09d",
+    "research/rule-evidence-audit-v24.json": "7bf5a62dd04df2828384d095e7d031a83a6c4947",
+    "research/rule-evidence-audit-v25.json": "a2451a4839d26904a31378052db4f21a2787cedd",
+    "research/rule-evidence-audit-v26.json": "70eae8ee56e6dd36785bdc994e378d9202f50e1c"
+  },
+  "sources": {
+    "N": [
+      "https://www.nintendo.com/jp/topics/article/11936118-ea99-4bb7-b960-1cba7ef311a5",
+      "323–357行、4ルールの公式掲載攻略。役割例は固定規則ではない"
+    ],
+    "Z": [
+      "https://splatoonwiki.org/wiki/Splat_Zones",
+      "50–73行、全エリア確保・停止・ペナルティ・延長。旧作の中立化閾値を3へ流用しない"
+    ],
+    "T": [
+      "https://splatoonwiki.org/wiki/Tower_Control",
+      "41,58–62,77–88,100–101行、乗車・関門・延長。シリーズ差に注意"
+    ],
+    "H": [
+      "https://splatoonwiki.org/wiki/Rainmaker",
+      "59,66–76行、関門・バリア・保持タイマー・後退制約"
+    ],
+    "C": [
+      "https://splatoonwiki.org/wiki/Clam_Blitz",
+      "33–55,98–117行、8個・受渡し・開門・追加得点・延長"
+    ],
+    "O": [
+      "https://splatoonwiki.org/wiki/Overtime",
+      "18–68行、ルールごとの延長終了。無得点アサリの5分記述は矛盾のため不採用"
+    ],
+    "U": [
+      "https://en-americas-support.nintendo.com/app/answers/detail/a_id/61257/~/splatoon-3-update-history",
+      "検索取得のVer3.0.0無得点時3分延長の公式修正記述"
+    ],
+    "E": [
+      "https://splatoonwiki.org/wiki/Competitive:Explosher",
+      "69–107行、3節の曲射・貫通・爆風・近接弱点。全地形で届くという一般化は採用しない"
+    ],
+    "S": [
+      "https://splatoonwiki.org/wiki/Competitive:Sloshing_Machine_Neo",
+      "101–138行、3節の射程・センサー・ウルショ。旧インク値9.2%を採用しない"
+    ],
+    "P": [
+      "https://splatoonwiki.org/wiki/Point_Sensor",
+      "18–21,233–236行、味方へのマーク共有、有限追跡・消費"
+    ],
+    "I": [
+      "https://splatoonwiki.org/wiki/Ink_Storm",
+      "20–23行、投擲方向への雲移動。実際の退避方向は未確認"
+    ],
+    "K": [
+      "https://splatoonwiki.org/wiki/Trizooka",
+      "20,51–64行、3発・曲線弾道・発動中イカ移動"
+    ],
+    "M": [
+      "https://splatoonwiki.org/wiki/Map",
+      "20–22行、条件付き敵表示。通常視界と確認コストは別"
+    ],
+    "D": [
+      "https://splatoonwiki.org/wiki/Damage",
+      "14行以降、ダメージ・回復機構。現行の正確な回復時間は未確定"
+    ]
+  },
+  "counts": {
+    "newReviewed": 72,
+    "partial": 55,
+    "mechanism": 11,
+    "insufficient": 6,
+    "cumulativeReviewed": 513,
+    "unreviewed": 197,
+    "archived": 25,
+    "E3": 0
+  },
+  "records": [
+    {
+      "id": "G38",
+      "cluster": "F01",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 77,
+        "fields": [
+          "人数有利だが味方がオブジェクトを触れない",
+          "自分が触るか、先に障害を除く",
+          "担当が確定したら前方援護"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "各ルールの直接関与と援護の分担を支持。エリアには乗車・保持担当と同じ意味の触る操作はない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "Z01",
+      "cluster": "F01",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 109,
+        "fields": [
+          "初動、味方の中央到達前",
+          "中央への移動路・遮蔽から敵接近路へ牽制",
+          "味方到達・敵接近"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "塗り担当と前方担当の役割例。到達前の具体的牽制地点は未測定。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "Z02",
+      "cluster": "F01",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 110,
+        "fields": [
+          "エリア未確保、敵の塗り担当が射程内",
+          "塗り担当を攻撃し味方と確保",
+          "敵が離脱したら塗る"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "相手を止める役と塗り役。塗り担当への攻撃が直接塗りより優先かは期限依存。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "Z03",
+      "cluster": "F01",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 111,
+        "fields": [
+          "エリア未確保、敵が離れ安全に確保可能",
+          "エリアを塗る",
+          "確保・敵接近"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "Z"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "塗りによる確保とカウント進行。敵がいないことだけでは遠隔攻撃を否定できない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "Z04",
+      "cluster": "F01",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 112,
+        "fields": [
+          "エリア確保済みで味方が前にいる",
+          "敵の塗り・進入位置に射程を届かせる",
+          "前衛デス・敵SP"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "前方で相手を止める役割。エリア塗りに届く敵の範囲は地形別。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "Z05",
+      "cluster": "F01",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 113,
+        "fields": [
+          "エリア確保済みだが誰も塗り返しを見ていない",
+          "エリアと侵入口の双方に干渉できる場所へ",
+          "担当確定"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "Z"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "確保維持と侵入阻止を分担する方針。一人が両方へ間に合うかは未測定。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "Z06",
+      "cluster": "F01",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 114,
+        "fields": [
+          "敵の塗り返しが始まったが安全に対処可",
+          "塗り担当攻撃または塗り維持",
+          "敵の攻撃が届く"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "Z"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "塗り維持と敵への攻撃を区別。中立化と敵確保は別の状態。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "Z07",
+      "cluster": "F01",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 115,
+        "fields": [
+          "敵確保、即KOなし、前衛が手前にいる",
+          "手前の敵処理とSP準備",
+          "味方合流"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "Z"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "ゲーム内案内の合流推奨。手前処理とSP蓄積の優先順位は独自。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "Z08",
+      "cluster": "F01",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 116,
+        "fields": [
+          "敵のカウントが危険、確保は困難でも中立化できる",
+          "安全に間に合う塗り・SPで一時停止",
+          "停止後に盤面回復"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "Z",
+        "O"
+      ],
+      "relation": "MECHANISM_ONLY",
+      "note": "全エリアのうち一つを失えばカウント停止。停止を勝利確定や再確保と混同しない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "Z09",
+      "cluster": "F01",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 117,
+        "fields": [
+          "敵SPで塗りが失われるが敵位置は遠い",
+          "SP返しと再確保可能性を比較",
+          "敵接近・SP終了"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "Z"
+      ],
+      "relation": "INSUFFICIENT_DIRECT_SUPPORT",
+      "note": "塗り状態の機構は確認。SP返しと再確保の優劣には個別SP・残時間の資料が必要。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "Z10",
+      "cluster": "F01",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 118,
+        "fields": [
+          "延長で自軍が確保維持を要する",
+          "エリア塗り・敵塗り妨害最優先",
+          "勝敗確定"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "Z",
+        "O"
+      ],
+      "relation": "MECHANISM_ONLY",
+      "note": "劣勢側の延長継続条件と終了条件。中立化後の猶予があり常に即終了ではない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B02-RULE-001",
+      "cluster": "F01",
+      "original": {
+        "file": "knowledge/common-v3-b02.md",
+        "blob": "611f5fd35f783a083cb204a5ff5a37b723576294",
+        "line": 66,
+        "fields": [
+          "エリアを塗れるがすぐに敵が塗り返せる",
+          "一時停止に必要か、保持できる盤面を作るべきかを期限で選択",
+          "リード更新直前は停止を優先"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "Z",
+        "O"
+      ],
+      "relation": "MECHANISM_ONLY",
+      "note": "一時中立化と確保の区別。逆転時刻はペナルティと現在カウントも含める。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B02-RULE-002",
+      "cluster": "F01",
+      "original": {
+        "file": "knowledge/common-v3-b02.md",
+        "blob": "611f5fd35f783a083cb204a5ff5a37b723576294",
+        "line": 67,
+        "fields": [
+          "エリアを確保し敵の復帰が始まる",
+          "敵がエリアへ直接塗りを届かせる位置を基準に抑えを設定",
+          "側面・遠距離SPで触られれば配置変更"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "E"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "前方防衛と曲射の制圧。遠隔塗り可能地点を全て把握したとはしない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "T01",
+      "cluster": "F02",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 119,
+        "fields": [
+          "中立で敵の射線が通る",
+          "先にヤグラと周辺の敵を攻撃",
+          "安全に乗れる"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "T"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "乗車者の被攻撃リスクと周辺の援護。先に全敵を倒す必要はない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "T02",
+      "cluster": "F02",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 120,
+        "fields": [
+          "味方に乗り手がなくヤグラを進められる",
+          "自分が乗る（前方制圧の価値と比較）",
+          "別の味方が担当・危険"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "T"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "乗車で前進する機構と長射程乗車の推奨例。自分が常に乗るべきとはしない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "T03",
+      "cluster": "F02",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 121,
+        "fields": [
+          "味方が乗り、次の経路に敵高台",
+          "高台へ曲射・SP、前方を制圧",
+          "ヤグラ進行・敵移動"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "E"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "攻撃位置への先回りと曲射による支援。高台への実効射線は別確認。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "T04",
+      "cluster": "F02",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 122,
+        "fields": [
+          "関門で停止中、乗り手が生存",
+          "関門の敵射線・侵入経路を妨害",
+          "突破・乗り手デス"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "T",
+        "N"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "関門で停止する機構と乗員援護。既突破関門は同じ停止条件ではない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "T05",
+      "cluster": "F02",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 123,
+        "fields": [
+          "敵ヤグラが接近、護衛が手前にいる",
+          "間に合うなら手前護衛排除、遅いなら乗り手優先",
+          "ヤグラ停止"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "T"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "乗員防護と進行停止の機構。護衛排除が間に合うかはカウント期限で比較。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "T06",
+      "cluster": "F02",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 124,
+        "fields": [
+          "敵ヤグラの乗り手だけ狙える",
+          "遮蔽から乗り手を攻撃",
+          "降車・停止"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "T",
+        "E"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "乗員を排除する目的と壁縁への爆風例。停止・中立・奪還を区別。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "T07",
+      "cluster": "F02",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 125,
+        "fields": [
+          "敵ヤグラ停止、護衛が残る",
+          "護衛を処理し奪還",
+          "安全な乗車"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "T",
+        "N"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "敵の乗車を止め味方が乗る機構。奪還前に護衛全員排除は必須ではない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "T08",
+      "cluster": "F02",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 126,
+        "fields": [
+          "味方ヤグラが自分の射程外へ進む",
+          "次の遮蔽・高台へ先回り",
+          "新しい交戦位置確保"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "相手の攻撃位置への先回りを支持。次の遮蔽への移動が間に合うかは地形別。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "T09",
+      "cluster": "F02",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 127,
+        "fields": [
+          "乗車中に敵SP直撃の危険",
+          "降車・遮蔽・SPを比較。ただし即勝利なら継続も候補",
+          "危険終了"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "T",
+        "O"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "乗車中の退避判断とKO・延長。降車が即中立化とは限らない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "T10",
+      "cluster": "F02",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 128,
+        "fields": [
+          "延長、敵ヤグラを止めると勝利条件が成立",
+          "停止を優先しルール仕様に沿って確保・維持",
+          "勝敗確定"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "T",
+        "O"
+      ],
+      "relation": "MECHANISM_ONLY",
+      "note": "劣勢側の支配喪失・優勢側の奪取・逆転で延長終了。無人5秒を確認し単なる停止と分離。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B02-RULE-003",
+      "cluster": "F02",
+      "original": {
+        "file": "knowledge/common-v3-b02.md",
+        "blob": "611f5fd35f783a083cb204a5ff5a37b723576294",
+        "line": 68,
+        "fields": [
+          "ヤグラの次の関門に味方が先着",
+          "乗る人数を増やす利益と前方の敵を抑える利益を比較",
+          "敵の攻撃が重なれば降りる"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "T"
+      ],
+      "relation": "MECHANISM_ONLY",
+      "note": "複数乗車による通常区間の加速と関門短縮を混同しない。3での数値・実測は別途確認。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B02-RULE-004",
+      "cluster": "F02",
+      "original": {
+        "file": "knowledge/common-v3-b02.md",
+        "blob": "611f5fd35f783a083cb204a5ff5a37b723576294",
+        "line": 69,
+        "fields": [
+          "ヤグラに乗っている味方が攻撃される",
+          "乗員を倒す敵の射線とヤグラ前の侵入経路を見て護衛対象を選択",
+          "乗員死亡で乗り直すか停止を優先"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "T"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "乗員への援護・攻撃地点の先回り。乗員死亡後に誰が乗るかは盤面次第。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "H01",
+      "cluster": "F03",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 129,
+        "fields": [
+          "初動、割り勝てる編成・位置",
+          "安全距離からバリアへ射撃",
+          "敵優勢・バリア爆発危険"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "H"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "バリアを早く割る利点と敵側爆発の危険。編成ごとの割り速度は未測定。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "H02",
+      "cluster": "F03",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 130,
+        "fields": [
+          "割り負けそう、逃げ道がある",
+          "爆発範囲外へ退避し敵の取得を迎撃",
+          "爆発終了"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "H"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "敵側バリア爆発で範囲内の味方が倒される機構。爆発後の迎撃位置は個別。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "H03",
+      "cluster": "F03",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 131,
+        "fields": [
+          "自軍が割り、進路安全、持ち手なし",
+          "ホコを持つか、味方の取得を即確認",
+          "持ち手確定"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "H"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "割れた後はどちらも取得できる。自軍が割ったことは確保を保証しない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "H04",
+      "cluster": "F03",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 132,
+        "fields": [
+          "味方ホコ持ち、進路に敵がいる",
+          "先行して足場・敵射線・高台を処理",
+          "ホコが進路変更"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "H"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "保持者が通常ブキを使えなくなるため進路支援が有用。先行して全敵を処理する必要はない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "H05",
+      "cluster": "F03",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 133,
+        "fields": [
+          "味方ホコ持ち、進路に敵なし",
+          "最短で安全な経路を開き、横から護衛",
+          "敵復帰・関門到達"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "H"
+      ],
+      "relation": "INSUFFICIENT_DIRECT_SUPPORT",
+      "note": "運搬と護衛の一般論。最短安全経路・横護衛の優位性は未測定。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "H06",
+      "cluster": "F03",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 134,
+        "fields": [
+          "味方ホコが孤立し自分が遠い",
+          "援護可能な位置へ移動",
+          "到達前にホコが落ちたら回収判断"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "H"
+      ],
+      "relation": "INSUFFICIENT_DIRECT_SUPPORT",
+      "note": "保持者の単独制約は確認。援護位置・回収判断の具体比較は未検証。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "H07",
+      "cluster": "F03",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 135,
+        "fields": [
+          "敵ホコが進行、逆転まで猶予短い",
+          "ホコ持ちを止める最短射線へ",
+          "ホコ停止"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "H",
+        "O"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "敵保持者を倒すことが延長終了条件になる場合。関門の自動置き直しとは区別。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "H08",
+      "cluster": "F03",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 136,
+        "fields": [
+          "敵ホコに護衛、猶予が十分",
+          "護衛を削るかホコと護衛を同時に攻撃",
+          "ホコが急進したら直接阻止"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "H",
+        "E"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "範囲攻撃で複数敵への作用が可能。護衛と保持者への同時命中は地形・位置依存。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "H09",
+      "cluster": "F03",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 137,
+        "fields": [
+          "敵ホコ落下、手前に敵残存",
+          "バリアを不用意に割らず敵と位置を確認",
+          "安全に割れる・敵が割り始める"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "H"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "バリア爆発とどちらのチームも取得可能な機構。割らないことの利益は相手の行動次第。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "H10",
+      "cluster": "F03",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 138,
+        "fields": [
+          "リード終盤、ホコを持つと維持に有利な局面",
+          "タイマー・進行可能性・敵奪取リスクを見て時間管理",
+          "持ち続ける危険・逆転機会"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "H"
+      ],
+      "relation": "MECHANISM_ONLY",
+      "note": "保持60秒・後退や禁止区域でタイマー加速。保持による時間稼ぎは安全を保証しない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "H11",
+      "cluster": "F03",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 139,
+        "fields": [
+          "ホコ持ちで進路に敵がいる",
+          "味方の援護を待つか安全なホコショットで牽制",
+          "進路開放・敵迫る"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "H"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "ホコショットと保持者の攻撃制約。牽制による前進可能時間は未測定。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "H12",
+      "cluster": "F03",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 140,
+        "fields": [
+          "関門・ゴール直前で一瞬の進行機会",
+          "進行で得られるカウントとデス後の危険を比較し進む",
+          "停止・到達"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "H",
+        "O"
+      ],
+      "relation": "MECHANISM_ONLY",
+      "note": "関門通過後バリア再形成、逆転・KOの終了条件。関門到達を最終ゴールと混同しない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B02-RULE-005",
+      "cluster": "F03",
+      "original": {
+        "file": "knowledge/common-v3-b02.md",
+        "blob": "611f5fd35f783a083cb204a5ff5a37b723576294",
+        "line": 70,
+        "fields": [
+          "ホコを持つ前に二経路が開く",
+          "ゴール距離ではなく次の必要カウントへの到達時間と敵の守備配置を比較",
+          "敵が経路を塞げば切替"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "H"
+      ],
+      "relation": "INSUFFICIENT_DIRECT_SUPPORT",
+      "note": "経路と関門の機構は確認。次カウントへの最短到達時間は地形別実測が必要。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B02-RULE-006",
+      "cluster": "F03",
+      "original": {
+        "file": "knowledge/common-v3-b02.md",
+        "blob": "611f5fd35f783a083cb204a5ff5a37b723576294",
+        "line": 71,
+        "fields": [
+          "ホコの大幅進行は難しいが僅差で逆転できる",
+          "逆転地点までの短い安全な経路を候補にし、KO目的と区別",
+          "進行後は防衛しやすい状況を考慮"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "H",
+        "O"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "最遠到達カウントで勝敗を決める機構。逆転とKO目的を区別、延長中の逆転は即終了。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B02-RULE-007",
+      "cluster": "F03",
+      "original": {
+        "file": "knowledge/common-v3-b02.md",
+        "blob": "611f5fd35f783a083cb204a5ff5a37b723576294",
+        "line": 72,
+        "fields": [
+          "ホコ進行先の敵が一人だけ見える",
+          "その敵だけでなく復帰者が合流する地点を先に監視",
+          "ホコ持ちが止まれば援護再配置"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "H"
+      ],
+      "relation": "INSUFFICIENT_DIRECT_SUPPORT",
+      "note": "運搬中の防衛機構のみ。復帰者の合流地点を優先する根拠は不足。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B02-RULE-008",
+      "cluster": "F03",
+      "original": {
+        "file": "knowledge/common-v3-b02.md",
+        "blob": "611f5fd35f783a083cb204a5ff5a37b723576294",
+        "line": 73,
+        "fields": [
+          "敵ホコの進行が止まっている",
+          "ホコの直接処理と周囲の護衛を分断する手段を比較し、必要な阻止地点を維持",
+          "敵が進み始めたら期限更新"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "H",
+        "O"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "保持者停止と排除・奪取の違い。護衛分断の有効性は未検証。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "C01",
+      "cluster": "F04",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 141,
+        "fields": [
+          "初動、中央戦闘前に近くにアサリ",
+          "移動経路上のアサリを回収、中央到達を遅らせすぎない",
+          "交戦開始"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "C",
+        "N"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "初期アサリ配置と回収の機構。中央先着の遅延許容量は未測定。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "C02",
+      "cluster": "F04",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 142,
+        "fields": [
+          "味方がガチアサリ作成可能、自分が補助できる",
+          "必要分を渡すか回収して自分が持つ",
+          "作成、敵接近"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "C",
+        "N"
+      ],
+      "relation": "MECHANISM_ONLY",
+      "note": "8個で生成・投げ渡し可能、既にガチアサリを持つ人は通常アサリ回収不可。最適担当は別。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "C04",
+      "cluster": "F04",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 144,
+        "fields": [
+          "ガチアサリ持ち、ゴールへ安全に届く",
+          "投入",
+          "投入後は追加得点・防衛"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "C",
+        "N"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "開門のためガチアサリを投げる機構。即逆転・KOでは追加投入不要。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "C05",
+      "cluster": "F04",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 145,
+        "fields": [
+          "味方がガチアサリ持ち、ゴール経路が開く",
+          "持ち手の前方・側面を守る",
+          "得点・持ち手デス"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "アサリ所持者への道塗り・敵排除による支援に対応。横護衛は地形依存。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "C06",
+      "cluster": "F04",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 146,
+        "fields": [
+          "敵ゴールが開いている、追加アサリを所持",
+          "安全に投入し得点を伸ばす",
+          "閉じる・敵接近"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "C"
+      ],
+      "relation": "MECHANISM_ONLY",
+      "note": "開門中の追加投入が可能。投入種別で得点・開門タイマーへの作用が異なる。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "C07",
+      "cluster": "F04",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 147,
+        "fields": [
+          "敵ゴールが開いているが自分はアサリなし",
+          "近い回収か味方の投入経路防衛を比較",
+          "ゴール閉鎖"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "C",
+        "N"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "回収と味方経路支援の候補。ゴール閉鎖前に回収・投入が間に合うか未測定。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "C08",
+      "cluster": "F04",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 148,
+        "fields": [
+          "敵ガチアサリ持ちが接近",
+          "ゴールへの進行経路を塞ぎ、持ち手と護衛へ干渉",
+          "脅威消失"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "C"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "敵所持数とゴール防衛に対応。ガチアサリ所持者を倒しても落下物が残り得る。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "C09",
+      "cluster": "F04",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 149,
+        "fields": [
+          "自軍ゴールが開き追加得点の危険",
+          "追加アサリ持ちと投入地点を優先して妨害",
+          "ゴール閉鎖・敵排除"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "C",
+        "N"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "開門中の追加得点阻止。保持者が投げたアサリの着弾を攻撃で必ず止められるとはしない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "C10",
+      "cluster": "F04",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 150,
+        "fields": [
+          "リード終盤で敵がガチアサリを作れそう",
+          "敵の回収・進行経路を阻止、ゴール防衛",
+          "延長条件消失・試合終了"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "C",
+        "O",
+        "U"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "敵の生成・接近防止。延長は所持品だけでなく地上ガチアサリ・開門状態も関与。無得点3分。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "C11",
+      "cluster": "F04",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 151,
+        "fields": [
+          "延長、逆転には複数投入が必要",
+          "ガチアサリだけでなく追加分と味方の到達を確保",
+          "逆転・得点機会終了"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "C",
+        "O"
+      ],
+      "relation": "MECHANISM_ONLY",
+      "note": "追加得点とペナルティを含めて逆転必要量を評価。普通アサリだけで閉門を破れない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "E06",
+      "cluster": "F05",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 193,
+        "fields": [
+          "敵位置既知でメインが届く",
+          "通常はセンサーより射撃を優先",
+          "敵が見失われる"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "E",
+        "P"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "センサーは非ダメージの情報共有、メインで削れる。既知の敵も味方共有に価値があれば投擲候補。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "E11",
+      "cluster": "F05",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 198,
+        "fields": [
+          "敵長射程が正面射線を支配",
+          "壁越し着弾・別角度・雨、正面に立たない",
+          "射線が外れる"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "E",
+        "I"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "曲射・長射程・雨の性質。壁越し到達や敵長射程からの安全は個別確認。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "E12",
+      "cluster": "F05",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 199,
+        "fields": [
+          "敵短射程が姿を消し接近可能",
+          "前進を止め接近経路確認、足元を確保",
+          "位置判明"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "E",
+        "P"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "近接弱点と長い連射間隔、センサー索敵を支持。敵不明なら足元・退路も確認。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "E14",
+      "cluster": "F05",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 201,
+        "fields": [
+          "敵ホコ・ヤグラと護衛を同時に攻撃可能",
+          "重なる地点へ爆風",
+          "オブジェクト位置変化"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "E",
+        "T",
+        "H"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "貫通・表面爆発とヤグラ縁への間接攻撃。ホコ本体と護衛への同時命中は未測定。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "E15",
+      "cluster": "F05",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 202,
+        "fields": [
+          "安全だが長時間オブジェクトも敵も射程外",
+          "場所を変える",
+          "有効射程獲得"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "E",
+        "N"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "前線への制圧・味方援護の性質。安全位置からの抑止効果も評価し移動を固定しない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D144",
+      "cluster": "F05",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 648,
+        "fields": [
+          "エクスロ：敵にアメフラシが届く",
+          "味方が敵の逃げ先へ干渉できるよう進行方向を選ぶ",
+          "敵が別方向へ"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "I",
+        "E"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "投擲方向への雲移動と味方との削り。敵が雨を避ける方向は確定しない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-WEAP-001",
+      "cluster": "F05",
+      "original": {
+        "file": "knowledge/common-v3-b01.md",
+        "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+        "line": 144,
+        "fields": [
+          "エクスロで着弾した敵が壁裏へ移動",
+          "安全な硬直の隙にマップ表示を短く確認し次弾の着弾点を更新",
+          "近接敵が到達可能ならマップを開かない"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "M",
+        "E",
+        "D"
+      ],
+      "relation": "MECHANISM_ONLY",
+      "note": "敵表示は被弾・マーク条件付きで、長い硬直・弾道がある。硬直中の地図確認の安全は未検証。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-WEAP-002",
+      "cluster": "F05",
+      "original": {
+        "file": "knowledge/common-v3-b01.md",
+        "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+        "line": 145,
+        "fields": [
+          "エクスロで一発当てたが敵が遠方へ逃げる",
+          "次弾の到達までに敵が回復・遮蔽移動できるか見て、追撃と別の敵への足場攻撃を比較",
+          "味方が追撃可能なら援護"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "E",
+        "D"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "遅い弾道と追撃・味方による追い込み。回復時刻と次弾命中は独立計算。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-WEAP-004",
+      "cluster": "F05",
+      "original": {
+        "file": "knowledge/common-v3-b01.md",
+        "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+        "line": 147,
+        "fields": [
+          "エクスロで長射程を牽制中に短射程が不明",
+          "長射程への連射を止め、接近路を一発確認するかセンサーを選ぶ",
+          "短射程が他所で確認されたら再攻撃"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "E",
+        "P"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "近接弱点と有限索敵。全敵を探す必要はなく直近の侵入候補を確認。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "S02",
+      "cluster": "F06",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 211,
+        "fields": [
+          "敵が短射程でこちらに接近",
+          "距離を保って攻撃、後退用足場確保",
+          "敵射程内に入る前に離脱"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "S"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "射程差と近接の脅威。離脱開始の時刻は敵の接近と硬直による。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "S04",
+      "cluster": "F06",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 213,
+        "fields": [
+          "敵が長射程で味方へ向いている",
+          "射程に入れる安全な遮蔽まで移動、曲射",
+          "敵が振り向く"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "S",
+        "N"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "長射程からの脅威と遮蔽活用。敵が別方向を向いていても他の射線が通る場合あり。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "S06",
+      "cluster": "F06",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 215,
+        "fields": [
+          "敵がすでに見え射程内",
+          "センサーよりメインを比較",
+          "見失う"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "S",
+        "P"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "メインの攻撃とセンサーの位置共有を区別。味方共有の有用性も比較。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "S08",
+      "cluster": "F06",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 217,
+        "fields": [
+          "ウルショ使用後に敵が高台を離れた",
+          "次の味方の進行に合わせ位置変更",
+          "敵再配置"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "S",
+        "K",
+        "N"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "ウルショの敵移動作用と前線確保。発射後・SP終了後の再配置を区別。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "S09",
+      "cluster": "F06",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 218,
+        "fields": [
+          "同射程敵との正面戦闘で先制されている",
+          "壁に戻り別角度から再戦",
+          "条件が逆転"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "S"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "先制・側面と連射の弱点。被先制なら遮蔽へ戻る候補、直接阻止は例外。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "S11",
+      "cluster": "F06",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 220,
+        "fields": [
+          "敵が弱っているが味方が攻撃中",
+          "逃げ先を曲射で塞ぎカバー",
+          "敵デス・逃走"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "S",
+        "D"
+      ],
+      "relation": "INSUFFICIENT_DIRECT_SUPPORT",
+      "note": "ダメージ・支援一般論のみ。曲射で逃走先を塞ぐ効果と味方の着弾同期は未検証。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "S12",
+      "cluster": "F06",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 221,
+        "fields": [
+          "塗り担当が不足しルール対象が危険",
+          "必要な箇所のみ塗る",
+          "担当合流・敵接近"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "Z"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "塗りと敵制圧の役割分担。必要塗り量はステージ・カウント条件に依存。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D147",
+      "cluster": "F06",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 651,
+        "fields": [
+          "スクネオ：短射程が直線で接近",
+          "敵の進行先を渦・直撃で攻撃しつつ後退可能距離を維持",
+          "敵が足場を確保"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "S"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "短射程が先制して接近する対策。渦と直撃のダメージを単純加算しない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D149",
+      "cluster": "F06",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 653,
+        "fields": [
+          "スクネオ：長射程の敵が一方的に撃つ",
+          "遮蔽越しのメインが届く位置か、ウルショで脅かせる射線を探す",
+          "敵が向き直る"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "S",
+        "K"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "長射程への弱点とウルショの位置変更作用。敵の反撃射線を確認。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D150",
+      "cluster": "F06",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 654,
+        "fields": [
+          "スクネオ：ウルショが使用可能",
+          "発動・射撃中の自分の露出と敵の移動先を確認し、味方の進行を止める敵を優先",
+          "敵が逃げる・反撃"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "K",
+        "S"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "三発制限・発動中移動と敵の移動作用。最優先対象・露出時間は個別。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-WEAP-005",
+      "cluster": "F06",
+      "original": {
+        "file": "knowledge/common-v3-b01.md",
+        "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+        "line": 148,
+        "fields": [
+          "スクネオでセンサーが付いた敵が遮蔽裏",
+          "敵の移動方向と自分の曲射範囲を比較し、届かなければ味方に任せて別角度へ",
+          "近接される前に後退"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "P",
+        "S"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "マークによる位置共有と遮蔽・射程制約。追跡表示と曲射可能性を分離。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-WEAP-006",
+      "cluster": "F06",
+      "original": {
+        "file": "knowledge/common-v3-b01.md",
+        "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+        "line": 149,
+        "fields": [
+          "スクネオでウルショ使用前",
+          "発動地点で自分が近接敵から攻撃されないかと、敵の回避先を確認",
+          "安全な発動地点が無ければ移動"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "K",
+        "S"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "三発・発動中イカ移動の機構。安全発動位置と回避先は地形・敵の到達時刻依存。",
+      "empirical": "NOT_VERIFIED"
+    }
+  ]
+}
