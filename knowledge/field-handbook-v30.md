@@ -145,6 +145,6 @@ SPは発動時刻の一致でなく効果到達時刻と味方の利用窓を合
 
 ## 10. 地形の使い方と証拠水準
 
-[地形公開座標索引](../research/sendou-index-v14.json)、[200攻略カード](maps/anchored-cards-v10.json)、[目的地点データ](maps/objective-tactics-v13.json)、[20曲射候補](maps/revised-arc-cards-v16.json)、[24競合の条件](../research/decision-conflicts-v18.json)。候補のP/L/S/Rは安全・実効射線を保証しない。地形別の立位・発射口・敵位置・地形状態を確認し、モデル座標と投影図面を混同しない。実測・映像取得は未完了：E3 0、実効射線0/400、移動0/600、目的地点0/200。上位者の文章説明は参考事例であってプレイフレームの観察ではない。
+[地形公開座標索引](../research/sendou-index-v14.json)、[200攻略カード](maps/anchored-cards-v10.json)、[目的地点データ](maps/objective-tactics-v13.json)、[20曲射候補](maps/revised-arc-cards-v16.json)、[36競合・誤用防止の条件](../research/decision-conflicts-v30.json)。候補のP/L/S/Rは安全・実効射線を保証しない。地形別の立位・発射口・敵位置・地形状態を確認し、モデル座標と投影図面を混同しない。実測・映像取得は未完了：E3 0、実効射線0/400、移動0/600、目的地点0/200。上位者の文章説明は参考事例であってプレイフレームの観察ではない。
 
 本書と[補遺統合報告](../research/integration-review-v30.md)がv18の実戦判断を更新する。過去の監査は当時の履歴として残す。性能台帳の訂正と最新パッチを優先し、未測定値を推測で確定しない。
