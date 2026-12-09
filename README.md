@@ -5,7 +5,12 @@
 ## 使用ブキ（現行）
 エクスプロッシャー無印（暫定）・スクリュースロッシャーネオの2ブキ。キャンピングシェルターは敵/味方対策のみ。[詳細と履歴の扱い](knowledge/weapon-scope.md)。
 
-## 敵位置・射撃離脱・ギア・SPの条件比較 v33（最新補遺）
+## 複数長射程・ヘイト変換 v34（最新補遺）
+- [研究報告](research/multi-threat-attention-v34.md)・[複数敵位置集計](research/multi-threat-v34.json)・[ヘイト条件格子](research/attention-window-v34.json)・[再現コード](tools/multi_threat_attention_v34.js)
+
+v33の20カードに異なる仮想敵2地点を組み合わせ19,440条件（77,760地点評価枠）。全4点中心弾道成立の代替に最小余裕改善2,556、単独改善だが最小余裕悪化1,512。ヘイト変換は合成1944条件、候補120。仮想位置・射程・時間であり、実機・映像検証に加算しない。
+
+## 敵位置・射撃離脱・ギア・SPの条件比較 v33（履歴）
 - [v33研究報告](research/action-position-progress-v33.md)
 - [射撃離脱時間・ギア・SP台帳](research/action-window-gear-v33.json)・[敵位置別候補](research/position-choice-v33.json)・[再現コード](tools/action_window_gear_v33.js)
 

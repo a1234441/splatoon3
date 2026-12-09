@@ -1,0 +1,622 @@
+{
+  "sourceBlob": "9efd3b3347fbddac618223296be38766eaf29851",
+  "scope": "Conditional v33 horizontal gap model, not measured. See report.",
+  "stats": {
+    "pairs": 19440,
+    "positionComparisons": 77760,
+    "excludedScenarios": 60,
+    "all4Alternatives": 8,
+    "baselineBothOutside": 7332,
+    "anyAll4ImprovesWorst": 2556,
+    "anyAll4ImprovesBoth": 1026,
+    "anyAll4Outside": 2172,
+    "anyAll4OutsideFromInside": 438,
+    "anySingleImprovementButWorstWorse": 1512,
+    "endpointOutsideButPathIntersects": 0,
+    "deadline": {
+      "30": {
+        "improvesWorst": 0,
+        "bothOutside": 0,
+        "pathOutside": 0
+      },
+      "60": {
+        "improvesWorst": 1612,
+        "bothOutside": 1556,
+        "pathOutside": 1274
+      },
+      "90": {
+        "improvesWorst": 2556,
+        "bothOutside": 2172,
+        "pathOutside": 1734
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "M24-C-SC:resource9->19",
+      "pairs": 1377,
+      "improvesWorst": 728,
+      "improvesBoth": 405,
+      "outside": 539,
+      "tradeoff": 397,
+      "pathConflict": 0,
+      "deadline": {
+        "30": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "60": {
+          "improvesWorst": 728,
+          "bothOutside": 539,
+          "pathOutside": 419
+        },
+        "90": {
+          "improvesWorst": 728,
+          "bothOutside": 539,
+          "pathOutside": 419
+        }
+      }
+    },
+    {
+      "id": "M24-C-SC:resource19->9",
+      "pairs": 1377,
+      "improvesWorst": 728,
+      "improvesBoth": 405,
+      "outside": 539,
+      "tradeoff": 397,
+      "pathConflict": 0,
+      "deadline": {
+        "30": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "60": {
+          "improvesWorst": 728,
+          "bothOutside": 539,
+          "pathOutside": 419
+        },
+        "90": {
+          "improvesWorst": 728,
+          "bothOutside": 539,
+          "pathOutside": 419
+        }
+      }
+    },
+    {
+      "id": "M11-C-SC:resource3->10",
+      "pairs": 594,
+      "improvesWorst": 0,
+      "improvesBoth": 0,
+      "outside": 0,
+      "tradeoff": 0,
+      "pathConflict": 0,
+      "deadline": {
+        "30": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "60": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "90": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        }
+      }
+    },
+    {
+      "id": "M11-C-SC:resource10->3",
+      "pairs": 594,
+      "improvesWorst": 0,
+      "improvesBoth": 0,
+      "outside": 0,
+      "tradeoff": 0,
+      "pathConflict": 0,
+      "deadline": {
+        "30": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "60": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "90": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        }
+      }
+    },
+    {
+      "id": "M14-C-SC:resource4->0",
+      "pairs": 819,
+      "improvesWorst": 0,
+      "improvesBoth": 0,
+      "outside": 0,
+      "tradeoff": 0,
+      "pathConflict": 0,
+      "deadline": {
+        "30": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "60": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "90": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        }
+      }
+    },
+    {
+      "id": "M14-C-SC:resource12->8",
+      "pairs": 819,
+      "improvesWorst": 0,
+      "improvesBoth": 0,
+      "outside": 0,
+      "tradeoff": 0,
+      "pathConflict": 0,
+      "deadline": {
+        "30": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "60": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "90": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        }
+      }
+    },
+    {
+      "id": "M10-C-EX:resource1->8",
+      "pairs": 945,
+      "improvesWorst": 272,
+      "improvesBoth": 54,
+      "outside": 147,
+      "tradeoff": 178,
+      "pathConflict": 0,
+      "deadline": {
+        "30": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "60": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "90": {
+          "improvesWorst": 272,
+          "bothOutside": 147,
+          "pathOutside": 131
+        }
+      }
+    },
+    {
+      "id": "M10-C-EX:resource9->16",
+      "pairs": 945,
+      "improvesWorst": 272,
+      "improvesBoth": 54,
+      "outside": 147,
+      "tradeoff": 178,
+      "pathConflict": 0,
+      "deadline": {
+        "30": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "60": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "90": {
+          "improvesWorst": 272,
+          "bothOutside": 147,
+          "pathOutside": 131
+        }
+      }
+    },
+    {
+      "id": "M23-C-EX:resource2->14",
+      "pairs": 2079,
+      "improvesWorst": 0,
+      "improvesBoth": 0,
+      "outside": 0,
+      "tradeoff": 0,
+      "pathConflict": 0,
+      "deadline": {
+        "30": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "60": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "90": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        }
+      }
+    },
+    {
+      "id": "M23-C-EX:resource14->2",
+      "pairs": 2079,
+      "improvesWorst": 0,
+      "improvesBoth": 0,
+      "outside": 0,
+      "tradeoff": 0,
+      "pathConflict": 0,
+      "deadline": {
+        "30": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "60": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "90": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        }
+      }
+    },
+    {
+      "id": "M05-C-SC:resource4->0",
+      "pairs": 819,
+      "improvesWorst": 78,
+      "improvesBoth": 0,
+      "outside": 239,
+      "tradeoff": 39,
+      "pathConflict": 0,
+      "deadline": {
+        "30": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "60": {
+          "improvesWorst": 78,
+          "bothOutside": 239,
+          "pathOutside": 218
+        },
+        "90": {
+          "improvesWorst": 78,
+          "bothOutside": 239,
+          "pathOutside": 218
+        }
+      }
+    },
+    {
+      "id": "M05-C-SC:resource12->8",
+      "pairs": 819,
+      "improvesWorst": 78,
+      "improvesBoth": 0,
+      "outside": 239,
+      "tradeoff": 39,
+      "pathConflict": 0,
+      "deadline": {
+        "30": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "60": {
+          "improvesWorst": 78,
+          "bothOutside": 239,
+          "pathOutside": 218
+        },
+        "90": {
+          "improvesWorst": 78,
+          "bothOutside": 239,
+          "pathOutside": 218
+        }
+      }
+    },
+    {
+      "id": "M20-C-SC:resource4->11",
+      "pairs": 594,
+      "improvesWorst": 0,
+      "improvesBoth": 0,
+      "outside": 0,
+      "tradeoff": 0,
+      "pathConflict": 0,
+      "deadline": {
+        "30": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "60": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "90": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        }
+      }
+    },
+    {
+      "id": "M20-C-SC:resource11->4",
+      "pairs": 594,
+      "improvesWorst": 0,
+      "improvesBoth": 0,
+      "outside": 0,
+      "tradeoff": 0,
+      "pathConflict": 0,
+      "deadline": {
+        "30": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "60": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "90": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        }
+      }
+    },
+    {
+      "id": "M08-C-EX:resource11->2",
+      "pairs": 819,
+      "improvesWorst": 0,
+      "improvesBoth": 0,
+      "outside": 0,
+      "tradeoff": 0,
+      "pathConflict": 0,
+      "deadline": {
+        "30": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "60": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "90": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        }
+      }
+    },
+    {
+      "id": "M08-C-EX:resource3->10",
+      "pairs": 819,
+      "improvesWorst": 0,
+      "improvesBoth": 0,
+      "outside": 0,
+      "tradeoff": 0,
+      "pathConflict": 0,
+      "deadline": {
+        "30": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "60": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "90": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        }
+      }
+    },
+    {
+      "id": "M07-C-EX:resource5->6",
+      "pairs": 1080,
+      "improvesWorst": 0,
+      "improvesBoth": 0,
+      "outside": 0,
+      "tradeoff": 0,
+      "pathConflict": 0,
+      "deadline": {
+        "30": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "60": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "90": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        }
+      }
+    },
+    {
+      "id": "M07-C-EX:resource13->14",
+      "pairs": 1080,
+      "improvesWorst": 0,
+      "improvesBoth": 0,
+      "outside": 0,
+      "tradeoff": 0,
+      "pathConflict": 0,
+      "deadline": {
+        "30": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "60": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "90": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        }
+      }
+    },
+    {
+      "id": "M09-C-EX:resource4->0",
+      "pairs": 594,
+      "improvesWorst": 200,
+      "improvesBoth": 54,
+      "outside": 161,
+      "tradeoff": 142,
+      "pathConflict": 0,
+      "deadline": {
+        "30": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "60": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "90": {
+          "improvesWorst": 200,
+          "bothOutside": 161,
+          "pathOutside": 99
+        }
+      }
+    },
+    {
+      "id": "M09-C-EX:resource11->7",
+      "pairs": 594,
+      "improvesWorst": 200,
+      "improvesBoth": 54,
+      "outside": 161,
+      "tradeoff": 142,
+      "pathConflict": 0,
+      "deadline": {
+        "30": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "60": {
+          "improvesWorst": 0,
+          "bothOutside": 0,
+          "pathOutside": 0
+        },
+        "90": {
+          "improvesWorst": 200,
+          "bothOutside": 161,
+          "pathOutside": 99
+        }
+      }
+    }
+  ],
+  "examples": {
+    "outside": {
+      "card": "M24-C-SC:resource9->19",
+      "enemies": [
+        [
+          "resource0",
+          10
+        ],
+        [
+          "resource3",
+          20
+        ]
+      ],
+      "old": [
+        27.225,
+        -5.378
+      ],
+      "candidates": [
+        {
+          "id": "alternative0",
+          "gaps": [
+            21.445,
+            0.118
+          ],
+          "min": 0.118,
+          "path": -5.378,
+          "moveF": 36.926,
+          "improveWorst": true,
+          "improveBoth": false,
+          "tradeoff": false
+        }
+      ]
+    },
+    "tradeoff": {
+      "card": "M24-C-SC:resource9->19",
+      "enemies": [
+        [
+          "resource0",
+          10
+        ],
+        [
+          "resource10",
+          10
+        ]
+      ],
+      "old": [
+        27.225,
+        31.856
+      ],
+      "candidates": [
+        {
+          "id": "alternative0",
+          "gaps": [
+            21.445,
+            36.935
+          ],
+          "min": 21.445,
+          "path": 21.445,
+          "moveF": 36.926,
+          "improveWorst": false,
+          "improveBoth": false,
+          "tradeoff": true
+        }
+      ]
+    }
+  }
+}
