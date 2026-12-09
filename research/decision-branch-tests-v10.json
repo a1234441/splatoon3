@@ -1,0 +1,6717 @@
+{
+  "scope": "64 constructed unit-test scenarios. Inputs are assumed, not measured. No probability or victory guarantee. Each rule scenario's true stop flag requires external proof of actual rule effect. Safety only when listed observed threats complete and exit is earlier. Survive means exposure time condition, not real survival.",
+  "fixtures": [
+    {
+      "id": "Z-EX-robust",
+      "purpose": "エリア中立化または敵塗り役の阻止",
+      "critical": false,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "ROBUST_PRODUCTIVE_IN_MODEL",
+      "actual": "ROBUST_PRODUCTIVE_IN_MODEL"
+    },
+    {
+      "id": "Z-EX-empty_bait",
+      "purpose": "エリア中立化または敵塗り役の阻止",
+      "critical": false,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": false,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": false,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": false,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "NO_MODELED_GAIN",
+      "actual": "NO_MODELED_GAIN"
+    },
+    {
+      "id": "Z-EX-focus_only",
+      "purpose": "エリア中立化または敵塗り役の阻止",
+      "critical": false,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "CONDITIONAL_GAIN",
+      "actual": "CONDITIONAL_GAIN"
+    },
+    {
+      "id": "Z-EX-hidden_enemy",
+      "purpose": "エリア中立化または敵塗り役の阻止",
+      "critical": false,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": false,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "id": "Z-EX-second_enemy",
+      "purpose": "エリア中立化または敵塗り役の阻止",
+      "critical": false,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              },
+              {
+                "id": "second",
+                "time": [
+                  20,
+                  30
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "EXPOSED_OR_TRADE",
+      "actual": "EXPOSED_OR_TRADE"
+    },
+    {
+      "id": "Z-EX-emergency",
+      "purpose": "エリア中立化または敵塗り役の阻止",
+      "critical": true,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              },
+              {
+                "id": "second",
+                "time": [
+                  20,
+                  30
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "EMERGENCY_STOP_CANDIDATE",
+      "actual": "EMERGENCY_STOP_CANDIDATE"
+    },
+    {
+      "id": "Z-EX-hit_not_stop",
+      "purpose": "エリア中立化または敵塗り役の阻止",
+      "critical": true,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": false,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "STOP_UNCONFIRMED",
+      "actual": "STOP_UNCONFIRMED"
+    },
+    {
+      "id": "Z-EX-insufficient_ink",
+      "purpose": "エリア中立化または敵塗り役の阻止",
+      "critical": false,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 20,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        },
+        "sensor": true
+      },
+      "expect": "INFEASIBLE",
+      "actual": "INFEASIBLE"
+    },
+    {
+      "id": "Y-EX-robust",
+      "purpose": "敵乗員停止または味方乗員の進行窓",
+      "critical": false,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "ROBUST_PRODUCTIVE_IN_MODEL",
+      "actual": "ROBUST_PRODUCTIVE_IN_MODEL"
+    },
+    {
+      "id": "Y-EX-empty_bait",
+      "purpose": "敵乗員停止または味方乗員の進行窓",
+      "critical": false,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": false,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": false,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": false,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "NO_MODELED_GAIN",
+      "actual": "NO_MODELED_GAIN"
+    },
+    {
+      "id": "Y-EX-focus_only",
+      "purpose": "敵乗員停止または味方乗員の進行窓",
+      "critical": false,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "CONDITIONAL_GAIN",
+      "actual": "CONDITIONAL_GAIN"
+    },
+    {
+      "id": "Y-EX-hidden_enemy",
+      "purpose": "敵乗員停止または味方乗員の進行窓",
+      "critical": false,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": false,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "id": "Y-EX-second_enemy",
+      "purpose": "敵乗員停止または味方乗員の進行窓",
+      "critical": false,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              },
+              {
+                "id": "second",
+                "time": [
+                  20,
+                  30
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "EXPOSED_OR_TRADE",
+      "actual": "EXPOSED_OR_TRADE"
+    },
+    {
+      "id": "Y-EX-emergency",
+      "purpose": "敵乗員停止または味方乗員の進行窓",
+      "critical": true,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              },
+              {
+                "id": "second",
+                "time": [
+                  20,
+                  30
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "EMERGENCY_STOP_CANDIDATE",
+      "actual": "EMERGENCY_STOP_CANDIDATE"
+    },
+    {
+      "id": "Y-EX-hit_not_stop",
+      "purpose": "敵乗員停止または味方乗員の進行窓",
+      "critical": true,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": false,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "STOP_UNCONFIRMED",
+      "actual": "STOP_UNCONFIRMED"
+    },
+    {
+      "id": "Y-EX-insufficient_ink",
+      "purpose": "敵乗員停止または味方乗員の進行窓",
+      "critical": false,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 20,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        },
+        "sensor": true
+      },
+      "expect": "INFEASIBLE",
+      "actual": "INFEASIBLE"
+    },
+    {
+      "id": "H-EX-robust",
+      "purpose": "敵持ち手の停止または関門経路の確保",
+      "critical": false,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "ROBUST_PRODUCTIVE_IN_MODEL",
+      "actual": "ROBUST_PRODUCTIVE_IN_MODEL"
+    },
+    {
+      "id": "H-EX-empty_bait",
+      "purpose": "敵持ち手の停止または関門経路の確保",
+      "critical": false,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": false,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": false,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": false,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "NO_MODELED_GAIN",
+      "actual": "NO_MODELED_GAIN"
+    },
+    {
+      "id": "H-EX-focus_only",
+      "purpose": "敵持ち手の停止または関門経路の確保",
+      "critical": false,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "CONDITIONAL_GAIN",
+      "actual": "CONDITIONAL_GAIN"
+    },
+    {
+      "id": "H-EX-hidden_enemy",
+      "purpose": "敵持ち手の停止または関門経路の確保",
+      "critical": false,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": false,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "id": "H-EX-second_enemy",
+      "purpose": "敵持ち手の停止または関門経路の確保",
+      "critical": false,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              },
+              {
+                "id": "second",
+                "time": [
+                  20,
+                  30
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "EXPOSED_OR_TRADE",
+      "actual": "EXPOSED_OR_TRADE"
+    },
+    {
+      "id": "H-EX-emergency",
+      "purpose": "敵持ち手の停止または関門経路の確保",
+      "critical": true,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              },
+              {
+                "id": "second",
+                "time": [
+                  20,
+                  30
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "EMERGENCY_STOP_CANDIDATE",
+      "actual": "EMERGENCY_STOP_CANDIDATE"
+    },
+    {
+      "id": "H-EX-hit_not_stop",
+      "purpose": "敵持ち手の停止または関門経路の確保",
+      "critical": true,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": false,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "STOP_UNCONFIRMED",
+      "actual": "STOP_UNCONFIRMED"
+    },
+    {
+      "id": "H-EX-insufficient_ink",
+      "purpose": "敵持ち手の停止または関門経路の確保",
+      "critical": false,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 20,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        },
+        "sensor": true
+      },
+      "expect": "INFEASIBLE",
+      "actual": "INFEASIBLE"
+    },
+    {
+      "id": "C-EX-robust",
+      "purpose": "敵の開門/追加投入阻止または味方投入経路",
+      "critical": false,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "ROBUST_PRODUCTIVE_IN_MODEL",
+      "actual": "ROBUST_PRODUCTIVE_IN_MODEL"
+    },
+    {
+      "id": "C-EX-empty_bait",
+      "purpose": "敵の開門/追加投入阻止または味方投入経路",
+      "critical": false,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": false,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": false,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": false,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "NO_MODELED_GAIN",
+      "actual": "NO_MODELED_GAIN"
+    },
+    {
+      "id": "C-EX-focus_only",
+      "purpose": "敵の開門/追加投入阻止または味方投入経路",
+      "critical": false,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "CONDITIONAL_GAIN",
+      "actual": "CONDITIONAL_GAIN"
+    },
+    {
+      "id": "C-EX-hidden_enemy",
+      "purpose": "敵の開門/追加投入阻止または味方投入経路",
+      "critical": false,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": false,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "id": "C-EX-second_enemy",
+      "purpose": "敵の開門/追加投入阻止または味方投入経路",
+      "critical": false,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              },
+              {
+                "id": "second",
+                "time": [
+                  20,
+                  30
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "EXPOSED_OR_TRADE",
+      "actual": "EXPOSED_OR_TRADE"
+    },
+    {
+      "id": "C-EX-emergency",
+      "purpose": "敵の開門/追加投入阻止または味方投入経路",
+      "critical": true,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              },
+              {
+                "id": "second",
+                "time": [
+                  20,
+                  30
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "EMERGENCY_STOP_CANDIDATE",
+      "actual": "EMERGENCY_STOP_CANDIDATE"
+    },
+    {
+      "id": "C-EX-hit_not_stop",
+      "purpose": "敵の開門/追加投入阻止または味方投入経路",
+      "critical": true,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": false,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "STOP_UNCONFIRMED",
+      "actual": "STOP_UNCONFIRMED"
+    },
+    {
+      "id": "C-EX-insufficient_ink",
+      "purpose": "敵の開門/追加投入阻止または味方投入経路",
+      "critical": false,
+      "input": {
+        "weapon": "EX",
+        "shots": 1,
+        "ink": 20,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              24,
+              28
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        },
+        "sensor": true
+      },
+      "expect": "INFEASIBLE",
+      "actual": "INFEASIBLE"
+    },
+    {
+      "id": "Z-SC-robust",
+      "purpose": "エリア中立化または敵塗り役の阻止",
+      "critical": false,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "ROBUST_PRODUCTIVE_IN_MODEL",
+      "actual": "ROBUST_PRODUCTIVE_IN_MODEL"
+    },
+    {
+      "id": "Z-SC-empty_bait",
+      "purpose": "エリア中立化または敵塗り役の阻止",
+      "critical": false,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": false,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": false,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": false,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "NO_MODELED_GAIN",
+      "actual": "NO_MODELED_GAIN"
+    },
+    {
+      "id": "Z-SC-focus_only",
+      "purpose": "エリア中立化または敵塗り役の阻止",
+      "critical": false,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "CONDITIONAL_GAIN",
+      "actual": "CONDITIONAL_GAIN"
+    },
+    {
+      "id": "Z-SC-hidden_enemy",
+      "purpose": "エリア中立化または敵塗り役の阻止",
+      "critical": false,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": false,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "id": "Z-SC-second_enemy",
+      "purpose": "エリア中立化または敵塗り役の阻止",
+      "critical": false,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              },
+              {
+                "id": "second",
+                "time": [
+                  20,
+                  30
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "EXPOSED_OR_TRADE",
+      "actual": "EXPOSED_OR_TRADE"
+    },
+    {
+      "id": "Z-SC-emergency",
+      "purpose": "エリア中立化または敵塗り役の阻止",
+      "critical": true,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              },
+              {
+                "id": "second",
+                "time": [
+                  20,
+                  30
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "EMERGENCY_STOP_CANDIDATE",
+      "actual": "EMERGENCY_STOP_CANDIDATE"
+    },
+    {
+      "id": "Z-SC-hit_not_stop",
+      "purpose": "エリア中立化または敵塗り役の阻止",
+      "critical": true,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": false,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "STOP_UNCONFIRMED",
+      "actual": "STOP_UNCONFIRMED"
+    },
+    {
+      "id": "Z-SC-insufficient_ink",
+      "purpose": "エリア中立化または敵塗り役の阻止",
+      "critical": false,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 20,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        },
+        "sensor": true
+      },
+      "expect": "INFEASIBLE",
+      "actual": "INFEASIBLE"
+    },
+    {
+      "id": "Y-SC-robust",
+      "purpose": "敵乗員停止または味方乗員の進行窓",
+      "critical": false,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "ROBUST_PRODUCTIVE_IN_MODEL",
+      "actual": "ROBUST_PRODUCTIVE_IN_MODEL"
+    },
+    {
+      "id": "Y-SC-empty_bait",
+      "purpose": "敵乗員停止または味方乗員の進行窓",
+      "critical": false,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": false,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": false,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": false,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "NO_MODELED_GAIN",
+      "actual": "NO_MODELED_GAIN"
+    },
+    {
+      "id": "Y-SC-focus_only",
+      "purpose": "敵乗員停止または味方乗員の進行窓",
+      "critical": false,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "CONDITIONAL_GAIN",
+      "actual": "CONDITIONAL_GAIN"
+    },
+    {
+      "id": "Y-SC-hidden_enemy",
+      "purpose": "敵乗員停止または味方乗員の進行窓",
+      "critical": false,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": false,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "id": "Y-SC-second_enemy",
+      "purpose": "敵乗員停止または味方乗員の進行窓",
+      "critical": false,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              },
+              {
+                "id": "second",
+                "time": [
+                  20,
+                  30
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "EXPOSED_OR_TRADE",
+      "actual": "EXPOSED_OR_TRADE"
+    },
+    {
+      "id": "Y-SC-emergency",
+      "purpose": "敵乗員停止または味方乗員の進行窓",
+      "critical": true,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              },
+              {
+                "id": "second",
+                "time": [
+                  20,
+                  30
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "EMERGENCY_STOP_CANDIDATE",
+      "actual": "EMERGENCY_STOP_CANDIDATE"
+    },
+    {
+      "id": "Y-SC-hit_not_stop",
+      "purpose": "敵乗員停止または味方乗員の進行窓",
+      "critical": true,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": false,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "STOP_UNCONFIRMED",
+      "actual": "STOP_UNCONFIRMED"
+    },
+    {
+      "id": "Y-SC-insufficient_ink",
+      "purpose": "敵乗員停止または味方乗員の進行窓",
+      "critical": false,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 20,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        },
+        "sensor": true
+      },
+      "expect": "INFEASIBLE",
+      "actual": "INFEASIBLE"
+    },
+    {
+      "id": "H-SC-robust",
+      "purpose": "敵持ち手の停止または関門経路の確保",
+      "critical": false,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "ROBUST_PRODUCTIVE_IN_MODEL",
+      "actual": "ROBUST_PRODUCTIVE_IN_MODEL"
+    },
+    {
+      "id": "H-SC-empty_bait",
+      "purpose": "敵持ち手の停止または関門経路の確保",
+      "critical": false,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": false,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": false,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": false,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "NO_MODELED_GAIN",
+      "actual": "NO_MODELED_GAIN"
+    },
+    {
+      "id": "H-SC-focus_only",
+      "purpose": "敵持ち手の停止または関門経路の確保",
+      "critical": false,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "CONDITIONAL_GAIN",
+      "actual": "CONDITIONAL_GAIN"
+    },
+    {
+      "id": "H-SC-hidden_enemy",
+      "purpose": "敵持ち手の停止または関門経路の確保",
+      "critical": false,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": false,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "id": "H-SC-second_enemy",
+      "purpose": "敵持ち手の停止または関門経路の確保",
+      "critical": false,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              },
+              {
+                "id": "second",
+                "time": [
+                  20,
+                  30
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "EXPOSED_OR_TRADE",
+      "actual": "EXPOSED_OR_TRADE"
+    },
+    {
+      "id": "H-SC-emergency",
+      "purpose": "敵持ち手の停止または関門経路の確保",
+      "critical": true,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              },
+              {
+                "id": "second",
+                "time": [
+                  20,
+                  30
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "EMERGENCY_STOP_CANDIDATE",
+      "actual": "EMERGENCY_STOP_CANDIDATE"
+    },
+    {
+      "id": "H-SC-hit_not_stop",
+      "purpose": "敵持ち手の停止または関門経路の確保",
+      "critical": true,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": false,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "STOP_UNCONFIRMED",
+      "actual": "STOP_UNCONFIRMED"
+    },
+    {
+      "id": "H-SC-insufficient_ink",
+      "purpose": "敵持ち手の停止または関門経路の確保",
+      "critical": false,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 20,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        },
+        "sensor": true
+      },
+      "expect": "INFEASIBLE",
+      "actual": "INFEASIBLE"
+    },
+    {
+      "id": "C-SC-robust",
+      "purpose": "敵の開門/追加投入阻止または味方投入経路",
+      "critical": false,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "ROBUST_PRODUCTIVE_IN_MODEL",
+      "actual": "ROBUST_PRODUCTIVE_IN_MODEL"
+    },
+    {
+      "id": "C-SC-empty_bait",
+      "purpose": "敵の開門/追加投入阻止または味方投入経路",
+      "critical": false,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": false,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": false,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": false,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "NO_MODELED_GAIN",
+      "actual": "NO_MODELED_GAIN"
+    },
+    {
+      "id": "C-SC-focus_only",
+      "purpose": "敵の開門/追加投入阻止または味方投入経路",
+      "critical": false,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": false,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "CONDITIONAL_GAIN",
+      "actual": "CONDITIONAL_GAIN"
+    },
+    {
+      "id": "C-SC-hidden_enemy",
+      "purpose": "敵の開門/追加投入阻止または味方投入経路",
+      "critical": false,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": false,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "UNKNOWN",
+      "actual": "UNKNOWN"
+    },
+    {
+      "id": "C-SC-second_enemy",
+      "purpose": "敵の開門/追加投入阻止または味方投入経路",
+      "critical": false,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              },
+              {
+                "id": "second",
+                "time": [
+                  20,
+                  30
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "EXPOSED_OR_TRADE",
+      "actual": "EXPOSED_OR_TRADE"
+    },
+    {
+      "id": "C-SC-emergency",
+      "purpose": "敵の開門/追加投入阻止または味方投入経路",
+      "critical": true,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              },
+              {
+                "id": "second",
+                "time": [
+                  20,
+                  30
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "EMERGENCY_STOP_CANDIDATE",
+      "actual": "EMERGENCY_STOP_CANDIDATE"
+    },
+    {
+      "id": "C-SC-hit_not_stop",
+      "purpose": "敵の開門/追加投入阻止または味方投入経路",
+      "critical": true,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 100,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": false,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "expect": "STOP_UNCONFIRMED",
+      "actual": "STOP_UNCONFIRMED"
+    },
+    {
+      "id": "C-SC-insufficient_ink",
+      "purpose": "敵の開門/追加投入阻止または味方投入経路",
+      "critical": false,
+      "input": {
+        "weapon": "SC",
+        "shots": 1,
+        "ink": 20,
+        "reserve": 20,
+        "feasible": true,
+        "responses": {
+          "focus": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": true,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "ignore": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          },
+          "other": {
+            "effectCertain": true,
+            "direct": true,
+            "allyCanAct": true,
+            "allyGain": false,
+            "stopsLoss": true,
+            "effectTime": [
+              20,
+              24
+            ],
+            "deadline": [
+              90,
+              95
+            ],
+            "exitTime": [
+              45,
+              50
+            ],
+            "coverage": true,
+            "threats": [
+              {
+                "id": "observed-opponent",
+                "time": [
+                  60,
+                  65
+                ]
+              }
+            ]
+          }
+        },
+        "sensor": true
+      },
+      "expect": "INFEASIBLE",
+      "actual": "INFEASIBLE"
+    }
+  ]
+}
