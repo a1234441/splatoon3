@@ -1,2 +1,2 @@
-# 競合解決（旧36件は研究履歴）
-現行の判断は [一発ごとの主読本](PLAYBOOK.md) の上から最初に成立する分岐を使う。旧36件は [v42版](archive/PRIORITIES-v42.md) に保存。
+# 判断の競合
+固定の優先順位は撤回。[現行教科書](PLAYBOOK.md) の予定・脅威・更新を参照。旧36競合は [研究資料](research/decision-conflicts-v30.json) に保存。
