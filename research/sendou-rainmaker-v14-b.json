@@ -1,0 +1,1212 @@
+{
+  "scope": "XYZ coordinate-derived objective distances, not carrier routes, count values, or verified firing lines. Team index is team carrying to goal; areas/points are game count-calculation data, not player navigation mesh. Source data referenced by blob.",
+  "source": "https://github.com/sendou-ink/sendou.ink/tree/main/app/features/map-planner/maps",
+  "rows": [
+    {
+      "id": "M06-H",
+      "sendouId": 13,
+      "path": "app/features/map-planner/maps/13-RM.json",
+      "blob": "62bc1c8be033e824df73c6b017ff70a01526e2a4",
+      "start": [
+        0,
+        6.25,
+        0
+      ],
+      "spawn": [
+        [
+          28.75,
+          16.5,
+          65.75
+        ],
+        [
+          -28.75,
+          16.5,
+          -65.75
+        ]
+      ],
+      "teams": [
+        {
+          "team": 0,
+          "goal": [
+            -25.5,
+            16.5,
+            -43
+          ],
+          "checkpoints": [
+            {
+              "index": 0,
+              "xyz": [
+                -17.75,
+                7.5,
+                9.75
+              ],
+              "startToCPHorizontal": 20.252,
+              "startToCP3D": 20.29,
+              "cpToGoalHorizontal": 53.316,
+              "cpToGoal3D": 54.071,
+              "viaChord3D": 74.361,
+              "heightFromStart": 1.25,
+              "goalHeightFromCP": 9
+            }
+          ]
+        },
+        {
+          "team": 1,
+          "goal": [
+            25.5,
+            16.5,
+            43
+          ],
+          "checkpoints": [
+            {
+              "index": 0,
+              "xyz": [
+                17.75,
+                7.5,
+                -9.75
+              ],
+              "startToCPHorizontal": 20.252,
+              "startToCP3D": 20.29,
+              "cpToGoalHorizontal": 53.316,
+              "cpToGoal3D": 54.071,
+              "viaChord3D": 74.361,
+              "heightFromStart": 1.25,
+              "goalHeightFromCP": 9
+            }
+          ]
+        }
+      ],
+      "countAreaCount": 19,
+      "countPointCount": 8,
+      "countPointHeightSpan": 4.5,
+      "marks": {
+        "bunker": 0,
+        "sponge": 2,
+        "rail": 0
+      }
+    },
+    {
+      "id": "M18-H",
+      "sendouId": 14,
+      "path": "app/features/map-planner/maps/14-RM.json",
+      "blob": "bcb0058fb0888ed9f307f419917fbc348e0c2d92",
+      "start": [
+        0,
+        5.403,
+        0
+      ],
+      "spawn": [
+        [
+          9.75,
+          10,
+          86.75
+        ],
+        [
+          -9.75,
+          10,
+          -86.75
+        ]
+      ],
+      "teams": [
+        {
+          "team": 0,
+          "goal": [
+            8,
+            5.5,
+            -59.75
+          ],
+          "checkpoints": [
+            {
+              "index": 0,
+              "xyz": [
+                12.25,
+                12.467,
+                -23
+              ],
+              "startToCPHorizontal": 26.059,
+              "startToCP3D": 26.999,
+              "cpToGoalHorizontal": 36.995,
+              "cpToGoal3D": 37.645,
+              "viaChord3D": 64.645,
+              "heightFromStart": 7.064,
+              "goalHeightFromCP": -6.967
+            },
+            {
+              "index": 1,
+              "xyz": [
+                -7.75,
+                11,
+                -28
+              ],
+              "startToCPHorizontal": 29.053,
+              "startToCP3D": 29.587,
+              "cpToGoalHorizontal": 35.442,
+              "cpToGoal3D": 35.866,
+              "viaChord3D": 65.453,
+              "heightFromStart": 5.597,
+              "goalHeightFromCP": -5.5
+            }
+          ]
+        },
+        {
+          "team": 1,
+          "goal": [
+            -8,
+            5.5,
+            59.75
+          ],
+          "checkpoints": [
+            {
+              "index": 0,
+              "xyz": [
+                -12.25,
+                12.467,
+                23
+              ],
+              "startToCPHorizontal": 26.059,
+              "startToCP3D": 26.999,
+              "cpToGoalHorizontal": 36.995,
+              "cpToGoal3D": 37.645,
+              "viaChord3D": 64.645,
+              "heightFromStart": 7.064,
+              "goalHeightFromCP": -6.967
+            },
+            {
+              "index": 1,
+              "xyz": [
+                7.75,
+                11,
+                28
+              ],
+              "startToCPHorizontal": 29.053,
+              "startToCP3D": 29.587,
+              "cpToGoalHorizontal": 35.442,
+              "cpToGoal3D": 35.866,
+              "viaChord3D": 65.453,
+              "heightFromStart": 5.597,
+              "goalHeightFromCP": -5.5
+            }
+          ]
+        }
+      ],
+      "countAreaCount": 0,
+      "countPointCount": 0,
+      "countPointHeightSpan": null,
+      "marks": {
+        "bunker": 0,
+        "sponge": 2,
+        "rail": 0
+      }
+    },
+    {
+      "id": "M14-H",
+      "sendouId": 15,
+      "path": "app/features/map-planner/maps/15-RM.json",
+      "blob": "6cf4eef790276362226c6208cbad325efa1385e0",
+      "start": [
+        0,
+        10.5,
+        0
+      ],
+      "spawn": [
+        [
+          41.75,
+          16.5,
+          74.75
+        ],
+        [
+          -41.75,
+          16.5,
+          -74.75
+        ]
+      ],
+      "teams": [
+        {
+          "team": 0,
+          "goal": [
+            -27.25,
+            13.5,
+            -57
+          ],
+          "checkpoints": [
+            {
+              "index": 0,
+              "xyz": [
+                -8.5,
+                9,
+                -16.75
+              ],
+              "startToCPHorizontal": 18.783,
+              "startToCP3D": 18.843,
+              "cpToGoalHorizontal": 44.403,
+              "cpToGoal3D": 44.63,
+              "viaChord3D": 63.474,
+              "heightFromStart": -1.5,
+              "goalHeightFromCP": 4.5
+            }
+          ]
+        },
+        {
+          "team": 1,
+          "goal": [
+            27.25,
+            13.5,
+            57
+          ],
+          "checkpoints": [
+            {
+              "index": 0,
+              "xyz": [
+                8.5,
+                9,
+                16.75
+              ],
+              "startToCPHorizontal": 18.783,
+              "startToCP3D": 18.843,
+              "cpToGoalHorizontal": 44.403,
+              "cpToGoal3D": 44.63,
+              "viaChord3D": 63.474,
+              "heightFromStart": -1.5,
+              "goalHeightFromCP": 4.5
+            }
+          ]
+        }
+      ],
+      "countAreaCount": 63,
+      "countPointCount": 16,
+      "countPointHeightSpan": 4.5,
+      "marks": {
+        "bunker": 2,
+        "sponge": 0,
+        "rail": 4
+      }
+    },
+    {
+      "id": "M25-H",
+      "sendouId": 16,
+      "path": "app/features/map-planner/maps/16-RM.json",
+      "blob": "55dd7330f50b09e0ce995b6812e808db5938965b",
+      "start": [
+        0,
+        3,
+        0
+      ],
+      "spawn": [
+        [
+          -1.8,
+          6,
+          60
+        ],
+        [
+          1.8,
+          6,
+          -60
+        ]
+      ],
+      "teams": [
+        {
+          "team": 0,
+          "goal": [
+            -9.65,
+            6,
+            -36
+          ],
+          "checkpoints": [
+            {
+              "index": 0,
+              "xyz": [
+                32,
+                3,
+                -10
+              ],
+              "startToCPHorizontal": 33.526,
+              "startToCP3D": 33.526,
+              "cpToGoalHorizontal": 49.099,
+              "cpToGoal3D": 49.191,
+              "viaChord3D": 82.717,
+              "heightFromStart": 0,
+              "goalHeightFromCP": 3
+            },
+            {
+              "index": 1,
+              "xyz": [
+                -32.5,
+                3,
+                -15.5
+              ],
+              "startToCPHorizontal": 36.007,
+              "startToCP3D": 36.007,
+              "cpToGoalHorizontal": 30.698,
+              "cpToGoal3D": 30.844,
+              "viaChord3D": 66.851,
+              "heightFromStart": 0,
+              "goalHeightFromCP": 3
+            }
+          ]
+        },
+        {
+          "team": 1,
+          "goal": [
+            9.65,
+            6,
+            36
+          ],
+          "checkpoints": [
+            {
+              "index": 0,
+              "xyz": [
+                -32,
+                3,
+                10
+              ],
+              "startToCPHorizontal": 33.526,
+              "startToCP3D": 33.526,
+              "cpToGoalHorizontal": 49.099,
+              "cpToGoal3D": 49.191,
+              "viaChord3D": 82.717,
+              "heightFromStart": 0,
+              "goalHeightFromCP": 3
+            },
+            {
+              "index": 1,
+              "xyz": [
+                32.5,
+                3,
+                15.5
+              ],
+              "startToCPHorizontal": 36.007,
+              "startToCP3D": 36.007,
+              "cpToGoalHorizontal": 30.698,
+              "cpToGoal3D": 30.844,
+              "viaChord3D": 66.851,
+              "heightFromStart": 0,
+              "goalHeightFromCP": 3
+            }
+          ]
+        }
+      ],
+      "countAreaCount": 141,
+      "countPointCount": 16,
+      "countPointHeightSpan": 4.064,
+      "marks": {
+        "bunker": 2,
+        "sponge": 2,
+        "rail": 2
+      }
+    },
+    {
+      "id": "M21-H",
+      "sendouId": 17,
+      "path": "app/features/map-planner/maps/17-RM.json",
+      "blob": "3241005d304446615609676df5d1d57457cf7f9b",
+      "start": [
+        0,
+        6,
+        0
+      ],
+      "spawn": [
+        [
+          27.75,
+          7.5,
+          74.25
+        ],
+        [
+          -27.75,
+          7.5,
+          -74.25
+        ]
+      ],
+      "teams": [
+        {
+          "team": 0,
+          "goal": [
+            -31.5,
+            7.5,
+            -54
+          ],
+          "checkpoints": [
+            {
+              "index": 0,
+              "xyz": [
+                -24,
+                6,
+                -17
+              ],
+              "startToCPHorizontal": 29.411,
+              "startToCP3D": 29.411,
+              "cpToGoalHorizontal": 37.752,
+              "cpToGoal3D": 37.782,
+              "viaChord3D": 67.193,
+              "heightFromStart": 0,
+              "goalHeightFromCP": 1.5
+            }
+          ]
+        },
+        {
+          "team": 1,
+          "goal": [
+            31.5,
+            7.5,
+            54
+          ],
+          "checkpoints": [
+            {
+              "index": 0,
+              "xyz": [
+                24,
+                6,
+                17
+              ],
+              "startToCPHorizontal": 29.411,
+              "startToCP3D": 29.411,
+              "cpToGoalHorizontal": 37.752,
+              "cpToGoal3D": 37.782,
+              "viaChord3D": 67.193,
+              "heightFromStart": 0,
+              "goalHeightFromCP": 1.5
+            }
+          ]
+        }
+      ],
+      "countAreaCount": 44,
+      "countPointCount": 22,
+      "countPointHeightSpan": 4.75,
+      "marks": {
+        "bunker": 0,
+        "sponge": 0,
+        "rail": 2
+      }
+    },
+    {
+      "id": "M22-H",
+      "sendouId": 18,
+      "path": "app/features/map-planner/maps/18-RM.json",
+      "blob": "e98b59ee16c02687d5caea9f0adde4aa690e7571",
+      "start": [
+        0,
+        6,
+        0
+      ],
+      "spawn": [
+        [
+          -21.5,
+          15,
+          65.5
+        ],
+        [
+          21.5,
+          15,
+          -65.5
+        ]
+      ],
+      "teams": [
+        {
+          "team": 0,
+          "goal": [
+            31.5,
+            15,
+            -42.5
+          ],
+          "checkpoints": [
+            {
+              "index": 0,
+              "xyz": [
+                26,
+                15,
+                -5.5
+              ],
+              "startToCPHorizontal": 26.575,
+              "startToCP3D": 28.058,
+              "cpToGoalHorizontal": 37.407,
+              "cpToGoal3D": 37.407,
+              "viaChord3D": 65.465,
+              "heightFromStart": 9,
+              "goalHeightFromCP": 0
+            },
+            {
+              "index": 1,
+              "xyz": [
+                -4.5,
+                7.5,
+                -30
+              ],
+              "startToCPHorizontal": 30.336,
+              "startToCP3D": 30.373,
+              "cpToGoalHorizontal": 38.108,
+              "cpToGoal3D": 38.839,
+              "viaChord3D": 69.212,
+              "heightFromStart": 1.5,
+              "goalHeightFromCP": 7.5
+            }
+          ]
+        },
+        {
+          "team": 1,
+          "goal": [
+            -31.5,
+            15,
+            42.5
+          ],
+          "checkpoints": [
+            {
+              "index": 0,
+              "xyz": [
+                -26,
+                15,
+                5.5
+              ],
+              "startToCPHorizontal": 26.575,
+              "startToCP3D": 28.058,
+              "cpToGoalHorizontal": 37.407,
+              "cpToGoal3D": 37.407,
+              "viaChord3D": 65.465,
+              "heightFromStart": 9,
+              "goalHeightFromCP": 0
+            },
+            {
+              "index": 1,
+              "xyz": [
+                4.5,
+                7.5,
+                30
+              ],
+              "startToCPHorizontal": 30.336,
+              "startToCP3D": 30.373,
+              "cpToGoalHorizontal": 38.108,
+              "cpToGoal3D": 38.839,
+              "viaChord3D": 69.212,
+              "heightFromStart": 1.5,
+              "goalHeightFromCP": 7.5
+            }
+          ]
+        }
+      ],
+      "countAreaCount": 49,
+      "countPointCount": 18,
+      "countPointHeightSpan": 9.5,
+      "marks": {
+        "bunker": 4,
+        "sponge": 0,
+        "rail": 4
+      }
+    },
+    {
+      "id": "M23-H",
+      "sendouId": 19,
+      "path": "app/features/map-planner/maps/19-RM.json",
+      "blob": "94f9c088f2e96a9e6c020c1b2cee1d7e79c7e672",
+      "start": [
+        0,
+        4.5,
+        0
+      ],
+      "spawn": [
+        [
+          0,
+          6,
+          66
+        ],
+        [
+          0,
+          6,
+          -66
+        ]
+      ],
+      "teams": [
+        {
+          "team": 0,
+          "goal": [
+            -1.5,
+            6,
+            -50.75
+          ],
+          "checkpoints": [
+            {
+              "index": 0,
+              "xyz": [
+                0.25,
+                6,
+                -26.5
+              ],
+              "startToCPHorizontal": 26.501,
+              "startToCP3D": 26.544,
+              "cpToGoalHorizontal": 24.313,
+              "cpToGoal3D": 24.313,
+              "viaChord3D": 50.857,
+              "heightFromStart": 1.5,
+              "goalHeightFromCP": 0
+            },
+            {
+              "index": 1,
+              "xyz": [
+                -20,
+                9,
+                -35.5
+              ],
+              "startToCPHorizontal": 40.746,
+              "startToCP3D": 40.994,
+              "cpToGoalHorizontal": 23.975,
+              "cpToGoal3D": 24.162,
+              "viaChord3D": 65.156,
+              "heightFromStart": 4.5,
+              "goalHeightFromCP": -3
+            }
+          ]
+        },
+        {
+          "team": 1,
+          "goal": [
+            1.5,
+            6,
+            50.75
+          ],
+          "checkpoints": [
+            {
+              "index": 0,
+              "xyz": [
+                -0.25,
+                6,
+                26.5
+              ],
+              "startToCPHorizontal": 26.501,
+              "startToCP3D": 26.544,
+              "cpToGoalHorizontal": 24.313,
+              "cpToGoal3D": 24.313,
+              "viaChord3D": 50.857,
+              "heightFromStart": 1.5,
+              "goalHeightFromCP": 0
+            },
+            {
+              "index": 1,
+              "xyz": [
+                20,
+                9,
+                35.5
+              ],
+              "startToCPHorizontal": 40.746,
+              "startToCP3D": 40.994,
+              "cpToGoalHorizontal": 23.975,
+              "cpToGoal3D": 24.162,
+              "viaChord3D": 65.156,
+              "heightFromStart": 4.5,
+              "goalHeightFromCP": -3
+            }
+          ]
+        }
+      ],
+      "countAreaCount": 39,
+      "countPointCount": 16,
+      "countPointHeightSpan": 6,
+      "marks": {
+        "bunker": 10,
+        "sponge": 2,
+        "rail": 2
+      }
+    },
+    {
+      "id": "M20-H",
+      "sendouId": 20,
+      "path": "app/features/map-planner/maps/20-RM.json",
+      "blob": "1b45441c4752e048775e33a2ed8990b74d730924",
+      "start": [
+        0,
+        3,
+        0
+      ],
+      "spawn": [
+        [
+          17,
+          15,
+          76.257
+        ],
+        [
+          -17,
+          15,
+          -76.257
+        ]
+      ],
+      "teams": [
+        {
+          "team": 0,
+          "goal": [
+            -16,
+            15,
+            -58
+          ],
+          "checkpoints": [
+            {
+              "index": 0,
+              "xyz": [
+                -17.25,
+                6,
+                -12.5
+              ],
+              "startToCPHorizontal": 21.303,
+              "startToCP3D": 21.513,
+              "cpToGoalHorizontal": 45.517,
+              "cpToGoal3D": 46.398,
+              "viaChord3D": 67.911,
+              "heightFromStart": 3,
+              "goalHeightFromCP": 9
+            },
+            {
+              "index": 1,
+              "xyz": [
+                12.75,
+                12,
+                -34.5
+              ],
+              "startToCPHorizontal": 36.781,
+              "startToCP3D": 37.866,
+              "cpToGoalHorizontal": 37.132,
+              "cpToGoal3D": 37.253,
+              "viaChord3D": 75.119,
+              "heightFromStart": 9,
+              "goalHeightFromCP": 3
+            }
+          ]
+        },
+        {
+          "team": 1,
+          "goal": [
+            16,
+            15,
+            58
+          ],
+          "checkpoints": [
+            {
+              "index": 0,
+              "xyz": [
+                17.25,
+                6,
+                12.5
+              ],
+              "startToCPHorizontal": 21.303,
+              "startToCP3D": 21.513,
+              "cpToGoalHorizontal": 45.517,
+              "cpToGoal3D": 46.398,
+              "viaChord3D": 67.911,
+              "heightFromStart": 3,
+              "goalHeightFromCP": 9
+            },
+            {
+              "index": 1,
+              "xyz": [
+                -12.75,
+                12,
+                34.5
+              ],
+              "startToCPHorizontal": 36.781,
+              "startToCP3D": 37.866,
+              "cpToGoalHorizontal": 37.132,
+              "cpToGoal3D": 37.253,
+              "viaChord3D": 75.119,
+              "heightFromStart": 9,
+              "goalHeightFromCP": 3
+            }
+          ]
+        }
+      ],
+      "countAreaCount": 33,
+      "countPointCount": 16,
+      "countPointHeightSpan": 9,
+      "marks": {
+        "bunker": 8,
+        "sponge": 0,
+        "rail": 0
+      }
+    },
+    {
+      "id": "M13-H",
+      "sendouId": 21,
+      "path": "app/features/map-planner/maps/21-RM.json",
+      "blob": "8232bd37e2d80da08993f38e7f535779cb7b468c",
+      "start": [
+        0,
+        6,
+        0
+      ],
+      "spawn": [
+        [
+          67.063,
+          10.5,
+          -25.864
+        ],
+        [
+          -67.063,
+          10.5,
+          25.864
+        ]
+      ],
+      "teams": [
+        {
+          "team": 0,
+          "goal": [
+            -54.25,
+            10.5,
+            19.5
+          ],
+          "checkpoints": [
+            {
+              "index": 0,
+              "xyz": [
+                -21.5,
+                3,
+                -2.25
+              ],
+              "startToCPHorizontal": 21.617,
+              "startToCP3D": 21.825,
+              "cpToGoalHorizontal": 39.314,
+              "cpToGoal3D": 40.023,
+              "viaChord3D": 61.848,
+              "heightFromStart": -3,
+              "goalHeightFromCP": 7.5
+            },
+            {
+              "index": 1,
+              "xyz": [
+                -11.5,
+                10.5,
+                19
+              ],
+              "startToCPHorizontal": 22.209,
+              "startToCP3D": 22.661,
+              "cpToGoalHorizontal": 42.753,
+              "cpToGoal3D": 42.753,
+              "viaChord3D": 65.413,
+              "heightFromStart": 4.5,
+              "goalHeightFromCP": 0
+            }
+          ]
+        },
+        {
+          "team": 1,
+          "goal": [
+            54.25,
+            10.5,
+            -19.5
+          ],
+          "checkpoints": [
+            {
+              "index": 0,
+              "xyz": [
+                21.5,
+                3,
+                2.25
+              ],
+              "startToCPHorizontal": 21.617,
+              "startToCP3D": 21.825,
+              "cpToGoalHorizontal": 39.314,
+              "cpToGoal3D": 40.023,
+              "viaChord3D": 61.848,
+              "heightFromStart": -3,
+              "goalHeightFromCP": 7.5
+            },
+            {
+              "index": 1,
+              "xyz": [
+                11.5,
+                10.5,
+                -19
+              ],
+              "startToCPHorizontal": 22.209,
+              "startToCP3D": 22.661,
+              "cpToGoalHorizontal": 42.753,
+              "cpToGoal3D": 42.753,
+              "viaChord3D": 65.413,
+              "heightFromStart": 4.5,
+              "goalHeightFromCP": 0
+            }
+          ]
+        }
+      ],
+      "countAreaCount": 89,
+      "countPointCount": 32,
+      "countPointHeightSpan": 10.5,
+      "marks": {
+        "bunker": 2,
+        "sponge": 0,
+        "rail": 2
+      }
+    },
+    {
+      "id": "M19-H",
+      "sendouId": 22,
+      "path": "app/features/map-planner/maps/22-RM.json",
+      "blob": "4b0d95f5ae48135233fb2317b5b4401e11a007ce",
+      "start": [
+        0,
+        7.5,
+        0
+      ],
+      "spawn": [
+        [
+          45.448,
+          13.5,
+          66.438
+        ],
+        [
+          -45.448,
+          13.5,
+          -66.438
+        ]
+      ],
+      "teams": [
+        {
+          "team": 0,
+          "goal": [
+            -30.818,
+            13.5,
+            -50.025
+          ],
+          "checkpoints": [
+            {
+              "index": 0,
+              "xyz": [
+                -7.05,
+                7.5,
+                -15.5
+              ],
+              "startToCPHorizontal": 17.028,
+              "startToCP3D": 17.028,
+              "cpToGoalHorizontal": 41.915,
+              "cpToGoal3D": 42.343,
+              "viaChord3D": 59.371,
+              "heightFromStart": 0,
+              "goalHeightFromCP": 6
+            }
+          ]
+        },
+        {
+          "team": 1,
+          "goal": [
+            30.818,
+            13.5,
+            50.025
+          ],
+          "checkpoints": [
+            {
+              "index": 0,
+              "xyz": [
+                7.05,
+                7.5,
+                15.5
+              ],
+              "startToCPHorizontal": 17.028,
+              "startToCP3D": 17.028,
+              "cpToGoalHorizontal": 41.915,
+              "cpToGoal3D": 42.343,
+              "viaChord3D": 59.371,
+              "heightFromStart": 0,
+              "goalHeightFromCP": 6
+            }
+          ]
+        }
+      ],
+      "countAreaCount": 75,
+      "countPointCount": 18,
+      "countPointHeightSpan": 6,
+      "marks": {
+        "bunker": 4,
+        "sponge": 0,
+        "rail": 2
+      }
+    },
+    {
+      "id": "M11-H",
+      "sendouId": 23,
+      "path": "app/features/map-planner/maps/23-RM.json",
+      "blob": "0a3c82008b8594ff01e68aaccbfa3a356f6b0bc7",
+      "start": [
+        -33,
+        3.75,
+        0
+      ],
+      "spawn": [
+        [
+          42,
+          9.75,
+          33.75
+        ],
+        [
+          42,
+          9.75,
+          -33.75
+        ]
+      ],
+      "teams": [
+        {
+          "team": 0,
+          "goal": [
+            26.5,
+            9.75,
+            -36.75
+          ],
+          "checkpoints": [
+            {
+              "index": 0,
+              "xyz": [
+                -6.25,
+                3.75,
+                -13
+              ],
+              "startToCPHorizontal": 29.742,
+              "startToCP3D": 29.742,
+              "cpToGoalHorizontal": 40.455,
+              "cpToGoal3D": 40.898,
+              "viaChord3D": 70.639,
+              "heightFromStart": 0,
+              "goalHeightFromCP": 6
+            },
+            {
+              "index": 1,
+              "xyz": [
+                -22.75,
+                0.75,
+                -20.25
+              ],
+              "startToCPHorizontal": 22.696,
+              "startToCP3D": 22.894,
+              "cpToGoalHorizontal": 51.94,
+              "cpToGoal3D": 52.714,
+              "viaChord3D": 75.608,
+              "heightFromStart": -3,
+              "goalHeightFromCP": 9
+            }
+          ]
+        },
+        {
+          "team": 1,
+          "goal": [
+            26.5,
+            9.75,
+            36.75
+          ],
+          "checkpoints": [
+            {
+              "index": 0,
+              "xyz": [
+                -22.75,
+                0.75,
+                20.25
+              ],
+              "startToCPHorizontal": 22.696,
+              "startToCP3D": 22.894,
+              "cpToGoalHorizontal": 51.94,
+              "cpToGoal3D": 52.714,
+              "viaChord3D": 75.608,
+              "heightFromStart": -3,
+              "goalHeightFromCP": 9
+            },
+            {
+              "index": 1,
+              "xyz": [
+                -6.25,
+                3.75,
+                13
+              ],
+              "startToCPHorizontal": 29.742,
+              "startToCP3D": 29.742,
+              "cpToGoalHorizontal": 40.455,
+              "cpToGoal3D": 40.898,
+              "viaChord3D": 70.639,
+              "heightFromStart": 0,
+              "goalHeightFromCP": 6
+            }
+          ]
+        }
+      ],
+      "countAreaCount": 76,
+      "countPointCount": 34,
+      "countPointHeightSpan": 5.25,
+      "marks": {
+        "bunker": 6,
+        "sponge": 0,
+        "rail": 2
+      }
+    },
+    {
+      "id": "M12-H",
+      "sendouId": 24,
+      "path": "app/features/map-planner/maps/24-RM.json",
+      "blob": "d6bab4920f2b082603cd127eeaa692d86d0a98a6",
+      "start": [
+        0,
+        3,
+        0
+      ],
+      "spawn": [
+        [
+          99.5,
+          17.5,
+          -18.125
+        ],
+        [
+          -99.5,
+          17.5,
+          18.125
+        ]
+      ],
+      "teams": [
+        {
+          "team": 0,
+          "goal": [
+            -50,
+            12,
+            24
+          ],
+          "checkpoints": [
+            {
+              "index": 0,
+              "xyz": [
+                -21.75,
+                8.5,
+                -11
+              ],
+              "startToCPHorizontal": 24.373,
+              "startToCP3D": 24.986,
+              "cpToGoalHorizontal": 44.978,
+              "cpToGoal3D": 45.114,
+              "viaChord3D": 70.101,
+              "heightFromStart": 5.5,
+              "goalHeightFromCP": 3.5
+            }
+          ]
+        },
+        {
+          "team": 1,
+          "goal": [
+            50,
+            12,
+            -24
+          ],
+          "checkpoints": [
+            {
+              "index": 0,
+              "xyz": [
+                21.75,
+                8.5,
+                11
+              ],
+              "startToCPHorizontal": 24.373,
+              "startToCP3D": 24.986,
+              "cpToGoalHorizontal": 44.978,
+              "cpToGoal3D": 45.114,
+              "viaChord3D": 70.101,
+              "heightFromStart": 5.5,
+              "goalHeightFromCP": 3.5
+            }
+          ]
+        }
+      ],
+      "countAreaCount": 63,
+      "countPointCount": 24,
+      "countPointHeightSpan": 9,
+      "marks": {
+        "bunker": 4,
+        "sponge": 0,
+        "rail": 0
+      }
+    }
+  ]
+}
