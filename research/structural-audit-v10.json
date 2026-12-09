@@ -1,0 +1,6050 @@
+{
+  "scope": "automated structural and lexical review, not semantic or source proof. D rows have weapon-specific columns; flag all text including former scope. Trigram Jaccard threshold .36 is an arbitrary review heuristic.",
+  "sourceBlobs": {
+    "archive/handbook-v2.md": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "knowledge/common-v3-b01.md": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "knowledge/common-v3-b02.md": "611f5fd35f783a083cb204a5ff5a37b723576294",
+    "knowledge/common-v3-b03.md": "4ca37ffb3a7cd77bc9deee3ef7b8b7435ea8b414",
+    "knowledge/common-v3-b04.md": "41285288ae05db152ff427338e7d7c5f0d3b1808",
+    "knowledge/common-v3-b05.md": "679d15486e467fefdbbb8df1632a5d61016955b9",
+    "knowledge/common-v3-b06.md": "1b933689c0ee3fb0a8e6cb2554257fe304a13eb5",
+    "knowledge/common-v3-b07.md": "82730602e5a4572e1c1d335890831d762d740eae",
+    "research/audit-ledger-v2.md": "1bae1836641566fee3bee4c7dbfe0f104a15f910",
+    "research/anchor-progress-v8.md": "63c9364461929cc1f14c6a1fc33bece8ac4de0aa",
+    "knowledge/maps/all-layout-position-v5.json": "f41ce4e50f9a9924f5a24af04d6ba2818f3a6177",
+    "knowledge/maps/tactical-cards-v5.json": "5f67b87eec7b10f32201ac0811e90ef1cfa852f8",
+    "knowledge/maps/anchored-tactics-v6.md": "df776cbc021112c09209f1a4534a3014b6f7ee94",
+    "knowledge/maps/anchored-tactics-v7.md": "4e8bfca04781f7fbf7004c2fb8e0b1af11d1b4ef",
+    "knowledge/maps/anchored-tactics-v7-b02.md": "6f0f4a4202575e70d31bf061025c8883610787f0",
+    "knowledge/maps/anchored-tactics-v8.md": "03e0752b22a43c178c29dcb59f0c2894d0b86824"
+  },
+  "rawCount": 735,
+  "rawUnique": 735,
+  "exactGroups": [],
+  "conditionGroups": [],
+  "nearPairs": [],
+  "flagCounts": {
+    "scope-review": 51,
+    "absolute-word-review": 7,
+    "numeric-or-version-review": 0,
+    "unobservable-state-review": 6
+  },
+  "perRule": [
+    {
+      "id": "G01",
+      "principle": "P01",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G02",
+      "principle": "P01",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G03",
+      "principle": "P12",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "G04",
+      "principle": "P04",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G05",
+      "principle": "P06",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G06",
+      "principle": "P07",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G07",
+      "principle": "P07",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G08",
+      "principle": "P02",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G09",
+      "principle": "P02",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G10",
+      "principle": "P02",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G11",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G12",
+      "principle": "P10",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G13",
+      "principle": "P10",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G14",
+      "principle": "P10",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G15",
+      "principle": "P10",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G16",
+      "principle": "P02",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G17",
+      "principle": "P13",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G18",
+      "principle": "P12",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G19",
+      "principle": "P12",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G20",
+      "principle": "P12",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G21",
+      "principle": "P12",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G22",
+      "principle": "P04",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G23",
+      "principle": "P03",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G24",
+      "principle": "P13",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "absolute-word-review"
+      ]
+    },
+    {
+      "id": "G25",
+      "principle": "P14",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G26",
+      "principle": "P14",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G27",
+      "principle": "P10",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G28",
+      "principle": "P01",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G29",
+      "principle": "P06",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G30",
+      "principle": "P13",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G31",
+      "principle": "P18",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G32",
+      "principle": "P18",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G33",
+      "principle": "P18",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G34",
+      "principle": "P18",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G35",
+      "principle": "P18",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G36",
+      "principle": "P15",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G37",
+      "principle": "P03",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G38",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G39",
+      "principle": "P16",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G40",
+      "principle": "P17",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G41",
+      "principle": "P12",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G42",
+      "principle": "P08",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G43",
+      "principle": "P14",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G44",
+      "principle": "P17",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G45",
+      "principle": "P17",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G46",
+      "principle": "P17",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G47",
+      "principle": "P17",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G48",
+      "principle": "P16",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G49",
+      "principle": "P16",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G50",
+      "principle": "P16",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G51",
+      "principle": "P16",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G52",
+      "principle": "P01",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G53",
+      "principle": "P01",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G54",
+      "principle": "P08",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G55",
+      "principle": "P08",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G56",
+      "principle": "P09",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G57",
+      "principle": "P09",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G58",
+      "principle": "P09",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G59",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "G60",
+      "principle": "P13",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "Z01",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "Z02",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "Z03",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "Z04",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "Z05",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "Z06",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "Z07",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "Z08",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "Z09",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "Z10",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "T01",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "T02",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "T03",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "T04",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "T05",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "T06",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "T07",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "T08",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "T09",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "T10",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "H01",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "H02",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "H03",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "H04",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "H05",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "H06",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "H07",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "H08",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "H09",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "H10",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "H11",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "H12",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "C01",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "C02",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "C03",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "C04",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "C05",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "C06",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "C07",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "C08",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "C09",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "C10",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "C11",
+      "principle": "P19",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "M01",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "M02",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "M03",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "M04",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "M05",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "M06",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "M07",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "M08",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "M09",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "M10",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "M11",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "M12",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "M13",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "M14",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "M15",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "M16",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "E01",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "E02",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "E03",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "E04",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "E05",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "E06",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "E07",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "E08",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "E09",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "E10",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "E11",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "E12",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "E13",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "E14",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "E15",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "S01",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "S02",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "S03",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "S04",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "S05",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "S06",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "S07",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "S08",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "S09",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "S10",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "S11",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "S12",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "B01",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "B02",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "B03",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "B04",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "B05",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "B06",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "B07",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "B08",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "B09",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "B10",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "B11",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "B12",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "B13",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "B14",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "B15",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "D01",
+      "principle": "P12",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "D02",
+      "principle": "P12",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "D03",
+      "principle": "P12",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "D04",
+      "principle": "P12",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D05",
+      "principle": "P12",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "D06",
+      "principle": "P12",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "D07",
+      "principle": "P12",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "D08",
+      "principle": "P12",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "D09",
+      "principle": "P12",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "D10",
+      "principle": "P12",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "D11",
+      "principle": "P12",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "D12",
+      "principle": "P12",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "D13",
+      "principle": "P12",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "D14",
+      "principle": "P12",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "D15",
+      "principle": "P12",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "D16",
+      "principle": "P12",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "D001",
+      "principle": "P09",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D002",
+      "principle": "P09",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D003",
+      "principle": "P09",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D004",
+      "principle": "P09",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D005",
+      "principle": "P09",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D006",
+      "principle": "P09",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D007",
+      "principle": "P09",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D008",
+      "principle": "P09",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D009",
+      "principle": "P09",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D010",
+      "principle": "P09",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D011",
+      "principle": "P09",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D012",
+      "principle": "P09",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D013",
+      "principle": "P09",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D014",
+      "principle": "P09",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D015",
+      "principle": "P08",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D016",
+      "principle": "P08",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D017",
+      "principle": "P08",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D018",
+      "principle": "P08",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D019",
+      "principle": "P08",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D020",
+      "principle": "P08",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D021",
+      "principle": "P08",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "absolute-word-review"
+      ]
+    },
+    {
+      "id": "D022",
+      "principle": "P08",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D023",
+      "principle": "P08",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D024",
+      "principle": "P08",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D025",
+      "principle": "P08",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D026",
+      "principle": "P08",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D027",
+      "principle": "P08",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "D028",
+      "principle": "P08",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D029",
+      "principle": "P08",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D030",
+      "principle": "P08",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D031",
+      "principle": "P03",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D032",
+      "principle": "P03",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D033",
+      "principle": "P03",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D034",
+      "principle": "P03",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D035",
+      "principle": "P03",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D036",
+      "principle": "P03",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D037",
+      "principle": "P03",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D038",
+      "principle": "P03",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D039",
+      "principle": "P03",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D040",
+      "principle": "P03",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D041",
+      "principle": "P03",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D042",
+      "principle": "P03",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D043",
+      "principle": "P03",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D044",
+      "principle": "P03",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D045",
+      "principle": "P03",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D046",
+      "principle": "P03",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D047",
+      "principle": "P03",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D048",
+      "principle": "P03",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D049",
+      "principle": "P03",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D050",
+      "principle": "P03",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D051",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D052",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D053",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D054",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D055",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D056",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D057",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D058",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D059",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D060",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D061",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D062",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D063",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D064",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D065",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D066",
+      "principle": "P05",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D067",
+      "principle": "P16",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D068",
+      "principle": "P16",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D069",
+      "principle": "P16",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D070",
+      "principle": "P16",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D071",
+      "principle": "P16",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D072",
+      "principle": "P16",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D073",
+      "principle": "P16",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D074",
+      "principle": "P16",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D075",
+      "principle": "P16",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D076",
+      "principle": "P16",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D077",
+      "principle": "P16",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D078",
+      "principle": "P16",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D079",
+      "principle": "P16",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D080",
+      "principle": "P16",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D081",
+      "principle": "P16",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D082",
+      "principle": "P16",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D083",
+      "principle": "P16",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D084",
+      "principle": "P16",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D085",
+      "principle": "P17",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D086",
+      "principle": "P17",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D087",
+      "principle": "P17",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D088",
+      "principle": "P17",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D089",
+      "principle": "P17",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D090",
+      "principle": "P17",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D091",
+      "principle": "P17",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D092",
+      "principle": "P17",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D093",
+      "principle": "P17",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D094",
+      "principle": "P17",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D095",
+      "principle": "P17",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D096",
+      "principle": "P17",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D097",
+      "principle": "P17",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D098",
+      "principle": "P17",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D099",
+      "principle": "P17",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D100",
+      "principle": "P17",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D101",
+      "principle": "P17",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D102",
+      "principle": "P17",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D103",
+      "principle": "P17",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D104",
+      "principle": "P17",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D105",
+      "principle": "P14",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "unobservable-state-review"
+      ]
+    },
+    {
+      "id": "D106",
+      "principle": "P14",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D107",
+      "principle": "P14",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D108",
+      "principle": "P14",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D109",
+      "principle": "P14",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D110",
+      "principle": "P14",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D111",
+      "principle": "P14",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "D112",
+      "principle": "P14",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D113",
+      "principle": "P14",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D114",
+      "principle": "P14",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D115",
+      "principle": "P14",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D116",
+      "principle": "P14",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D117",
+      "principle": "P14",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D118",
+      "principle": "P14",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D119",
+      "principle": "P10",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D120",
+      "principle": "P10",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D121",
+      "principle": "P10",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D122",
+      "principle": "P10",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D123",
+      "principle": "P10",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D124",
+      "principle": "P10",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D125",
+      "principle": "P10",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D126",
+      "principle": "P10",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D127",
+      "principle": "P10",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D128",
+      "principle": "P10",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D129",
+      "principle": "P13",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D130",
+      "principle": "P13",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D131",
+      "principle": "P13",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D132",
+      "principle": "P13",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D133",
+      "principle": "P13",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D134",
+      "principle": "P13",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D135",
+      "principle": "P13",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "D136",
+      "principle": "P13",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D137",
+      "principle": "P13",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D138",
+      "principle": "P13",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D139",
+      "principle": "P13",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D140",
+      "principle": "P13",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D141",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D142",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D143",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D144",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D145",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D146",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D147",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D148",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D149",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "absolute-word-review"
+      ]
+    },
+    {
+      "id": "D150",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D151",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "D152",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "D153",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "D154",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "D155",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "D156",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "D157",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "D158",
+      "principle": "P20",
+      "source": "archive/handbook-v2.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "V3-WIN-001",
+      "principle": "P01",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-WIN-002",
+      "principle": "P01",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-WIN-003",
+      "principle": "P01",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-WIN-004",
+      "principle": "P01",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-WIN-005",
+      "principle": "P01",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-WIN-006",
+      "principle": "P01",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-WIN-007",
+      "principle": "P01",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-WIN-008",
+      "principle": "P01",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-WIN-009",
+      "principle": "P01",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-WIN-010",
+      "principle": "P01",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-OBS-001",
+      "principle": "P02",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-OBS-002",
+      "principle": "P02",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-OBS-003",
+      "principle": "P02",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-OBS-004",
+      "principle": "P02",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-OBS-005",
+      "principle": "P02",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-OBS-006",
+      "principle": "P02",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-OBS-007",
+      "principle": "P02",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-OBS-008",
+      "principle": "P02",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-OBS-009",
+      "principle": "P02",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-OBS-010",
+      "principle": "P02",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-OPEN-001",
+      "principle": "P09",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-OPEN-002",
+      "principle": "P09",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-OPEN-003",
+      "principle": "P09",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-OPEN-004",
+      "principle": "P09",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-OPEN-005",
+      "principle": "P09",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-OPEN-006",
+      "principle": "P09",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-OPEN-007",
+      "principle": "P09",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-OPEN-008",
+      "principle": "P09",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-OPEN-009",
+      "principle": "P09",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-OPEN-010",
+      "principle": "P09",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-RET-001",
+      "principle": "P08",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-RET-002",
+      "principle": "P08",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-RET-003",
+      "principle": "P08",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-RET-004",
+      "principle": "P08",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-RET-005",
+      "principle": "P08",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-RET-006",
+      "principle": "P08",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-RET-007",
+      "principle": "P08",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-RET-008",
+      "principle": "P08",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-RET-009",
+      "principle": "P08",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-RET-010",
+      "principle": "P08",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-MOVE-001",
+      "principle": "P05",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-MOVE-002",
+      "principle": "P05",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-MOVE-003",
+      "principle": "P05",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-MOVE-004",
+      "principle": "P05",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-MOVE-005",
+      "principle": "P05",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-MOVE-006",
+      "principle": "P05",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-MOVE-007",
+      "principle": "P05",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-MOVE-008",
+      "principle": "P05",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-MOVE-009",
+      "principle": "P05",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-MOVE-010",
+      "principle": "P05",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-LOCK-001",
+      "principle": "P16",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-LOCK-002",
+      "principle": "P16",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-LOCK-003",
+      "principle": "P16",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-LOCK-004",
+      "principle": "P16",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-LOCK-005",
+      "principle": "P16",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-LOCK-006",
+      "principle": "P16",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-LOCK-007",
+      "principle": "P16",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-LOCK-008",
+      "principle": "P16",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-LOCK-009",
+      "principle": "P16",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-LOCK-010",
+      "principle": "P16",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-BREAK-001",
+      "principle": "P17",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-BREAK-002",
+      "principle": "P17",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-BREAK-003",
+      "principle": "P17",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-BREAK-004",
+      "principle": "P17",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-BREAK-005",
+      "principle": "P17",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-BREAK-006",
+      "principle": "P17",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-BREAK-007",
+      "principle": "P17",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-BREAK-008",
+      "principle": "P17",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-BREAK-009",
+      "principle": "P17",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-BREAK-010",
+      "principle": "P17",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-MIND-001",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-MIND-002",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review",
+        "absolute-word-review"
+      ]
+    },
+    {
+      "id": "V3-MIND-003",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-MIND-004",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-MIND-005",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-MIND-006",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-MIND-007",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-MIND-008",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-MIND-009",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-MIND-010",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-TEAM-001",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-TEAM-002",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-TEAM-003",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-TEAM-004",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-TEAM-005",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "unobservable-state-review"
+      ]
+    },
+    {
+      "id": "V3-TEAM-006",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-TEAM-007",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-TEAM-008",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-TEAM-009",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "unobservable-state-review"
+      ]
+    },
+    {
+      "id": "V3-TEAM-010",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-WEAP-001",
+      "principle": "P20",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-WEAP-002",
+      "principle": "P20",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-WEAP-003",
+      "principle": "P20",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-WEAP-004",
+      "principle": "P20",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-WEAP-005",
+      "principle": "P20",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-WEAP-006",
+      "principle": "P20",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-WEAP-007",
+      "principle": "P20",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-WEAP-008",
+      "principle": "P20",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "V3-WEAP-009",
+      "principle": "P20",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "V3-WEAP-010",
+      "principle": "P20",
+      "source": "knowledge/common-v3-b01.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "V3-B02-COVER-001",
+      "principle": "P16",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "absolute-word-review"
+      ]
+    },
+    {
+      "id": "V3-B02-COVER-002",
+      "principle": "P16",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-COVER-003",
+      "principle": "P16",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-COVER-004",
+      "principle": "P16",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-COVER-005",
+      "principle": "P16",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-COVER-006",
+      "principle": "P16",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-COVER-007",
+      "principle": "P16",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-COVER-008",
+      "principle": "P16",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-TRADE-001",
+      "principle": "P15",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-TRADE-002",
+      "principle": "P15",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-TRADE-003",
+      "principle": "P15",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-TRADE-004",
+      "principle": "P15",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-TRADE-005",
+      "principle": "P15",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-TRADE-006",
+      "principle": "P15",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-TRADE-007",
+      "principle": "P15",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-TRADE-008",
+      "principle": "P15",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-SHIFT-001",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-SHIFT-002",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-SHIFT-003",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-SHIFT-004",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-SHIFT-005",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "V3-B02-SHIFT-006",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-SHIFT-007",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-SHIFT-008",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-ANGLE-001",
+      "principle": "P12",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-ANGLE-002",
+      "principle": "P12",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-ANGLE-003",
+      "principle": "P12",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-ANGLE-004",
+      "principle": "P12",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-ANGLE-005",
+      "principle": "P12",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-ANGLE-006",
+      "principle": "P12",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-ANGLE-007",
+      "principle": "P12",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-ANGLE-008",
+      "principle": "P12",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-RULE-001",
+      "principle": "P19",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-RULE-002",
+      "principle": "P19",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-RULE-003",
+      "principle": "P19",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-RULE-004",
+      "principle": "P19",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-RULE-005",
+      "principle": "P19",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-RULE-006",
+      "principle": "P19",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-RULE-007",
+      "principle": "P19",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-RULE-008",
+      "principle": "P19",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-EXEC-001",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-EXEC-002",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-EXEC-003",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-EXEC-004",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-EXEC-005",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-EXEC-006",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B02-EXEC-007",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "V3-B02-EXEC-008",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b02.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-TRACK-001",
+      "principle": "P02",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-TRACK-002",
+      "principle": "P02",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-TRACK-003",
+      "principle": "P02",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-TRACK-004",
+      "principle": "P02",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-TRACK-005",
+      "principle": "P02",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-TRACK-006",
+      "principle": "P02",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-TRACK-007",
+      "principle": "P02",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-TRACK-008",
+      "principle": "P02",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-TRACK-009",
+      "principle": "P02",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-TRACK-010",
+      "principle": "P02",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-CAM-001",
+      "principle": "P03",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-CAM-002",
+      "principle": "P03",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-CAM-003",
+      "principle": "P03",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-CAM-004",
+      "principle": "P03",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-CAM-005",
+      "principle": "P03",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-CAM-006",
+      "principle": "P03",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-CAM-007",
+      "principle": "P03",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-CAM-008",
+      "principle": "P03",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-CAM-009",
+      "principle": "P03",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-CAM-010",
+      "principle": "P03",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-ROUTE-001",
+      "principle": "P05",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-ROUTE-002",
+      "principle": "P05",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-ROUTE-003",
+      "principle": "P05",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-ROUTE-004",
+      "principle": "P05",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-ROUTE-005",
+      "principle": "P05",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-ROUTE-006",
+      "principle": "P05",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-ROUTE-007",
+      "principle": "P05",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-ROUTE-008",
+      "principle": "P05",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-ROUTE-009",
+      "principle": "P05",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-ROUTE-010",
+      "principle": "P05",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-SHARK-001",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-SHARK-002",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-SHARK-003",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-SHARK-004",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-SHARK-005",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "unobservable-state-review"
+      ]
+    },
+    {
+      "id": "V3-B03-SHARK-006",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-SHARK-007",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-SHARK-008",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-SHARK-009",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-SHARK-010",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "unobservable-state-review"
+      ]
+    },
+    {
+      "id": "V3-B03-REC-001",
+      "principle": "P08",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-REC-002",
+      "principle": "P08",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-REC-003",
+      "principle": "P08",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-REC-004",
+      "principle": "P08",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-REC-005",
+      "principle": "P08",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-REC-006",
+      "principle": "P08",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-REC-007",
+      "principle": "P08",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-REC-008",
+      "principle": "P08",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-REC-009",
+      "principle": "P08",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-REC-010",
+      "principle": "P08",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-START-001",
+      "principle": "P09",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-START-002",
+      "principle": "P09",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-START-003",
+      "principle": "P09",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-START-004",
+      "principle": "P09",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-START-005",
+      "principle": "P09",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-START-006",
+      "principle": "P09",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-START-007",
+      "principle": "P09",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-START-008",
+      "principle": "P09",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-START-009",
+      "principle": "P09",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B03-START-010",
+      "principle": "P09",
+      "source": "knowledge/common-v3-b03.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-NET-001",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-NET-002",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-NET-003",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-NET-004",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-NET-005",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-NET-006",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-NET-007",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-NET-008",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-SYNC-001",
+      "principle": "P11",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-SYNC-002",
+      "principle": "P11",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-SYNC-003",
+      "principle": "P11",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-SYNC-004",
+      "principle": "P11",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-SYNC-005",
+      "principle": "P11",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-SYNC-006",
+      "principle": "P11",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-SYNC-007",
+      "principle": "P11",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-SYNC-008",
+      "principle": "P11",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-NEUT-001",
+      "principle": "P15",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-NEUT-002",
+      "principle": "P15",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-NEUT-003",
+      "principle": "P15",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-NEUT-004",
+      "principle": "P15",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-NEUT-005",
+      "principle": "P15",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-NEUT-006",
+      "principle": "P15",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-NEUT-007",
+      "principle": "P15",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-NEUT-008",
+      "principle": "P15",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-HOLD-001",
+      "principle": "P16",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-HOLD-002",
+      "principle": "P16",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-HOLD-003",
+      "principle": "P16",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-HOLD-004",
+      "principle": "P16",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-HOLD-005",
+      "principle": "P16",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-HOLD-006",
+      "principle": "P16",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-HOLD-007",
+      "principle": "P16",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-HOLD-008",
+      "principle": "P16",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-RESET-001",
+      "principle": "P17",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-RESET-002",
+      "principle": "P17",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-RESET-003",
+      "principle": "P17",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-RESET-004",
+      "principle": "P17",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-RESET-005",
+      "principle": "P17",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-RESET-006",
+      "principle": "P17",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-RESET-007",
+      "principle": "P17",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-RESET-008",
+      "principle": "P17",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-WIN-001",
+      "principle": "P01",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-WIN-002",
+      "principle": "P01",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-WIN-003",
+      "principle": "P01",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-WIN-004",
+      "principle": "P01",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-WIN-005",
+      "principle": "P01",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-WIN-006",
+      "principle": "P01",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-WIN-007",
+      "principle": "P01",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B04-WIN-008",
+      "principle": "P01",
+      "source": "knowledge/common-v3-b04.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-SOLO-001",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "unobservable-state-review"
+      ]
+    },
+    {
+      "id": "V3-B05-SOLO-002",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-SOLO-003",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-SOLO-004",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-SOLO-005",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-SOLO-006",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-SOLO-007",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-SOLO-008",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-TARGET-001",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-TARGET-002",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-TARGET-003",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-TARGET-004",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-TARGET-005",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-TARGET-006",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-TARGET-007",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-TARGET-008",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-RANGE-001",
+      "principle": "P12",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-RANGE-002",
+      "principle": "P12",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-RANGE-003",
+      "principle": "P12",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-RANGE-004",
+      "principle": "P12",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-RANGE-005",
+      "principle": "P12",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-RANGE-006",
+      "principle": "P12",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-RANGE-007",
+      "principle": "P12",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-RANGE-008",
+      "principle": "P12",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-TOOL-001",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-TOOL-002",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-TOOL-003",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-TOOL-004",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-TOOL-005",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-TOOL-006",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-TOOL-007",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-TOOL-008",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-ADAPT-001",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "V3-B05-ADAPT-002",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-ADAPT-003",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-ADAPT-004",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-ADAPT-005",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-ADAPT-006",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-ADAPT-007",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-ADAPT-008",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-TIME-001",
+      "principle": "P01",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-TIME-002",
+      "principle": "P01",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-TIME-003",
+      "principle": "P01",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-TIME-004",
+      "principle": "P01",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-TIME-005",
+      "principle": "P01",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-TIME-006",
+      "principle": "P01",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-TIME-007",
+      "principle": "P01",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B05-TIME-008",
+      "principle": "P01",
+      "source": "knowledge/common-v3-b05.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-GEO-001",
+      "principle": "P04",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-GEO-002",
+      "principle": "P04",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-GEO-003",
+      "principle": "P04",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-GEO-004",
+      "principle": "P04",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-GEO-005",
+      "principle": "P04",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-GEO-006",
+      "principle": "P04",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-GEO-007",
+      "principle": "P04",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-GEO-008",
+      "principle": "P04",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-GAZE-001",
+      "principle": "P03",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-GAZE-002",
+      "principle": "P03",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-GAZE-003",
+      "principle": "P03",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-GAZE-004",
+      "principle": "P03",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-GAZE-005",
+      "principle": "P03",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-GAZE-006",
+      "principle": "P03",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-GAZE-007",
+      "principle": "P03",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-GAZE-008",
+      "principle": "P03",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-LEAD-001",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-LEAD-002",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-LEAD-003",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-LEAD-004",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-LEAD-005",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-LEAD-006",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-LEAD-007",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-LEAD-008",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-BAIT-001",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-BAIT-002",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-BAIT-003",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-BAIT-004",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-BAIT-005",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-BAIT-006",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-BAIT-007",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-BAIT-008",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-MOTION-001",
+      "principle": "P05",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-MOTION-002",
+      "principle": "P05",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-MOTION-003",
+      "principle": "P05",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "absolute-word-review"
+      ]
+    },
+    {
+      "id": "V3-B06-MOTION-004",
+      "principle": "P05",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-MOTION-005",
+      "principle": "P05",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-MOTION-006",
+      "principle": "P05",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-MOTION-007",
+      "principle": "P05",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "V3-B06-MOTION-008",
+      "principle": "P05",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-THREAT-001",
+      "principle": "P04",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-THREAT-002",
+      "principle": "P04",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-THREAT-003",
+      "principle": "P04",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-THREAT-004",
+      "principle": "P04",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B06-THREAT-005",
+      "principle": "P04",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "V3-B06-THREAT-006",
+      "principle": "P04",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "V3-B06-THREAT-007",
+      "principle": "P04",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "V3-B06-THREAT-008",
+      "principle": "P04",
+      "source": "knowledge/common-v3-b06.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "scope-review"
+      ]
+    },
+    {
+      "id": "V3-B07-PAINT-001",
+      "principle": "P06",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-PAINT-002",
+      "principle": "P06",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-PAINT-003",
+      "principle": "P06",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-PAINT-004",
+      "principle": "P06",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-PAINT-005",
+      "principle": "P06",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-PAINT-006",
+      "principle": "P06",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-INK-001",
+      "principle": "P07",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-INK-002",
+      "principle": "P07",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-INK-003",
+      "principle": "P07",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-INK-004",
+      "principle": "P07",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-INK-005",
+      "principle": "P07",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-INK-006",
+      "principle": "P07",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-CLEAR-001",
+      "principle": "P02",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-CLEAR-002",
+      "principle": "P02",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-CLEAR-003",
+      "principle": "P02",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-CLEAR-004",
+      "principle": "P02",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-CLEAR-005",
+      "principle": "P02",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-CLEAR-006",
+      "principle": "P02",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-DUEL-001",
+      "principle": "P12",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-DUEL-002",
+      "principle": "P12",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-DUEL-003",
+      "principle": "P12",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-DUEL-004",
+      "principle": "P12",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-DUEL-005",
+      "principle": "P12",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-DUEL-006",
+      "principle": "P12",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-GATE-001",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-GATE-002",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-GATE-003",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-GATE-004",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-GATE-005",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-GATE-006",
+      "principle": "P13",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-REPEAT-001",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-REPEAT-002",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-REPEAT-003",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-REPEAT-004",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": [
+        "absolute-word-review"
+      ]
+    },
+    {
+      "id": "V3-B07-REPEAT-005",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-REPEAT-006",
+      "principle": "P14",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-COMP-001",
+      "principle": "P09",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-COMP-002",
+      "principle": "P09",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-COMP-003",
+      "principle": "P09",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-COMP-004",
+      "principle": "P09",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-COMP-005",
+      "principle": "P09",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-COMP-006",
+      "principle": "P09",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-SOLO-001",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-SOLO-002",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-SOLO-003",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-SOLO-004",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-SOLO-005",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    },
+    {
+      "id": "V3-B07-SOLO-006",
+      "principle": "P10",
+      "source": "knowledge/common-v3-b07.md",
+      "exactGroup": [],
+      "closest": null,
+      "flags": []
+    }
+  ],
+  "layoutCount": 100,
+  "cardCount": 200,
+  "anchorCount": 100,
+  "coordinateFormatIssues": [],
+  "attackCount": 400,
+  "routeCount": 600,
+  "objectiveCount": 200,
+  "unknownAttack": 400,
+  "unknownRoute": 600
+}
