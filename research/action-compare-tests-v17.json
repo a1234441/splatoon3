@@ -1,0 +1,3188 @@
+{
+  "scope": "13 artificial comparisons, 10 timing checks; no empirical validation.",
+  "tests": [
+    {
+      "name": "direct gains with same resource use",
+      "actions": [
+        {
+          "id": "paint",
+          "horizon": 180,
+          "byScenario": {
+            "focus": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  8,
+                  8
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "ignore": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  8,
+                  8
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "alternate": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  8,
+                  8
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            }
+          }
+        },
+        {
+          "id": "irrelevant_chase",
+          "horizon": 180,
+          "byScenario": {
+            "focus": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "ignore": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "alternate": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            }
+          }
+        }
+      ],
+      "expected": [
+        "paint"
+      ],
+      "actual": {
+        "rejected": [],
+        "dominated": [
+          "irrelevant_chase"
+        ],
+        "remaining": [
+          "paint"
+        ],
+        "comparisons": [
+          {
+            "a": "paint",
+            "b": "irrelevant_chase",
+            "per": [
+              {
+                "scenario": "focus",
+                "noWorse": true,
+                "strict": true,
+                "reason": "componentwise interval comparison"
+              },
+              {
+                "scenario": "ignore",
+                "noWorse": true,
+                "strict": true,
+                "reason": "componentwise interval comparison"
+              },
+              {
+                "scenario": "alternate",
+                "noWorse": true,
+                "strict": true,
+                "reason": "componentwise interval comparison"
+              }
+            ],
+            "dominates": true
+          },
+          {
+            "a": "irrelevant_chase",
+            "b": "paint",
+            "per": [
+              {
+                "scenario": "focus",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              },
+              {
+                "scenario": "ignore",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              },
+              {
+                "scenario": "alternate",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              }
+            ],
+            "dominates": false
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "sacrifice prevents terminal loss",
+      "actions": [
+        {
+          "id": "stop",
+          "horizon": 180,
+          "byScenario": {
+            "focus": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  0,
+                  0
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "ignore": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  0,
+                  0
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "alternate": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  0,
+                  0
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            }
+          }
+        },
+        {
+          "id": "survive",
+          "horizon": 180,
+          "byScenario": {
+            "focus": {
+              "terminal": [
+                "LOSS"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "ignore": {
+              "terminal": [
+                "LOSS"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "alternate": {
+              "terminal": [
+                "LOSS"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            }
+          }
+        }
+      ],
+      "expected": [
+        "stop"
+      ],
+      "actual": {
+        "rejected": [],
+        "dominated": [
+          "survive"
+        ],
+        "remaining": [
+          "stop"
+        ],
+        "comparisons": [
+          {
+            "a": "stop",
+            "b": "survive",
+            "per": [
+              {
+                "scenario": "focus",
+                "noWorse": true,
+                "strict": true,
+                "reason": "componentwise interval comparison"
+              },
+              {
+                "scenario": "ignore",
+                "noWorse": true,
+                "strict": true,
+                "reason": "componentwise interval comparison"
+              },
+              {
+                "scenario": "alternate",
+                "noWorse": true,
+                "strict": true,
+                "reason": "componentwise interval comparison"
+              }
+            ],
+            "dominates": true
+          },
+          {
+            "a": "survive",
+            "b": "stop",
+            "per": [
+              {
+                "scenario": "focus",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              },
+              {
+                "scenario": "ignore",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              },
+              {
+                "scenario": "alternate",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              }
+            ],
+            "dominates": false
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "certain win outranks survival",
+      "actions": [
+        {
+          "id": "score",
+          "horizon": 180,
+          "byScenario": {
+            "focus": {
+              "terminal": [
+                "WIN"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  0,
+                  0
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "ignore": {
+              "terminal": [
+                "WIN"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  0,
+                  0
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "alternate": {
+              "terminal": [
+                "WIN"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  0,
+                  0
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            }
+          }
+        },
+        {
+          "id": "wait",
+          "horizon": 180,
+          "byScenario": {
+            "focus": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "ignore": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "alternate": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            }
+          }
+        }
+      ],
+      "expected": [
+        "score"
+      ],
+      "actual": {
+        "rejected": [],
+        "dominated": [
+          "wait"
+        ],
+        "remaining": [
+          "score"
+        ],
+        "comparisons": [
+          {
+            "a": "score",
+            "b": "wait",
+            "per": [
+              {
+                "scenario": "focus",
+                "noWorse": true,
+                "strict": true,
+                "reason": "componentwise interval comparison"
+              },
+              {
+                "scenario": "ignore",
+                "noWorse": true,
+                "strict": true,
+                "reason": "componentwise interval comparison"
+              },
+              {
+                "scenario": "alternate",
+                "noWorse": true,
+                "strict": true,
+                "reason": "componentwise interval comparison"
+              }
+            ],
+            "dominates": true
+          },
+          {
+            "a": "wait",
+            "b": "score",
+            "per": [
+              {
+                "scenario": "focus",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              },
+              {
+                "scenario": "ignore",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              },
+              {
+                "scenario": "alternate",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              }
+            ],
+            "dominates": false
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "death without objective gain",
+      "actions": [
+        {
+          "id": "bait",
+          "horizon": 180,
+          "byScenario": {
+            "focus": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  20,
+                  20
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "ignore": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  20,
+                  20
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "alternate": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  20,
+                  20
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            }
+          }
+        },
+        {
+          "id": "hold",
+          "horizon": 180,
+          "byScenario": {
+            "focus": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "ignore": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "alternate": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            }
+          }
+        }
+      ],
+      "expected": [
+        "hold"
+      ],
+      "actual": {
+        "rejected": [],
+        "dominated": [
+          "bait"
+        ],
+        "remaining": [
+          "hold"
+        ],
+        "comparisons": [
+          {
+            "a": "bait",
+            "b": "hold",
+            "per": [
+              {
+                "scenario": "focus",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              },
+              {
+                "scenario": "ignore",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              },
+              {
+                "scenario": "alternate",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              }
+            ],
+            "dominates": false
+          },
+          {
+            "a": "hold",
+            "b": "bait",
+            "per": [
+              {
+                "scenario": "focus",
+                "noWorse": true,
+                "strict": true,
+                "reason": "componentwise interval comparison"
+              },
+              {
+                "scenario": "ignore",
+                "noWorse": true,
+                "strict": true,
+                "reason": "componentwise interval comparison"
+              },
+              {
+                "scenario": "alternate",
+                "noWorse": true,
+                "strict": true,
+                "reason": "componentwise interval comparison"
+              }
+            ],
+            "dominates": true
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "bait only helps focus",
+      "actions": [
+        {
+          "id": "bait",
+          "horizon": 180,
+          "byScenario": {
+            "focus": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  8,
+                  8
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "ignore": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "alternate": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            }
+          }
+        },
+        {
+          "id": "direct",
+          "horizon": 180,
+          "byScenario": {
+            "focus": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  3,
+                  3
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "ignore": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  3,
+                  3
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "alternate": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  3,
+                  3
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            }
+          }
+        }
+      ],
+      "expected": [
+        "bait",
+        "direct"
+      ],
+      "actual": {
+        "rejected": [],
+        "dominated": [],
+        "remaining": [
+          "bait",
+          "direct"
+        ],
+        "comparisons": [
+          {
+            "a": "bait",
+            "b": "direct",
+            "per": [
+              {
+                "scenario": "focus",
+                "noWorse": true,
+                "strict": true,
+                "reason": "componentwise interval comparison"
+              },
+              {
+                "scenario": "ignore",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              },
+              {
+                "scenario": "alternate",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              }
+            ],
+            "dominates": false
+          },
+          {
+            "a": "direct",
+            "b": "bait",
+            "per": [
+              {
+                "scenario": "focus",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              },
+              {
+                "scenario": "ignore",
+                "noWorse": true,
+                "strict": true,
+                "reason": "componentwise interval comparison"
+              },
+              {
+                "scenario": "alternate",
+                "noWorse": true,
+                "strict": true,
+                "reason": "componentwise interval comparison"
+              }
+            ],
+            "dominates": false
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "no enemy distribution assumed",
+      "actions": [
+        {
+          "id": "left",
+          "horizon": 180,
+          "byScenario": {
+            "focus": {
+              "terminal": [
+                "WIN"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "ignore": {
+              "terminal": [
+                "LOSS"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "alternate": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            }
+          }
+        },
+        {
+          "id": "right",
+          "horizon": 180,
+          "byScenario": {
+            "focus": {
+              "terminal": [
+                "LOSS"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "ignore": {
+              "terminal": [
+                "WIN"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "alternate": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            }
+          }
+        }
+      ],
+      "expected": [
+        "left",
+        "right"
+      ],
+      "actual": {
+        "rejected": [],
+        "dominated": [],
+        "remaining": [
+          "left",
+          "right"
+        ],
+        "comparisons": [
+          {
+            "a": "left",
+            "b": "right",
+            "per": [
+              {
+                "scenario": "focus",
+                "noWorse": true,
+                "strict": true,
+                "reason": "componentwise interval comparison"
+              },
+              {
+                "scenario": "ignore",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              },
+              {
+                "scenario": "alternate",
+                "noWorse": true,
+                "strict": false,
+                "reason": "componentwise interval comparison"
+              }
+            ],
+            "dominates": false
+          },
+          {
+            "a": "right",
+            "b": "left",
+            "per": [
+              {
+                "scenario": "focus",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              },
+              {
+                "scenario": "ignore",
+                "noWorse": true,
+                "strict": true,
+                "reason": "componentwise interval comparison"
+              },
+              {
+                "scenario": "alternate",
+                "noWorse": true,
+                "strict": false,
+                "reason": "componentwise interval comparison"
+              }
+            ],
+            "dominates": false
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "unknown terminal cannot claim dominance",
+      "actions": [
+        {
+          "id": "unknown",
+          "horizon": 180,
+          "byScenario": {
+            "focus": {
+              "terminal": [
+                "LOSS",
+                "ONGOING",
+                "WIN"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "ignore": {
+              "terminal": [
+                "LOSS",
+                "ONGOING",
+                "WIN"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "alternate": {
+              "terminal": [
+                "LOSS",
+                "ONGOING",
+                "WIN"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            }
+          }
+        },
+        {
+          "id": "safe",
+          "horizon": 180,
+          "byScenario": {
+            "focus": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "ignore": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "alternate": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            }
+          }
+        }
+      ],
+      "expected": [
+        "safe",
+        "unknown"
+      ],
+      "actual": {
+        "rejected": [],
+        "dominated": [],
+        "remaining": [
+          "safe",
+          "unknown"
+        ],
+        "comparisons": [
+          {
+            "a": "unknown",
+            "b": "safe",
+            "per": [
+              {
+                "scenario": "focus",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              },
+              {
+                "scenario": "ignore",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              },
+              {
+                "scenario": "alternate",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              }
+            ],
+            "dominates": false
+          },
+          {
+            "a": "safe",
+            "b": "unknown",
+            "per": [
+              {
+                "scenario": "focus",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              },
+              {
+                "scenario": "ignore",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              },
+              {
+                "scenario": "alternate",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              }
+            ],
+            "dominates": false
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "unknown metric cannot claim dominance",
+      "actions": [
+        {
+          "id": "unknown",
+          "horizon": 180,
+          "byScenario": {
+            "focus": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  8,
+                  8
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": null
+              },
+              "feasible": "YES"
+            },
+            "ignore": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  8,
+                  8
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": null
+              },
+              "feasible": "YES"
+            },
+            "alternate": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  8,
+                  8
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": null
+              },
+              "feasible": "YES"
+            }
+          }
+        },
+        {
+          "id": "known",
+          "horizon": 180,
+          "byScenario": {
+            "focus": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "ignore": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "alternate": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            }
+          }
+        }
+      ],
+      "expected": [
+        "known",
+        "unknown"
+      ],
+      "actual": {
+        "rejected": [],
+        "dominated": [],
+        "remaining": [
+          "known",
+          "unknown"
+        ],
+        "comparisons": [
+          {
+            "a": "unknown",
+            "b": "known",
+            "per": [
+              {
+                "scenario": "focus",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              },
+              {
+                "scenario": "ignore",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              },
+              {
+                "scenario": "alternate",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              }
+            ],
+            "dominates": false
+          },
+          {
+            "a": "known",
+            "b": "unknown",
+            "per": [
+              {
+                "scenario": "focus",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              },
+              {
+                "scenario": "ignore",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              },
+              {
+                "scenario": "alternate",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              }
+            ],
+            "dominates": false
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "infeasible rejected",
+      "actions": [
+        {
+          "id": "impossible",
+          "horizon": 180,
+          "byScenario": {
+            "focus": {
+              "terminal": [
+                "WIN"
+              ],
+              "metrics": null,
+              "feasible": "NO"
+            },
+            "ignore": {
+              "terminal": [
+                "WIN"
+              ],
+              "metrics": null,
+              "feasible": "NO"
+            },
+            "alternate": {
+              "terminal": [
+                "WIN"
+              ],
+              "metrics": null,
+              "feasible": "NO"
+            }
+          }
+        },
+        {
+          "id": "hold",
+          "horizon": 180,
+          "byScenario": {
+            "focus": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "ignore": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "alternate": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            }
+          }
+        }
+      ],
+      "expected": [
+        "hold"
+      ],
+      "actual": {
+        "rejected": [
+          "impossible"
+        ],
+        "dominated": [],
+        "remaining": [
+          "hold"
+        ],
+        "comparisons": [
+          {
+            "a": "impossible",
+            "b": "hold",
+            "per": [
+              {
+                "scenario": "focus",
+                "noWorse": false,
+                "strict": false,
+                "reason": "feasibility not confirmed"
+              },
+              {
+                "scenario": "ignore",
+                "noWorse": false,
+                "strict": false,
+                "reason": "feasibility not confirmed"
+              },
+              {
+                "scenario": "alternate",
+                "noWorse": false,
+                "strict": false,
+                "reason": "feasibility not confirmed"
+              }
+            ],
+            "dominates": false
+          },
+          {
+            "a": "hold",
+            "b": "impossible",
+            "per": [
+              {
+                "scenario": "focus",
+                "noWorse": false,
+                "strict": false,
+                "reason": "feasibility not confirmed"
+              },
+              {
+                "scenario": "ignore",
+                "noWorse": false,
+                "strict": false,
+                "reason": "feasibility not confirmed"
+              },
+              {
+                "scenario": "alternate",
+                "noWorse": false,
+                "strict": false,
+                "reason": "feasibility not confirmed"
+              }
+            ],
+            "dominates": false
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "uncertain feasibility retained",
+      "actions": [
+        {
+          "id": "uncertain",
+          "horizon": 180,
+          "byScenario": {
+            "focus": {
+              "terminal": [
+                "WIN"
+              ],
+              "metrics": null,
+              "feasible": "UNKNOWN"
+            },
+            "ignore": {
+              "terminal": [
+                "WIN"
+              ],
+              "metrics": null,
+              "feasible": "UNKNOWN"
+            },
+            "alternate": {
+              "terminal": [
+                "WIN"
+              ],
+              "metrics": null,
+              "feasible": "UNKNOWN"
+            }
+          }
+        },
+        {
+          "id": "hold",
+          "horizon": 180,
+          "byScenario": {
+            "focus": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "ignore": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "alternate": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            }
+          }
+        }
+      ],
+      "expected": [
+        "hold",
+        "uncertain"
+      ],
+      "actual": {
+        "rejected": [],
+        "dominated": [],
+        "remaining": [
+          "hold",
+          "uncertain"
+        ],
+        "comparisons": [
+          {
+            "a": "uncertain",
+            "b": "hold",
+            "per": [
+              {
+                "scenario": "focus",
+                "noWorse": false,
+                "strict": false,
+                "reason": "feasibility not confirmed"
+              },
+              {
+                "scenario": "ignore",
+                "noWorse": false,
+                "strict": false,
+                "reason": "feasibility not confirmed"
+              },
+              {
+                "scenario": "alternate",
+                "noWorse": false,
+                "strict": false,
+                "reason": "feasibility not confirmed"
+              }
+            ],
+            "dominates": false
+          },
+          {
+            "a": "hold",
+            "b": "uncertain",
+            "per": [
+              {
+                "scenario": "focus",
+                "noWorse": false,
+                "strict": false,
+                "reason": "feasibility not confirmed"
+              },
+              {
+                "scenario": "ignore",
+                "noWorse": false,
+                "strict": false,
+                "reason": "feasibility not confirmed"
+              },
+              {
+                "scenario": "alternate",
+                "noWorse": false,
+                "strict": false,
+                "reason": "feasibility not confirmed"
+              }
+            ],
+            "dominates": false
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "terminal same win no extra kill advantage",
+      "actions": [
+        {
+          "id": "a",
+          "horizon": 180,
+          "byScenario": {
+            "focus": {
+              "terminal": [
+                "WIN"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  5,
+                  5
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "ignore": {
+              "terminal": [
+                "WIN"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  5,
+                  5
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "alternate": {
+              "terminal": [
+                "WIN"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  5,
+                  5
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            }
+          }
+        },
+        {
+          "id": "b",
+          "horizon": 180,
+          "byScenario": {
+            "focus": {
+              "terminal": [
+                "WIN"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "ignore": {
+              "terminal": [
+                "WIN"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "alternate": {
+              "terminal": [
+                "WIN"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            }
+          }
+        }
+      ],
+      "expected": [
+        "a",
+        "b"
+      ],
+      "actual": {
+        "rejected": [],
+        "dominated": [],
+        "remaining": [
+          "a",
+          "b"
+        ],
+        "comparisons": [
+          {
+            "a": "a",
+            "b": "b",
+            "per": [
+              {
+                "scenario": "focus",
+                "noWorse": true,
+                "strict": false,
+                "reason": "componentwise interval comparison"
+              },
+              {
+                "scenario": "ignore",
+                "noWorse": true,
+                "strict": false,
+                "reason": "componentwise interval comparison"
+              },
+              {
+                "scenario": "alternate",
+                "noWorse": true,
+                "strict": false,
+                "reason": "componentwise interval comparison"
+              }
+            ],
+            "dominates": false
+          },
+          {
+            "a": "b",
+            "b": "a",
+            "per": [
+              {
+                "scenario": "focus",
+                "noWorse": true,
+                "strict": false,
+                "reason": "componentwise interval comparison"
+              },
+              {
+                "scenario": "ignore",
+                "noWorse": true,
+                "strict": false,
+                "reason": "componentwise interval comparison"
+              },
+              {
+                "scenario": "alternate",
+                "noWorse": true,
+                "strict": false,
+                "reason": "componentwise interval comparison"
+              }
+            ],
+            "dominates": false
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "benefit with ink tradeoff",
+      "actions": [
+        {
+          "id": "a",
+          "horizon": 180,
+          "byScenario": {
+            "focus": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  8,
+                  8
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  20,
+                  20
+                ]
+              },
+              "feasible": "YES"
+            },
+            "ignore": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  8,
+                  8
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  20,
+                  20
+                ]
+              },
+              "feasible": "YES"
+            },
+            "alternate": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  8,
+                  8
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  20,
+                  20
+                ]
+              },
+              "feasible": "YES"
+            }
+          }
+        },
+        {
+          "id": "b",
+          "horizon": 180,
+          "byScenario": {
+            "focus": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  2,
+                  2
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "ignore": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  2,
+                  2
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "alternate": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  2,
+                  2
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            }
+          }
+        }
+      ],
+      "expected": [
+        "a",
+        "b"
+      ],
+      "actual": {
+        "rejected": [],
+        "dominated": [],
+        "remaining": [
+          "a",
+          "b"
+        ],
+        "comparisons": [
+          {
+            "a": "a",
+            "b": "b",
+            "per": [
+              {
+                "scenario": "focus",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              },
+              {
+                "scenario": "ignore",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              },
+              {
+                "scenario": "alternate",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              }
+            ],
+            "dominates": false
+          },
+          {
+            "a": "b",
+            "b": "a",
+            "per": [
+              {
+                "scenario": "focus",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              },
+              {
+                "scenario": "ignore",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              },
+              {
+                "scenario": "alternate",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              }
+            ],
+            "dominates": false
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "name": "dominance with one strict scenario",
+      "actions": [
+        {
+          "id": "a",
+          "horizon": 180,
+          "byScenario": {
+            "focus": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "ignore": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  2,
+                  2
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "alternate": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            }
+          }
+        },
+        {
+          "id": "b",
+          "horizon": 180,
+          "byScenario": {
+            "focus": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "ignore": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            },
+            "alternate": {
+              "terminal": [
+                "ONGOING"
+              ],
+              "metrics": {
+                "ownBestCountGain": [
+                  0,
+                  0
+                ],
+                "enemyBestCountPrevention": [
+                  0,
+                  0
+                ],
+                "selfAvailableF": [
+                  180,
+                  180
+                ],
+                "allyAvailableF": [
+                  400,
+                  400
+                ],
+                "inkRemaining": [
+                  60,
+                  60
+                ]
+              },
+              "feasible": "YES"
+            }
+          }
+        }
+      ],
+      "expected": [
+        "a"
+      ],
+      "actual": {
+        "rejected": [],
+        "dominated": [
+          "b"
+        ],
+        "remaining": [
+          "a"
+        ],
+        "comparisons": [
+          {
+            "a": "a",
+            "b": "b",
+            "per": [
+              {
+                "scenario": "focus",
+                "noWorse": true,
+                "strict": false,
+                "reason": "componentwise interval comparison"
+              },
+              {
+                "scenario": "ignore",
+                "noWorse": true,
+                "strict": true,
+                "reason": "componentwise interval comparison"
+              },
+              {
+                "scenario": "alternate",
+                "noWorse": true,
+                "strict": false,
+                "reason": "componentwise interval comparison"
+              }
+            ],
+            "dominates": true
+          },
+          {
+            "a": "b",
+            "b": "a",
+            "per": [
+              {
+                "scenario": "focus",
+                "noWorse": true,
+                "strict": false,
+                "reason": "componentwise interval comparison"
+              },
+              {
+                "scenario": "ignore",
+                "noWorse": false,
+                "strict": false,
+                "reason": "unresolved or tradeoff"
+              },
+              {
+                "scenario": "alternate",
+                "noWorse": true,
+                "strict": false,
+                "reason": "componentwise interval comparison"
+              }
+            ],
+            "dominates": false
+          }
+        ]
+      },
+      "pass": true
+    }
+  ],
+  "timing": [
+    {
+      "name": "ally fits",
+      "actual": "TIMING_FITS",
+      "expected": "TIMING_FITS",
+      "pass": true
+    },
+    {
+      "name": "ally late",
+      "actual": "TIMING_MISSES",
+      "expected": "TIMING_MISSES",
+      "pass": true
+    },
+    {
+      "name": "ally uncertain",
+      "actual": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "pass": true
+    },
+    {
+      "name": "ally unavailable",
+      "actual": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "pass": true
+    },
+    {
+      "name": "released before death persistent",
+      "actual": "TIMING_FITS",
+      "expected": "TIMING_FITS",
+      "pass": true
+    },
+    {
+      "name": "released before death not verified persistent",
+      "actual": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "pass": true
+    },
+    {
+      "name": "released too late",
+      "actual": "MISSES",
+      "expected": "MISSES",
+      "pass": true
+    },
+    {
+      "name": "impact after loss",
+      "actual": "MISSES",
+      "expected": "MISSES",
+      "pass": true
+    },
+    {
+      "name": "impossible sequence",
+      "actual": "INCONSISTENT",
+      "expected": "INCONSISTENT",
+      "pass": true
+    },
+    {
+      "name": "same instant not safe",
+      "actual": "MISSES",
+      "expected": "MISSES",
+      "pass": true
+    }
+  ]
+}
