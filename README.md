@@ -5,7 +5,16 @@
 ## 使用ブキ（現行）
 エクスプロッシャー無印（暫定）・スクリュースロッシャーネオの2ブキ。キャンピングシェルターは敵/味方対策のみ。[詳細と履歴の扱い](knowledge/weapon-scope.md)。
 
-## 遮蔽物・曲射統合 v15（最新）
+## 弾道根拠・共通照準 v16（最新）
+- [研究成果・限界](research/projectile-physics-progress-v16.md)
+- [修正弾道コード](tools/projectile_physics_v16.js) / [64数学検査](research/projectile-physics-tests-v16.json)
+- [11,232再計算 前半](research/revised-arc-screen-v16-a.json) / [後半](research/revised-arc-screen-v16-b.json)
+- [改訂20候補・60退避端点](knowledge/maps/revised-arc-cards-v16.json)
+- [共通照準コード](tools/shared_aim_v16.js) / [25,284角度サンプル](research/shared-aim-v16.json)
+
+EX地上初速1.4105を公開資料から優先仮定へ変更（旧2.0と資料間矛盾を保持）。EX旧候補6を降格、新10方向、SC10方向維持。共通高さ84組、共通角の仮誤差.25/.5/1で6/10/24組。実機軌道・命中・照準の確定ではない。Sendou assets全ツリーで指定メッシュ拡張子0件。全地形衝突メッシュ未取得。元射線0/400・経路0/600・目的地点0/200・映像E3=0。
+
+## 遮蔽物・曲射統合 v15（保持・候補順位はv16優先）
 - [研究結果・制約](research/partial-arc-progress-v15.md)
 - [弾道交差コード](tools/partial_arc_screen_v15.js) / [6合成テスト](research/partial-arc-tests-v15.json)
 - [936条件前半](research/partial-arc-screen-v15-a.json) / [後半](research/partial-arc-screen-v15-b.json)
