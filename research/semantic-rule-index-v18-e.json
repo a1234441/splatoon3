@@ -1,0 +1,2581 @@
+{
+ "scope": "Individual traceability and prior audit/override carried forward, not independent efficacy review.",
+ "records": [
+  {
+   "id": "G39",
+   "module": "Q7",
+   "cluster": "E01",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 78,
+    "fields": [
+     "敵復帰が迫り味方が深追いしている",
+     "次の防衛位置を確保、退路塗り",
+     "味方が戻るか敵が接近"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 11,
+    "note": "深追いする味方への援護が間に合う場合と次の防衛準備を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "G48",
+   "module": "Q7",
+   "cluster": "E01",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 87,
+    "fields": [
+     "抑えでオブジェクトを味方が維持、敵経路が明確",
+     "入口を攻撃できる遮蔽まで前進",
+     "敵が別経路、SP、味方デス"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 12,
+    "note": "必須入口への攻撃と対象への遠隔干渉の両方を考慮",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "G49",
+   "module": "Q7",
+   "cluster": "E01",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 88,
+    "fields": [
+     "抑えで敵がまだ来ない",
+     "インク回復・SP準備・入口確認",
+     "敵接近"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 13,
+    "note": "回復・塗り・SP準備中も敵の早期ジャンプや残存SPを警戒",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D067",
+   "module": "Q7",
+   "cluster": "E01",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 533,
+    "fields": [
+     "エリア確保・敵複数デス",
+     "敵復帰口からエリアまでの最短・側面経路を列挙。最前位置ではなく射撃・退路のある入口監視位置へ",
+     "敵復帰"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 14,
+    "note": "エリアへの最短干渉経路は歩行だけでなく遠隔射線・SPも含む",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D068",
+   "module": "Q7",
+   "cluster": "E01",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 534,
+    "fields": [
+     "敵復帰まで時間がある",
+     "入口の足元と自分の後退道を塗り、インク補給。敵がいない場所へ漫然射撃しない",
+     "敵到達予測"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 15,
+    "note": "復帰予測にジャンプと未確認敵を含める。準備と先取り攻撃を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D069",
+   "module": "Q7",
+   "cluster": "E01",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 535,
+    "fields": [
+     "味方が正面入口を見ている",
+     "横入口・段差下を別射線から監視。正面への火力が必要なら即戻せる位置",
+     "味方デス"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 16,
+    "note": "味方の視点が正面でも実際に制御できるとは限らない",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D070",
+   "module": "Q7",
+   "cluster": "E01",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 536,
+    "fields": [
+     "複数入口を一地点から見られる",
+     "危険な入口に照準、他を短く確認。背後が通行可能なら位置変更も検討",
+     "敵位置変化"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 17,
+    "note": "複数入口の同時侵入への対応可否を別に評価",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D071",
+   "module": "Q7",
+   "cluster": "E01",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 537,
+    "fields": [
+     "入口へ敵が出てこない",
+     "敵SP準備・別ルート・待ちを疑う。正面に深追いせず他入口を確認",
+     "敵位置判明"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 18,
+    "note": "敵が出ない理由を断定せず別入口とSPを確認",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D072",
+   "module": "Q7",
+   "cluster": "E01",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 538,
+    "fields": [
+     "敵が安全な位置でSPを貯める",
+     "届く安全な曲射・塗り妨害で準備を遅らせる。敵陣に入らないと届かないなら待ち受ける",
+     "敵SP完成"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 19,
+    "note": "敵の塗り直しでSPを増やす場合もある。塗り返しを自動優先しない",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "G50",
+   "module": "Q7",
+   "cluster": "E02",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 89,
+    "fields": [
+     "抑えで敵SPが集中、自分に対抗手段なし",
+     "次の遮蔽へ一段下がり遅延",
+     "SP終了・味方反撃"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 27,
+    "note": "SP退避先でも敵が先着する場合は別経路。効果終了待ちと緊急阻止を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "G51",
+   "module": "Q7",
+   "cluster": "E02",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 90,
+    "fields": [
+     "敵が正面から来ず別方向に塗りが進む",
+     "守る入口を変更し味方へ情報",
+     "別経路の危険が消える"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 28,
+    "note": "塗り変化は敵身体位置ではない。別方向の干渉期限を確認",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D073",
+   "module": "Q7",
+   "cluster": "E02",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 539,
+    "fields": [
+     "敵がSPを使う直前にこちらへ集中",
+     "エリアから離れた入口で圧をかけ、退路を確保。SPを誘えたら無理に居座らない",
+     "SP発動"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 29,
+    "note": "敵SPを誘う目的は対象から離れた消費と再防衛。自分のデスとの交換を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D074",
+   "module": "Q7",
+   "cluster": "E02",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 540,
+    "fields": [
+     "敵SPが入口に向く",
+     "一段下がり、効果終了後の敵の進行先へ視線を置く",
+     "敵が前進"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 30,
+    "note": "SP終了後だけでなく効果中の敵進入も監視",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D075",
+   "module": "Q7",
+   "cluster": "E02",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 541,
+    "fields": [
+     "敵SPがエリアへ直接向く",
+     "メインの抑え対象を変え、塗り返し・阻止用SPの価値を比較",
+     "エリア状態変化"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 31,
+    "note": "直接対象へのSPを止める仕様・再塗りに必要な時間を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D076",
+   "module": "Q7",
+   "cluster": "E02",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 542,
+    "fields": [
+     "味方が敵の復帰ルートで戦闘中",
+     "敵の逃げ先・カバー経路を撃つ。別入口が空くなら監視を残す",
+     "味方勝敗"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 32,
+    "note": "味方への追加火力と別入口の損失を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D077",
+   "module": "Q7",
+   "cluster": "E02",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 543,
+    "fields": [
+     "敵が1人だけ入口に入る",
+     "交戦開始前に残り敵が到達可能な方向を確認。敵の後退先を撃つ",
+     "追加敵出現"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 33,
+    "note": "残敵全員の位置確定は不要。次動作を妨害する候補のみ",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D078",
+   "module": "Q7",
+   "cluster": "E02",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 544,
+    "fields": [
+     "敵が複数同時に出る",
+     "狭い出口へ範囲攻撃、味方がいない方向へ追わず後退線を確保",
+     "敵の分散"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 34,
+    "note": "範囲攻撃の着弾前に敵が分散する可能性。別入口と味方の支援",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D079",
+   "module": "Q7",
+   "cluster": "E02",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 545,
+    "fields": [
+     "敵が一度退き再度準備",
+     "同じ場所で同じ待ち方をせず、別遮蔽または別射角から同じ入口を守る",
+     "敵ルート変更"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 35,
+    "note": "同じ位置でも安全で有効なら維持、変更そのものを目的にしない",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D080",
+   "module": "Q7",
+   "cluster": "E02",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 546,
+    "fields": [
+     "前の味方が落ちる",
+     "残った射線で敵前進を遅らせつつ、次の防衛位置へ。味方の死体位置に詰めない",
+     "敵侵入"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 36,
+    "note": "味方デス後も即時阻止・安全な短い迎撃を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D081",
+   "module": "Q7",
+   "cluster": "E02",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 547,
+    "fields": [
+     "抑え中にオブジェクト担当が不在",
+     "直接関与へ戻る人が必要。自分が最短で安全に触れるなら戻る",
+     "担当確保"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 37,
+    "note": "エリアには常時操作担当が必要とは限らない。対象への干渉能力を確保",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D082",
+   "module": "Q7",
+   "cluster": "E02",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 548,
+    "fields": [
+     "敵の一部が裏抜け",
+     "得点対象への到達時間を予想。止める担当がいなければ追跡、他入口が空くなら担当分担",
+     "裏処理"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 38,
+    "note": "裏抜けの追跡より最短の阻止地点、味方の実際の対応を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D083",
+   "module": "Q7",
+   "cluster": "E02",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 549,
+    "fields": [
+     "KOまでの時間が敵到達より短い",
+     "無理なキルを狙わず、最後の阻止射線・エリア塗りへ集中",
+     "敵が間に合う可能性変化"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 39,
+    "note": "敵の遠隔SP・既発射弾を含めKOまでの干渉時間を確認",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D084",
+   "module": "Q7",
+   "cluster": "E02",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 550,
+    "fields": [
+     "大幅リードで抑えを失う危険",
+     "深い位置を守るより敵の逆転経路を長く封鎖できる次の防衛線へ",
+     "得点危機"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 40,
+    "note": "大幅リードでも即時KOや安全な追加得点があれば別候補",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-LOCK-001",
+   "module": "Q7",
+   "cluster": "E03",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 84,
+    "fields": [
+     "敵復帰が分散している",
+     "先着する一人の入口を押さえ、他の復帰者と合流する場所を撃つ",
+     "複数人が同時に到着したら後退"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 48,
+    "note": "先着敵を処理する利益と後続の到達時刻を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-LOCK-002",
+   "module": "Q7",
+   "cluster": "E03",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 85,
+    "fields": [
+     "敵が復帰してもSPが準備できていない",
+     "敵が安全に塗る場所のうち自分が安全に干渉できる辺を塗り返し、貯め直す時間を増やす",
+     "敵SP準備・味方離脱"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 49,
+    "note": "b07修正を優先。塗り返しは敵のSP蓄積を促す可能性あり。時間・射撃妨害を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-LOCK-003",
+   "module": "Q7",
+   "cluster": "E03",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 86,
+    "fields": [
+     "抑え位置から正面入口しか見えない",
+     "味方が他入口を見ているか確認し、誰もいなければ監視できる横の地点へ",
+     "オブジェクト直接攻撃を見逃さない"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 50,
+    "note": "横入口を担当しても対象への直接干渉を失わない",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-LOCK-004",
+   "module": "Q7",
+   "cluster": "E03",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 87,
+    "fields": [
+     "敵が二方向へ分かれて進入",
+     "一人で両方を撃つより、片方を遅延しながらもう一方を味方が処理できる角度を取る",
+     "味方デスなら後ろの合流地点へ"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 51,
+    "note": "敵二方向への効果到達と味方が実際に止められるかを確認",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-LOCK-005",
+   "module": "Q7",
+   "cluster": "E03",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 88,
+    "fields": [
+     "敵が入口でSPを発動しこちらを狙う",
+     "SP範囲から退避し、敵が通る次の入口を監視。残り時間内に戻れるか計算",
+     "他の敵が同時に抜けたら防衛線変更"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 52,
+    "note": "次入口への敵到達と退避後の再迎撃、残存SPを比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-LOCK-006",
+   "module": "Q7",
+   "cluster": "E03",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 89,
+    "fields": [
+     "敵の塗り返しが自分の抑え位置より外側",
+     "横に広がる塗り筋の先端が自分の退路に接続するかを確認",
+     "接続するなら早期に一段後退"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 53,
+    "note": "塗り筋は敵本体の位置と同じではない。退路と射線を別評価",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-LOCK-007",
+   "module": "Q7",
+   "cluster": "E03",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 90,
+    "fields": [
+     "敵の長射程が抑えを遠距離から破ろうとする",
+     "射線を切れる場所で前線維持しつつ、長射程が触れない入口を監視",
+     "味方の位置が崩れれば中央手前へ"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 54,
+    "note": "長射程が触れない入口でも別敵・遠隔SPの影響を評価",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-LOCK-008",
+   "module": "Q7",
+   "cluster": "E03",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 91,
+    "fields": [
+     "味方が敵陣奥へ追い始めた",
+     "敵復帰と味方の退路を見て、敵を追うより戻り先を確保する",
+     "味方が生存し次の線まで進めるなら追随"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 55,
+    "note": "深追いへの追随は得点・援護・退路・復帰時間で比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-LOCK-009",
+   "module": "Q7",
+   "cluster": "E03",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 92,
+    "fields": [
+     "オブジェクト維持担当が戦闘で離れた",
+     "後方の誰が対象へ干渉できるか確認し、空白なら一段戻る",
+     "担当が戻れば抑えへ"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 56,
+    "note": "対象維持は常時乗車・操作が必要かルール別に判定",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-LOCK-010",
+   "module": "Q7",
+   "cluster": "E03",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 93,
+    "fields": [
+     "敵を入口で止めている間に自分のインクが減る",
+     "敵が遮蔽内にいる短い間に回復し、次の進入タイミングを逃さない",
+     "敵が出たら回復中断"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 57,
+    "note": "回復は敵の再露出までに必要量、足場と退路を確保",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B02-COVER-001",
+   "module": "Q3",
+   "cluster": "E04",
+   "original": {
+    "file": "knowledge/common-v3-b02.md",
+    "blob": "611f5fd35f783a083cb204a5ff5a37b723576294",
+    "line": 10,
+    "fields": [
+     "味方の四人では全地点に立てない",
+     "敵が対象に達するため必ず通る入口を担当し、入口の奥にある領域を間接的に守る",
+     "入口を迂回する経路が見つかれば追加監視"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 65,
+    "note": "敵の必須入口は別経路・遠隔攻撃で変わる",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": "唯一の必須入口が成立する場合だけ適用。射線・別ルート・遠隔効果が残れば追加監視。",
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B02-COVER-002",
+   "module": "Q3",
+   "cluster": "E04",
+   "original": {
+    "file": "knowledge/common-v3-b02.md",
+    "blob": "611f5fd35f783a083cb204a5ff5a37b723576294",
+    "line": 11,
+    "fields": [
+     "重要地点を自分が占有できるが隣から攻撃される",
+     "隣の攻撃元を抑える位置から対象地点を守れるか検討",
+     "敵が射程外から攻撃できれば支配を失ったと扱う"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 66,
+    "note": "射程外から攻撃されても味方の阻止で保持可能なら支配喪失と即断しない",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B02-COVER-003",
+   "module": "Q3",
+   "cluster": "E04",
+   "original": {
+    "file": "knowledge/common-v3-b02.md",
+    "blob": "611f5fd35f783a083cb204a5ff5a37b723576294",
+    "line": 12,
+    "fields": [
+     "敵が自分のいない地点に侵入可能",
+     "侵入前に止められるか、侵入後に排除できるかを別々に判定",
+     "後者が不可なら侵入監視の優先度を上げる"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 67,
+    "note": "侵入前の遅延と侵入後の排除を別評価",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B02-COVER-004",
+   "module": "Q3",
+   "cluster": "E04",
+   "original": {
+    "file": "knowledge/common-v3-b02.md",
+    "blob": "611f5fd35f783a083cb204a5ff5a37b723576294",
+    "line": 13,
+    "fields": [
+     "二つの必要領域に一人で射撃可能",
+     "両地点の同時侵入に対処できるとは限らない。敵の到達順で監視を切替",
+     "二方向同時なら味方と分担か後退"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 68,
+    "note": "一人で二方向を撃てることと同時に制御できることは異なる",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B02-COVER-005",
+   "module": "Q3",
+   "cluster": "E04",
+   "original": {
+    "file": "knowledge/common-v3-b02.md",
+    "blob": "611f5fd35f783a083cb204a5ff5a37b723576294",
+    "line": 14,
+    "fields": [
+     "味方が敵高台を奪った",
+     "そこからルール対象への敵射線のうち消えたものを確認し、残る攻撃元へ移動",
+     "高台から味方が離れれば再評価"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 69,
+    "note": "高台取得が消す射線と残る別敵を確認",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B02-COVER-006",
+   "module": "Q3",
+   "cluster": "E04",
+   "original": {
+    "file": "knowledge/common-v3-b02.md",
+    "blob": "611f5fd35f783a083cb204a5ff5a37b723576294",
+    "line": 15,
+    "fields": [
+     "ヤグラ等の対象が移動し以前の重要地点から離れる",
+     "古い強ポジに固執せず、次区間に干渉できる地形へ移る",
+     "逆方向に戻るなら旧地点も再候補"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 70,
+    "note": "対象の移動と次の関門・射線に合わせ位置更新",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B02-COVER-007",
+   "module": "Q3",
+   "cluster": "E04",
+   "original": {
+    "file": "knowledge/common-v3-b02.md",
+    "blob": "611f5fd35f783a083cb204a5ff5a37b723576294",
+    "line": 16,
+    "fields": [
+     "敵を追い出しても次の敵に簡単に取られる地点",
+     "長期占有せず時間限定の通路として使い、より維持可能な位置へ移動",
+     "味方が守れるようになれば占有へ"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 71,
+    "note": "一時通過・一時得点と長期占有を分ける",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B02-COVER-008",
+   "module": "Q3",
+   "cluster": "E04",
+   "original": {
+    "file": "knowledge/common-v3-b02.md",
+    "blob": "611f5fd35f783a083cb204a5ff5a37b723576294",
+    "line": 17,
+    "fields": [
+     "敵の強ポジがルール対象への複数経路を止めている",
+     "その地点を先に無力化する候補を評価し、対象への直接突入を保留",
+     "得失点期限が短ければ直接阻止との比較"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 72,
+    "note": "敵強ポジ排除と直接阻止・別経路を期限で比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B04-HOLD-001",
+   "module": "Q7",
+   "cluster": "E05",
+   "original": {
+    "file": "knowledge/common-v3-b04.md",
+    "blob": "41285288ae05db152ff427338e7d7c5f0d3b1808",
+    "line": 52,
+    "fields": [
+     "敵が復活する前に最深の抑え位置へ到達できるが退路の塗りがない",
+     "全員が奥に行く案ではなく最深地点で牽制する者と後方の接続を整える者を分ける",
+     "敵復帰が早いなら深い位置を妥協"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 80,
+    "note": "最深位置を取る前に自分の退路と実際の後方支援を確認",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B04-HOLD-002",
+   "module": "Q7",
+   "cluster": "E05",
+   "original": {
+    "file": "knowledge/common-v3-b04.md",
+    "blob": "41285288ae05db152ff427338e7d7c5f0d3b1808",
+    "line": 53,
+    "fields": [
+     "エリア確保直後で敵長射程の射線が残っている",
+     "敵長射程が届かず対象への進入を遅らせる中間の防衛地点を選ぶ",
+     "敵長射程が退けば前線更新"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 81,
+    "note": "中間地点でも遠隔SP・曲射への危険を残す",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B04-HOLD-003",
+   "module": "Q7",
+   "cluster": "E05",
+   "original": {
+    "file": "knowledge/common-v3-b04.md",
+    "blob": "41285288ae05db152ff427338e7d7c5f0d3b1808",
+    "line": 54,
+    "fields": [
+     "抑えの先頭が敵SPを誘い出した",
+     "敵SPが終わる地点ではなく、次に敵が進む地点を先に監視する。味方が押し返せる支点まで下がる",
+     "敵の進行が止まれば前方へ戻る"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 82,
+    "note": "SPが終わる前にも敵が進入可能。次の入口と味方支点を監視",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B04-HOLD-004",
+   "module": "Q7",
+   "cluster": "E05",
+   "original": {
+    "file": "knowledge/common-v3-b04.md",
+    "blob": "41285288ae05db152ff427338e7d7c5f0d3b1808",
+    "line": 55,
+    "fields": [
+     "抑え中に後ろの味方が塗り固めをしている",
+     "前方担当が戦闘開始できる範囲を知らせる代わりに実際の味方位置を見て、援護が届く範囲までに留める",
+     "味方が近づけば監視線を広げる"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 83,
+    "note": "塗り固め中の味方が援護可能になる時刻を評価",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B04-HOLD-005",
+   "module": "Q7",
+   "cluster": "E05",
+   "original": {
+    "file": "knowledge/common-v3-b04.md",
+    "blob": "41285288ae05db152ff427338e7d7c5f0d3b1808",
+    "line": 56,
+    "fields": [
+     "敵が左右にSPを使い両方の前方地点が維持不能",
+     "中央の次防衛地点で味方の射線を再接続する。前方位置ごとに孤立戦闘を続けない",
+     "片側だけ敵が進めるならそこへ火力集中"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 84,
+    "note": "中央再接続が不可能ならさらに後退・直接阻止",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B04-HOLD-006",
+   "module": "Q7",
+   "cluster": "E05",
+   "original": {
+    "file": "knowledge/common-v3-b04.md",
+    "blob": "41285288ae05db152ff427338e7d7c5f0d3b1808",
+    "line": 57,
+    "fields": [
+     "敵が前方に来ず遠隔SPだけで対象に干渉",
+     "入口監視だけでは不十分。対象の塗り直し役かSP発動元に届く位置を残す",
+     "対象への干渉が終われば前線維持へ"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 85,
+    "note": "遠隔SP発動元が届かない場合は再塗り・別阻止へ",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B04-HOLD-007",
+   "module": "Q7",
+   "cluster": "E05",
+   "original": {
+    "file": "knowledge/common-v3-b04.md",
+    "blob": "41285288ae05db152ff427338e7d7c5f0d3b1808",
+    "line": 58,
+    "fields": [
+     "敵が一人で深い抑え役を狙っている",
+     "敵がその役を倒すまでに他の味方が援護できるか見て、援護不能なら抑え役は退いて敵を追わせる",
+     "敵が追わなければ支点維持"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 86,
+    "note": "深い位置の役割を自分が担う場合と他味方の場合を区別",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B04-HOLD-008",
+   "module": "Q7",
+   "cluster": "E05",
+   "original": {
+    "file": "knowledge/common-v3-b04.md",
+    "blob": "41285288ae05db152ff427338e7d7c5f0d3b1808",
+    "line": 59,
+    "fields": [
+     "味方全員のインクが減るほど抑えを維持",
+     "同時に回復して敵へ無料の進入窓を与えず、味方が撃っている間に自分は回復する",
+     "味方も回復に入ったら短い遅延攻撃を検討"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 87,
+    "note": "味方の回復状態を推定し、自分の次の有効射撃と予備インクを比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "G40",
+   "module": "Q7",
+   "cluster": "E06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 79,
+    "fields": [
+     "人数不利、敵が接近、他の味方の復帰が遠い",
+     "射線を切り段階的後退、時間を稼ぐ",
+     "味方が戦闘参加可能"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 95,
+    "note": "段階後退は次防衛から目的へ干渉できることを確認",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "G44",
+   "module": "Q7",
+   "cluster": "E06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 83,
+    "fields": [
+     "打開で味方が復帰待ち、即失点なし",
+     "安全地点を塗る・回復・索敵",
+     "味方が戦闘可能・敵進行"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 96,
+    "note": "即失点なしでも安全な先着・短い得点窓があれば候補",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "G45",
+   "module": "Q7",
+   "cluster": "E06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 84,
+    "fields": [
+     "打開でSPが不足だが敵に隙、味方も攻撃可能",
+     "SP待ちをやめ局所攻撃",
+     "敵が立て直したら戻る"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 97,
+    "note": "SP待ちと局所攻撃の効果・敵の応答を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "G46",
+   "module": "Q7",
+   "cluster": "E06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 85,
+    "fields": [
+     "打開で敵の前衛が残る",
+     "奥の後衛を狙う前に手前の敵を排除",
+     "手前の危険が消える"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 98,
+    "note": "手前の敵が次動作を妨害しないなら奥の射線解除も候補",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "G47",
+   "module": "Q7",
+   "cluster": "E06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 86,
+    "fields": [
+     "打開で手前安全、敵高台が進行を阻止",
+     "SP・曲射・別角度で高台を空ける",
+     "空いた瞬間に味方と前進"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 99,
+    "note": "高台を退かせることと占有・得点に変換することを区別",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D085",
+   "module": "Q7",
+   "cluster": "E06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 556,
+    "fields": [
+     "復帰後、敵の抑え位置不明",
+     "自陣側の遮蔽物から塗り境界と敵の射線を確認。手前の出口に照準",
+     "手前敵確定"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 100,
+    "note": "手前出口・塗り境界から敵の候補を絞る。全位置確定を待たない",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D086",
+   "module": "Q7",
+   "cluster": "E06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 557,
+    "fields": [
+     "敵が自陣近くで潜伏可能",
+     "味方を通したい入口から順にメイン・センサー・角度変更で確認",
+     "通行可能"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 101,
+    "note": "確認範囲と敵の移動・死角を区別",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D087",
+   "module": "Q7",
+   "cluster": "E06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 558,
+    "fields": [
+     "敵が手前高台にいる",
+     "高台に届く曲射地点を探し、敵本体・足元・出口のどれかへ攻撃",
+     "敵が移動"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 102,
+    "note": "高台への着弾面・別敵の接近・退路を確認",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D088",
+   "module": "Q7",
+   "cluster": "E06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 559,
+    "fields": [
+     "敵が射線を重ね入口を封鎖",
+     "一人で露出せず、一方の射線だけ通る遮蔽・横ルートへ",
+     "射線分離"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 103,
+    "note": "一方の射線を遮断しても曲射・爆風を別評価",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D089",
+   "module": "Q7",
+   "cluster": "E06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 560,
+    "fields": [
+     "敵がこちらを見て味方が別入口に到達",
+     "安全に姿を見せて射撃・離脱し、敵が味方へ照準を戻すまでの隙を作る",
+     "味方の攻撃開始"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 104,
+    "note": "露出による注意誘導は一撃の危険と味方の到達を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D090",
+   "module": "Q7",
+   "cluster": "E06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 561,
+    "fields": [
+     "敵が見ているのは味方のみ",
+     "敵の横・出口へ短時間攻撃。敵がこちらへ振り向いたら遮蔽へ",
+     "敵向き変更"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 105,
+    "note": "敵の視線を断定せず短い窓と退路を評価",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D091",
+   "module": "Q7",
+   "cluster": "E06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 562,
+    "fields": [
+     "敵が2人で同じ遮蔽物を守る",
+     "範囲攻撃・SPで両方に移動を要求し、味方が取れる別地点を開く",
+     "どちらか離脱"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 106,
+    "note": "両敵の強制移動が成功するとは限らず別経路も比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D092",
+   "module": "Q7",
+   "cluster": "E06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 563,
+    "fields": [
+     "敵が1人だけ前に出すぎた",
+     "手前で味方と処理。奥の長射程まで追わない",
+     "敵援軍"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 107,
+    "note": "手前孤立敵を処理する時間と奥敵の援護時刻を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D093",
+   "module": "Q7",
+   "cluster": "E06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 564,
+    "fields": [
+     "攻撃しても敵が動かない",
+     "同じ角度の反復をやめ、敵の退路へ着弾、別角度、SP準備のいずれか",
+     "敵反応"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 108,
+    "note": "敵が留まることがこちらの得点阻止に有利なら同じ圧も有効",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D094",
+   "module": "Q7",
+   "cluster": "E07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 565,
+    "fields": [
+     "敵が逃げるがこちらを撃てない",
+     "空いた遮蔽まで味方と進む。逃げた敵より地点確保を優先",
+     "敵再進入"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 116,
+    "note": "空いた地点が必要か、逃げた敵が直接妨害者かを比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D095",
+   "module": "Q7",
+   "cluster": "E07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 566,
+    "fields": [
+     "敵が逃げる先を味方が狙える",
+     "自分は敵をそちらへ追い出し、味方の射線を塞がない",
+     "敵が方向転換"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 117,
+    "note": "味方の射線へ誘導しても撃破・命中保証ではない",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D096",
+   "module": "Q7",
+   "cluster": "E07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 567,
+    "fields": [
+     "敵が自分の方へ詰める",
+     "敵を味方の攻撃範囲へ誘導しつつ一段下がる。敵を追って味方から離れない",
+     "敵追撃停止"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 118,
+    "note": "味方の実際の援護がなければ誘導を中止",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D097",
+   "module": "Q7",
+   "cluster": "E07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 568,
+    "fields": [
+     "SPで敵が高台から退く",
+     "SP中または直後に次の遮蔽へ移動し、高台への戻り口を撃つ",
+     "SP終了"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 119,
+    "note": "SP効果中・直後のどちらが安全かと敵再侵入を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D098",
+   "module": "Q7",
+   "cluster": "E07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 569,
+    "fields": [
+     "味方SPを使用したが自分は遠い",
+     "効果時間に間に合う射線へ寄る。無理なら次の敵の出口を封鎖",
+     "SP終了"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 120,
+    "note": "効果に間に合わない遠距離の援護は別の得点・防衛へ",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D099",
+   "module": "Q7",
+   "cluster": "E07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 570,
+    "fields": [
+     "味方とタイミングが揃わない",
+     "味方が現在狙う敵へ干渉できる近い別射線を取る。無理に予定SP合わせを待たない",
+     "味方交戦終了"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 121,
+    "note": "味方の攻撃到達に同期するが自分のSP単独効果も比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D100",
+   "module": "Q7",
+   "cluster": "E07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 571,
+    "fields": [
+     "味方が単独で突入している",
+     "援護が間に合い自分も退けるなら援護。間に合わないなら次の合流を準備",
+     "味方の生死"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 122,
+    "note": "救援に間に合わない味方へ遅れて突入しない",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D101",
+   "module": "Q7",
+   "cluster": "E07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 572,
+    "fields": [
+     "手前を確保したが奥が残る",
+     "一旦回復し次の敵射線・出口・味方到達を更新。打開を連続した小区間に分ける",
+     "次の前進可能"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 123,
+    "note": "回復が必要な場合に行う。短い次の得点窓なら即前進も候補",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D102",
+   "module": "Q7",
+   "cluster": "E07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 573,
+    "fields": [
+     "敵がSPを返してきた",
+     "無理に前進を継続せず、確保した手前地点を維持できるか判断",
+     "SP終了"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 124,
+    "note": "敵SPの効果中に維持・退避・直接阻止を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D103",
+   "module": "Q7",
+   "cluster": "E07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 574,
+    "fields": [
+     "時間切れ・KOが迫る",
+     "段階を省略して得点阻止に届く行動を選ぶ。到達不能な直接関与は選択しない",
+     "停止成功"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 125,
+    "note": "時間切れとKOと延長の条件をルールごとに区別",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D104",
+   "module": "Q7",
+   "cluster": "E07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 575,
+    "fields": [
+     "打開に成功して敵が退く",
+     "塗り・進行・次の入口監視を分担し抑えへ。打開時の安全地帯に留まらない",
+     "敵復帰"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 126,
+    "note": "取得した地点が実際に得点へ作用するか。守る位置を再設定",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-BREAK-001",
+   "module": "Q7",
+   "cluster": "E08",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 99,
+    "fields": [
+     "敵が高台にいて手前の短射程が不明",
+     "高台を撃つ前に短射程の最短侵入地点と退路を確認し、攻撃中の奇襲を防ぐ",
+     "短射程が出たら手前処理"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 134,
+    "note": "短射程が高台攻撃中に干渉可能かのみ優先確認",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-BREAK-002",
+   "module": "Q7",
+   "cluster": "E08",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 100,
+    "fields": [
+     "手前の敵が遮蔽裏で粘る",
+     "敵が逃げる二つの出口のうち味方が見ている側へ曲射で誘導する",
+     "敵が留まるなら角度変更"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 135,
+    "note": "味方が実際に狙える出口へ誘導。留まる敵も評価",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-BREAK-003",
+   "module": "Q7",
+   "cluster": "E08",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 101,
+    "fields": [
+     "敵が自分の攻撃を避けて高台を降りた",
+     "元の高台への射線を確保しつつ敵の再侵入を監視し、味方が占領する時間を作る",
+     "敵が戻れるなら継続牽制"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 136,
+    "note": "高台の再侵入を止められなくても一時得点に価値がある",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-BREAK-004",
+   "module": "Q7",
+   "cluster": "E08",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 102,
+    "fields": [
+     "味方のSPで敵が一時退避",
+     "SPの終了前に最寄りの遮蔽まで進み、終了後もメインで維持できる位置を取る",
+     "敵の反撃が先なら退避"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 137,
+    "note": "効果中の進出後に維持・離脱できるか確認",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-BREAK-005",
+   "module": "Q7",
+   "cluster": "E08",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 103,
+    "fields": [
+     "敵の射線が二重で正面から進めない",
+     "一方だけが届く場所で牽制し、別の敵に向く味方を待つ",
+     "片方が離れた窓に移動"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 138,
+    "note": "一方の射線を切っても他敵の遠隔攻撃を評価",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-BREAK-006",
+   "module": "Q7",
+   "cluster": "E08",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 104,
+    "fields": [
+     "味方がSP準備中で自分だけ先に使える",
+     "自分のSPが敵を退かせる時間内に味方が到達できるか確認し、間に合わなければ保持",
+     "期限切迫または確実な単独阻止なら使用"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 139,
+    "note": "占有に味方が間に合わなくても一時停止・単独排除なら使用候補",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-BREAK-007",
+   "module": "Q7",
+   "cluster": "E08",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 105,
+    "fields": [
+     "敵がSPで安全地帯を削る",
+     "後退先をさらに失う前に横移動・別遮蔽へ。SP終了地点を次の攻撃候補とする",
+     "味方が逆側から前進したら合流"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 140,
+    "note": "SP後に残る塗り・攻撃と追撃を別評価",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-BREAK-008",
+   "module": "Q7",
+   "cluster": "E08",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 106,
+    "fields": [
+     "打開途中で敵一人を倒したが手前は敵インク",
+     "直ちに遠い敵を追わず、味方が通る経路の足場を作り安全地帯を拡大",
+     "敵が再侵入なら迎撃"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 141,
+    "note": "b07修正。面積より必要接続・退路を塗り、緊急得点も比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-BREAK-009",
+   "module": "Q7",
+   "cluster": "E08",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 107,
+    "fields": [
+     "同じ入口で味方が繰り返しデス",
+     "入口を通らず干渉できる射線・曲射・SPと迂回の所要時間を比較",
+     "敵配置が崩れたら入口再利用"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 142,
+    "note": "同じ入口を失敗原因が解消された後は再利用可能",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-BREAK-010",
+   "module": "Q7",
+   "cluster": "E08",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 108,
+    "fields": [
+     "敵がオブジェクトから離れて抑えに出た",
+     "敵の抑え担当を全員倒す必要があるか判定し、直接停止できる別角度を探索",
+     "直接関与が維持不能なら手前処理へ"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 143,
+    "note": "深い抑えを全て処理せず直接停止できる経路・時間を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B04-RESET-001",
+   "module": "Q7",
+   "cluster": "E09",
+   "original": {
+    "file": "knowledge/common-v3-b04.md",
+    "blob": "41285288ae05db152ff427338e7d7c5f0d3b1808",
+    "line": 66,
+    "fields": [
+     "味方が落ちる前に撤退を始めたが味方一人がまだ前で交戦",
+     "残る味方の救援に間に合うなら安全な援護、間に合わないなら次の合流地点を確保",
+     "直接得点阻止が必要なら例外"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 151,
+    "note": "撤退開始後の救援は到達と得点阻止の緊急性で比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B04-RESET-002",
+   "module": "Q7",
+   "cluster": "E09",
+   "original": {
+    "file": "knowledge/common-v3-b04.md",
+    "blob": "41285288ae05db152ff427338e7d7c5f0d3b1808",
+    "line": 67,
+    "fields": [
+     "打開で最初のSPが敵を退かせたが味方が前進しなかった",
+     "第二SPを同じ対象へ直ちに使わず、味方の位置・退避敵の再侵入・足場を更新",
+     "第二SPだけで敵を排除可能なら再評価"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 152,
+    "note": "第二SPで何が改善するか。味方が動くことを前提にしない",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B04-RESET-003",
+   "module": "Q7",
+   "cluster": "E09",
+   "original": {
+    "file": "knowledge/common-v3-b04.md",
+    "blob": "41285288ae05db152ff427338e7d7c5f0d3b1808",
+    "line": 68,
+    "fields": [
+     "敵を一人倒したが味方も別方向で倒れた",
+     "打開成功と決めつけず、得られた位置を保持できる最低限の行動へ縮小",
+     "敵の援護が届かない側は引き続き占有候補"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 153,
+    "note": "相打ちでも機能・位置・復帰差が有利なら占有候補",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B04-RESET-004",
+   "module": "Q7",
+   "cluster": "E09",
+   "original": {
+    "file": "knowledge/common-v3-b04.md",
+    "blob": "41285288ae05db152ff427338e7d7c5f0d3b1808",
+    "line": 69,
+    "fields": [
+     "敵抑えが復帰者を順次迎撃している",
+     "自分が到着しても単独で敵の射線を通らず、合流できる遮蔽で手前を処理する",
+     "味方が待たず飛び込む場合も自分の危険と期限で判断"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 154,
+    "note": "復帰者が全員集合するまで何もしないのではなく手前処理",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B04-RESET-005",
+   "module": "Q7",
+   "cluster": "E09",
+   "original": {
+    "file": "knowledge/common-v3-b04.md",
+    "blob": "41285288ae05db152ff427338e7d7c5f0d3b1808",
+    "line": 70,
+    "fields": [
+     "自軍の攻撃が二方向とも止まった",
+     "次の攻撃で変更する要素を一つ選ぶ（対象、順序、地点、SP、時間）。同じ露出を繰り返さない",
+     "敵配置が変われば新条件で同じ経路も可"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 155,
+    "note": "変更する要素が失敗原因を解消するか。元経路も再利用可",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B04-RESET-006",
+   "module": "Q7",
+   "cluster": "E09",
+   "original": {
+    "file": "knowledge/common-v3-b04.md",
+    "blob": "41285288ae05db152ff427338e7d7c5f0d3b1808",
+    "line": 71,
+    "fields": [
+     "自分が敵を引きつけている間に味方の攻撃が失敗",
+     "以前の囮の役割を解除し、敵の追撃より先に味方復帰支点へ接続する",
+     "得点遅延が必要なら安全な範囲で拘束継続"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 156,
+    "note": "囮の効果消失後は得点遅延と復帰支点の価値を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B04-RESET-007",
+   "module": "Q7",
+   "cluster": "E09",
+   "original": {
+    "file": "knowledge/common-v3-b04.md",
+    "blob": "41285288ae05db152ff427338e7d7c5f0d3b1808",
+    "line": 72,
+    "fields": [
+     "打開中の味方SPが終了し敵が元の位置へ戻る",
+     "一時的な空きと占領済みを区別し、今いる場所から維持できないなら無理に侵入しない",
+     "別の味方が新しい射線を通せば再侵入"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 157,
+    "note": "空き地点と保持可能な領域を区別。短い得点なら侵入候補",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B04-RESET-008",
+   "module": "Q7",
+   "cluster": "E09",
+   "original": {
+    "file": "knowledge/common-v3-b04.md",
+    "blob": "41285288ae05db152ff427338e7d7c5f0d3b1808",
+    "line": 73,
+    "fields": [
+     "自軍が不利で味方全員が同じ安全地帯に集まる",
+     "合流後も一つの範囲攻撃で全員が影響を受けないよう、相互援護可能な複数の遮蔽を使う",
+     "地形が狭い場合は時間差で露出"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/hold-break-audit-v2.md",
+    "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+    "line": 158,
+    "note": "分散による相互援護喪失と範囲攻撃被害を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  }
+ ]
+}
