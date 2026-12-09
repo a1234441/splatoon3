@@ -1,0 +1,1744 @@
+{
+  "version": 24,
+  "date": "2026-12-09",
+  "scope": "原文単位の個別照合実施、支持確定ではない。旧キャンプ自操作が混在する3件は現行使用ブキの実行規則に採用しない。",
+  "baseBlobs": {
+    "research/semantic-rule-index-v18-c.json": "c976f7a141b1baa015bb526bfb883f2c8018f3ac",
+    "research/semantic-rule-index-v18-d.json": "09ad3ec70f59866e5bb2aedc7f919612764d52a6",
+    "research/rule-evidence-index-v20.json": "6211d2a4499c5372530559e217825d918310a89a",
+    "research/rule-evidence-audit-v21.json": "2b2d1cd5b254af558c562de2a99fe077f4b256e5",
+    "research/rule-evidence-audit-v22.json": "3fdb4b022bfd247989d96670fd2f6d0a02a5ac28",
+    "research/rule-evidence-audit-v23.json": "eed8a11babb1c3e96ddf7138e6b5e24545c2e09d"
+  },
+  "sources": {
+    "N": [
+      "https://www.nintendo.com/jp/topics/article/af825de6-16d5-4653-ba00-a7e775cc54b9",
+      "立ち回り・牽制・手薄な経路・有利時の前線と待ち伏せ、57–87行。公式掲載の一般論"
+    ],
+    "I": [
+      "https://splatoonwiki.org/wiki/Ink",
+      "18–20行、敵インクの移動制約、自色で泳ぐ・登る・潜伏。シリーズ一般仕様"
+    ],
+    "T": [
+      "https://splatoonwiki.org/wiki/Competitive:Turfing",
+      "26–28行、塗りによる移動・潜伏・回復・索敵。競技Wikiの一般論"
+    ],
+    "S": [
+      "https://splatoonwiki.org/wiki/Competitive:Sloshing_Machine_Neo",
+      "129–137行、相対射程・潜伏・側面・敵インク警戒。9.2%は旧値なので採用しない"
+    ],
+    "H": [
+      "https://www.splatoonstronghold.com/guides/how-long-and-short-range-players-can-harmonize-in-game",
+      "27行付近、牽制と長短射程の連携。最適時刻の証明ではない"
+    ],
+    "R": [
+      "https://wikiwiki.jp/splatoon3mix/検証/メインウェポン",
+      "1233–1238行、スク42F、EX70Fの回復再開。実機再測定なし"
+    ],
+    "P": [
+      "https://splatoonwiki.org/wiki/Point_Sensor",
+      "233–236行、Splatoon3の45%・効果範囲2.5秒・追跡8秒"
+    ],
+    "K": [
+      "https://splatoonwiki.org/wiki/Ink_tank",
+      "検索本文：射撃停止で回復、自色のイカ状態で速い"
+    ],
+    "E": [
+      "https://wikiwiki.jp/splatoon3mix/ブキ/エクスプロッシャー",
+      "検索本文：短射程への必要弾数と長い硬直。数値は既存性能台帳優先"
+    ],
+    "B": [
+      "https://splatoonwiki.org/wiki/Tenta_Sorella_Brella",
+      "検索本文：傘のパージ機構。別キットの消費数値を流用しない"
+    ]
+  },
+  "counts": {
+    "newReviewed": 77,
+    "partial": 44,
+    "mechanism": 10,
+    "insufficient": 23,
+    "cumulativeReviewed": 302,
+    "unreviewed": 408,
+    "archived": 25,
+    "E3": 0
+  },
+  "records": [
+    {
+      "id": "D136",
+      "cluster": "C12",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 622,
+        "fields": [
+          "足元が安全で敵の進入が予測可能",
+          "未発見なら短い潜伏で先制。敵が来ない間の機会費用を再評価",
+          "敵出現・味方危機"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "I"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "障害物での待ち伏せと自色潜伏を支持。待機の限界時間は独自。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D137",
+      "cluster": "C12",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 623,
+        "fields": [
+          "敵の進入方向が複数で潜伏位置から一つしか撃てない",
+          "視界を広げられる遮蔽へ移動、または別入口担当の味方がいるか確認",
+          "入口判明"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "S"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "手薄な経路の探索と側面警戒。入口分担の十分性は未確認。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D138",
+      "cluster": "C12",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 624,
+        "fields": [
+          "潜伏中に敵が通過し味方の射線へ入る",
+          "自分が撃つことで敵を逃がすより同時攻撃できる時を選ぶ",
+          "敵が危険地点を通過"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "H"
+      ],
+      "relation": "INSUFFICIENT_DIRECT_SUPPORT",
+      "note": "連携の一般論のみ。通過を待つ方が先制より有利かは未検証。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D139",
+      "cluster": "C12",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 625,
+        "fields": [
+          "敵の位置を知っているが敵はこちらを知らない",
+          "射撃で位置を明かす価値を比較。味方の接敵に合わせるか即座に止める必要があれば撃つ",
+          "敵の発見"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "I",
+        "H"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "潜伏による奇襲と味方連携。露見コストの具体比較は未検証。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D140",
+      "cluster": "C12",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 626,
+        "fields": [
+          "自分の射撃位置が敵に知られた",
+          "次の射撃前に敵の応答を予測し、同位置の継続・横移動・後退を比較",
+          "敵反撃"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "S"
+      ],
+      "relation": "INSUFFICIENT_DIRECT_SUPPORT",
+      "note": "位置把握後の接近対策は記載。射撃後に横移動すべき条件は未支持。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "G25",
+      "cluster": "C12",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 64,
+        "fields": [
+          "敵がこちらを見ず自分が未発見、退路あり",
+          "先制攻撃・必要なら短時間潜伏",
+          "敵の反撃や追加敵が来る"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "I",
+        "S"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "未発見からの奇襲・先制に整合。退路があっても敵援護を確認。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "G26",
+      "cluster": "C12",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 65,
+        "fields": [
+          "潜伏位置が敵に知られた",
+          "位置変更・迎撃・後退",
+          "新しい安全地点確保"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "S",
+        "N"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "発見後の接近対策と退避。迎撃か移動かは射程と時刻依存。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "G43",
+      "cluster": "C12",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 82,
+        "fields": [
+          "自分だけ生存、未発見で敵一人を倒し逃げられる",
+          "短い奇襲を候補にする",
+          "敵が集まる、退路不明、即失点条件"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "I",
+        "N"
+      ],
+      "relation": "INSUFFICIENT_DIRECT_SUPPORT",
+      "note": "潜伏・待ち伏せの機構はあるが単独生存での奇襲の利益は資料外。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D112",
+      "cluster": "C12",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 588,
+        "fields": [
+          "敵が潜伏からの攻撃を予測",
+          "同じ場所・同じタイミングの奇襲を避け、別の位置で安全な先制機会を待つ",
+          "敵が確認に来る"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "S"
+      ],
+      "relation": "INSUFFICIENT_DIRECT_SUPPORT",
+      "note": "潜伏地点の確認という敵側対策は支持。場所・タイミング変更の有効性未検証。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-MIND-006",
+      "cluster": "C12",
+      "original": {
+        "file": "knowledge/common-v3-b01.md",
+        "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+        "line": 119,
+        "fields": [
+          "こちらの攻撃音で潜伏が露見",
+          "同じ場所の再潜伏を当然とせず、視界外へ移動して敵の予測をずらす",
+          "敵が追っているなら迎撃か離脱"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "I",
+        "S"
+      ],
+      "relation": "INSUFFICIENT_DIRECT_SUPPORT",
+      "note": "移動痕跡・索敵と潜伏。発砲音から露見したかは個別で、再潜伏選択の根拠不足。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B03-SHARK-001",
+      "cluster": "C12",
+      "original": {
+        "file": "knowledge/common-v3-b03.md",
+        "blob": "4ca37ffb3a7cd77bc9deee3ef7b8b7435ea8b414",
+        "line": 58,
+        "fields": [
+          "敵の射撃が自分の潜伏場所に届いていない",
+          "敵が通る必要のある場所と味方の圧から、敵が近づく見込みがある時だけ待つ",
+          "敵の経路が変化・得点機会が失われたら解除"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "I"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "待ち伏せの一般原理。敵の通過見込みと待機限界を別評価。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B03-SHARK-002",
+      "cluster": "C12",
+      "original": {
+        "file": "knowledge/common-v3-b03.md",
+        "blob": "4ca37ffb3a7cd77bc9deee3ef7b8b7435ea8b414",
+        "line": 59,
+        "fields": [
+          "自分の潜伏を敵が疑って周辺を塗り始める",
+          "敵の確認が終わるまでに別の自色へ移動できるか判定し、見つかるまで待つことを避ける",
+          "退路がなく敵を倒せる瞬間なら迎撃"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "S",
+        "T"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "敵色の潜伏場所への確認射撃に整合。塗り開始だけで敵が自分を疑っていると断定しない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B03-SHARK-003",
+      "cluster": "C12",
+      "original": {
+        "file": "knowledge/common-v3-b03.md",
+        "blob": "4ca37ffb3a7cd77bc9deee3ef7b8b7435ea8b414",
+        "line": 60,
+        "fields": [
+          "敵の背後を取ったが味方はまだ接敵前",
+          "自分の発見で敵全員が向く危険と味方が圧をかけ始める時刻を比較",
+          "敵が気づく前に確実な排除ができるなら例外"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "H",
+        "S"
+      ],
+      "relation": "INSUFFICIENT_DIRECT_SUPPORT",
+      "note": "奇襲・味方連携の一般論。全員が振り向く危険と最適開始時刻の比較は未検証。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B03-SHARK-004",
+      "cluster": "C12",
+      "original": {
+        "file": "knowledge/common-v3-b03.md",
+        "blob": "4ca37ffb3a7cd77bc9deee3ef7b8b7435ea8b414",
+        "line": 61,
+        "fields": [
+          "潜伏地点の横に敵が立ったが射程外",
+          "撃って位置を知らせず、次に届く地点へ敵が移るか、別の味方が有効な攻撃をするかを待つ",
+          "敵が目的地点へ到達するなら牽制"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "I",
+        "S"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "潜伏から射程に入る敵への先制。得点期限による例外はモデル上の判断。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B03-SHARK-005",
+      "cluster": "C12",
+      "original": {
+        "file": "knowledge/common-v3-b03.md",
+        "blob": "4ca37ffb3a7cd77bc9deee3ef7b8b7435ea8b414",
+        "line": 62,
+        "fields": [
+          "潜伏のまま自分のインクが回復した",
+          "回復完了は攻撃開始条件ではない。敵の視線・距離・退路・味方の位置を確認して開始",
+          "敵のマーク付与で隠密の利益が失われれば切替"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "I",
+        "P",
+        "K"
+      ],
+      "relation": "MECHANISM_ONLY",
+      "note": "回復とマーキングは別機構。回復完了・露見から攻撃最適時刻は導けない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B03-SHARK-006",
+      "cluster": "C12",
+      "original": {
+        "file": "knowledge/common-v3-b03.md",
+        "blob": "4ca37ffb3a7cd77bc9deee3ef7b8b7435ea8b414",
+        "line": 63,
+        "fields": [
+          "敵が潜伏しそうな場所に味方が接近",
+          "自分がその敵を倒せなくても潜伏場所への射撃やマークで味方の安全な進行を支援",
+          "味方が別方向へ向けば攻撃対象を変更"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "T",
+        "P"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "敵色確認と索敵サブ。安全の保証ではなく有限範囲の確認。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B03-SHARK-007",
+      "cluster": "C12",
+      "original": {
+        "file": "knowledge/common-v3-b03.md",
+        "blob": "4ca37ffb3a7cd77bc9deee3ef7b8b7435ea8b414",
+        "line": 64,
+        "fields": [
+          "敵が自分を発見しても追ってこない",
+          "無理に再露出して注意を引くのではなく、必要地点を取れるか評価",
+          "敵が得点を止めに動けば新しい攻撃角度へ"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "牽制から手薄な経路への転換。無視された場合の移動可否は別確認。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B03-SHARK-008",
+      "cluster": "C12",
+      "original": {
+        "file": "knowledge/common-v3-b03.md",
+        "blob": "4ca37ffb3a7cd77bc9deee3ef7b8b7435ea8b414",
+        "line": 65,
+        "fields": [
+          "敵に一度見せた後に姿を隠した",
+          "最後の露見位置を相手が狙う可能性を利用し、次の露見場所を変える",
+          "移動の塗り跡・音で追跡されるなら予測を修正"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "I",
+        "S"
+      ],
+      "relation": "INSUFFICIENT_DIRECT_SUPPORT",
+      "note": "移動痕跡と側面警戒を確認。敵が旧地点を狙うという反応は未観測。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B03-SHARK-009",
+      "cluster": "C12",
+      "original": {
+        "file": "knowledge/common-v3-b03.md",
+        "blob": "4ca37ffb3a7cd77bc9deee3ef7b8b7435ea8b414",
+        "line": 66,
+        "fields": [
+          "潜伏で敵一人を倒した直後",
+          "敵のカバーが来る経路、直前の発砲で明かした位置、次の価値ある対象を確認",
+          "同じ場所での連続潜伏は敵の探索可能性次第"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "S",
+        "N"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "敵の生存・復帰と前線更新。撃破直後の連続潜伏が悪いとは限らない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B03-SHARK-010",
+      "cluster": "C12",
+      "original": {
+        "file": "knowledge/common-v3-b03.md",
+        "blob": "4ca37ffb3a7cd77bc9deee3ef7b8b7435ea8b414",
+        "line": 67,
+        "fields": [
+          "味方が前で戦っている時に自分が潜伏中",
+          "待つことで味方が実質人数不利にならないか確認する。奇襲の利益が小さければ援護",
+          "敵の注意が味方へ向き短時間で攻撃できるなら潜伏継続"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "H",
+        "N"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "味方と協調する原理。潜伏維持の利益は接敵期限・奇襲成功率に依存。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D110",
+      "cluster": "C14",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 586,
+        "fields": [
+          "敵が毎回同じ出口でこちらを狙う",
+          "出口を変える、待機して敵の先撃ちを誘う、味方射線で出口を撃つ",
+          "敵が対策変更"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "手薄な経路への変更。先撃ち誘発の安全性は未確認。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D111",
+      "cluster": "C14",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 587,
+        "fields": [
+          "敵が毎回自分のパージを撃つ",
+          "パージ後の進路を変える。傘の後方に残る選択と横へ出る選択を比較",
+          "傘破壊・敵照準"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "B"
+      ],
+      "relation": "INSUFFICIENT_DIRECT_SUPPORT",
+      "note": "パージ機構のみ。旧自操作戦術は現対象外、敵味方対策への読み替えには再設計が必要。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D113",
+      "cluster": "C14",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 589,
+        "fields": [
+          "敵が先撃ちを繰り返す",
+          "遮蔽からの小さい露出で反応を引き出し、硬直・チャージ直後に行動",
+          "敵が発射を止める"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "E",
+        "S"
+      ],
+      "relation": "INSUFFICIENT_DIRECT_SUPPORT",
+      "note": "連射・移動の制約は確認。小露出で反応を誘う成功率は未検証。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D114",
+      "cluster": "C14",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 590,
+        "fields": [
+          "敵がこちらの曲射で逃げる方向を固定",
+          "次の出口への着弾か味方の射線へ誘導",
+          "敵経路変更"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "S"
+      ],
+      "relation": "INSUFFICIENT_DIRECT_SUPPORT",
+      "note": "側面移動は資料にあるが曲射で逃走先を固定する効果は未検証。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D116",
+      "cluster": "C14",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 592,
+        "fields": [
+          "敵が逃げるふりをして味方射線に誘う可能性",
+          "敵陣の未確認出口を越えず、追撃より得点・位置維持",
+          "敵援護確認"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "S"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "敵の別経路・潜伏への警戒。逃げるふりの意図は断定しない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D117",
+      "cluster": "C14",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 593,
+        "fields": [
+          "同じ攻め手が通用しなくなる",
+          "失敗原因を敵の射線・索敵・待機・SPに分け、原因を無効化する別候補を選ぶ",
+          "新たな敵反応"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "位置探索と別の攻め手を選ぶ一般論。原因の分類は独自。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D118",
+      "cluster": "C14",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 594,
+        "fields": [
+          "複数の同程度の候補がある",
+          "過去の自分の行動で予測されにくい候補を選ぶ。ただし安全性・時間を犠牲にする乱択はしない",
+          "観測更新"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N"
+      ],
+      "relation": "INSUFFICIENT_DIRECT_SUPPORT",
+      "note": "別経路の利用のみ。予測されにくい候補を選ぶ乱択比較は根拠不足。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-MIND-001",
+      "cluster": "C14",
+      "original": {
+        "file": "knowledge/common-v3-b01.md",
+        "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+        "line": 114,
+        "fields": [
+          "敵が自分の曲射位置を覚えて待っている",
+          "同じ遮蔽の反対縁や高度から攻撃し、敵の照準移動を強いる",
+          "新しい位置が別敵に見られるなら戻る"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "S",
+        "N"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "側面・別経路の利用。反対縁で安全になるとは限らない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-MIND-002",
+      "cluster": "C14",
+      "original": {
+        "file": "knowledge/common-v3-b01.md",
+        "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+        "line": 115,
+        "fields": [
+          "敵がパージを追って移動",
+          "パージと同方向へ必ず追従せず、敵の照準が外れた側から本体射撃できるか確認",
+          "味方が盾を必要とするなら護衛継続"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "B"
+      ],
+      "relation": "INSUFFICIENT_DIRECT_SUPPORT",
+      "note": "パージ機構のみ。自操作は休止範囲、敵対策として再設計が必要。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-MIND-003",
+      "cluster": "C14",
+      "original": {
+        "file": "knowledge/common-v3-b01.md",
+        "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+        "line": 116,
+        "fields": [
+          "敵が逃げるふりをして角で待つ可能性",
+          "角の手前で停止し、足元・曲射・味方の射線を利用。逃げる敵を視界外まで追わない",
+          "敵が再出現したら射程比較"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "S",
+        "T"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "角・敵色の潜伏警戒。逃走が誘導であるかは観測不能。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-MIND-008",
+      "cluster": "C14",
+      "original": {
+        "file": "knowledge/common-v3-b01.md",
+        "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+        "line": 121,
+        "fields": [
+          "敵が毎回同じタイミングで顔を出す",
+          "再出現場所に合わせて攻撃を準備するが、反対側の侵入可能性を残す",
+          "パターンが変われば予測を破棄"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "S"
+      ],
+      "relation": "INSUFFICIENT_DIRECT_SUPPORT",
+      "note": "先制・側面の一般論のみ。反復露出の時刻予測は未検証。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-MIND-009",
+      "cluster": "C14",
+      "original": {
+        "file": "knowledge/common-v3-b01.md",
+        "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+        "line": 122,
+        "fields": [
+          "敵が自分の射撃間隔を利用して接近",
+          "攻撃直後の退避を事前に組み込み、次弾のために立ち続けない",
+          "味方が接近を阻止できるなら射撃継続"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "S",
+        "E"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "連射間隔と接近に弱い性質。射撃後直ちに自由移動可能としない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B05-ADAPT-001",
+      "cluster": "C14",
+      "original": {
+        "file": "knowledge/common-v3-b05.md",
+        "blob": "679d15486e467fefdbbb8df1632a5d61016955b9",
+        "line": 66,
+        "fields": [
+          "敵がパージを破壊するために正面を撃つ",
+          "傘が壊れる時間と横への移動時間を比べ、敵の照準から外れる経路で本体攻撃か離脱",
+          "別敵が横を見ているなら遮蔽へ"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "B"
+      ],
+      "relation": "INSUFFICIENT_DIRECT_SUPPORT",
+      "note": "パージと傘の存在のみ。旧自操作の時間比較は未検証、現対象外。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B05-ADAPT-002",
+      "cluster": "C14",
+      "original": {
+        "file": "knowledge/common-v3-b05.md",
+        "blob": "679d15486e467fefdbbb8df1632a5d61016955b9",
+        "line": 67,
+        "fields": [
+          "敵がこちらの曲射を避けて毎回同じ遮蔽へ逃げる",
+          "遮蔽への入口・出口・味方射線を候補にして先回りの着弾を選ぶ",
+          "敵が逃走先を変えたら固定予測を解除"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "S"
+      ],
+      "relation": "INSUFFICIENT_DIRECT_SUPPORT",
+      "note": "側面や逃走への対策の一般論。反復逃走先への置き弾は未検証。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B05-ADAPT-004",
+      "cluster": "C14",
+      "original": {
+        "file": "knowledge/common-v3-b05.md",
+        "blob": "679d15486e467fefdbbb8df1632a5d61016955b9",
+        "line": 69,
+        "fields": [
+          "敵が自分のセンサー投擲後に接近してくる",
+          "投擲後に残るインクとメイン開始までの時間を確認し、先に遮蔽側へ移るか投擲をやめる",
+          "味方の射線が接近路を止めれば投擲を再候補"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "P",
+        "E",
+        "R"
+      ],
+      "relation": "MECHANISM_ONLY",
+      "note": "センサー45%とメイン硬直・回復待ち。投擲後の最早メイン時刻は別実測。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B05-ADAPT-007",
+      "cluster": "C14",
+      "original": {
+        "file": "knowledge/common-v3-b05.md",
+        "blob": "679d15486e467fefdbbb8df1632a5d61016955b9",
+        "line": 72,
+        "fields": [
+          "敵が同じ側の迂回に先回りを繰り返す",
+          "同じ迂回を続ける利益がないなら、先回りで空く正面か別側面を利用する",
+          "敵の先回りがフェイントで不明なら短い偵察"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "S"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "手薄な経路の活用と側面警戒。先回りにより正面が空くとは限らない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B05-ADAPT-008",
+      "cluster": "C14",
+      "original": {
+        "file": "knowledge/common-v3-b05.md",
+        "blob": "679d15486e467fefdbbb8df1632a5d61016955b9",
+        "line": 73,
+        "fields": [
+          "敵がこちらのSPを待って高台を譲らない",
+          "SPを吐くふりだけで得点が進むか、メインで別の支点を取れるかを比較",
+          "待つことで敵の逆転が近づくなら即時攻撃"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N"
+      ],
+      "relation": "INSUFFICIENT_DIRECT_SUPPORT",
+      "note": "SPで陣形を崩す記述はあるが発動のふりの効果は未確認。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B06-BAIT-001",
+      "cluster": "C14",
+      "original": {
+        "file": "knowledge/common-v3-b06.md",
+        "blob": "1b933689c0ee3fb0a8e6cb2554257fe304a13eb5",
+        "line": 52,
+        "fields": [
+          "敵が遮蔽の外を狙っていてこちらが未発見",
+          "わざと全身を出して誘わず、遮蔽端で敵の射撃方向・味方への反応を観測し、自然に生じた隙を利用",
+          "一撃で倒せる敵には露出を使う誘発を避ける"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "E"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "遮蔽利用・近接に弱い性質。露出で反応を誘うことを強制しない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B06-BAIT-002",
+      "cluster": "C14",
+      "original": {
+        "file": "knowledge/common-v3-b06.md",
+        "blob": "1b933689c0ee3fb0a8e6cb2554257fe304a13eb5",
+        "line": 53,
+        "fields": [
+          "敵がボムをこちらの壁裏に投げた",
+          "爆発範囲と逃げ先の射線を分けて確認。爆発後に敵が詰める出口を見ながら反撃準備",
+          "連続ボム・別敵の詰めなら退路へ"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "E"
+      ],
+      "relation": "INSUFFICIENT_DIRECT_SUPPORT",
+      "note": "遮蔽とボム対策の一般論。爆発範囲・退路射線の同時比較は未検証。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B06-BAIT-003",
+      "cluster": "C14",
+      "original": {
+        "file": "knowledge/common-v3-b06.md",
+        "blob": "1b933689c0ee3fb0a8e6cb2554257fe304a13eb5",
+        "line": 54,
+        "fields": [
+          "敵が自分の初弾後に一気に距離を詰める",
+          "初弾が当たったかだけで次弾を決めず、硬直終了と接近時間を比較し後退または味方へ誘導",
+          "初弾で敵を排除したら別の侵入候補を確認"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "E",
+        "S"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "硬直と敵の接近が重要。初弾の当たりだけで離脱可否は決まらない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B06-BAIT-004",
+      "cluster": "C14",
+      "original": {
+        "file": "knowledge/common-v3-b06.md",
+        "blob": "1b933689c0ee3fb0a8e6cb2554257fe304a13eb5",
+        "line": 55,
+        "fields": [
+          "敵長射程が味方の囮に撃ち照準が外れた",
+          "自分の露出と攻撃が次の敵射撃前に終わるか確認し、短い窓だけ攻撃",
+          "敵が撃っていない・別敵が狙う場合は露出しない"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "H",
+        "S"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "味方への注視・射程差を利用。次の敵射撃までの正確な窓は未測定。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B06-BAIT-005",
+      "cluster": "C14",
+      "original": {
+        "file": "knowledge/common-v3-b06.md",
+        "blob": "1b933689c0ee3fb0a8e6cb2554257fe304a13eb5",
+        "line": 56,
+        "fields": [
+          "敵が同じ遮蔽へ置き弾を始めた",
+          "射撃周期の隙だけでなく、別の縁からの攻撃・一段後退を比較して敵の予測をずらす",
+          "別縁も警戒されているなら同じ位置に固執しない"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "S"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "同じ経路を避ける一般論。置き弾の周期は未観測。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B06-BAIT-008",
+      "cluster": "C14",
+      "original": {
+        "file": "knowledge/common-v3-b06.md",
+        "blob": "1b933689c0ee3fb0a8e6cb2554257fe304a13eb5",
+        "line": 59,
+        "fields": [
+          "敵の回避先を狙ったが相手が留まった",
+          "予測の外れを次の弾で修正。留まることが相手に不利益なら圧を継続する案も残す",
+          "相手が反撃可能な位置なら先に遮蔽"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "H"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "制圧・牽制と別手段。敵が留まることが実際に不利益かを別確認。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B07-REPEAT-001",
+      "cluster": "C14",
+      "original": {
+        "file": "knowledge/common-v3-b07.md",
+        "blob": "82730602e5a4572e1c1d335890831d762d740eae",
+        "line": 70,
+        "fields": [
+          "同じ位置から撃つ度に敵が着弾地点を予測して避ける",
+          "次弾の発射位置・着弾点・時刻のうち一つを変え、敵の予測が利益を生まない形を試す",
+          "変更により自分の退路や援護を失うなら元位置か別対象"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "S"
+      ],
+      "relation": "INSUFFICIENT_DIRECT_SUPPORT",
+      "note": "攻め手変更の一般論。位置・着弾・時刻の一変数変更の有効性は未検証。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B07-REPEAT-002",
+      "cluster": "C14",
+      "original": {
+        "file": "knowledge/common-v3-b07.md",
+        "blob": "82730602e5a4572e1c1d335890831d762d740eae",
+        "line": 71,
+        "fields": [
+          "敵がこちらの回復時間に合わせて詰める",
+          "安全窓に短く回復する・別遮蔽に移って回復する・味方の射撃中に回復する案を比較",
+          "敵の接近が既に始まっていれば回復中断"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "R",
+        "K",
+        "H"
+      ],
+      "relation": "MECHANISM_ONLY",
+      "note": "インク回復に待ち時間があり味方と連携できる。回復場所・短時間回復の最適性未検証。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B07-REPEAT-003",
+      "cluster": "C14",
+      "original": {
+        "file": "knowledge/common-v3-b07.md",
+        "blob": "82730602e5a4572e1c1d335890831d762d740eae",
+        "line": 72,
+        "fields": [
+          "連射を続けるほど敵が後退するが得点地点は変わらない",
+          "敵を退かせた量ではなく、追加弾で得られる新しい位置や時間を確認",
+          "利益が飽和したら回復・移動・別目標"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "H"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "牽制から前線進行へ転換。敵の進入を防ぐ抑止効果をゼロとしない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B07-REPEAT-004",
+      "cluster": "C14",
+      "original": {
+        "file": "knowledge/common-v3-b07.md",
+        "blob": "82730602e5a4572e1c1d335890831d762d740eae",
+        "line": 73,
+        "fields": [
+          "同じ足場を塗ると敵が必ず塗り返す",
+          "塗り返す敵への味方の射線がある時だけ塗り返しを誘う。自分のインク消耗だけなら止める",
+          "味方が別方向へ移れば誘発を解除"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "H",
+        "T"
+      ],
+      "relation": "INSUFFICIENT_DIRECT_SUPPORT",
+      "note": "塗り・連携は支持されるが誘い塗りの効果は比較されていない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B07-REPEAT-005",
+      "cluster": "C14",
+      "original": {
+        "file": "knowledge/common-v3-b07.md",
+        "blob": "82730602e5a4572e1c1d335890831d762d740eae",
+        "line": 74,
+        "fields": [
+          "敵が自分の顔出し間隔を学習している",
+          "一定の周期での露出を止め、敵の実際の射撃・移動・味方の攻撃を合図にする",
+          "長時間待って得点機会を失うなら別経路へ"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "S"
+      ],
+      "relation": "INSUFFICIENT_DIRECT_SUPPORT",
+      "note": "敵の先制・側面利用は記載。顔出し周期の学習を示す証拠は未取得。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B07-REPEAT-006",
+      "cluster": "C14",
+      "original": {
+        "file": "knowledge/common-v3-b07.md",
+        "blob": "82730602e5a4572e1c1d335890831d762d740eae",
+        "line": 75,
+        "fields": [
+          "敵がこちらの初回攻撃に反応してSPを使った",
+          "そのSPで破壊された足場・射線・退路を記録し、終了後に次の攻撃を同じ位置へ戻すか変更する",
+          "SP効果が残る、別SPが準備される場合は再評価"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "SPで陣形が変わり得る。発動原因と残留効果は各SPと実戦観測で確認。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "G05",
+      "cluster": "D01",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 44,
+        "fields": [
+          "退路が敵インクで切られた",
+          "自分の足元から退路へ塗る。間に合わなければ別経路",
+          "安全な移動経路ができる"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "I",
+        "T"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "敵インクによる移動阻害と塗りの回復。安全な退路には敵射線も必要。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "G29",
+      "cluster": "D01",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 68,
+        "fields": [
+          "接敵前で味方が前進できる足場が不足",
+          "進入経路と退路を塗る",
+          "敵が現れたら牽制・離脱"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "T",
+        "H"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "塗りが味方の移動を支援。進路・退路の優先配分は地形依存。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B07-PAINT-001",
+      "cluster": "D01",
+      "original": {
+        "file": "knowledge/common-v3-b07.md",
+        "blob": "82730602e5a4572e1c1d335890831d762d740eae",
+        "line": 10,
+        "fields": [
+          "広い安全地帯と細い敵色の切れ目を同じ一発でどちらか塗れる",
+          "切れ目を塗れば味方が次の遮蔽へ泳げる場合はそちらを優先。塗り面積ではなく移動の短縮を比較",
+          "切れ目が敵の置き撃ち範囲なら通路完成を安全とみなさない"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "I",
+        "T"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "塗りによる移動短縮を支持。切れ目の1発修復と時間差は未測定。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B07-PAINT-002",
+      "cluster": "D01",
+      "original": {
+        "file": "knowledge/common-v3-b07.md",
+        "blob": "82730602e5a4572e1c1d335890831d762d740eae",
+        "line": 11,
+        "fields": [
+          "敵の進路が二つあり片方に狭い塗り可能区間がある",
+          "敵の必要通路の切れ目へ着弾させ、塗り直す間に他方向へ攻撃できる配置を作る",
+          "敵が歩行・壁・別ルートで通れるなら監視を残す"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "I",
+        "T"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "塗りで敵移動を制約。ただし歩行・ジャンプ等で横断できるため完全遮断ではない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B07-PAINT-003",
+      "cluster": "D01",
+      "original": {
+        "file": "knowledge/common-v3-b07.md",
+        "blob": "82730602e5a4572e1c1d335890831d762d740eae",
+        "line": 12,
+        "fields": [
+          "味方が攻撃地点へ進む道はあるが戻る道が細い",
+          "前進方向と異なる退避方向の足場を広げ、敵が一発で両経路を切りにくくする",
+          "直接得点の窓が短ければ必要最小限の退路にする"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "I",
+        "T"
+      ],
+      "relation": "INSUFFICIENT_DIRECT_SUPPORT",
+      "note": "退路塗りの価値は支持。二経路を別方向にすることで一発遮断を防ぐ条件は地形・ブキ依存。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B07-PAINT-004",
+      "cluster": "D01",
+      "original": {
+        "file": "knowledge/common-v3-b07.md",
+        "blob": "82730602e5a4572e1c1d335890831d762d740eae",
+        "line": 13,
+        "fields": [
+          "塗れる壁を上れば味方が短時間で高台へ到達できる",
+          "床の面積塗りより壁と壁の足元を先に塗る。登り先の敵射線を確認",
+          "壁上が敵の迎撃点なら壁塗りのみで進入可能としない"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "I"
+      ],
+      "relation": "MECHANISM_ONLY",
+      "note": "塗れる壁を泳ぎ登れる機構。壁を先に塗る方が有利かは地形依存。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B07-PAINT-005",
+      "cluster": "D01",
+      "original": {
+        "file": "knowledge/common-v3-b07.md",
+        "blob": "82730602e5a4572e1c1d335890831d762d740eae",
+        "line": 14,
+        "fields": [
+          "敵が自色を足場に短く出入りしている",
+          "敵本体への直撃が難しい場合は出入りの接続点を撃ち、敵の次の露出方向を絞る",
+          "敵が別の足場へ移ったら接続点を更新"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "I",
+        "T"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "接続点の塗りで敵移動に制約。敵の次の露出方向は確定しない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B07-PAINT-006",
+      "cluster": "D01",
+      "original": {
+        "file": "knowledge/common-v3-b07.md",
+        "blob": "82730602e5a4572e1c1d335890831d762d740eae",
+        "line": 15,
+        "fields": [
+          "味方の塗りが既に十分な退路を形成している",
+          "同じ道への追加塗りではなく次の分岐・敵の足場・SP用の未塗り面を比較",
+          "敵の塗り返しで接続が切れれば修復"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "T",
+        "N"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "塗りで移動と前線を広げる方針。既塗りの更新価値は敵の反応依存。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "G06",
+      "cluster": "D02",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 45,
+        "fields": [
+          "インク不足で次の攻撃と離脱を両立できない",
+          "遮蔽内で回復",
+          "必要量回復または敵接近"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "K",
+        "R"
+      ],
+      "relation": "MECHANISM_ONLY",
+      "note": "インク回復の仕組みとメイン別待ち時間。遮蔽内の安全は別。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "G07",
+      "cluster": "D02",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 46,
+        "fields": [
+          "ダメージを受け、敵の次弾で倒されうる",
+          "射線を切り回復",
+          "敵が追うなら距離を取るか迎撃"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "I"
+      ],
+      "relation": "MECHANISM_ONLY",
+      "note": "被弾でダメージを受ける機構。HP回復の詳細値はこの資料だけでは確認できない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B07-INK-001",
+      "cluster": "D02",
+      "original": {
+        "file": "knowledge/common-v3-b07.md",
+        "blob": "82730602e5a4572e1c1d335890831d762d740eae",
+        "line": 22,
+        "fields": [
+          "サブ使用後にメイン一発は撃てるが足場を直す弾が残らない",
+          "今の索敵が不可欠か評価し、必要なら先に足場を作るか回復してからサブ",
+          "得点阻止のためサブ直後に全インク消費する価値がある場合は例外"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "P",
+        "R"
+      ],
+      "relation": "MECHANISM_ONLY",
+      "note": "センサー消費と回復待ち。退路分を残す計算は既存性能台帳と接続。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B07-INK-002",
+      "cluster": "D02",
+      "original": {
+        "file": "knowledge/common-v3-b07.md",
+        "blob": "82730602e5a4572e1c1d335890831d762d740eae",
+        "line": 23,
+        "fields": [
+          "インク残量が少ないが自色の退路が完全にある",
+          "退路を再塗装する費用をゼロとして計画できるか確認し、必要な攻撃回数を再計算",
+          "敵が退路を塗り返せるなら予備インクを残す"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "I",
+        "K"
+      ],
+      "relation": "MECHANISM_ONLY",
+      "note": "自色移動自体に射撃費用は不要。退路が塗り返される可能性を別扱い。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B07-INK-003",
+      "cluster": "D02",
+      "original": {
+        "file": "knowledge/common-v3-b07.md",
+        "blob": "82730602e5a4572e1c1d335890831d762d740eae",
+        "line": 24,
+        "fields": [
+          "回復したいが直前の射撃・サブの回復待ち時間が残る",
+          "ただ潜り続ける時間と、遮蔽内を移動してから回復する時間を比較",
+          "移動で敵の射線に入るならその場の遮蔽を優先"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "R",
+        "K"
+      ],
+      "relation": "MECHANISM_ONLY",
+      "note": "回復不能時間と自色での高速回復。待ち時間の移動利用が安全かは地形依存。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B07-INK-004",
+      "cluster": "D02",
+      "original": {
+        "file": "knowledge/common-v3-b07.md",
+        "blob": "82730602e5a4572e1c1d335890831d762d740eae",
+        "line": 25,
+        "fields": [
+          "敵の接近まで短い安全窓があり満タンには戻せない",
+          "次の予定行動と離脱を実行できる残量まで回復して再開する候補を持つ",
+          "予定行動が変化したら必要量を更新"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "R",
+        "K"
+      ],
+      "relation": "MECHANISM_ONLY",
+      "note": "回復量が時間に依存する機構。満タン前の再開は残量と次手の制約による。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B07-INK-005",
+      "cluster": "D02",
+      "original": {
+        "file": "knowledge/common-v3-b07.md",
+        "blob": "82730602e5a4572e1c1d335890831d762d740eae",
+        "line": 26,
+        "fields": [
+          "味方のSPで敵が離れたが自分はインクがほぼ空",
+          "獲得地点までの自色移動が可能なら移動中に回復し、到達後に撃てる残量を確保",
+          "回復不能な地形や敵が戻る時刻が早ければ手前で停止"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "I",
+        "K",
+        "N"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "自色移動と回復、SPで敵配置が変わることを確認。到達時の残量・回復待ちを計算。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B07-INK-006",
+      "cluster": "D02",
+      "original": {
+        "file": "knowledge/common-v3-b07.md",
+        "blob": "82730602e5a4572e1c1d335890831d762d740eae",
+        "line": 27,
+        "fields": [
+          "敵のインク切れを射撃停止から推定",
+          "回復中と断定せず、遮蔽・リロード的な動作・潜伏・別手段も考慮して短い攻撃窓を候補化",
+          "敵が射撃再開したら通常の危険評価へ"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "R",
+        "K"
+      ],
+      "relation": "INSUFFICIENT_DIRECT_SUPPORT",
+      "note": "射撃停止で回復可能だが射撃停止理由の特定はできない。敵のインク量の推定精度は未検証。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "G56",
+      "cluster": "D03",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 95,
+        "fields": [
+          "初動、敵の射線到達より前に中央手前の遮蔽へ着ける",
+          "必要な足場だけ塗り中央へ",
+          "敵が先に到達したら止まる"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "I"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "中央への牽制と足場作り。先着できる時刻は地形別計測が必要。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "G57",
+      "cluster": "D03",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 96,
+        "fields": [
+          "初動、味方全員が同じ狭い入口に集まる",
+          "安全な別射線があれば分散",
+          "孤立するなら合流"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "H"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "手薄な経路と味方連携。別射線への移動が孤立を生むなら再比較。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "G58",
+      "cluster": "D03",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 97,
+        "fields": [
+          "初動、敵の長射程の位置が未確認",
+          "露出を避け、遮蔽から索敵",
+          "敵の射線確定"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "S",
+        "N"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "長射程の脅威と遮蔽利用。射線の確定は観測を要する。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D001",
+      "cluster": "D03",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 447,
+        "fields": [
+          "編成表示",
+          "敵の長射程・奇襲・高速接近・初動塗り役を識別し、中央への最速経路と敵の射撃地点を予想",
+          "スポーン位置決定"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "S",
+        "N"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "編成の射程差と敵の位置把握。初動経路や射撃位置の予想は未検証。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D002",
+      "cluster": "D03",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 448,
+        "fields": [
+          "味方が自陣塗りに留まる",
+          "中央手前の退路付き地点へ行き、敵の最速入口を見ながら待つ",
+          "味方が干渉可能になる"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "H"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "味方と協調し前線を形成。待機で先着利益を失う場合は安全な牽制も候補。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D003",
+      "cluster": "D03",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 449,
+        "fields": [
+          "味方が左右に分かれる",
+          "孤立する味方を援護できる分岐へ、別の敵入口も視野に入れる",
+          "敵の配置判明"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "H"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "援護可能な配置を保つ。分岐の最適性は個別地形。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D004",
+      "cluster": "D03",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 450,
+        "fields": [
+          "味方全員が同じ入口",
+          "同じ射線を重ねず隣の遮蔽へ。単独で敵側の分岐を越えない",
+          "敵が偏る・味方先行"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "H"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "別経路と味方連携の原理。密集回避だけで勝利を保証しない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D005",
+      "cluster": "D03",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 451,
+        "fields": [
+          "敵長射程が先に到着しうる",
+          "中央へ出る前に高台端・射線を確認。床を塗るために姿を晒さない",
+          "射線の位置確定"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "S",
+        "N"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "長射程対策と遮蔽。塗りのための露出時間を測る必要あり。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D006",
+      "cluster": "D03",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 452,
+        "fields": [
+          "敵短射程の早い到達が予想される",
+          "手前の段差出口・敵インクの伸びを先に見る",
+          "接近が止まる"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "S",
+        "T"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "短射程の接近・側面・潜伏への警戒。段差出口の到達時刻は未測定。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D007",
+      "cluster": "D03",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 453,
+        "fields": [
+          "重要地点に先着できる",
+          "先着直後に入口を見て、敵が来る前に足元と一段後ろを塗る",
+          "敵到着・味方合流"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N",
+        "T"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "有利時に前線と塗りを確保。先着後の具体的な塗り順は独自。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D010",
+      "cluster": "D03",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 456,
+        "fields": [
+          "敵が初動SP優先で遅い",
+          "安全な中央位置と横の入口を先に占有する",
+          "敵SP発動準備"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "N"
+      ],
+      "relation": "INSUFFICIENT_DIRECT_SUPPORT",
+      "note": "前線確保とSPの一般論。敵がSPを優先しているという推定と占有利益は未検証。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D011",
+      "cluster": "D03",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 457,
+        "fields": [
+          "敵の想定初動ルートが空",
+          "敵がいないと断定せず、別入口・自陣側の抜け道を確認",
+          "全員位置判明"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "S"
+      ],
+      "relation": "PARTIAL_TEXT_ALIGNMENT",
+      "note": "敵の生存・復帰・側面を追跡する考え。空の入口から敵不在は導けない。",
+      "empirical": "NOT_VERIFIED"
+    }
+  ]
+}
