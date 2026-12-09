@@ -1,0 +1,2995 @@
+{
+  "scope": "117 previous diagram projection records joined by ID, not physical registration. Circle criterion is hypothetical center coverage, not paint/attack reach.",
+  "layouts": [
+    {
+      "id": "M01-C",
+      "states": [
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 78.29,
+          "spawnToOppGoal": [
+            120.03,
+            120.15
+          ],
+          "spawnToOwnGoal": [
+            54.86,
+            55
+          ],
+          "warning": "中央台・金網"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M01-H",
+      "states": [
+        {
+          "source": "research/blueprint-rainmaker-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "spawnToInitial": 84.71,
+          "cp": [
+            {
+              "index": 1,
+              "initialToCheckpoint": 31.87,
+              "checkpointToGoal": 49.04,
+              "viaChordSum": 80.91
+            },
+            {
+              "index": 2,
+              "initialToCheckpoint": 26.97,
+              "checkpointToGoal": 43.12,
+              "viaChordSum": 70.09
+            }
+          ],
+          "printedCount": 68,
+          "warning": "左右関門で中央からの方向が異なる。中央台と金網を同一床としない。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M01-Y",
+      "states": [
+        {
+          "source": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "checkpoints": 3,
+          "firstChord": 11.37,
+          "chordSum": 75.55,
+          "countOrderConsistent": true,
+          "warning": "中央台→折れ→外側関門。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED",
+      "countAudit": "EXACT_MATCH",
+      "newerNeeds": null,
+      "historicalSoloTotalSeconds": 45.17
+    },
+    {
+      "id": "M01-Z",
+      "states": [
+        {
+          "source": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 1,
+          "extents": [
+            [
+              18.8,
+              28.1
+            ]
+          ],
+          "spawnToCenters": [
+            84.8
+          ],
+          "centerGap": null,
+          "warning": "中央の障害物を含む外接範囲。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M02-C",
+      "states": [
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "water_shown",
+          "calibration": "INDIRECT",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 81.64,
+          "spawnToOppGoal": [
+            131.46,
+            131.46
+          ],
+          "spawnToOwnGoal": [
+            51.74,
+            51.74
+          ],
+          "warning": "図面に射程目盛りなし"
+        },
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "water_omitted",
+          "calibration": "INDIRECT",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 81.64,
+          "spawnToOppGoal": [
+            131.46,
+            131.46
+          ],
+          "spawnToOwnGoal": [
+            51.74,
+            51.74
+          ],
+          "warning": "水色省略版、実際の状態変化ではない"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED",
+      "resourcePoints": "research/blueprint-gonzui-zones-v12.json#clams_crosscheck"
+    },
+    {
+      "id": "M02-H",
+      "states": [
+        {
+          "source": "research/blueprint-rainmaker-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "spawnToInitial": 91.1,
+          "cp": [
+            {
+              "index": 1,
+              "initialToCheckpoint": 37.54,
+              "checkpointToGoal": 25.9,
+              "viaChordSum": 63.44
+            },
+            {
+              "index": 2,
+              "initialToCheckpoint": 30.47,
+              "checkpointToGoal": 30.58,
+              "viaChordSum": 61.05
+            }
+          ],
+          "printedCount": 51,
+          "warning": "橋上・下層を分け、関門に直線で近い位置を通行可としない。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M02-Y",
+      "states": [
+        {
+          "source": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "checkpoints": 3,
+          "firstChord": 4.36,
+          "chordSum": 61.58,
+          "countOrderConsistent": true,
+          "warning": "橋と下層の区別。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED",
+      "countAudit": "EXACT_MATCH",
+      "newerNeeds": null,
+      "historicalSoloTotalSeconds": 39.78
+    },
+    {
+      "id": "M02-Z",
+      "states": [
+        {
+          "source": "research/blueprint-gonzui-zones-v12.json",
+          "state": "normal",
+          "calibration": "INDIRECT",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 1,
+          "extents": [
+            [
+              32.74,
+              31.42
+            ]
+          ],
+          "spawnToCenters": [
+            90.27
+          ],
+          "centerGap": null,
+          "warning": ""
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M03-C",
+      "states": [
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 90.35,
+          "spawnToOppGoal": [
+            121.22,
+            121.08
+          ],
+          "spawnToOwnGoal": [
+            31.7,
+            31.56
+          ],
+          "warning": ""
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M03-H",
+      "states": [
+        {
+          "source": "research/blueprint-rainmaker-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "spawnToInitial": 76.14,
+          "cp": [
+            {
+              "index": 1,
+              "initialToCheckpoint": 27.84,
+              "checkpointToGoal": 30.3,
+              "viaChordSum": 58.14
+            },
+            {
+              "index": 2,
+              "initialToCheckpoint": 33.17,
+              "checkpointToGoal": 36.7,
+              "viaChordSum": 69.87
+            }
+          ],
+          "printedCount": 62,
+          "warning": "中央広場から左右関門への水平距離に差。斜面・レール経路を分離。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M03-Y",
+      "states": [
+        {
+          "source": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "checkpoints": 3,
+          "firstChord": 29.39,
+          "chordSum": 72.41,
+          "countOrderConsistent": true,
+          "warning": "第1関門まで複数の折れ。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED",
+      "countAudit": "EXACT_MATCH",
+      "newerNeeds": null,
+      "historicalSoloTotalSeconds": 44.12
+    },
+    {
+      "id": "M03-Z",
+      "states": [
+        {
+          "source": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 1,
+          "extents": [
+            [
+              15.8,
+              19.6
+            ]
+          ],
+          "spawnToCenters": [
+            76.2
+          ],
+          "centerGap": null,
+          "warning": "不規則な輪郭・中央障害物。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M04-C",
+      "states": [
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 77.45,
+          "spawnToOppGoal": [
+            107.76,
+            107.7
+          ],
+          "spawnToOwnGoal": [
+            31.32,
+            31.29
+          ],
+          "warning": ""
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M04-H",
+      "states": [
+        {
+          "source": "research/blueprint-rainmaker-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "spawnToInitial": 69.26,
+          "cp": [
+            {
+              "index": 1,
+              "initialToCheckpoint": 28.19,
+              "checkpointToGoal": 30.99,
+              "viaChordSum": 59.18
+            },
+            {
+              "index": 2,
+              "initialToCheckpoint": 50.61,
+              "checkpointToGoal": 39.97,
+              "viaChordSum": 90.58
+            }
+          ],
+          "printedCount": 60,
+          "warning": "中央の細い通路と外側関門。遮蔽物越しの可否は別判定。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M04-Y",
+      "states": [
+        {
+          "source": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "checkpoints": 3,
+          "firstChord": 5.88,
+          "chordSum": 61.71,
+          "countOrderConsistent": true,
+          "warning": "中央から第1関門は近い。水・金網は別判定。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED",
+      "countAudit": "EXACT_MATCH",
+      "newerNeeds": null,
+      "historicalSoloTotalSeconds": 41.72
+    },
+    {
+      "id": "M04-Z",
+      "states": [
+        {
+          "source": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 2,
+          "extents": [
+            [
+              12.5,
+              8.1
+            ],
+            [
+              12.5,
+              8.1
+            ]
+          ],
+          "spawnToCenters": [
+            60.6,
+            78.8
+          ],
+          "centerGap": 23.2,
+          "minMaxCenterDistance": 11.6,
+          "hypotheticalCenterCoverageMargin": {
+            "EX": 23.8,
+            "SC": 11.8
+          },
+          "warning": "2区画。外接境界は概算。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M05-C",
+      "states": [
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 76.74,
+          "spawnToOppGoal": [
+            108.52,
+            108.68
+          ],
+          "spawnToOwnGoal": [
+            36.51,
+            36.61
+          ],
+          "warning": ""
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M05-H",
+      "states": [
+        {
+          "source": "research/blueprint-rainmaker-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "spawnToInitial": 71.29,
+          "cp": [
+            {
+              "index": 1,
+              "initialToCheckpoint": 31.15,
+              "checkpointToGoal": 40.58,
+              "viaChordSum": 71.73
+            },
+            {
+              "index": 2,
+              "initialToCheckpoint": 34.37,
+              "checkpointToGoal": 26.23,
+              "viaChordSum": 60.6
+            }
+          ],
+          "printedCount": 58,
+          "warning": "中央金網と水面の境界を分離。図面距離は金網通過を保証しない。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M05-Y",
+      "states": [
+        {
+          "source": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "checkpoints": 3,
+          "firstChord": 12.97,
+          "chordSum": 87.01,
+          "countOrderConsistent": true,
+          "warning": "第1から第2関門への進行線が大きく折れる。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED",
+      "countAudit": "VALUES_OR_ORDER_DIFF",
+      "newerNeeds": [
+        10,
+        10,
+        10
+      ],
+      "historicalSoloTotalSeconds": 46.35
+    },
+    {
+      "id": "M05-Z",
+      "states": [
+        {
+          "source": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 1,
+          "extents": [
+            [
+              18.8,
+              12.3
+            ]
+          ],
+          "spawnToCenters": [
+            71.4
+          ],
+          "centerGap": null,
+          "warning": "金網部分と塗り床を区別。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M06-C",
+      "states": [
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 58.78,
+          "spawnToOppGoal": [
+            90.41,
+            90.41
+          ],
+          "spawnToOwnGoal": [
+            51.23,
+            51.23
+          ],
+          "warning": "Yの目盛りと位置が異なるためCの実目盛り使用"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M06-H",
+      "states": [
+        {
+          "source": "research/blueprint-distances-v10.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "spawnToInitial": 67.18,
+          "cp": [
+            {
+              "index": 1,
+              "initialToCheckpoint": 20.01,
+              "checkpointToGoal": 50.05,
+              "viaChordSum": 70.06
+            }
+          ],
+          "printedCount": 73,
+          "warning": "中央から自側73関門への投影と、関門を抜けた後のゴール方向は異なる。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M06-Y",
+      "states": [
+        {
+          "source": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "checkpoints": 3,
+          "firstChord": 10.78,
+          "chordSum": 68.81,
+          "countOrderConsistent": true,
+          "warning": "第2関門から第3関門で長い横移動。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED",
+      "countAudit": "CHECKPOINT_COUNT_DIFF",
+      "newerNeeds": [
+        10,
+        13,
+        8
+      ],
+      "historicalSoloTotalSeconds": 38.3
+    },
+    {
+      "id": "M06-Z",
+      "states": [
+        {
+          "source": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 1,
+          "extents": [
+            [
+              12.7,
+              17.1
+            ]
+          ],
+          "spawnToCenters": [
+            62.5
+          ],
+          "centerGap": null,
+          "warning": ""
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M07-C",
+      "states": [
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 89.22,
+          "spawnToOppGoal": [
+            130.33,
+            130.33
+          ],
+          "spawnToOwnGoal": [
+            48.03,
+            48.03
+          ],
+          "warning": ""
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M07-H",
+      "states": [
+        {
+          "source": "research/blueprint-distances-v10.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "spawnToInitial": 87.85,
+          "cp": [
+            {
+              "index": 1,
+              "initialToCheckpoint": 26.06,
+              "checkpointToGoal": 39.39,
+              "viaChordSum": 65.45
+            },
+            {
+              "index": 2,
+              "initialToCheckpoint": 38.5,
+              "checkpointToGoal": 39.61,
+              "viaChordSum": 78.11
+            }
+          ],
+          "printedCount": 61,
+          "warning": "左上側を自陣と仮定。二つの61関門、網・段差・屋上の分岐を別扱い。PDF画像でも61表示を確認。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M07-Y",
+      "states": [
+        {
+          "source": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "checkpoints": 3,
+          "firstChord": 17.07,
+          "chordSum": 67.77,
+          "countOrderConsistent": true,
+          "warning": "屋上と段差、中央金網。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED",
+      "countAudit": "EXACT_MATCH",
+      "newerNeeds": null,
+      "historicalSoloTotalSeconds": 44.02
+    },
+    {
+      "id": "M07-Z",
+      "states": [
+        {
+          "source": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 2,
+          "extents": [
+            [
+              10.6,
+              13.2
+            ],
+            [
+              10.7,
+              13.2
+            ]
+          ],
+          "spawnToCenters": [
+            82.2,
+            95.6
+          ],
+          "centerGap": 34.6,
+          "minMaxCenterDistance": 17.3,
+          "hypotheticalCenterCoverageMargin": {
+            "EX": 12.4,
+            "SC": 0.4
+          },
+          "warning": "2区画。高さを別途確認。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M08-C",
+      "states": [
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 82.53,
+          "spawnToOppGoal": [
+            133.07,
+            132.91
+          ],
+          "spawnToOwnGoal": [
+            50.79,
+            50.62
+          ],
+          "warning": ""
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M08-H",
+      "states": [
+        {
+          "source": "research/blueprint-rainmaker-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "spawnToInitial": 91.79,
+          "cp": [
+            {
+              "index": 1,
+              "initialToCheckpoint": 16.01,
+              "checkpointToGoal": 51.44,
+              "viaChordSum": 67.45
+            }
+          ],
+          "printedCount": 76,
+          "warning": "単一側関門。長い中央軸でも遮蔽・高低差は別確認。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M08-Y",
+      "states": [
+        {
+          "source": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "checkpoints": 3,
+          "firstChord": 9.48,
+          "chordSum": 66.81,
+          "countOrderConsistent": true,
+          "warning": "長い直線区間と折れ。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED",
+      "countAudit": "EXACT_MATCH",
+      "newerNeeds": null,
+      "historicalSoloTotalSeconds": 44.93
+    },
+    {
+      "id": "M08-Z",
+      "states": [
+        {
+          "source": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 1,
+          "extents": [
+            [
+              16.2,
+              17.3
+            ]
+          ],
+          "spawnToCenters": [
+            91.9
+          ],
+          "centerGap": null,
+          "warning": ""
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M09-C",
+      "states": [
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "timed",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 93.9,
+          "spawnToOppGoal": [
+            136.43,
+            136.41
+          ],
+          "spawnToOwnGoal": [
+            42.75,
+            42.74
+          ],
+          "warning": "床閉じ0–7、壁開始7、半周33、突出停止33–60図面表記のみ"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M09-H",
+      "states": [
+        {
+          "source": "research/blueprint-rainmaker-v11.json",
+          "state": "timed_diagram",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "spawnToInitial": 89.59,
+          "cp": [
+            {
+              "index": 1,
+              "initialToCheckpoint": 36.42,
+              "checkpointToGoal": 31.01,
+              "viaChordSum": 67.43
+            },
+            {
+              "index": 2,
+              "initialToCheckpoint": 35.59,
+              "checkpointToGoal": 36.94,
+              "viaChordSum": 72.53
+            }
+          ],
+          "printedCount": 51,
+          "warning": "図面表記：床0–7秒、壁7秒から、半周33秒、床突き出し停止33秒–1分。起点と現行再現未確認。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M09-Y",
+      "states": [
+        {
+          "source": "research/blueprint-tower-v12.json",
+          "state": "timed",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "checkpoints": 3,
+          "firstChord": 13.91,
+          "chordSum": 72.58,
+          "countOrderConsistent": true,
+          "warning": "床0–7秒閉じるまで、7–30閉、30–37突出、37–60停止と図面表記。起点・現行未検証。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED",
+      "countAudit": "EXACT_MATCH",
+      "newerNeeds": null,
+      "historicalSoloTotalSeconds": 49.52
+    },
+    {
+      "id": "M09-Z",
+      "states": [
+        {
+          "source": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 0,
+          "extents": [],
+          "spawnToCenters": [],
+          "centerGap": null,
+          "centralReferenceDistance": 90.2,
+          "warning": "中央回転盤の参照点のみ。塗り対象境界は確定できない。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M10-C",
+      "states": [
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 78.08,
+          "spawnToOppGoal": [
+            118.36,
+            118.47
+          ],
+          "spawnToOwnGoal": [
+            44.24,
+            44.38
+          ],
+          "warning": "回転地形"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M10-H",
+      "states": [
+        {
+          "source": "research/blueprint-rainmaker-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "spawnToInitial": 80.37,
+          "cp": [
+            {
+              "index": 1,
+              "initialToCheckpoint": 19.02,
+              "checkpointToGoal": 44.49,
+              "viaChordSum": 63.51
+            }
+          ],
+          "printedCount": 58,
+          "warning": "回転台と固定床の位置関係に依存。中央Sの座標を固定床の立ち位置と解釈しない。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M10-Y",
+      "states": [
+        {
+          "source": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "checkpoints": 3,
+          "firstChord": 15.17,
+          "chordSum": 68.72,
+          "countOrderConsistent": true,
+          "warning": "回転台と曲線経路。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED",
+      "countAudit": "EXACT_MATCH",
+      "newerNeeds": null,
+      "historicalSoloTotalSeconds": 42.45
+    },
+    {
+      "id": "M10-Z",
+      "states": [
+        {
+          "source": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 1,
+          "extents": [
+            [
+              18.7,
+              18.6
+            ]
+          ],
+          "spawnToCenters": [
+            80.4
+          ],
+          "centerGap": null,
+          "warning": "中央回転地形。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M11-C",
+      "states": [
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 89.68,
+          "spawnToOppGoal": [
+            89.04,
+            88.93
+          ],
+          "spawnToOwnGoal": [
+            36.37,
+            36.39
+          ],
+          "warning": "左右対称、ゴール中点は床・前線を意味しない"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M11-H",
+      "states": [
+        {
+          "source": "research/blueprint-rainmaker-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "spawnToInitial": 84.97,
+          "cp": [
+            {
+              "index": 1,
+              "initialToCheckpoint": 22.56,
+              "checkpointToGoal": 54.48,
+              "viaChordSum": 77.04
+            },
+            {
+              "index": 2,
+              "initialToCheckpoint": 29.36,
+              "checkpointToGoal": 43.32,
+              "viaChordSum": 72.68
+            }
+          ],
+          "printedCount": 72,
+          "warning": "左右対称。左側を任意の陣営に設定。遠い関門と近い関門の選択可能条件・中央橋・左右昇降経路は未確定。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M11-Y",
+      "states": [
+        {
+          "source": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "checkpoints": 3,
+          "firstChord": 12.73,
+          "chordSum": 69.95,
+          "countOrderConsistent": true,
+          "warning": "左右対称。移動床・長い中央斜面。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED",
+      "countAudit": "NOT_IN_REFERENCE",
+      "newerNeeds": [
+        12,
+        12,
+        9
+      ],
+      "historicalSoloTotalSeconds": null
+    },
+    {
+      "id": "M11-Z",
+      "states": [
+        {
+          "source": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 2,
+          "extents": [
+            [
+              15.2,
+              10.5
+            ],
+            [
+              15.2,
+              10.5
+            ]
+          ],
+          "spawnToCenters": [
+            72.1,
+            81.3
+          ],
+          "centerGap": 19.1,
+          "minMaxCenterDistance": 9.55,
+          "hypotheticalCenterCoverageMargin": {
+            "EX": 27.9,
+            "SC": 15.9
+          },
+          "warning": "左右の2区画。中央橋・階段を区別。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M12-C",
+      "states": [
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 107.32,
+          "spawnToOppGoal": [
+            161.52,
+            161.69
+          ],
+          "spawnToOwnGoal": [
+            56.46,
+            56.63
+          ],
+          "warning": "水域"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M12-H",
+      "states": [
+        {
+          "source": "research/blueprint-rainmaker-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "spawnToInitial": 108.44,
+          "cp": [
+            {
+              "index": 1,
+              "initialToCheckpoint": 26.71,
+              "checkpointToGoal": 47.84,
+              "viaChordSum": 74.55
+            }
+          ],
+          "printedCount": 76,
+          "warning": "囲いと水域を区別。旧v8の別俯瞰図との座標系は別。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M12-Y",
+      "states": [
+        {
+          "source": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "checkpoints": 2,
+          "firstChord": 16.59,
+          "chordSum": 85.55,
+          "countOrderConsistent": true,
+          "warning": "2関門。水面囲いと折れ線。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED",
+      "countAudit": "NOT_IN_REFERENCE",
+      "newerNeeds": [
+        15,
+        10
+      ],
+      "historicalSoloTotalSeconds": null
+    },
+    {
+      "id": "M12-Z",
+      "states": [
+        {
+          "source": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 1,
+          "extents": [
+            [
+              16.6,
+              20.1
+            ]
+          ],
+          "spawnToCenters": [
+            108.5
+          ],
+          "centerGap": null,
+          "warning": "不規則輪郭。水面と囲いを区別。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M13-C",
+      "states": [
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "upper",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 92.47,
+          "spawnToOppGoal": [
+            115.25,
+            115.2
+          ],
+          "spawnToOwnGoal": [
+            28.2,
+            28.22
+          ],
+          "warning": "上下層の投影は同一"
+        },
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "lower",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 92.47,
+          "spawnToOppGoal": [
+            115.25,
+            115.2
+          ],
+          "spawnToOwnGoal": [
+            28.2,
+            28.22
+          ],
+          "warning": "上下層の投影は同一"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M13-H",
+      "states": [
+        {
+          "source": "research/blueprint-rainmaker-v11.json",
+          "state": "upper",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "spawnToInitial": 69.99,
+          "cp": [
+            {
+              "index": 1,
+              "initialToCheckpoint": 20.65,
+              "checkpointToGoal": 39.91,
+              "viaChordSum": 60.56
+            },
+            {
+              "index": 2,
+              "initialToCheckpoint": 21.72,
+              "checkpointToGoal": 42.7,
+              "viaChordSum": 64.42
+            }
+          ],
+          "printedCount": 70,
+          "warning": "上層図には関門2箇所が見える。下層と重複する記号を独立関門として数えない。"
+        },
+        {
+          "source": "research/blueprint-rainmaker-v11.json",
+          "state": "lower",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "spawnToInitial": 69.99,
+          "cp": [
+            {
+              "index": 1,
+              "initialToCheckpoint": 20.65,
+              "checkpointToGoal": 39.91,
+              "viaChordSum": 60.56
+            }
+          ],
+          "printedCount": 70,
+          "warning": "下層図で表示された関門のみ。上層の関門へ水平直線で通れるとしない。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M13-Y",
+      "states": [
+        {
+          "source": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "checkpoints": 3,
+          "firstChord": 15.32,
+          "chordSum": 68.02,
+          "countOrderConsistent": true,
+          "warning": "中央斜面と層差。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED",
+      "countAudit": "VALUES_OR_ORDER_DIFF",
+      "newerNeeds": [
+        10,
+        8,
+        8
+      ],
+      "historicalSoloTotalSeconds": 42.58
+    },
+    {
+      "id": "M13-Z",
+      "states": [
+        {
+          "source": "research/blueprint-zones-v11.json",
+          "state": "upper",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 1,
+          "extents": [
+            [
+              12,
+              22.9
+            ]
+          ],
+          "spawnToCenters": [
+            70.1
+          ],
+          "centerGap": null,
+          "warning": "上下層の同一投影範囲を独立エリアと数えない。"
+        },
+        {
+          "source": "research/blueprint-zones-v11.json",
+          "state": "lower",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 1,
+          "extents": [
+            [
+              12,
+              22.9
+            ]
+          ],
+          "spawnToCenters": [
+            70.1
+          ],
+          "centerGap": null,
+          "warning": "下層図。上層との投影対応のみ。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M14-C",
+      "states": [
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 73.35,
+          "spawnToOppGoal": [
+            115.99,
+            116.09
+          ],
+          "spawnToOwnGoal": [
+            49.02,
+            49.15
+          ],
+          "warning": ""
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M14-H",
+      "states": [
+        {
+          "source": "research/blueprint-distances-v10.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "spawnToInitial": 81.05,
+          "cp": [
+            {
+              "index": 1,
+              "initialToCheckpoint": 17.77,
+              "checkpointToGoal": 43.42,
+              "viaChordSum": 61.19
+            }
+          ],
+          "printedCount": 71,
+          "warning": "中央台を挟む曲線状経路。関門はこの図面で各陣1個、両陣の71を選択可能な自陣側二関門と解釈しない。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M14-Y",
+      "states": [
+        {
+          "source": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "checkpoints": 3,
+          "firstChord": 8.88,
+          "chordSum": 53.89,
+          "countOrderConsistent": true,
+          "warning": "円形床の縁・外側関門。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED",
+      "countAudit": "CHECKPOINT_COUNT_DIFF",
+      "newerNeeds": [
+        10,
+        14,
+        8
+      ],
+      "historicalSoloTotalSeconds": 35.43
+    },
+    {
+      "id": "M14-Z",
+      "states": [
+        {
+          "source": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 2,
+          "extents": [
+            [
+              15.5,
+              8.5
+            ],
+            [
+              15.5,
+              8.5
+            ]
+          ],
+          "spawnToCenters": [
+            87.8,
+            75.1
+          ],
+          "centerGap": 18,
+          "minMaxCenterDistance": 9,
+          "hypotheticalCenterCoverageMargin": {
+            "EX": 29,
+            "SC": 17
+          },
+          "warning": "2区画、不規則輪郭。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M15-C",
+      "states": [
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "high_water",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 74.57,
+          "spawnToOppGoal": [
+            109.28,
+            109.26
+          ],
+          "spawnToOwnGoal": [
+            49.24,
+            49.15
+          ],
+          "warning": "2025/3/22修正、現行未照合"
+        },
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "low_water",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 74.57,
+          "spawnToOppGoal": [
+            109.28,
+            109.26
+          ],
+          "spawnToOwnGoal": [
+            49.24,
+            49.15
+          ],
+          "warning": "水位別"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M15-H",
+      "states": [
+        {
+          "source": "research/blueprint-rainmaker-v11.json",
+          "state": "pre_checkpoint_old",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "spawnToInitial": 76.06,
+          "cp": [
+            {
+              "index": 1,
+              "initialToCheckpoint": 26.57,
+              "checkpointToGoal": 33.33,
+              "viaChordSum": 59.9
+            },
+            {
+              "index": 2,
+              "initialToCheckpoint": 23.2,
+              "checkpointToGoal": 31.58,
+              "viaChordSum": 54.78
+            }
+          ],
+          "printedCount": 58,
+          "warning": "旧版の満潮。水色部分は水没。現行版への転用禁止。"
+        },
+        {
+          "source": "research/blueprint-rainmaker-v11.json",
+          "state": "post_checkpoint_old",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "spawnToInitial": 76.06,
+          "cp": [
+            {
+              "index": 1,
+              "initialToCheckpoint": 26.57,
+              "checkpointToGoal": 33.33,
+              "viaChordSum": 59.9
+            },
+            {
+              "index": 2,
+              "initialToCheckpoint": 23.2,
+              "checkpointToGoal": 31.58,
+              "viaChordSum": 54.78
+            }
+          ],
+          "printedCount": 58,
+          "warning": "旧版の干潮。同一水平座標でも水没区画が変化。現行版への転用禁止。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M15-Y",
+      "states": [
+        {
+          "source": "research/blueprint-tower-v12.json",
+          "state": "old_high_water",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "checkpoints": 3,
+          "firstChord": 9.28,
+          "chordSum": 60.08,
+          "countOrderConsistent": true,
+          "warning": "2023-01-15旧版。水没区間あり、現行転用不可。"
+        },
+        {
+          "source": "research/blueprint-tower-v12.json",
+          "state": "old_low_water",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "checkpoints": 3,
+          "firstChord": 9.28,
+          "chordSum": 60.08,
+          "countOrderConsistent": true,
+          "warning": "2023-01-15旧版。水位差で通行条件が変わる。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED",
+      "countAudit": "VALUES_OR_ORDER_DIFF",
+      "newerNeeds": [
+        10,
+        12,
+        8
+      ],
+      "historicalSoloTotalSeconds": 35.32
+    },
+    {
+      "id": "M15-Z",
+      "states": [
+        {
+          "source": "research/blueprint-zones-v11.json",
+          "state": "high_water",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 1,
+          "extents": [
+            [
+              14.4,
+              16.3
+            ]
+          ],
+          "spawnToCenters": [
+            76.1
+          ],
+          "centerGap": null,
+          "warning": "満潮。水域は通行不可の候補。"
+        },
+        {
+          "source": "research/blueprint-zones-v11.json",
+          "state": "low_water",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 1,
+          "extents": [
+            [
+              14.4,
+              16.3
+            ]
+          ],
+          "spawnToCenters": [
+            76.1
+          ],
+          "centerGap": null,
+          "warning": "干潮。床状態を独立管理。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M16-C",
+      "states": [
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 69.23,
+          "spawnToOppGoal": [
+            92.95,
+            92.96
+          ],
+          "spawnToOwnGoal": [
+            25.05,
+            25.1
+          ],
+          "warning": ""
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M16-H",
+      "states": [
+        {
+          "source": "research/blueprint-rainmaker-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "spawnToInitial": 70.94,
+          "cp": [
+            {
+              "index": 1,
+              "initialToCheckpoint": 29.48,
+              "checkpointToGoal": 33.49,
+              "viaChordSum": 62.97
+            },
+            {
+              "index": 2,
+              "initialToCheckpoint": 36.4,
+              "checkpointToGoal": 33.16,
+              "viaChordSum": 69.56
+            }
+          ],
+          "printedCount": 52,
+          "warning": "二関門への入口は中央から別方向。レールの有無と使用条件を別確認。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M16-Y",
+      "states": [
+        {
+          "source": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "checkpoints": 3,
+          "firstChord": 15.37,
+          "chordSum": 66.68,
+          "countOrderConsistent": true,
+          "warning": "陳列台とレールを区別。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED",
+      "countAudit": "EXACT_MATCH",
+      "newerNeeds": null,
+      "historicalSoloTotalSeconds": 39.52
+    },
+    {
+      "id": "M16-Z",
+      "states": [
+        {
+          "source": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 1,
+          "extents": [
+            [
+              18.8,
+              24.1
+            ]
+          ],
+          "spawnToCenters": [
+            58.4
+          ],
+          "centerGap": null,
+          "warning": "十字状の外接範囲。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M17-C",
+      "states": [
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "state1",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 69.48,
+          "spawnToOppGoal": [
+            113.8,
+            113.77
+          ],
+          "spawnToOwnGoal": [
+            44.42,
+            44.38
+          ],
+          "warning": "可動床"
+        },
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "state2",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 69.48,
+          "spawnToOppGoal": [
+            113.8,
+            113.77
+          ],
+          "spawnToOwnGoal": [
+            44.42,
+            44.38
+          ],
+          "warning": "可動床"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M17-H",
+      "states": [
+        {
+          "source": "research/blueprint-rainmaker-v11.json",
+          "state": "pre_checkpoint",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "spawnToInitial": 79.07,
+          "cp": [
+            {
+              "index": 1,
+              "initialToCheckpoint": 32.54,
+              "checkpointToGoal": 30.95,
+              "viaChordSum": 63.49
+            },
+            {
+              "index": 2,
+              "initialToCheckpoint": 34.55,
+              "checkpointToGoal": 38.68,
+              "viaChordSum": 73.23
+            }
+          ],
+          "printedCount": 55,
+          "warning": "水色区画あり。関門突破前。"
+        },
+        {
+          "source": "research/blueprint-rainmaker-v11.json",
+          "state": "post_checkpoint",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "spawnToInitial": 79.07,
+          "cp": [
+            {
+              "index": 1,
+              "initialToCheckpoint": 32.54,
+              "checkpointToGoal": 30.95,
+              "viaChordSum": 63.49
+            },
+            {
+              "index": 2,
+              "initialToCheckpoint": 34.55,
+              "checkpointToGoal": 38.68,
+              "viaChordSum": 73.23
+            }
+          ],
+          "printedCount": 55,
+          "warning": "関門突破後は両外側の水色区画が床表示に変わる。中央の水色区画は残る。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M17-Y",
+      "states": [
+        {
+          "source": "research/blueprint-tower-v12.json",
+          "state": "state1",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "checkpoints": 2,
+          "firstChord": 17.7,
+          "chordSum": 60.89,
+          "countOrderConsistent": true,
+          "warning": "中央の可動床あり。"
+        },
+        {
+          "source": "research/blueprint-tower-v12.json",
+          "state": "state2",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "checkpoints": 2,
+          "firstChord": 17.7,
+          "chordSum": 60.89,
+          "countOrderConsistent": true,
+          "warning": "中央左右の水域が出現。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED",
+      "countAudit": "EXACT_MATCH",
+      "newerNeeds": null,
+      "historicalSoloTotalSeconds": 36.08
+    },
+    {
+      "id": "M17-Z",
+      "states": [
+        {
+          "source": "research/blueprint-zones-v11.json",
+          "state": "state1",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 1,
+          "extents": [
+            [
+              9.5,
+              27.7
+            ]
+          ],
+          "spawnToCenters": [
+            79.1
+          ],
+          "centerGap": null,
+          "warning": "可動床。記事日付は誤記疑い。"
+        },
+        {
+          "source": "research/blueprint-zones-v11.json",
+          "state": "state2",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 1,
+          "extents": [
+            [
+              9.5,
+              27.7
+            ]
+          ],
+          "spawnToCenters": [
+            79.1
+          ],
+          "centerGap": null,
+          "warning": "水域の状態変化。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M18-C",
+      "states": [
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 87.39,
+          "spawnToOppGoal": [
+            118.99,
+            118.87
+          ],
+          "spawnToOwnGoal": [
+            42.01,
+            41.91
+          ],
+          "warning": ""
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M18-H",
+      "states": [
+        {
+          "source": "research/blueprint-distances-v10.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "spawnToInitial": 77.38,
+          "cp": [
+            {
+              "index": 1,
+              "initialToCheckpoint": 26.3,
+              "checkpointToGoal": 30.31,
+              "viaChordSum": 56.61
+            },
+            {
+              "index": 2,
+              "initialToCheckpoint": 24.51,
+              "checkpointToGoal": 30.64,
+              "viaChordSum": 55.15
+            }
+          ],
+          "printedCount": 63,
+          "warning": "二つの63関門。中央からの近さと関門後ゴールへの距離が異なる。金網・マストを通行床/遮蔽として混同しない。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M18-Y",
+      "states": [
+        {
+          "source": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "checkpoints": 3,
+          "firstChord": 10.57,
+          "chordSum": 65.81,
+          "countOrderConsistent": true,
+          "warning": "マスト金網と外側通路。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED",
+      "countAudit": "EXACT_MATCH",
+      "newerNeeds": null,
+      "historicalSoloTotalSeconds": 42.72
+    },
+    {
+      "id": "M18-Z",
+      "states": [
+        {
+          "source": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 2,
+          "extents": [
+            [
+              10.8,
+              10.8
+            ],
+            [
+              10.9,
+              10.8
+            ]
+          ],
+          "spawnToCenters": [
+            81.6,
+            74.8
+          ],
+          "centerGap": 18.8,
+          "minMaxCenterDistance": 9.4,
+          "hypotheticalCenterCoverageMargin": {
+            "EX": 28.2,
+            "SC": 16.2
+          },
+          "warning": "2区画、マスト・金網を区別。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M19-C",
+      "states": [
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "lift1",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 84.41,
+          "spawnToOppGoal": [
+            123.29,
+            123.42
+          ],
+          "spawnToOwnGoal": [
+            41.01,
+            41.12
+          ],
+          "warning": "リフト状態"
+        },
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "lift2",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 84.41,
+          "spawnToOppGoal": [
+            123.29,
+            123.42
+          ],
+          "spawnToOwnGoal": [
+            41.01,
+            41.12
+          ],
+          "warning": "リフト状態"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M19-H",
+      "states": [
+        {
+          "source": "research/blueprint-rainmaker-v11.json",
+          "state": "lift_1",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "spawnToInitial": 80.6,
+          "cp": [
+            {
+              "index": 1,
+              "initialToCheckpoint": 16.45,
+              "checkpointToGoal": 42.16,
+              "viaChordSum": 58.61
+            }
+          ],
+          "printedCount": 72,
+          "warning": "その1：中央外側に水色区画。"
+        },
+        {
+          "source": "research/blueprint-rainmaker-v11.json",
+          "state": "lift_2",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "spawnToInitial": 80.6,
+          "cp": [
+            {
+              "index": 1,
+              "initialToCheckpoint": 16.45,
+              "checkpointToGoal": 42.16,
+              "viaChordSum": 58.61
+            }
+          ],
+          "printedCount": 72,
+          "warning": "その2：外側に灰色リフト表示、中央側は水色なし。実際の移動床時刻は未確認。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M19-Y",
+      "states": [
+        {
+          "source": "research/blueprint-tower-v12.json",
+          "state": "lift1",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "checkpoints": 3,
+          "firstChord": 9.63,
+          "chordSum": 70.4,
+          "countOrderConsistent": true,
+          "warning": "中央側水色。"
+        },
+        {
+          "source": "research/blueprint-tower-v12.json",
+          "state": "lift2",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "checkpoints": 3,
+          "firstChord": 9.63,
+          "chordSum": 70.4,
+          "countOrderConsistent": true,
+          "warning": "外側灰色リフト表示。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED",
+      "countAudit": "EXACT_MATCH",
+      "newerNeeds": null,
+      "historicalSoloTotalSeconds": 45.82
+    },
+    {
+      "id": "M19-Z",
+      "states": [
+        {
+          "source": "research/blueprint-zones-v11.json",
+          "state": "lift_1",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 1,
+          "extents": [
+            [
+              15.2,
+              14.8
+            ]
+          ],
+          "spawnToCenters": [
+            80.7
+          ],
+          "centerGap": null,
+          "warning": "リフト位置別。"
+        },
+        {
+          "source": "research/blueprint-zones-v11.json",
+          "state": "lift_2",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 1,
+          "extents": [
+            [
+              15.2,
+              14.8
+            ]
+          ],
+          "spawnToCenters": [
+            80.7
+          ],
+          "centerGap": null,
+          "warning": "リフト位置別。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M20-C",
+      "states": [
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 93.53,
+          "spawnToOppGoal": [
+            123.33,
+            123.2
+          ],
+          "spawnToOwnGoal": [
+            29.97,
+            29.85
+          ],
+          "warning": "EV・水域"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M20-H",
+      "states": [
+        {
+          "source": "research/blueprint-rainmaker-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "spawnToInitial": 75.69,
+          "cp": [
+            {
+              "index": 1,
+              "initialToCheckpoint": 35.43,
+              "checkpointToGoal": 35.72,
+              "viaChordSum": 71.15
+            },
+            {
+              "index": 2,
+              "initialToCheckpoint": 20.29,
+              "checkpointToGoal": 45.19,
+              "viaChordSum": 65.48
+            }
+          ],
+          "printedCount": 70,
+          "warning": "EV表示4箇所。上下移動と水面を分離し、EVの位置ごとに退路判定。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M20-Y",
+      "states": [
+        {
+          "source": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "checkpoints": 2,
+          "firstChord": 11.27,
+          "chordSum": 60.56,
+          "countOrderConsistent": true,
+          "warning": "EV4箇所、水域を跨ぐヤグラ。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED",
+      "countAudit": "EXACT_MATCH",
+      "newerNeeds": null,
+      "historicalSoloTotalSeconds": 38.62
+    },
+    {
+      "id": "M20-Z",
+      "states": [
+        {
+          "source": "research/blueprint-zones-v11.json",
+          "state": "stop",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 1,
+          "extents": [
+            [
+              16.5,
+              19.8
+            ]
+          ],
+          "spawnToCenters": [
+            76.6
+          ],
+          "centerGap": null,
+          "warning": "カウント停止状態。"
+        },
+        {
+          "source": "research/blueprint-zones-v11.json",
+          "state": "count_progress",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 1,
+          "extents": [
+            [
+              16.5,
+              19.8
+            ]
+          ],
+          "spawnToCenters": [
+            82.6
+          ],
+          "centerGap": null,
+          "warning": "進行状態。塗り対象投影位置が移動。逆側の状態は未取得。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M21-C",
+      "states": [
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 85.97,
+          "spawnToOppGoal": [
+            116.01,
+            115.96
+          ],
+          "spawnToOwnGoal": [
+            35.63,
+            35.64
+          ],
+          "warning": ""
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M21-H",
+      "states": [
+        {
+          "source": "research/blueprint-distances-v10.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "spawnToInitial": 73.99,
+          "cp": [
+            {
+              "index": 1,
+              "initialToCheckpoint": 27.34,
+              "checkpointToGoal": 34.84,
+              "viaChordSum": 62.18
+            }
+          ],
+          "printedCount": 58,
+          "warning": "v8の外部図面は59、別資料の図面は58。58を現行確定値にしない。相違は出典単位で保持。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M21-Y",
+      "states": [
+        {
+          "source": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "checkpoints": 3,
+          "firstChord": 11.18,
+          "chordSum": 57.59,
+          "countOrderConsistent": false,
+          "warning": "第1/3関門カウントが進行順と逆。図面値のみ保持。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED",
+      "countAudit": "CHECKPOINT_COUNT_DIFF",
+      "newerNeeds": [
+        12,
+        12,
+        8
+      ],
+      "historicalSoloTotalSeconds": 38.35
+    },
+    {
+      "id": "M21-Z",
+      "states": [
+        {
+          "source": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 1,
+          "extents": [
+            [
+              14,
+              17
+            ]
+          ],
+          "spawnToCenters": [
+            74.3
+          ],
+          "centerGap": null,
+          "warning": ""
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M22-C",
+      "states": [
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 74.8,
+          "spawnToOppGoal": [
+            101.88,
+            101.99
+          ],
+          "spawnToOwnGoal": [
+            28.17,
+            28.28
+          ],
+          "warning": ""
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M22-H",
+      "states": [
+        {
+          "source": "research/blueprint-rainmaker-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "spawnToInitial": 63.85,
+          "cp": [
+            {
+              "index": 1,
+              "initialToCheckpoint": 24.18,
+              "checkpointToGoal": 34.4,
+              "viaChordSum": 58.58
+            },
+            {
+              "index": 2,
+              "initialToCheckpoint": 27.14,
+              "checkpointToGoal": 34.74,
+              "viaChordSum": 61.88
+            }
+          ],
+          "printedCount": 61,
+          "warning": "元記事のオヒョウ欄に誤リンクされているPDF。PDF表題タカアシで識別。金網多い。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M22-Y",
+      "states": [
+        {
+          "source": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "checkpoints": 3,
+          "firstChord": 13.78,
+          "chordSum": 65.2,
+          "countOrderConsistent": true,
+          "warning": "金網と回り込む進行線。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED",
+      "countAudit": "EXACT_MATCH",
+      "newerNeeds": null,
+      "historicalSoloTotalSeconds": 49.58
+    },
+    {
+      "id": "M22-Z",
+      "states": [
+        {
+          "source": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 1,
+          "extents": [
+            [
+              18.8,
+              14
+            ]
+          ],
+          "spawnToCenters": [
+            64.8
+          ],
+          "centerGap": null,
+          "warning": "金網を塗り床と同一視しない。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M23-C",
+      "states": [
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 87.33,
+          "spawnToOppGoal": [
+            111.44,
+            111.33
+          ],
+          "spawnToOwnGoal": [
+            26.69,
+            26.53
+          ],
+          "warning": ""
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M23-H",
+      "states": [
+        {
+          "source": "research/blueprint-rainmaker-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "spawnToInitial": 68.95,
+          "cp": [
+            {
+              "index": 1,
+              "initialToCheckpoint": 27.29,
+              "checkpointToGoal": 26.04,
+              "viaChordSum": 53.33
+            },
+            {
+              "index": 2,
+              "initialToCheckpoint": 42.38,
+              "checkpointToGoal": 25.95,
+              "viaChordSum": 68.33
+            }
+          ],
+          "printedCount": 48,
+          "warning": "元記事のタカアシ欄に誤リンクされているPDF。PDF表題オヒョウで識別。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M23-Y",
+      "states": [
+        {
+          "source": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "checkpoints": 2,
+          "firstChord": 21.36,
+          "chordSum": 76.76,
+          "countOrderConsistent": true,
+          "warning": "2関門。長い折れ線。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED",
+      "countAudit": "EXACT_MATCH",
+      "newerNeeds": null,
+      "historicalSoloTotalSeconds": 41.7
+    },
+    {
+      "id": "M23-Z",
+      "states": [
+        {
+          "source": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 1,
+          "extents": [
+            [
+              24.9,
+              15
+            ]
+          ],
+          "spawnToCenters": [
+            68.3
+          ],
+          "centerGap": null,
+          "warning": "不規則輪郭。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M24-C",
+      "states": [
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 77.18,
+          "spawnToOppGoal": [
+            114.69,
+            114.69
+          ],
+          "spawnToOwnGoal": [
+            46.82,
+            46.82
+          ],
+          "warning": "v8旧資料ルール不一致の補完"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M24-H",
+      "states": [
+        {
+          "source": "research/blueprint-rainmaker-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "spawnToInitial": 78.64,
+          "cp": [
+            {
+              "index": 1,
+              "initialToCheckpoint": 18.25,
+              "checkpointToGoal": 47.37,
+              "viaChordSum": 65.62
+            }
+          ],
+          "printedCount": 71,
+          "warning": "左ゴール側の関門が中央より下側にある。中央からゴールへの直線を進行経路としない。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M24-Y",
+      "states": [
+        {
+          "source": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "checkpoints": 3,
+          "firstChord": 14.98,
+          "chordSum": 71.04,
+          "countOrderConsistent": false,
+          "warning": "図面の第2/3関門カウントが進行順と矛盾。修正値を推測せず保留。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED",
+      "countAudit": "VALUES_OR_ORDER_DIFF",
+      "newerNeeds": [
+        10,
+        10,
+        8
+      ],
+      "historicalSoloTotalSeconds": 45.48
+    },
+    {
+      "id": "M24-Z",
+      "states": [
+        {
+          "source": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 1,
+          "extents": [
+            [
+              16.2,
+              21.6
+            ]
+          ],
+          "spawnToCenters": [
+            78.7
+          ],
+          "centerGap": null,
+          "warning": ""
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M25-C",
+      "states": [
+        {
+          "source": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "goalSeparation": 58.56,
+          "spawnToOppGoal": [
+            81.38,
+            81.38
+          ],
+          "spawnToOwnGoal": [
+            24.26,
+            24.26
+          ],
+          "warning": "起伏"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M25-H",
+      "states": [
+        {
+          "source": "research/blueprint-distances-v10.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "spawnToInitial": 52.49,
+          "cp": [
+            {
+              "index": 1,
+              "initialToCheckpoint": 30.97,
+              "checkpointToGoal": 26.77,
+              "viaChordSum": 57.74
+            },
+            {
+              "index": 2,
+              "initialToCheckpoint": 28.34,
+              "checkpointToGoal": 43.01,
+              "viaChordSum": 71.35
+            }
+          ],
+          "printedCount": 60,
+          "warning": "起伏が大きいので水平距離の小ささを実効射程や移動距離と同一視しない。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    },
+    {
+      "id": "M25-Y",
+      "states": [
+        {
+          "source": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "checkpoints": 3,
+          "firstChord": 14.02,
+          "chordSum": 56.36,
+          "countOrderConsistent": true,
+          "warning": "曲線と起伏のため弦長は経路長より短い。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED",
+      "countAudit": "EXACT_MATCH",
+      "newerNeeds": null,
+      "historicalSoloTotalSeconds": 42.07
+    },
+    {
+      "id": "M25-Z",
+      "states": [
+        {
+          "source": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "DIRECT_RULER",
+          "currentVersion": "UNKNOWN",
+          "zoneCenters": 1,
+          "extents": [
+            [
+              11.2,
+              19.1
+            ]
+          ],
+          "spawnToCenters": [
+            52.4
+          ],
+          "centerGap": null,
+          "warning": "起伏あり。"
+        }
+      ],
+      "attack": "UNKNOWN",
+      "route": "UNKNOWN",
+      "objectiveAttack": "UNKNOWN",
+      "anchorCoordinateIdentity": "UNVERIFIED"
+    }
+  ]
+}
