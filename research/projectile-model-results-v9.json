@@ -1,5 +1,5 @@
 {
-  "scope": "synthetic calculations from public v12.0.0 parameters; no game measurements; flight interpolation approximate and angle scan incomplete; high angle solutions may be outside actual aiming range or blocked by floor/ceilings",
+  "scope": "synthetic calculations based on public v12.0.0 parameters, not measurements. Direct transition to free flight; linear interpolation; stationary muzzle; angle range -30..75 degrees and time <=180F are assumptions, not confirmed aim constraints; high arcs can be invalid in game (lifetime, ceilings, collision, controls). Walls are synthetic boxes in one vertical plane, not stage geometry.",
   "parameterSources": {
     "EX": "https://github.com/Leanny/splat3/blob/master/data/parameter/1200/weapon/WeaponSlosherWashtub.game__GameParameterTable.json",
     "SC": "https://github.com/Leanny/splat3/blob/master/data/parameter/1200/weapon/WeaponSlosherLauncher.game__GameParameterTable.json",
@@ -22,7 +22,12 @@
     "deadline no shot",
     "deadline exact",
     "deadline one frame before",
-    "margin changes"
+    "margin changes",
+    "EX high and low arcs",
+    "SC high and low arcs",
+    "EX wall low blocked high clear",
+    "SC beyond theoretical horizontal limit",
+    "recover synthetic exact fractional time"
   ],
   "cases": [
     {
@@ -31,10 +36,10 @@
       "y": -3,
       "solutions": [
         {
-          "angle": -21.80140948635182,
-          "flightFrames": 4.0388736053508785,
+          "angle": -21.80140948635181,
+          "flightFrames": 4.038873605350878,
           "inputFrames": 20.03887360535088,
-          "residual": -4.440892098500626e-16,
+          "residual": 9.930136612989092e-16,
           "clearances": [],
           "clearanceModel": true
         }
@@ -46,10 +51,10 @@
       "y": -1.5,
       "solutions": [
         {
-          "angle": -11.309932474020211,
-          "flightFrames": 3.8242646351945884,
+          "angle": -11.309932474020213,
+          "flightFrames": 3.824264635194589,
           "inputFrames": 19.824264635194588,
-          "residual": 4.440892098500626e-16,
+          "residual": 0,
           "clearances": [],
           "clearanceModel": true
         }
@@ -76,10 +81,10 @@
       "y": 1.5,
       "solutions": [
         {
-          "angle": 11.309932474020211,
-          "flightFrames": 3.8242646351945884,
+          "angle": 11.309932474020213,
+          "flightFrames": 3.824264635194589,
           "inputFrames": 19.824264635194588,
-          "residual": -4.440892098500626e-16,
+          "residual": 0,
           "clearances": [],
           "clearanceModel": true
         }
@@ -92,9 +97,9 @@
       "solutions": [
         {
           "angle": 21.80140948635181,
-          "flightFrames": 4.0388736053508785,
+          "flightFrames": 4.038873605350878,
           "inputFrames": 20.03887360535088,
-          "residual": 0,
+          "residual": 9.930136612989092e-16,
           "clearances": [],
           "clearanceModel": true
         }
@@ -106,10 +111,18 @@
       "y": -3,
       "solutions": [
         {
-          "angle": -16.69924423399363,
-          "flightFrames": 5.220153254455276,
+          "angle": -16.69924423399362,
+          "flightFrames": 5.220153254455275,
           "inputFrames": 21.220153254455276,
-          "residual": -1.7763568394002505e-15,
+          "residual": 4.440892098500626e-16,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 70.96835661280384,
+          "flightFrames": 92.10938639905031,
+          "inputFrames": 108.10938639905031,
+          "residual": 4.440892098500626e-16,
           "clearances": [],
           "clearanceModel": true
         }
@@ -121,10 +134,18 @@
       "y": -1.5,
       "solutions": [
         {
-          "angle": -8.53076560994813,
-          "flightFrames": 5.055937104039172,
-          "inputFrames": 21.055937104039174,
+          "angle": -8.530765609948133,
+          "flightFrames": 5.055937104039171,
+          "inputFrames": 21.05593710403917,
           "residual": 2.220446049250313e-16,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 70.96823786237724,
+          "flightFrames": 88.50882648702682,
+          "inputFrames": 104.50882648702682,
+          "residual": 3.9968028886505635e-15,
           "clearances": [],
           "clearanceModel": true
         }
@@ -142,6 +163,14 @@
           "residual": 0,
           "clearances": [],
           "clearanceModel": true
+        },
+        {
+          "angle": 70.96805076523977,
+          "flightFrames": 84.90794433188135,
+          "inputFrames": 100.90794433188135,
+          "residual": 2.1875901640420228e-15,
+          "clearances": [],
+          "clearanceModel": true
         }
       ]
     },
@@ -151,10 +180,18 @@
       "y": 1.5,
       "solutions": [
         {
-          "angle": 8.53076560994813,
-          "flightFrames": 5.055937104039172,
-          "inputFrames": 21.055937104039174,
-          "residual": -2.220446049250313e-16,
+          "angle": 8.530765609948133,
+          "flightFrames": 5.055937104039171,
+          "inputFrames": 21.05593710403917,
+          "residual": 2.220446049250313e-16,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 70.96775274977547,
+          "flightFrames": 81.30653923630925,
+          "inputFrames": 97.30653923630925,
+          "residual": 5.402578411571407e-15,
           "clearances": [],
           "clearanceModel": true
         }
@@ -167,9 +204,17 @@
       "solutions": [
         {
           "angle": 16.69924423399362,
-          "flightFrames": 5.2201532544552744,
+          "flightFrames": 5.220153254455275,
           "inputFrames": 21.220153254455276,
-          "residual": 0,
+          "residual": 4.440892098500626e-16,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 70.9672811157266,
+          "flightFrames": 77.70431564412898,
+          "inputFrames": 93.70431564412898,
+          "residual": 1.9860273225978185e-15,
           "clearances": [],
           "clearanceModel": true
         }
@@ -181,10 +226,18 @@
       "y": -3,
       "solutions": [
         {
-          "angle": -13.495733280795815,
+          "angle": -13.495733280795813,
           "flightFrames": 6.427480066091221,
           "inputFrames": 22.42748006609122,
-          "residual": -4.440892098500626e-16,
+          "residual": 0,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 65.94493997370027,
+          "flightFrames": 89.74033470337869,
+          "inputFrames": 105.74033470337869,
+          "residual": 3.794299872214038e-15,
           "clearances": [],
           "clearanceModel": true
         }
@@ -196,10 +249,18 @@
       "y": -1.5,
       "solutions": [
         {
-          "angle": -6.842773412630944,
-          "flightFrames": 6.294839156007087,
+          "angle": -6.84277341263094,
+          "flightFrames": 6.294839156007086,
           "inputFrames": 22.294839156007086,
-          "residual": -8.881784197001252e-16,
+          "residual": 1.7763568394002505e-15,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 65.94473284167579,
+          "flightFrames": 86.13955778021594,
+          "inputFrames": 102.13955778021594,
+          "residual": 5.3475422218306674e-15,
           "clearances": [],
           "clearanceModel": true
         }
@@ -217,6 +278,14 @@
           "residual": 0,
           "clearances": [],
           "clearanceModel": true
+        },
+        {
+          "angle": 65.94440323835491,
+          "flightFrames": 82.53832151076107,
+          "inputFrames": 98.53832151076107,
+          "residual": 2.612122624796757e-15,
+          "clearances": [],
+          "clearanceModel": true
         }
       ]
     },
@@ -226,10 +295,18 @@
       "y": 1.5,
       "solutions": [
         {
-          "angle": 6.842773412630937,
-          "flightFrames": 6.294839156007085,
+          "angle": 6.84277341263094,
+          "flightFrames": 6.294839156007086,
           "inputFrames": 22.294839156007086,
-          "residual": -8.881784197001252e-16,
+          "residual": 1.7763568394002505e-15,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 65.94388391574616,
+          "flightFrames": 78.93637371172817,
+          "inputFrames": 94.93637371172817,
+          "residual": 2.220446049250313e-15,
           "clearances": [],
           "clearanceModel": true
         }
@@ -241,10 +318,18 @@
       "y": 3,
       "solutions": [
         {
-          "angle": 13.495733280795815,
+          "angle": 13.495733280795813,
           "flightFrames": 6.427480066091221,
           "inputFrames": 22.42748006609122,
-          "residual": 4.440892098500626e-16,
+          "residual": 0,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 65.94305548714108,
+          "flightFrames": 75.33326672961361,
+          "inputFrames": 91.33326672961361,
+          "residual": 2.8435583831733384e-15,
           "clearances": [],
           "clearanceModel": true
         }
@@ -256,10 +341,18 @@
       "y": -3,
       "solutions": [
         {
-          "angle": -11.309932474020211,
+          "angle": -11.309932474020213,
           "flightFrames": 7.648529270389178,
           "inputFrames": 23.648529270389176,
-          "residual": 8.881784197001252e-16,
+          "residual": 0,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 60.71590077556099,
+          "flightFrames": 86.726002487381,
+          "inputFrames": 102.726002487381,
+          "residual": 3.552713678800501e-15,
           "clearances": [],
           "clearanceModel": true
         }
@@ -271,10 +364,18 @@
       "y": -1.5,
       "solutions": [
         {
-          "angle": -5.7105931374996395,
+          "angle": -5.710593137499642,
           "flightFrames": 7.5374067158406675,
           "inputFrames": 23.537406715840667,
-          "residual": 6.661338147750939e-16,
+          "residual": 2.220446049250313e-16,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 60.71551827787696,
+          "flightFrames": 83.12481549762121,
+          "inputFrames": 99.12481549762121,
+          "residual": 2.3603665272841412e-15,
           "clearances": [],
           "clearanceModel": true
         }
@@ -292,6 +393,14 @@
           "residual": 0,
           "clearances": [],
           "clearanceModel": true
+        },
+        {
+          "angle": 60.714909231271825,
+          "flightFrames": 79.52292552739007,
+          "inputFrames": 95.52292552739007,
+          "residual": 3.532271868319067e-15,
+          "clearances": [],
+          "clearanceModel": true
         }
       ]
     },
@@ -301,57 +410,89 @@
       "y": 1.5,
       "solutions": [
         {
-          "angle": 5.7105931374996395,
+          "angle": 5.710593137499642,
           "flightFrames": 7.5374067158406675,
           "inputFrames": 23.537406715840667,
-          "residual": -6.661338147750939e-16,
-          "clearances": [],
-          "clearanceModel": true
-        }
-      ]
-    },
-    {
-      "w": "EX",
-      "x": 15,
-      "y": 3,
-      "solutions": [
-        {
-          "angle": 11.309932474020211,
-          "flightFrames": 7.648529270389178,
-          "inputFrames": 23.648529270389176,
-          "residual": -8.881784197001252e-16,
-          "clearances": [],
-          "clearanceModel": true
-        }
-      ]
-    },
-    {
-      "w": "EX",
-      "x": 17.5,
-      "y": -3,
-      "solutions": [
-        {
-          "angle": -9.569653648870759,
-          "flightFrames": 8.99259244782219,
-          "inputFrames": 24.99259244782219,
-          "residual": -4.440892098500626e-16,
-          "clearances": [],
-          "clearanceModel": true
-        }
-      ]
-    },
-    {
-      "w": "EX",
-      "x": 17.5,
-      "y": -1.5,
-      "solutions": [
-        {
-          "angle": -4.754979839308799,
-          "flightFrames": 8.886612347921425,
-          "inputFrames": 24.886612347921425,
           "residual": 2.220446049250313e-16,
           "clearances": [],
           "clearanceModel": true
+        },
+        {
+          "angle": 60.71394924704558,
+          "flightFrames": 75.91994668987088,
+          "inputFrames": 91.91994668987088,
+          "residual": 8.881784197001252e-16,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 15,
+      "y": 3,
+      "solutions": [
+        {
+          "angle": 11.309932474020213,
+          "flightFrames": 7.648529270389178,
+          "inputFrames": 23.648529270389176,
+          "residual": 0,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 60.71241830953702,
+          "flightFrames": 72.31519655759558,
+          "inputFrames": 88.31519655759558,
+          "residual": 2.8435583831733384e-15,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 17.5,
+      "y": -3,
+      "solutions": [
+        {
+          "angle": -9.56965364887076,
+          "flightFrames": 8.992592447822188,
+          "inputFrames": 24.99259244782219,
+          "residual": 0,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 55.202972264154674,
+          "flightFrames": 82.96959848340148,
+          "inputFrames": 98.96959848340148,
+          "residual": 3.552713678800501e-15,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 17.5,
+      "y": -1.5,
+      "solutions": [
+        {
+          "angle": -4.754979839308798,
+          "flightFrames": 8.886612347921426,
+          "inputFrames": 24.886612347921428,
+          "residual": 0,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 55.2022019324842,
+          "flightFrames": 79.36756794916543,
+          "inputFrames": 95.36756794916543,
+          "residual": 8.881784197001252e-16,
+          "clearances": [],
+          "clearanceModel": true
         }
       ]
     },
@@ -361,10 +502,18 @@
       "y": 0,
       "solutions": [
         {
-          "angle": 0.1395234939769061,
+          "angle": 0.1395234939769093,
           "flightFrames": 8.852302208521824,
           "inputFrames": 24.852302208521824,
-          "residual": -9.853229343548264e-16,
+          "residual": 6.938893903907228e-18,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 55.20098514836771,
+          "flightFrames": 75.76436076678495,
+          "inputFrames": 91.76436076678495,
+          "residual": 4.542766177132399e-15,
           "clearances": [],
           "clearanceModel": true
         }
@@ -376,10 +525,18 @@
       "y": 1.5,
       "solutions": [
         {
-          "angle": 5.043843530946223,
+          "angle": 5.0438435309462255,
           "flightFrames": 8.89092524819006,
           "inputFrames": 24.890925248190058,
-          "residual": -1.1102230246251565e-15,
+          "residual": 2.220446049250313e-16,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 55.19905613453547,
+          "flightFrames": 72.15927671520703,
+          "inputFrames": 88.15927671520703,
+          "residual": 2.4424906541753444e-15,
           "clearances": [],
           "clearanceModel": true
         }
@@ -391,10 +548,18 @@
       "y": 3,
       "solutions": [
         {
-          "angle": 9.887271294321462,
-          "flightFrames": 9.00247768897367,
+          "angle": 9.887271294321463,
+          "flightFrames": 9.002477688973668,
           "inputFrames": 25.00247768897367,
-          "residual": -8.881784197001252e-16,
+          "residual": 0,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 55.195983838544,
+          "flightFrames": 68.55118051583322,
+          "inputFrames": 84.55118051583322,
+          "residual": 3.972054645195637e-15,
           "clearances": [],
           "clearanceModel": true
         }
@@ -406,10 +571,18 @@
       "y": -3,
       "solutions": [
         {
-          "angle": -7.885585175093215,
-          "flightFrames": 10.647220403442258,
-          "inputFrames": 26.647220403442258,
-          "residual": -8.881784197001252e-16,
+          "angle": -7.885585175093217,
+          "flightFrames": 10.647220403442253,
+          "inputFrames": 26.647220403442255,
+          "residual": 0,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 49.29134718237284,
+          "flightFrames": 78.32052122303429,
+          "inputFrames": 94.32052122303429,
+          "residual": 8.881784197001252e-16,
           "clearances": [],
           "clearanceModel": true
         }
@@ -421,10 +594,18 @@
       "y": -1.5,
       "solutions": [
         {
-          "angle": -3.67528519812355,
-          "flightFrames": 10.53737903734566,
+          "angle": -3.675285198123552,
+          "flightFrames": 10.537379037345657,
           "inputFrames": 26.53737903734566,
-          "residual": -2.220446049250313e-16,
+          "residual": 0,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 49.289623294145194,
+          "flightFrames": 74.71659013195263,
+          "inputFrames": 90.71659013195263,
+          "residual": 3.614624287906422e-15,
           "clearances": [],
           "clearanceModel": true
         }
@@ -436,10 +617,18 @@
       "y": 0,
       "solutions": [
         {
-          "angle": 0.605639943690047,
+          "angle": 0.6056399436900474,
           "flightFrames": 10.507957324680024,
           "inputFrames": 26.507957324680024,
-          "residual": 9.020562075079397e-17,
+          "residual": 9.71445146547012e-17,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 49.286894573365146,
+          "flightFrames": 71.11036824813635,
+          "inputFrames": 87.11036824813635,
+          "residual": 2.706168622523819e-16,
           "clearances": [],
           "clearanceModel": true
         }
@@ -451,10 +640,18 @@
       "y": 1.5,
       "solutions": [
         {
-          "angle": 4.911030039113253,
-          "flightFrames": 10.561207108222805,
+          "angle": 4.911030039113256,
+          "flightFrames": 10.561207108222803,
           "inputFrames": 26.561207108222803,
-          "residual": -6.661338147750939e-16,
+          "residual": 2.220446049250313e-16,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 49.28253973094544,
+          "flightFrames": 67.50044006681793,
+          "inputFrames": 83.50044006681793,
+          "residual": 2.220446049250313e-15,
           "clearances": [],
           "clearanceModel": true
         }
@@ -466,10 +663,18 @@
       "y": 3,
       "solutions": [
         {
-          "angle": 9.192608191087022,
+          "angle": 9.192608191087018,
           "flightFrames": 10.698050811595888,
           "inputFrames": 26.698050811595888,
-          "residual": 1.3322676295501878e-15,
+          "residual": 4.440892098500626e-16,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 49.27565216434727,
+          "flightFrames": 63.88474153426414,
+          "inputFrames": 79.88474153426414,
+          "residual": 1.7763568394002505e-15,
           "clearances": [],
           "clearanceModel": true
         }
@@ -487,6 +692,14 @@
           "residual": 0,
           "clearances": [],
           "clearanceModel": true
+        },
+        {
+          "angle": 60.22684133404065,
+          "flightFrames": 53.20875793394713,
+          "inputFrames": 65.20875793394714,
+          "residual": 1.6011864169946886e-15,
+          "clearances": [],
+          "clearanceModel": true
         }
       ]
     },
@@ -496,10 +709,18 @@
       "y": -1.5,
       "solutions": [
         {
-          "angle": -11.211133465122867,
+          "angle": -11.211133465122863,
           "flightFrames": 5.22409077949883,
           "inputFrames": 17.22409077949883,
-          "residual": 0,
+          "residual": 9.155133597044475e-16,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 60.22303579401334,
+          "flightFrames": 49.20218157426425,
+          "inputFrames": 61.20218157426425,
+          "residual": 1.1102230246251565e-15,
           "clearances": [],
           "clearanceModel": true
         }
@@ -511,10 +732,18 @@
       "y": 0,
       "solutions": [
         {
-          "angle": 0.048692137824577486,
-          "flightFrames": 5.106229791183158,
+          "angle": 0.048692137824580276,
+          "flightFrames": 5.106229791183157,
           "inputFrames": 17.106229791183157,
-          "residual": -4.145989107584569e-16,
+          "residual": 1.5612511283791264e-17,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 60.2153639585763,
+          "flightFrames": 45.188928641222994,
+          "inputFrames": 57.188928641222994,
+          "residual": 2.031330821370476e-15,
           "clearances": [],
           "clearanceModel": true
         }
@@ -527,9 +756,17 @@
       "solutions": [
         {
           "angle": 11.410557861026707,
-          "flightFrames": 5.228392218190567,
+          "flightFrames": 5.228392218190566,
           "inputFrames": 17.228392218190567,
-          "residual": 0,
+          "residual": 2.220446049250313e-16,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 60.19983986105414,
+          "flightFrames": 41.16213061321916,
+          "inputFrames": 53.16213061321916,
+          "residual": 1.4217791915866692e-15,
           "clearances": [],
           "clearanceModel": true
         }
@@ -542,9 +779,17 @@
       "solutions": [
         {
           "angle": 22.03160239926076,
-          "flightFrames": 5.583496362648491,
+          "flightFrames": 5.58349636264849,
           "inputFrames": 17.58349636264849,
-          "residual": 8.881784197001252e-16,
+          "residual": 9.930136612989092e-16,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 60.16818741951589,
+          "flightFrames": 37.107572295764,
+          "inputFrames": 49.107572295764,
+          "residual": 3.580361673049448e-15,
           "clearances": [],
           "clearanceModel": true
         }
@@ -556,10 +801,18 @@
       "y": -3,
       "solutions": [
         {
-          "angle": -15.13575630653435,
-          "flightFrames": 7.816420497230474,
+          "angle": -15.135756306534345,
+          "flightFrames": 7.816420497230475,
           "inputFrames": 19.816420497230474,
-          "residual": -4.440892098500626e-16,
+          "residual": 0,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 48.53295304234436,
+          "flightFrames": 48.42342290329714,
+          "inputFrames": 60.42342290329714,
+          "residual": 1.3322676295501878e-15,
           "clearances": [],
           "clearanceModel": true
         }
@@ -572,9 +825,17 @@
       "solutions": [
         {
           "angle": -7.1478449987421335,
-          "flightFrames": 7.49466525060979,
+          "flightFrames": 7.494665250609791,
           "inputFrames": 19.494665250609792,
-          "residual": 0,
+          "residual": 1.7763568394002505e-15,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 48.519340897265124,
+          "flightFrames": 44.40622487842318,
+          "inputFrames": 56.40622487842318,
+          "residual": 1.790180836524724e-15,
           "clearances": [],
           "clearanceModel": true
         }
@@ -586,18 +847,18 @@
       "y": 0,
       "solutions": [
         {
-          "angle": 1.3332077923223018,
-          "flightFrames": 7.408094101238469,
+          "angle": 1.3332077923223025,
+          "flightFrames": 7.40809410123847,
           "inputFrames": 19.40809410123847,
-          "residual": -4.85722573273506e-17,
+          "residual": 0,
           "clearances": [],
           "clearanceModel": true
         },
         {
-          "angle": 48.491724645016376,
-          "flightFrames": 40.371363766480435,
-          "inputFrames": 52.371363766480435,
-          "residual": 5.898059818321144e-14,
+          "angle": 48.49172464501635,
+          "flightFrames": 40.37136376648058,
+          "inputFrames": 52.37136376648058,
+          "residual": 1.609823385706477e-15,
           "clearances": [],
           "clearanceModel": true
         }
@@ -609,18 +870,18 @@
       "y": 1.5,
       "solutions": [
         {
-          "angle": 9.976861461660992,
-          "flightFrames": 7.580780606444124,
+          "angle": 9.97686146166099,
+          "flightFrames": 7.580780606444123,
           "inputFrames": 19.580780606444122,
-          "residual": 4.440892098500626e-16,
+          "residual": 1.790180836524724e-15,
           "clearances": [],
           "clearanceModel": true
         },
         {
-          "angle": 48.43511698997919,
-          "flightFrames": 36.30003160554585,
-          "inputFrames": 48.30003160554585,
-          "residual": -1.5654144647214707e-13,
+          "angle": 48.43511698997914,
+          "flightFrames": 36.3000316055454,
+          "inputFrames": 48.3000316055454,
+          "residual": 1.9860273225978185e-15,
           "clearances": [],
           "clearanceModel": true
         }
@@ -633,17 +894,17 @@
       "solutions": [
         {
           "angle": 18.4082618136659,
-          "flightFrames": 8.026674946433001,
-          "inputFrames": 20.026674946433,
-          "residual": -4.440892098500626e-16,
+          "flightFrames": 8.026674946433,
+          "inputFrames": 20.026674946432998,
+          "residual": 0,
           "clearances": [],
           "clearanceModel": true
         },
         {
-          "angle": 48.316589017697424,
-          "flightFrames": 32.151218470774076,
-          "inputFrames": 44.151218470774076,
-          "residual": -3.197442310920451e-13,
+          "angle": 48.3165890176974,
+          "flightFrames": 32.15121847077319,
+          "inputFrames": 44.15121847077319,
+          "residual": 1.831026719408895e-15,
           "clearances": [],
           "clearanceModel": true
         }
@@ -655,9 +916,17 @@
       "y": -3,
       "solutions": [
         {
-          "angle": -8.525496768318359,
-          "flightFrames": 11.57996020564919,
-          "inputFrames": 23.57996020564919,
+          "angle": -8.525496768318346,
+          "flightFrames": 11.5799602056492,
+          "inputFrames": 23.5799602056492,
+          "residual": 4.440892098500626e-16,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 34.07062614185136,
+          "flightFrames": 40.783174198421584,
+          "inputFrames": 52.783174198421584,
           "residual": 4.440892098500626e-16,
           "clearances": [],
           "clearanceModel": true
@@ -670,18 +939,18 @@
       "y": -1.5,
       "solutions": [
         {
-          "angle": -2.078783280800689,
-          "flightFrames": 11.277719709043291,
-          "inputFrames": 23.27771970904329,
-          "residual": 4.440892098500626e-16,
+          "angle": -2.0787832808006903,
+          "flightFrames": 11.277719709043293,
+          "inputFrames": 23.277719709043293,
+          "residual": 0,
           "clearances": [],
           "clearanceModel": true
         },
         {
-          "angle": 33.9820150897624,
-          "flightFrames": 36.69743499155069,
-          "inputFrames": 48.69743499155069,
-          "residual": 1.192379528447418e-13,
+          "angle": 33.98201508976241,
+          "flightFrames": 36.69743499155101,
+          "inputFrames": 48.69743499155101,
+          "residual": 2.220446049250313e-15,
           "clearances": [],
           "clearanceModel": true
         }
@@ -693,18 +962,18 @@
       "y": 0,
       "solutions": [
         {
-          "angle": 4.888098199578959,
-          "flightFrames": 11.363713428381626,
-          "inputFrames": 23.363713428381626,
-          "residual": 4.579669976578771e-16,
+          "angle": 4.88809819957897,
+          "flightFrames": 11.363713428381638,
+          "inputFrames": 23.363713428381637,
+          "residual": 1.3877787807814457e-16,
           "clearances": [],
           "clearanceModel": true
         },
         {
-          "angle": 33.79404633652267,
-          "flightFrames": 32.51622902197124,
-          "inputFrames": 44.51622902197124,
-          "residual": -1.2176371022576404e-13,
+          "angle": 33.79404633652264,
+          "flightFrames": 32.516229021970894,
+          "inputFrames": 44.516229021970894,
+          "residual": 1.6375789613221059e-15,
           "clearances": [],
           "clearanceModel": true
         }
@@ -716,18 +985,18 @@
       "y": 1.5,
       "solutions": [
         {
-          "angle": 12.271582441030152,
-          "flightFrames": 11.930914477020028,
-          "inputFrames": 23.93091447702003,
-          "residual": -2.220446049250313e-16,
+          "angle": 12.271582441030148,
+          "flightFrames": 11.930914477020025,
+          "inputFrames": 23.930914477020025,
+          "residual": 1.831026719408895e-15,
           "clearances": [],
           "clearanceModel": true
         },
         {
-          "angle": 33.370062375657085,
-          "flightFrames": 28.110802077135396,
-          "inputFrames": 40.110802077135396,
-          "residual": -1.1102230246251565e-15,
+          "angle": 33.37006237565711,
+          "flightFrames": 28.110802077135414,
+          "inputFrames": 40.11080207713542,
+          "residual": 2.220446049250313e-16,
           "clearances": [],
           "clearanceModel": true
         }
@@ -740,17 +1009,17 @@
       "solutions": [
         {
           "angle": 20.488386335154463,
-          "flightFrames": 13.509954258666466,
+          "flightFrames": 13.50995425866647,
           "inputFrames": 25.50995425866647,
-          "residual": 0,
+          "residual": 4.440892098500626e-16,
           "clearances": [],
           "clearanceModel": true
         },
         {
-          "angle": 32.18899520289618,
-          "flightFrames": 23.004745477113072,
-          "inputFrames": 35.004745477113076,
-          "residual": -2.220446049250313e-14,
+          "angle": 32.188995202896145,
+          "flightFrames": 23.004745477112976,
+          "inputFrames": 35.00474547711298,
+          "residual": 1.3322676295501878e-15,
           "clearances": [],
           "clearanceModel": true
         }
@@ -859,14 +1128,24 @@
       },
       "solutions": [
         {
-          "angle": -8.53076560994813,
-          "flightFrames": 5.055937104039172,
-          "inputFrames": 21.055937104039174,
+          "angle": -8.530765609948133,
+          "flightFrames": 5.055937104039171,
+          "inputFrames": 21.05593710403917,
           "residual": 2.220446049250313e-16,
           "clearances": [
-            -1.0749999999999997
+            -1.0750000000000002
           ],
           "clearanceModel": false
+        },
+        {
+          "angle": 70.96823786237724,
+          "flightFrames": 88.50882648702682,
+          "inputFrames": 104.50882648702682,
+          "residual": 3.9968028886505635e-15,
+          "clearances": [
+            11.345957059463524
+          ],
+          "clearanceModel": true
         }
       ]
     },
@@ -881,14 +1160,24 @@
       },
       "solutions": [
         {
-          "angle": -8.53076560994813,
-          "flightFrames": 5.055937104039172,
-          "inputFrames": 21.055937104039174,
+          "angle": -8.530765609948133,
+          "flightFrames": 5.055937104039171,
+          "inputFrames": 21.05593710403917,
           "residual": 2.220446049250313e-16,
           "clearances": [
-            -2.5749999999999997
+            -2.575
           ],
           "clearanceModel": false
+        },
+        {
+          "angle": 70.96823786237724,
+          "flightFrames": 88.50882648702682,
+          "inputFrames": 104.50882648702682,
+          "residual": 3.9968028886505635e-15,
+          "clearances": [
+            9.845957059463524
+          ],
+          "clearanceModel": true
         }
       ]
     },
@@ -903,80 +1192,120 @@
       },
       "solutions": [
         {
-          "angle": -8.53076560994813,
-          "flightFrames": 5.055937104039172,
-          "inputFrames": 21.055937104039174,
+          "angle": -8.530765609948133,
+          "flightFrames": 5.055937104039171,
+          "inputFrames": 21.05593710403917,
+          "residual": 2.220446049250313e-16,
+          "clearances": [
+            -4.075
+          ],
+          "clearanceModel": false
+        },
+        {
+          "angle": 70.96823786237724,
+          "flightFrames": 88.50882648702682,
+          "inputFrames": 104.50882648702682,
+          "residual": 3.9968028886505635e-15,
+          "clearances": [
+            8.345957059463524
+          ],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 15,
+      "y": -1.5,
+      "wall": {
+        "start": 6,
+        "end": 8.25,
+        "top": 0
+      },
+      "solutions": [
+        {
+          "angle": -5.710593137499642,
+          "flightFrames": 7.5374067158406675,
+          "inputFrames": 23.537406715840667,
+          "residual": 2.220446049250313e-16,
+          "clearances": [
+            -1.0749999999999997
+          ],
+          "clearanceModel": false
+        },
+        {
+          "angle": 60.71551827787696,
+          "flightFrames": 83.12481549762121,
+          "inputFrames": 99.12481549762121,
+          "residual": 2.3603665272841412e-15,
+          "clearances": [
+            10.448662925827561
+          ],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 15,
+      "y": -1.5,
+      "wall": {
+        "start": 6,
+        "end": 8.25,
+        "top": 1.5
+      },
+      "solutions": [
+        {
+          "angle": -5.710593137499642,
+          "flightFrames": 7.5374067158406675,
+          "inputFrames": 23.537406715840667,
+          "residual": 2.220446049250313e-16,
+          "clearances": [
+            -2.5749999999999997
+          ],
+          "clearanceModel": false
+        },
+        {
+          "angle": 60.71551827787696,
+          "flightFrames": 83.12481549762121,
+          "inputFrames": 99.12481549762121,
+          "residual": 2.3603665272841412e-15,
+          "clearances": [
+            8.948662925827561
+          ],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 15,
+      "y": -1.5,
+      "wall": {
+        "start": 6,
+        "end": 8.25,
+        "top": 3
+      },
+      "solutions": [
+        {
+          "angle": -5.710593137499642,
+          "flightFrames": 7.5374067158406675,
+          "inputFrames": 23.537406715840667,
           "residual": 2.220446049250313e-16,
           "clearances": [
             -4.074999999999999
           ],
           "clearanceModel": false
-        }
-      ]
-    },
-    {
-      "w": "EX",
-      "x": 15,
-      "y": -1.5,
-      "wall": {
-        "start": 6,
-        "end": 8.25,
-        "top": 0
-      },
-      "solutions": [
+        },
         {
-          "angle": -5.7105931374996395,
-          "flightFrames": 7.5374067158406675,
-          "inputFrames": 23.537406715840667,
-          "residual": 6.661338147750939e-16,
+          "angle": 60.71551827787696,
+          "flightFrames": 83.12481549762121,
+          "inputFrames": 99.12481549762121,
+          "residual": 2.3603665272841412e-15,
           "clearances": [
-            -1.0749999999999997
+            7.448662925827561
           ],
-          "clearanceModel": false
-        }
-      ]
-    },
-    {
-      "w": "EX",
-      "x": 15,
-      "y": -1.5,
-      "wall": {
-        "start": 6,
-        "end": 8.25,
-        "top": 1.5
-      },
-      "solutions": [
-        {
-          "angle": -5.7105931374996395,
-          "flightFrames": 7.5374067158406675,
-          "inputFrames": 23.537406715840667,
-          "residual": 6.661338147750939e-16,
-          "clearances": [
-            -2.5749999999999997
-          ],
-          "clearanceModel": false
-        }
-      ]
-    },
-    {
-      "w": "EX",
-      "x": 15,
-      "y": -1.5,
-      "wall": {
-        "start": 6,
-        "end": 8.25,
-        "top": 3
-      },
-      "solutions": [
-        {
-          "angle": -5.7105931374996395,
-          "flightFrames": 7.5374067158406675,
-          "inputFrames": 23.537406715840667,
-          "residual": 6.661338147750939e-16,
-          "clearances": [
-            -4.074999999999999
-          ],
-          "clearanceModel": false
+          "clearanceModel": true
         }
       ]
     },
@@ -991,14 +1320,24 @@
       },
       "solutions": [
         {
-          "angle": -3.67528519812355,
-          "flightFrames": 10.53737903734566,
+          "angle": -3.675285198123552,
+          "flightFrames": 10.537379037345657,
           "inputFrames": 26.53737903734566,
-          "residual": -2.220446049250313e-16,
+          "residual": 0,
           "clearances": [
-            -0.9565734797899161
+            -0.9565734797899164
           ],
           "clearanceModel": false
+        },
+        {
+          "angle": 49.289623294145194,
+          "flightFrames": 74.71659013195263,
+          "inputFrames": 90.71659013195263,
+          "residual": 3.614624287906422e-15,
+          "clearances": [
+            9.047451545425737
+          ],
+          "clearanceModel": true
         }
       ]
     },
@@ -1013,14 +1352,24 @@
       },
       "solutions": [
         {
-          "angle": -3.67528519812355,
-          "flightFrames": 10.53737903734566,
+          "angle": -3.675285198123552,
+          "flightFrames": 10.537379037345657,
           "inputFrames": 26.53737903734566,
-          "residual": -2.220446049250313e-16,
+          "residual": 0,
           "clearances": [
-            -2.456573479789916
+            -2.4565734797899164
           ],
           "clearanceModel": false
+        },
+        {
+          "angle": 49.289623294145194,
+          "flightFrames": 74.71659013195263,
+          "inputFrames": 90.71659013195263,
+          "residual": 3.614624287906422e-15,
+          "clearances": [
+            7.547451545425737
+          ],
+          "clearanceModel": true
         }
       ]
     },
@@ -1035,14 +1384,24 @@
       },
       "solutions": [
         {
-          "angle": -3.67528519812355,
-          "flightFrames": 10.53737903734566,
+          "angle": -3.675285198123552,
+          "flightFrames": 10.537379037345657,
           "inputFrames": 26.53737903734566,
-          "residual": -2.220446049250313e-16,
+          "residual": 0,
           "clearances": [
-            -3.956573479789916
+            -3.9565734797899164
           ],
           "clearanceModel": false
+        },
+        {
+          "angle": 49.289623294145194,
+          "flightFrames": 74.71659013195263,
+          "inputFrames": 90.71659013195263,
+          "residual": 3.614624287906422e-15,
+          "clearances": [
+            6.047451545425737
+          ],
+          "clearanceModel": true
         }
       ]
     },
@@ -1058,13 +1417,23 @@
       "solutions": [
         {
           "angle": -7.1478449987421335,
-          "flightFrames": 7.49466525060979,
+          "flightFrames": 7.494665250609791,
           "inputFrames": 19.494665250609792,
-          "residual": 0,
+          "residual": 1.7763568394002505e-15,
           "clearances": [
             -0.7897257445555746
           ],
           "clearanceModel": false
+        },
+        {
+          "angle": 48.519340897265124,
+          "flightFrames": 44.40622487842318,
+          "inputFrames": 56.40622487842318,
+          "residual": 1.790180836524724e-15,
+          "clearances": [
+            4.424254000570688
+          ],
+          "clearanceModel": true
         }
       ]
     },
@@ -1080,13 +1449,23 @@
       "solutions": [
         {
           "angle": -7.1478449987421335,
-          "flightFrames": 7.49466525060979,
+          "flightFrames": 7.494665250609791,
           "inputFrames": 19.494665250609792,
-          "residual": 0,
+          "residual": 1.7763568394002505e-15,
           "clearances": [
             -2.2897257445555748
           ],
           "clearanceModel": false
+        },
+        {
+          "angle": 48.519340897265124,
+          "flightFrames": 44.40622487842318,
+          "inputFrames": 56.40622487842318,
+          "residual": 1.790180836524724e-15,
+          "clearances": [
+            2.9242540005706874
+          ],
+          "clearanceModel": true
         }
       ]
     },
@@ -1102,13 +1481,23 @@
       "solutions": [
         {
           "angle": -7.1478449987421335,
-          "flightFrames": 7.49466525060979,
+          "flightFrames": 7.494665250609791,
           "inputFrames": 19.494665250609792,
-          "residual": 0,
+          "residual": 1.7763568394002505e-15,
           "clearances": [
             -3.7897257445555748
           ],
           "clearanceModel": false
+        },
+        {
+          "angle": 48.519340897265124,
+          "flightFrames": 44.40622487842318,
+          "inputFrames": 56.40622487842318,
+          "residual": 1.790180836524724e-15,
+          "clearances": [
+            1.4242540005706874
+          ],
+          "clearanceModel": true
         }
       ]
     },
