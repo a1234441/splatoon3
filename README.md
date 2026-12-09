@@ -5,7 +5,14 @@
 ## 使用ブキ（現行）
 エクスプロッシャー無印（暫定）・スクリュースロッシャーネオの2ブキ。キャンピングシェルターは敵/味方対策のみ。[詳細と履歴の扱い](knowledge/weapon-scope.md)。
 
-## 実戦判断教科書・横断監査 v10（最新）
+## 縮尺図面分析 v11（最新）
+- [49/100地形の進捗・攻略上の意味・残51](research/blueprint-progress-v11.md)
+- [ホコ19追加・23状態PDF・101区間](research/blueprint-rainmaker-v11.json) / [前回6地形・24区間](research/blueprint-distances-v10.json)
+- [エリア24地形・29状態PDF・区画外接範囲と距離](research/blueprint-zones-v11.json)
+
+ホコ25/25、エリア24/25、ヤグラ・アサリ各0/25。縮尺付き図面の投影距離の概算であり、現行地形・立位・射線・移動の確定ではない。ゴンズイエリアの誤リンクを除外。実効射線0/400、経路実測0/600、目的地点0/200、映像観察E3=0。
+
+## 実戦判断教科書・横断監査 v10（保持）
 - [実戦判断教科書 v10（暫定統合版）](knowledge/field-handbook-v10.md)
 - [9研究項目の完了・未完台帳](research/completion-status-v10.md)
 - [全200攻略カードの図面参照統合](knowledge/maps/anchored-cards-v10.json) / [実効射線400・経路600・目的地点200の未検証台帳](research/field-validation-queue-v10.json)
