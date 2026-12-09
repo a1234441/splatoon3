@@ -1,0 +1,501 @@
+{
+  "scope": "Public map-planner variants; states not independent layouts. Source metadata is not full collision geometry. Tower lengths are sums of source path segments, not walking paths.",
+  "rows": [
+    {
+      "id": "M09-Z",
+      "state": "bridges-moved",
+      "path": "app/features/map-planner/maps/11-SZ-bridges-moved.json",
+      "blob": "bebf15d41e107428e36947f4a6bd706f33ed030e",
+      "projection": {
+        "scale": 6.6967,
+        "yaw": 45,
+        "tilt": 25,
+        "origin": [
+          960,
+          549.99
+        ]
+      },
+      "spawn": [
+        [
+          -84,
+          18,
+          -3
+        ],
+        [
+          84,
+          18,
+          3
+        ]
+      ],
+      "outlineVertexCount": 104,
+      "markCounts": {
+        "bunker": 2,
+        "sponge": 0,
+        "rail": 2
+      },
+      "zoneIcons": [
+        [
+          960,
+          510.9
+        ]
+      ]
+    },
+    {
+      "id": "M09-Y",
+      "state": "bridges-moved",
+      "path": "app/features/map-planner/maps/11-TC-bridges-moved.json",
+      "blob": "fca4c1959cb23c602b279426e15260a69f5ddf8d",
+      "projection": {
+        "scale": 6.6967,
+        "yaw": 45,
+        "tilt": 25,
+        "origin": [
+          960,
+          549.99
+        ]
+      },
+      "spawn": [
+        [
+          -84,
+          18,
+          -3
+        ],
+        [
+          84,
+          18,
+          3
+        ]
+      ],
+      "outlineVertexCount": 104,
+      "markCounts": {
+        "bunker": 4,
+        "sponge": 0,
+        "rail": 2
+      },
+      "towerRoutes": [
+        {
+          "length3D": 122.32237024907386,
+          "checkpointGauges": [
+            12,
+            8,
+            6
+          ]
+        },
+        {
+          "length3D": 122.32237024907386,
+          "checkpointGauges": [
+            12,
+            8,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M09-H",
+      "state": "bridges-moved",
+      "path": "app/features/map-planner/maps/11-RM-bridges-moved.json",
+      "blob": "ecb49348505245a1b429e7940594aceee018dba2",
+      "projection": {
+        "scale": 6.6967,
+        "yaw": 45,
+        "tilt": 25,
+        "origin": [
+          960,
+          549.99
+        ]
+      },
+      "spawn": [
+        [
+          -84,
+          18,
+          -3
+        ],
+        [
+          84,
+          18,
+          3
+        ]
+      ],
+      "outlineVertexCount": 104,
+      "markCounts": {
+        "bunker": 0,
+        "sponge": 0,
+        "rail": 2
+      },
+      "start": [
+        0,
+        14.5,
+        0
+      ],
+      "goals": [
+        [
+          57.5,
+          14.6,
+          -16.75
+        ],
+        [
+          -57.5,
+          14.6,
+          16.75
+        ]
+      ],
+      "checkpoints": [
+        [
+          [
+            35,
+            11,
+            0.5
+          ],
+          [
+            23.5,
+            11,
+            -24.5
+          ]
+        ],
+        [
+          [
+            -35,
+            11,
+            -0.5
+          ],
+          [
+            -23.5,
+            11,
+            24.5
+          ]
+        ]
+      ],
+      "countAreaCount": 29
+    },
+    {
+      "id": "M09-C",
+      "state": "bridges-moved",
+      "path": "app/features/map-planner/maps/11-CB-bridges-moved.json",
+      "blob": "2ca77be520d139ca2874e0e8ece65c832d81f720",
+      "projection": {
+        "scale": 6.6967,
+        "yaw": 45,
+        "tilt": 25,
+        "origin": [
+          960,
+          549.99
+        ]
+      },
+      "spawn": [
+        [
+          -84,
+          18,
+          -3
+        ],
+        [
+          84,
+          18,
+          3
+        ]
+      ],
+      "outlineVertexCount": 104,
+      "markCounts": {
+        "bunker": 6,
+        "sponge": 0,
+        "rail": 2
+      },
+      "clamSpawnCount": 14,
+      "clamSpawnHeightSpan": 7.25,
+      "baskets": [
+        [
+          42.78,
+          11.43,
+          5.76
+        ],
+        [
+          -42.78,
+          11.43,
+          -5.76
+        ]
+      ]
+    },
+    {
+      "id": "M19-Z",
+      "state": "propellers-moved",
+      "path": "app/features/map-planner/maps/22-SZ-propellers-moved.json",
+      "blob": "6199ebba334183544a2a42c870a58f51598f7f5c",
+      "projection": {
+        "scale": 6.75,
+        "yaw": 283,
+        "tilt": 20,
+        "origin": [
+          960,
+          536.6
+        ]
+      },
+      "spawn": [
+        [
+          45.448,
+          13.5,
+          66.438
+        ],
+        [
+          -45.448,
+          13.5,
+          -66.438
+        ]
+      ],
+      "outlineVertexCount": 112,
+      "markCounts": {
+        "bunker": 4,
+        "sponge": 4,
+        "rail": 2
+      },
+      "zoneIcons": [
+        [
+          960,
+          517.4
+        ]
+      ]
+    },
+    {
+      "id": "M19-Y",
+      "state": "propellers-moved",
+      "path": "app/features/map-planner/maps/22-TC-propellers-moved.json",
+      "blob": "1722d88713e9de32f6769def205fc75c2b53803d",
+      "projection": {
+        "scale": 6.75,
+        "yaw": 283,
+        "tilt": 20,
+        "origin": [
+          960,
+          536.6
+        ]
+      },
+      "spawn": [
+        [
+          45.448,
+          13.5,
+          66.438
+        ],
+        [
+          -45.448,
+          13.5,
+          -66.438
+        ]
+      ],
+      "outlineVertexCount": 114,
+      "markCounts": {
+        "bunker": 6,
+        "sponge": 4,
+        "rail": 2
+      },
+      "towerRoutes": [
+        {
+          "length3D": 91.07774721070176,
+          "checkpointGauges": [
+            14,
+            12,
+            10
+          ]
+        },
+        {
+          "length3D": 91.07774721070176,
+          "checkpointGauges": [
+            14,
+            12,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M19-H",
+      "state": "propellers-moved",
+      "path": "app/features/map-planner/maps/22-RM-propellers-moved.json",
+      "blob": "6fe5234492b301dabadb790bc2cc4d7180c8f486",
+      "projection": {
+        "scale": 6.75,
+        "yaw": 283,
+        "tilt": 20,
+        "origin": [
+          960,
+          536.6
+        ]
+      },
+      "spawn": [
+        [
+          45.448,
+          13.5,
+          66.438
+        ],
+        [
+          -45.448,
+          13.5,
+          -66.438
+        ]
+      ],
+      "outlineVertexCount": 123,
+      "markCounts": {
+        "bunker": 4,
+        "sponge": 0,
+        "rail": 2
+      },
+      "start": [
+        0,
+        7.5,
+        0
+      ],
+      "goals": [
+        [
+          -30.818,
+          13.5,
+          -50.025
+        ],
+        [
+          30.818,
+          13.5,
+          50.025
+        ]
+      ],
+      "checkpoints": [
+        [
+          [
+            -7.05,
+            7.5,
+            -15.5
+          ]
+        ],
+        [
+          [
+            7.05,
+            7.5,
+            15.5
+          ]
+        ]
+      ],
+      "countAreaCount": 75
+    },
+    {
+      "id": "M19-C",
+      "state": "propellers-moved",
+      "path": "app/features/map-planner/maps/22-CB-propellers-moved.json",
+      "blob": "ecd233ea10007bc3b4393c126156fbd406d41638",
+      "projection": {
+        "scale": 6.75,
+        "yaw": 283,
+        "tilt": 20,
+        "origin": [
+          960,
+          536.6
+        ]
+      },
+      "spawn": [
+        [
+          45.448,
+          13.5,
+          66.438
+        ],
+        [
+          -45.448,
+          13.5,
+          -66.438
+        ]
+      ],
+      "outlineVertexCount": 123,
+      "markCounts": {
+        "bunker": 4,
+        "sponge": 2,
+        "rail": 2
+      },
+      "clamSpawnCount": 14,
+      "clamSpawnHeightSpan": 6,
+      "baskets": [
+        [
+          -16.183,
+          7.5,
+          -39.055
+        ],
+        [
+          16.183,
+          7.5,
+          39.055
+        ]
+      ]
+    },
+    {
+      "id": "M20-Z",
+      "state": "centre-left",
+      "path": "app/features/map-planner/maps/20-SZ-centre-left.json",
+      "blob": "002f95768368a517a183c7b7a29df61c1eb21692",
+      "projection": {
+        "scale": 6.75,
+        "yaw": 315,
+        "tilt": 25,
+        "origin": [
+          960,
+          570.35
+        ]
+      },
+      "spawn": [
+        [
+          17,
+          15,
+          68.757
+        ],
+        [
+          -17,
+          15,
+          -68.757
+        ]
+      ],
+      "outlineVertexCount": 202,
+      "markCounts": {
+        "bunker": 6,
+        "sponge": 0,
+        "rail": 0
+      },
+      "zoneIcons": [
+        [
+          877.7,
+          474.9
+        ]
+      ]
+    },
+    {
+      "id": "M20-Z",
+      "state": "centre-right",
+      "path": "app/features/map-planner/maps/20-SZ-centre-right.json",
+      "blob": "fb911355fb5f25d440ffbb8eb3e4d065505932b1",
+      "projection": {
+        "scale": 6.75,
+        "yaw": 315,
+        "tilt": 25,
+        "origin": [
+          960,
+          570.35
+        ]
+      },
+      "spawn": [
+        [
+          17,
+          15,
+          68.757
+        ],
+        [
+          -17,
+          15,
+          -68.757
+        ]
+      ],
+      "outlineVertexCount": 201,
+      "markCounts": {
+        "bunker": 6,
+        "sponge": 0,
+        "rail": 0
+      },
+      "zoneIcons": [
+        [
+          1042.3,
+          624.1
+        ]
+      ]
+    }
+  ]
+}
