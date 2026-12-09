@@ -1,0 +1,3124 @@
+{
+  "version": 31,
+  "scope": "Layout-level connection only. No replacement of old anchor coordinates.",
+  "sourceBlobs": {
+    "research/field-validation-queue-v10.json": "cb5a6bd708a66b18331c42f04dfac7fa2a414e1a",
+    "research/sendou-index-v14.json": "253a3e80bc8a933251cb2a165763749835c680cc",
+    "research/landmark-analysis-v31-clam.json": "4a5128c091108412e961f7fdb79fbf3dd330089c",
+    "research/landmark-analysis-v31-tower.json": "1416e53fce411362076b86078b25fb33b55d8cf9",
+    "research/landmark-analysis-v31-rainmaker.json": "02457ccf618e84a84fc350afc6e1ef3e7ee998f4",
+    "research/landmark-analysis-v31-zones.json": "21fc04a7d1e6bd0f854afdbcada08b36e2ee23dc"
+  },
+  "counts": {
+    "layouts": 100,
+    "landmarks": 1190,
+    "pairs": 2940,
+    "projectedPairs": 324,
+    "arcPairs": 2014,
+    "modelConditions": 16112,
+    "oldIdsLinked": 1200,
+    "physicalVerified": 0
+  },
+  "groups": [
+    {
+      "layout": "M01-C",
+      "stage": "ユノハナ大渓谷",
+      "analysisFile": "research/landmark-analysis-v31-clam.json",
+      "sourceBlob": "6249e994559e0cebff16811ef083905dafe489f8",
+      "landmarkCount": 15,
+      "pairs": 44,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M01-C:L1->P1",
+          "M01-C:L1->P2",
+          "M01-C:L2->P1",
+          "M01-C:L2->P2"
+        ],
+        "routes": [
+          "M01-C:spawn->P1",
+          "M01-C:spawn->P2",
+          "M01-C:P1->P2",
+          "M01-C:P2->P1",
+          "M01-C:P1->R",
+          "M01-C:P2->R"
+        ],
+        "objectives": [
+          "M01-C:P1",
+          "M01-C:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M01-H",
+      "stage": "ユノハナ大渓谷",
+      "analysisFile": "research/landmark-analysis-v31-rainmaker.json",
+      "sourceBlob": "2f37846429f31d14ebc266397c4bceb50966c3e4",
+      "landmarkCount": 9,
+      "pairs": 24,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M01-H:L1->P1",
+          "M01-H:L1->P2",
+          "M01-H:L2->P1",
+          "M01-H:L2->P2"
+        ],
+        "routes": [
+          "M01-H:spawn->P1",
+          "M01-H:spawn->P2",
+          "M01-H:P1->P2",
+          "M01-H:P2->P1",
+          "M01-H:P1->R",
+          "M01-H:P2->R"
+        ],
+        "objectives": [
+          "M01-H:P1",
+          "M01-H:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M01-Y",
+      "stage": "ユノハナ大渓谷",
+      "analysisFile": "research/landmark-analysis-v31-tower.json",
+      "sourceBlob": "c551b0fdb1f6aa7fe0fcffc05a00801cdee3405d",
+      "landmarkCount": 10,
+      "pairs": 40,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M01-Y:L1->P1",
+          "M01-Y:L1->P2",
+          "M01-Y:L2->P1",
+          "M01-Y:L2->P2"
+        ],
+        "routes": [
+          "M01-Y:spawn->P1",
+          "M01-Y:spawn->P2",
+          "M01-Y:P1->P2",
+          "M01-Y:P2->P1",
+          "M01-Y:P1->R",
+          "M01-Y:P2->R"
+        ],
+        "objectives": [
+          "M01-Y:P1",
+          "M01-Y:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M01-Z",
+      "stage": "ユノハナ大渓谷",
+      "analysisFile": "research/landmark-analysis-v31-zones.json",
+      "sourceBlob": "1ccc2cafbe096a6a939b4b89c6eab7f5df0f2441",
+      "landmarkCount": 6,
+      "pairs": 0,
+      "projectedPairs": 6,
+      "oldIds": {
+        "attack": [
+          "M01-Z:L1->P1",
+          "M01-Z:L1->P2",
+          "M01-Z:L2->P1",
+          "M01-Z:L2->P2"
+        ],
+        "routes": [
+          "M01-Z:spawn->P1",
+          "M01-Z:spawn->P2",
+          "M01-Z:P1->P2",
+          "M01-Z:P2->P1",
+          "M01-Z:P1->R",
+          "M01-Z:P2->R"
+        ],
+        "objectives": [
+          "M01-Z:P1",
+          "M01-Z:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M02-C",
+      "stage": "ゴンズイ地区",
+      "analysisFile": "research/landmark-analysis-v31-clam.json",
+      "sourceBlob": "1a8e05bfc023739933a081aad9e100a8a32d9937",
+      "landmarkCount": 14,
+      "pairs": 40,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M02-C:L1->P1",
+          "M02-C:L1->P2",
+          "M02-C:L2->P1",
+          "M02-C:L2->P2"
+        ],
+        "routes": [
+          "M02-C:spawn->P1",
+          "M02-C:spawn->P2",
+          "M02-C:P1->P2",
+          "M02-C:P2->P1",
+          "M02-C:P1->R",
+          "M02-C:P2->R"
+        ],
+        "objectives": [
+          "M02-C:P1",
+          "M02-C:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M02-H",
+      "stage": "ゴンズイ地区",
+      "analysisFile": "research/landmark-analysis-v31-rainmaker.json",
+      "sourceBlob": "14d49dec723a6c3b515f66ee5783e60aedc353c9",
+      "landmarkCount": 9,
+      "pairs": 24,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M02-H:L1->P1",
+          "M02-H:L1->P2",
+          "M02-H:L2->P1",
+          "M02-H:L2->P2"
+        ],
+        "routes": [
+          "M02-H:spawn->P1",
+          "M02-H:spawn->P2",
+          "M02-H:P1->P2",
+          "M02-H:P2->P1",
+          "M02-H:P1->R",
+          "M02-H:P2->R"
+        ],
+        "objectives": [
+          "M02-H:P1",
+          "M02-H:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M02-Y",
+      "stage": "ゴンズイ地区",
+      "analysisFile": "research/landmark-analysis-v31-tower.json",
+      "sourceBlob": "d9a971ffa982a902f5e0d5dfe97a3797106b4350",
+      "landmarkCount": 10,
+      "pairs": 40,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M02-Y:L1->P1",
+          "M02-Y:L1->P2",
+          "M02-Y:L2->P1",
+          "M02-Y:L2->P2"
+        ],
+        "routes": [
+          "M02-Y:spawn->P1",
+          "M02-Y:spawn->P2",
+          "M02-Y:P1->P2",
+          "M02-Y:P2->P1",
+          "M02-Y:P1->R",
+          "M02-Y:P2->R"
+        ],
+        "objectives": [
+          "M02-Y:P1",
+          "M02-Y:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M02-Z",
+      "stage": "ゴンズイ地区",
+      "analysisFile": "research/landmark-analysis-v31-zones.json",
+      "sourceBlob": "5ef8f91eb9fef4b48f81e65ae38919b67ceebd9a",
+      "landmarkCount": 14,
+      "pairs": 0,
+      "projectedPairs": 14,
+      "oldIds": {
+        "attack": [
+          "M02-Z:L1->P1",
+          "M02-Z:L1->P2",
+          "M02-Z:L2->P1",
+          "M02-Z:L2->P2"
+        ],
+        "routes": [
+          "M02-Z:spawn->P1",
+          "M02-Z:spawn->P2",
+          "M02-Z:P1->P2",
+          "M02-Z:P2->P1",
+          "M02-Z:P1->R",
+          "M02-Z:P2->R"
+        ],
+        "objectives": [
+          "M02-Z:P1",
+          "M02-Z:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M03-C",
+      "stage": "ヤガラ市場",
+      "analysisFile": "research/landmark-analysis-v31-clam.json",
+      "sourceBlob": "a5de2a45ae60267164923eb3d9993efebed2e83e",
+      "landmarkCount": 18,
+      "pairs": 56,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M03-C:L1->P1",
+          "M03-C:L1->P2",
+          "M03-C:L2->P1",
+          "M03-C:L2->P2"
+        ],
+        "routes": [
+          "M03-C:spawn->P1",
+          "M03-C:spawn->P2",
+          "M03-C:P1->P2",
+          "M03-C:P2->P1",
+          "M03-C:P1->R",
+          "M03-C:P2->R"
+        ],
+        "objectives": [
+          "M03-C:P1",
+          "M03-C:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M03-H",
+      "stage": "ヤガラ市場",
+      "analysisFile": "research/landmark-analysis-v31-rainmaker.json",
+      "sourceBlob": "ee16b02abee56e0d192fab1194095cb194c739df",
+      "landmarkCount": 9,
+      "pairs": 24,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M03-H:L1->P1",
+          "M03-H:L1->P2",
+          "M03-H:L2->P1",
+          "M03-H:L2->P2"
+        ],
+        "routes": [
+          "M03-H:spawn->P1",
+          "M03-H:spawn->P2",
+          "M03-H:P1->P2",
+          "M03-H:P2->P1",
+          "M03-H:P1->R",
+          "M03-H:P2->R"
+        ],
+        "objectives": [
+          "M03-H:P1",
+          "M03-H:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M03-Y",
+      "stage": "ヤガラ市場",
+      "analysisFile": "research/landmark-analysis-v31-tower.json",
+      "sourceBlob": "7847ee79f6f5f380c85446608f2c6dc30d1d11e6",
+      "landmarkCount": 10,
+      "pairs": 40,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M03-Y:L1->P1",
+          "M03-Y:L1->P2",
+          "M03-Y:L2->P1",
+          "M03-Y:L2->P2"
+        ],
+        "routes": [
+          "M03-Y:spawn->P1",
+          "M03-Y:spawn->P2",
+          "M03-Y:P1->P2",
+          "M03-Y:P2->P1",
+          "M03-Y:P1->R",
+          "M03-Y:P2->R"
+        ],
+        "objectives": [
+          "M03-Y:P1",
+          "M03-Y:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M03-Z",
+      "stage": "ヤガラ市場",
+      "analysisFile": "research/landmark-analysis-v31-zones.json",
+      "sourceBlob": "ca70244f2eedb70a8641f008d4fc2c91d95c9e13",
+      "landmarkCount": 10,
+      "pairs": 0,
+      "projectedPairs": 10,
+      "oldIds": {
+        "attack": [
+          "M03-Z:L1->P1",
+          "M03-Z:L1->P2",
+          "M03-Z:L2->P1",
+          "M03-Z:L2->P2"
+        ],
+        "routes": [
+          "M03-Z:spawn->P1",
+          "M03-Z:spawn->P2",
+          "M03-Z:P1->P2",
+          "M03-Z:P2->P1",
+          "M03-Z:P1->R",
+          "M03-Z:P2->R"
+        ],
+        "objectives": [
+          "M03-Z:P1",
+          "M03-Z:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M04-C",
+      "stage": "マテガイ放水路",
+      "analysisFile": "research/landmark-analysis-v31-clam.json",
+      "sourceBlob": "8f5fbf623b84559ea2a49121111253c8d52f8604",
+      "landmarkCount": 14,
+      "pairs": 40,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M04-C:L1->P1",
+          "M04-C:L1->P2",
+          "M04-C:L2->P1",
+          "M04-C:L2->P2"
+        ],
+        "routes": [
+          "M04-C:spawn->P1",
+          "M04-C:spawn->P2",
+          "M04-C:P1->P2",
+          "M04-C:P2->P1",
+          "M04-C:P1->R",
+          "M04-C:P2->R"
+        ],
+        "objectives": [
+          "M04-C:P1",
+          "M04-C:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M04-H",
+      "stage": "マテガイ放水路",
+      "analysisFile": "research/landmark-analysis-v31-rainmaker.json",
+      "sourceBlob": "1ffde43feb7021bb284f7d8b3ba45c66ac169860",
+      "landmarkCount": 9,
+      "pairs": 24,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M04-H:L1->P1",
+          "M04-H:L1->P2",
+          "M04-H:L2->P1",
+          "M04-H:L2->P2"
+        ],
+        "routes": [
+          "M04-H:spawn->P1",
+          "M04-H:spawn->P2",
+          "M04-H:P1->P2",
+          "M04-H:P2->P1",
+          "M04-H:P1->R",
+          "M04-H:P2->R"
+        ],
+        "objectives": [
+          "M04-H:P1",
+          "M04-H:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M04-Y",
+      "stage": "マテガイ放水路",
+      "analysisFile": "research/landmark-analysis-v31-tower.json",
+      "sourceBlob": "358736083c6101ad156eafe5fb1f293d340240d2",
+      "landmarkCount": 10,
+      "pairs": 40,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M04-Y:L1->P1",
+          "M04-Y:L1->P2",
+          "M04-Y:L2->P1",
+          "M04-Y:L2->P2"
+        ],
+        "routes": [
+          "M04-Y:spawn->P1",
+          "M04-Y:spawn->P2",
+          "M04-Y:P1->P2",
+          "M04-Y:P2->P1",
+          "M04-Y:P1->R",
+          "M04-Y:P2->R"
+        ],
+        "objectives": [
+          "M04-Y:P1",
+          "M04-Y:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M04-Z",
+      "stage": "マテガイ放水路",
+      "analysisFile": "research/landmark-analysis-v31-zones.json",
+      "sourceBlob": "5b6272b9840cf832b802f3befc6abb6c564b0243",
+      "landmarkCount": 10,
+      "pairs": 0,
+      "projectedPairs": 20,
+      "oldIds": {
+        "attack": [
+          "M04-Z:L1->P1",
+          "M04-Z:L1->P2",
+          "M04-Z:L2->P1",
+          "M04-Z:L2->P2"
+        ],
+        "routes": [
+          "M04-Z:spawn->P1",
+          "M04-Z:spawn->P2",
+          "M04-Z:P1->P2",
+          "M04-Z:P2->P1",
+          "M04-Z:P1->R",
+          "M04-Z:P2->R"
+        ],
+        "objectives": [
+          "M04-Z:P1",
+          "M04-Z:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M05-C",
+      "stage": "ナメロウ金属",
+      "analysisFile": "research/landmark-analysis-v31-clam.json",
+      "sourceBlob": "450473ede69964b67ece3b683e67cf304aa4c2d1",
+      "landmarkCount": 20,
+      "pairs": 64,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M05-C:L1->P1",
+          "M05-C:L1->P2",
+          "M05-C:L2->P1",
+          "M05-C:L2->P2"
+        ],
+        "routes": [
+          "M05-C:spawn->P1",
+          "M05-C:spawn->P2",
+          "M05-C:P1->P2",
+          "M05-C:P2->P1",
+          "M05-C:P1->R",
+          "M05-C:P2->R"
+        ],
+        "objectives": [
+          "M05-C:P1",
+          "M05-C:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M05-H",
+      "stage": "ナメロウ金属",
+      "analysisFile": "research/landmark-analysis-v31-rainmaker.json",
+      "sourceBlob": "26204b903268c516e3c1aaa68874b929cff0a16f",
+      "landmarkCount": 9,
+      "pairs": 24,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M05-H:L1->P1",
+          "M05-H:L1->P2",
+          "M05-H:L2->P1",
+          "M05-H:L2->P2"
+        ],
+        "routes": [
+          "M05-H:spawn->P1",
+          "M05-H:spawn->P2",
+          "M05-H:P1->P2",
+          "M05-H:P2->P1",
+          "M05-H:P1->R",
+          "M05-H:P2->R"
+        ],
+        "objectives": [
+          "M05-H:P1",
+          "M05-H:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M05-Y",
+      "stage": "ナメロウ金属",
+      "analysisFile": "research/landmark-analysis-v31-tower.json",
+      "sourceBlob": "be68246f1685356fc48f347fd9307cfdd1a7dc9e",
+      "landmarkCount": 10,
+      "pairs": 40,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M05-Y:L1->P1",
+          "M05-Y:L1->P2",
+          "M05-Y:L2->P1",
+          "M05-Y:L2->P2"
+        ],
+        "routes": [
+          "M05-Y:spawn->P1",
+          "M05-Y:spawn->P2",
+          "M05-Y:P1->P2",
+          "M05-Y:P2->P1",
+          "M05-Y:P1->R",
+          "M05-Y:P2->R"
+        ],
+        "objectives": [
+          "M05-Y:P1",
+          "M05-Y:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M05-Z",
+      "stage": "ナメロウ金属",
+      "analysisFile": "research/landmark-analysis-v31-zones.json",
+      "sourceBlob": "1d849ed04c077e0fc215bbd0e6e05d056703057f",
+      "landmarkCount": 18,
+      "pairs": 0,
+      "projectedPairs": 18,
+      "oldIds": {
+        "attack": [
+          "M05-Z:L1->P1",
+          "M05-Z:L1->P2",
+          "M05-Z:L2->P1",
+          "M05-Z:L2->P2"
+        ],
+        "routes": [
+          "M05-Z:spawn->P1",
+          "M05-Z:spawn->P2",
+          "M05-Z:P1->P2",
+          "M05-Z:P2->P1",
+          "M05-Z:P1->R",
+          "M05-Z:P2->R"
+        ],
+        "objectives": [
+          "M05-Z:P1",
+          "M05-Z:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M06-C",
+      "stage": "クサヤ温泉",
+      "analysisFile": "research/landmark-analysis-v31-clam.json",
+      "sourceBlob": "879891554684a75161dd5509b1ef04de644c049a",
+      "landmarkCount": 19,
+      "pairs": 60,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M06-C:L1->P1",
+          "M06-C:L1->P2",
+          "M06-C:L2->P1",
+          "M06-C:L2->P2"
+        ],
+        "routes": [
+          "M06-C:spawn->P1",
+          "M06-C:spawn->P2",
+          "M06-C:P1->P2",
+          "M06-C:P2->P1",
+          "M06-C:P1->R",
+          "M06-C:P2->R"
+        ],
+        "objectives": [
+          "M06-C:P1",
+          "M06-C:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M06-H",
+      "stage": "クサヤ温泉",
+      "analysisFile": "research/landmark-analysis-v31-rainmaker.json",
+      "sourceBlob": "62bc1c8be033e824df73c6b017ff70a01526e2a4",
+      "landmarkCount": 7,
+      "pairs": 14,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M06-H:L1->P1",
+          "M06-H:L1->P2",
+          "M06-H:L2->P1",
+          "M06-H:L2->P2"
+        ],
+        "routes": [
+          "M06-H:spawn->P1",
+          "M06-H:spawn->P2",
+          "M06-H:P1->P2",
+          "M06-H:P2->P1",
+          "M06-H:P1->R",
+          "M06-H:P2->R"
+        ],
+        "objectives": [
+          "M06-H:P1",
+          "M06-H:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M06-Y",
+      "stage": "クサヤ温泉",
+      "analysisFile": "research/landmark-analysis-v31-tower.json",
+      "sourceBlob": "396606984e80d9220403abe1dc1614237c50a8cc",
+      "landmarkCount": 10,
+      "pairs": 40,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M06-Y:L1->P1",
+          "M06-Y:L1->P2",
+          "M06-Y:L2->P1",
+          "M06-Y:L2->P2"
+        ],
+        "routes": [
+          "M06-Y:spawn->P1",
+          "M06-Y:spawn->P2",
+          "M06-Y:P1->P2",
+          "M06-Y:P2->P1",
+          "M06-Y:P1->R",
+          "M06-Y:P2->R"
+        ],
+        "objectives": [
+          "M06-Y:P1",
+          "M06-Y:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M06-Z",
+      "stage": "クサヤ温泉",
+      "analysisFile": "research/landmark-analysis-v31-zones.json",
+      "sourceBlob": "aa7144869b04f1dfa86750a04f7618bb0e9573b2",
+      "landmarkCount": 6,
+      "pairs": 0,
+      "projectedPairs": 6,
+      "oldIds": {
+        "attack": [
+          "M06-Z:L1->P1",
+          "M06-Z:L1->P2",
+          "M06-Z:L2->P1",
+          "M06-Z:L2->P2"
+        ],
+        "routes": [
+          "M06-Z:spawn->P1",
+          "M06-Z:spawn->P2",
+          "M06-Z:P1->P2",
+          "M06-Z:P2->P1",
+          "M06-Z:P1->R",
+          "M06-Z:P2->R"
+        ],
+        "objectives": [
+          "M06-Z:P1",
+          "M06-Z:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M07-C",
+      "stage": "ヒラメが丘団地",
+      "analysisFile": "research/landmark-analysis-v31-clam.json",
+      "sourceBlob": "8ee923e4ac0173697e7c73c738296f285217cdff",
+      "landmarkCount": 22,
+      "pairs": 72,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M07-C:L1->P1",
+          "M07-C:L1->P2",
+          "M07-C:L2->P1",
+          "M07-C:L2->P2"
+        ],
+        "routes": [
+          "M07-C:spawn->P1",
+          "M07-C:spawn->P2",
+          "M07-C:P1->P2",
+          "M07-C:P2->P1",
+          "M07-C:P1->R",
+          "M07-C:P2->R"
+        ],
+        "objectives": [
+          "M07-C:P1",
+          "M07-C:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M07-H",
+      "stage": "ヒラメが丘団地",
+      "analysisFile": "research/landmark-analysis-v31-rainmaker.json",
+      "sourceBlob": "f905abaaf85f622637cc035811197349fafdc500",
+      "landmarkCount": 9,
+      "pairs": 24,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M07-H:L1->P1",
+          "M07-H:L1->P2",
+          "M07-H:L2->P1",
+          "M07-H:L2->P2"
+        ],
+        "routes": [
+          "M07-H:spawn->P1",
+          "M07-H:spawn->P2",
+          "M07-H:P1->P2",
+          "M07-H:P2->P1",
+          "M07-H:P1->R",
+          "M07-H:P2->R"
+        ],
+        "objectives": [
+          "M07-H:P1",
+          "M07-H:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M07-Y",
+      "stage": "ヒラメが丘団地",
+      "analysisFile": "research/landmark-analysis-v31-tower.json",
+      "sourceBlob": "2c61f98a8f9f77baabcdc86f8f0388e7dab27504",
+      "landmarkCount": 10,
+      "pairs": 40,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M07-Y:L1->P1",
+          "M07-Y:L1->P2",
+          "M07-Y:L2->P1",
+          "M07-Y:L2->P2"
+        ],
+        "routes": [
+          "M07-Y:spawn->P1",
+          "M07-Y:spawn->P2",
+          "M07-Y:P1->P2",
+          "M07-Y:P2->P1",
+          "M07-Y:P1->R",
+          "M07-Y:P2->R"
+        ],
+        "objectives": [
+          "M07-Y:P1",
+          "M07-Y:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M07-Z",
+      "stage": "ヒラメが丘団地",
+      "analysisFile": "research/landmark-analysis-v31-zones.json",
+      "sourceBlob": "bfc1bc99f501241c65ec0adb464b862cc99232ba",
+      "landmarkCount": 18,
+      "pairs": 0,
+      "projectedPairs": 36,
+      "oldIds": {
+        "attack": [
+          "M07-Z:L1->P1",
+          "M07-Z:L1->P2",
+          "M07-Z:L2->P1",
+          "M07-Z:L2->P2"
+        ],
+        "routes": [
+          "M07-Z:spawn->P1",
+          "M07-Z:spawn->P2",
+          "M07-Z:P1->P2",
+          "M07-Z:P2->P1",
+          "M07-Z:P1->R",
+          "M07-Z:P2->R"
+        ],
+        "objectives": [
+          "M07-Z:P1",
+          "M07-Z:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M08-C",
+      "stage": "マサバ海峡大橋",
+      "analysisFile": "research/landmark-analysis-v31-clam.json",
+      "sourceBlob": "c6fa51f96c04f55fc3dfaed6ac0ba49a807adabe",
+      "landmarkCount": 20,
+      "pairs": 64,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M08-C:L1->P1",
+          "M08-C:L1->P2",
+          "M08-C:L2->P1",
+          "M08-C:L2->P2"
+        ],
+        "routes": [
+          "M08-C:spawn->P1",
+          "M08-C:spawn->P2",
+          "M08-C:P1->P2",
+          "M08-C:P2->P1",
+          "M08-C:P1->R",
+          "M08-C:P2->R"
+        ],
+        "objectives": [
+          "M08-C:P1",
+          "M08-C:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M08-H",
+      "stage": "マサバ海峡大橋",
+      "analysisFile": "research/landmark-analysis-v31-rainmaker.json",
+      "sourceBlob": "4f9c9d228f3eb395af0be97d6593d8c5df79127e",
+      "landmarkCount": 7,
+      "pairs": 14,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M08-H:L1->P1",
+          "M08-H:L1->P2",
+          "M08-H:L2->P1",
+          "M08-H:L2->P2"
+        ],
+        "routes": [
+          "M08-H:spawn->P1",
+          "M08-H:spawn->P2",
+          "M08-H:P1->P2",
+          "M08-H:P2->P1",
+          "M08-H:P1->R",
+          "M08-H:P2->R"
+        ],
+        "objectives": [
+          "M08-H:P1",
+          "M08-H:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M08-Y",
+      "stage": "マサバ海峡大橋",
+      "analysisFile": "research/landmark-analysis-v31-tower.json",
+      "sourceBlob": "4dc19f2427a87a1e8b0f6ba901a86a592125ecc1",
+      "landmarkCount": 10,
+      "pairs": 40,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M08-Y:L1->P1",
+          "M08-Y:L1->P2",
+          "M08-Y:L2->P1",
+          "M08-Y:L2->P2"
+        ],
+        "routes": [
+          "M08-Y:spawn->P1",
+          "M08-Y:spawn->P2",
+          "M08-Y:P1->P2",
+          "M08-Y:P2->P1",
+          "M08-Y:P1->R",
+          "M08-Y:P2->R"
+        ],
+        "objectives": [
+          "M08-Y:P1",
+          "M08-Y:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M08-Z",
+      "stage": "マサバ海峡大橋",
+      "analysisFile": "research/landmark-analysis-v31-zones.json",
+      "sourceBlob": "90a5a10a7eba828364083255c4e3d3a79ce8cbdb",
+      "landmarkCount": 18,
+      "pairs": 0,
+      "projectedPairs": 18,
+      "oldIds": {
+        "attack": [
+          "M08-Z:L1->P1",
+          "M08-Z:L1->P2",
+          "M08-Z:L2->P1",
+          "M08-Z:L2->P2"
+        ],
+        "routes": [
+          "M08-Z:spawn->P1",
+          "M08-Z:spawn->P2",
+          "M08-Z:P1->P2",
+          "M08-Z:P2->P1",
+          "M08-Z:P1->R",
+          "M08-Z:P2->R"
+        ],
+        "objectives": [
+          "M08-Z:P1",
+          "M08-Z:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M09-C",
+      "stage": "スメーシーワールド",
+      "analysisFile": "research/landmark-analysis-v31-clam.json",
+      "sourceBlob": "2ca77be520d139ca2874e0e8ece65c832d81f720",
+      "landmarkCount": 18,
+      "pairs": 56,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M09-C:L1->P1",
+          "M09-C:L1->P2",
+          "M09-C:L2->P1",
+          "M09-C:L2->P2"
+        ],
+        "routes": [
+          "M09-C:spawn->P1",
+          "M09-C:spawn->P2",
+          "M09-C:P1->P2",
+          "M09-C:P2->P1",
+          "M09-C:P1->R",
+          "M09-C:P2->R"
+        ],
+        "objectives": [
+          "M09-C:P1",
+          "M09-C:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M09-H",
+      "stage": "スメーシーワールド",
+      "analysisFile": "research/landmark-analysis-v31-rainmaker.json",
+      "sourceBlob": "ecb49348505245a1b429e7940594aceee018dba2",
+      "landmarkCount": 9,
+      "pairs": 24,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M09-H:L1->P1",
+          "M09-H:L1->P2",
+          "M09-H:L2->P1",
+          "M09-H:L2->P2"
+        ],
+        "routes": [
+          "M09-H:spawn->P1",
+          "M09-H:spawn->P2",
+          "M09-H:P1->P2",
+          "M09-H:P2->P1",
+          "M09-H:P1->R",
+          "M09-H:P2->R"
+        ],
+        "objectives": [
+          "M09-H:P1",
+          "M09-H:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M09-Y",
+      "stage": "スメーシーワールド",
+      "analysisFile": "research/landmark-analysis-v31-tower.json",
+      "sourceBlob": "fca4c1959cb23c602b279426e15260a69f5ddf8d",
+      "landmarkCount": 10,
+      "pairs": 40,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M09-Y:L1->P1",
+          "M09-Y:L1->P2",
+          "M09-Y:L2->P1",
+          "M09-Y:L2->P2"
+        ],
+        "routes": [
+          "M09-Y:spawn->P1",
+          "M09-Y:spawn->P2",
+          "M09-Y:P1->P2",
+          "M09-Y:P2->P1",
+          "M09-Y:P1->R",
+          "M09-Y:P2->R"
+        ],
+        "objectives": [
+          "M09-Y:P1",
+          "M09-Y:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M09-Z",
+      "stage": "スメーシーワールド",
+      "analysisFile": "research/landmark-analysis-v31-zones.json",
+      "sourceBlob": "bebf15d41e107428e36947f4a6bd706f33ed030e",
+      "landmarkCount": 6,
+      "pairs": 0,
+      "projectedPairs": 6,
+      "oldIds": {
+        "attack": [
+          "M09-Z:L1->P1",
+          "M09-Z:L1->P2",
+          "M09-Z:L2->P1",
+          "M09-Z:L2->P2"
+        ],
+        "routes": [
+          "M09-Z:spawn->P1",
+          "M09-Z:spawn->P2",
+          "M09-Z:P1->P2",
+          "M09-Z:P2->P1",
+          "M09-Z:P1->R",
+          "M09-Z:P2->R"
+        ],
+        "objectives": [
+          "M09-Z:P1",
+          "M09-Z:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M10-C",
+      "stage": "キンメダイ美術館",
+      "analysisFile": "research/landmark-analysis-v31-clam.json",
+      "sourceBlob": "9237803e18ff02502bb657a489ae091fddfdab96",
+      "landmarkCount": 21,
+      "pairs": 68,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M10-C:L1->P1",
+          "M10-C:L1->P2",
+          "M10-C:L2->P1",
+          "M10-C:L2->P2"
+        ],
+        "routes": [
+          "M10-C:spawn->P1",
+          "M10-C:spawn->P2",
+          "M10-C:P1->P2",
+          "M10-C:P2->P1",
+          "M10-C:P1->R",
+          "M10-C:P2->R"
+        ],
+        "objectives": [
+          "M10-C:P1",
+          "M10-C:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M10-H",
+      "stage": "キンメダイ美術館",
+      "analysisFile": "research/landmark-analysis-v31-rainmaker.json",
+      "sourceBlob": "c1d52f2ec5fcfb5a4d45b1ee2fecae6ba228ffd9",
+      "landmarkCount": 7,
+      "pairs": 14,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M10-H:L1->P1",
+          "M10-H:L1->P2",
+          "M10-H:L2->P1",
+          "M10-H:L2->P2"
+        ],
+        "routes": [
+          "M10-H:spawn->P1",
+          "M10-H:spawn->P2",
+          "M10-H:P1->P2",
+          "M10-H:P2->P1",
+          "M10-H:P1->R",
+          "M10-H:P2->R"
+        ],
+        "objectives": [
+          "M10-H:P1",
+          "M10-H:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M10-Y",
+      "stage": "キンメダイ美術館",
+      "analysisFile": "research/landmark-analysis-v31-tower.json",
+      "sourceBlob": "b5300ca44e9ad939b9fb587d301e0ce7d0e7ef0d",
+      "landmarkCount": 10,
+      "pairs": 40,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M10-Y:L1->P1",
+          "M10-Y:L1->P2",
+          "M10-Y:L2->P1",
+          "M10-Y:L2->P2"
+        ],
+        "routes": [
+          "M10-Y:spawn->P1",
+          "M10-Y:spawn->P2",
+          "M10-Y:P1->P2",
+          "M10-Y:P2->P1",
+          "M10-Y:P1->R",
+          "M10-Y:P2->R"
+        ],
+        "objectives": [
+          "M10-Y:P1",
+          "M10-Y:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M10-Z",
+      "stage": "キンメダイ美術館",
+      "analysisFile": "research/landmark-analysis-v31-zones.json",
+      "sourceBlob": "68d483f8fde6e5565c1bd7ae2e7a5d51ca9076ac",
+      "landmarkCount": 10,
+      "pairs": 0,
+      "projectedPairs": 10,
+      "oldIds": {
+        "attack": [
+          "M10-Z:L1->P1",
+          "M10-Z:L1->P2",
+          "M10-Z:L2->P1",
+          "M10-Z:L2->P2"
+        ],
+        "routes": [
+          "M10-Z:spawn->P1",
+          "M10-Z:spawn->P2",
+          "M10-Z:P1->P2",
+          "M10-Z:P2->P1",
+          "M10-Z:P1->R",
+          "M10-Z:P2->R"
+        ],
+        "objectives": [
+          "M10-Z:P1",
+          "M10-Z:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M11-C",
+      "stage": "リュウグウターミナル",
+      "analysisFile": "research/landmark-analysis-v31-clam.json",
+      "sourceBlob": "1a9b50a8fbf34d264d5fc1ae4446e99ca1cc1759",
+      "landmarkCount": 18,
+      "pairs": 56,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M11-C:L1->P1",
+          "M11-C:L1->P2",
+          "M11-C:L2->P1",
+          "M11-C:L2->P2"
+        ],
+        "routes": [
+          "M11-C:spawn->P1",
+          "M11-C:spawn->P2",
+          "M11-C:P1->P2",
+          "M11-C:P2->P1",
+          "M11-C:P1->R",
+          "M11-C:P2->R"
+        ],
+        "objectives": [
+          "M11-C:P1",
+          "M11-C:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M11-H",
+      "stage": "リュウグウターミナル",
+      "analysisFile": "research/landmark-analysis-v31-rainmaker.json",
+      "sourceBlob": "0a3c82008b8594ff01e68aaccbfa3a356f6b0bc7",
+      "landmarkCount": 9,
+      "pairs": 24,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M11-H:L1->P1",
+          "M11-H:L1->P2",
+          "M11-H:L2->P1",
+          "M11-H:L2->P2"
+        ],
+        "routes": [
+          "M11-H:spawn->P1",
+          "M11-H:spawn->P2",
+          "M11-H:P1->P2",
+          "M11-H:P2->P1",
+          "M11-H:P1->R",
+          "M11-H:P2->R"
+        ],
+        "objectives": [
+          "M11-H:P1",
+          "M11-H:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M11-Y",
+      "stage": "リュウグウターミナル",
+      "analysisFile": "research/landmark-analysis-v31-tower.json",
+      "sourceBlob": "d10b8fa3fabe080ce2fbedabac996a05933fe1fb",
+      "landmarkCount": 10,
+      "pairs": 40,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M11-Y:L1->P1",
+          "M11-Y:L1->P2",
+          "M11-Y:L2->P1",
+          "M11-Y:L2->P2"
+        ],
+        "routes": [
+          "M11-Y:spawn->P1",
+          "M11-Y:spawn->P2",
+          "M11-Y:P1->P2",
+          "M11-Y:P2->P1",
+          "M11-Y:P1->R",
+          "M11-Y:P2->R"
+        ],
+        "objectives": [
+          "M11-Y:P1",
+          "M11-Y:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M11-Z",
+      "stage": "リュウグウターミナル",
+      "analysisFile": "research/landmark-analysis-v31-zones.json",
+      "sourceBlob": "5ff2da81582ae6ea0c6ea665231d82ffaa7d490c",
+      "landmarkCount": 8,
+      "pairs": 0,
+      "projectedPairs": 16,
+      "oldIds": {
+        "attack": [
+          "M11-Z:L1->P1",
+          "M11-Z:L1->P2",
+          "M11-Z:L2->P1",
+          "M11-Z:L2->P2"
+        ],
+        "routes": [
+          "M11-Z:spawn->P1",
+          "M11-Z:spawn->P2",
+          "M11-Z:P1->P2",
+          "M11-Z:P2->P1",
+          "M11-Z:P1->R",
+          "M11-Z:P2->R"
+        ],
+        "objectives": [
+          "M11-Z:P1",
+          "M11-Z:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M12-C",
+      "stage": "デカライン高架下",
+      "analysisFile": "research/landmark-analysis-v31-clam.json",
+      "sourceBlob": "bca3902e5c13f7662a999d53d45c0130fb9776b6",
+      "landmarkCount": 22,
+      "pairs": 72,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M12-C:L1->P1",
+          "M12-C:L1->P2",
+          "M12-C:L2->P1",
+          "M12-C:L2->P2"
+        ],
+        "routes": [
+          "M12-C:spawn->P1",
+          "M12-C:spawn->P2",
+          "M12-C:P1->P2",
+          "M12-C:P2->P1",
+          "M12-C:P1->R",
+          "M12-C:P2->R"
+        ],
+        "objectives": [
+          "M12-C:P1",
+          "M12-C:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M12-H",
+      "stage": "デカライン高架下",
+      "analysisFile": "research/landmark-analysis-v31-rainmaker.json",
+      "sourceBlob": "d6bab4920f2b082603cd127eeaa692d86d0a98a6",
+      "landmarkCount": 7,
+      "pairs": 14,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M12-H:L1->P1",
+          "M12-H:L1->P2",
+          "M12-H:L2->P1",
+          "M12-H:L2->P2"
+        ],
+        "routes": [
+          "M12-H:spawn->P1",
+          "M12-H:spawn->P2",
+          "M12-H:P1->P2",
+          "M12-H:P2->P1",
+          "M12-H:P1->R",
+          "M12-H:P2->R"
+        ],
+        "objectives": [
+          "M12-H:P1",
+          "M12-H:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M12-Y",
+      "stage": "デカライン高架下",
+      "analysisFile": "research/landmark-analysis-v31-tower.json",
+      "sourceBlob": "867417d4bdf67eee59fd6b8f07bddcbe84cf77ef",
+      "landmarkCount": 8,
+      "pairs": 24,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M12-Y:L1->P1",
+          "M12-Y:L1->P2",
+          "M12-Y:L2->P1",
+          "M12-Y:L2->P2"
+        ],
+        "routes": [
+          "M12-Y:spawn->P1",
+          "M12-Y:spawn->P2",
+          "M12-Y:P1->P2",
+          "M12-Y:P2->P1",
+          "M12-Y:P1->R",
+          "M12-Y:P2->R"
+        ],
+        "objectives": [
+          "M12-Y:P1",
+          "M12-Y:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M12-Z",
+      "stage": "デカライン高架下",
+      "analysisFile": "research/landmark-analysis-v31-zones.json",
+      "sourceBlob": "e1c176dd4686f4d03d47cbd8ead1601306b709ba",
+      "landmarkCount": 18,
+      "pairs": 0,
+      "projectedPairs": 18,
+      "oldIds": {
+        "attack": [
+          "M12-Z:L1->P1",
+          "M12-Z:L1->P2",
+          "M12-Z:L2->P1",
+          "M12-Z:L2->P2"
+        ],
+        "routes": [
+          "M12-Z:spawn->P1",
+          "M12-Z:spawn->P2",
+          "M12-Z:P1->P2",
+          "M12-Z:P2->P1",
+          "M12-Z:P1->R",
+          "M12-Z:P2->R"
+        ],
+        "objectives": [
+          "M12-Z:P1",
+          "M12-Z:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M13-C",
+      "stage": "バイガイ亭",
+      "analysisFile": "research/landmark-analysis-v31-clam.json",
+      "sourceBlob": "b86afa38f57b80c161b5380d07f4cbbe91408db3",
+      "landmarkCount": 16,
+      "pairs": 48,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M13-C:L1->P1",
+          "M13-C:L1->P2",
+          "M13-C:L2->P1",
+          "M13-C:L2->P2"
+        ],
+        "routes": [
+          "M13-C:spawn->P1",
+          "M13-C:spawn->P2",
+          "M13-C:P1->P2",
+          "M13-C:P2->P1",
+          "M13-C:P1->R",
+          "M13-C:P2->R"
+        ],
+        "objectives": [
+          "M13-C:P1",
+          "M13-C:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M13-H",
+      "stage": "バイガイ亭",
+      "analysisFile": "research/landmark-analysis-v31-rainmaker.json",
+      "sourceBlob": "8232bd37e2d80da08993f38e7f535779cb7b468c",
+      "landmarkCount": 9,
+      "pairs": 24,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M13-H:L1->P1",
+          "M13-H:L1->P2",
+          "M13-H:L2->P1",
+          "M13-H:L2->P2"
+        ],
+        "routes": [
+          "M13-H:spawn->P1",
+          "M13-H:spawn->P2",
+          "M13-H:P1->P2",
+          "M13-H:P2->P1",
+          "M13-H:P1->R",
+          "M13-H:P2->R"
+        ],
+        "objectives": [
+          "M13-H:P1",
+          "M13-H:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M13-Y",
+      "stage": "バイガイ亭",
+      "analysisFile": "research/landmark-analysis-v31-tower.json",
+      "sourceBlob": "b9bee97ffccd429c86c16443100caa8f76a30930",
+      "landmarkCount": 10,
+      "pairs": 40,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M13-Y:L1->P1",
+          "M13-Y:L1->P2",
+          "M13-Y:L2->P1",
+          "M13-Y:L2->P2"
+        ],
+        "routes": [
+          "M13-Y:spawn->P1",
+          "M13-Y:spawn->P2",
+          "M13-Y:P1->P2",
+          "M13-Y:P2->P1",
+          "M13-Y:P1->R",
+          "M13-Y:P2->R"
+        ],
+        "objectives": [
+          "M13-Y:P1",
+          "M13-Y:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M13-Z",
+      "stage": "バイガイ亭",
+      "analysisFile": "research/landmark-analysis-v31-zones.json",
+      "sourceBlob": "bed2ae25cc57339d9d62abbeac9b6370552b4950",
+      "landmarkCount": 20,
+      "pairs": 0,
+      "projectedPairs": 20,
+      "oldIds": {
+        "attack": [
+          "M13-Z:L1->P1",
+          "M13-Z:L1->P2",
+          "M13-Z:L2->P1",
+          "M13-Z:L2->P2"
+        ],
+        "routes": [
+          "M13-Z:spawn->P1",
+          "M13-Z:spawn->P2",
+          "M13-Z:P1->P2",
+          "M13-Z:P2->P1",
+          "M13-Z:P1->R",
+          "M13-Z:P2->R"
+        ],
+        "objectives": [
+          "M13-Z:P1",
+          "M13-Z:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M14-C",
+      "stage": "ナンプラー遺跡",
+      "analysisFile": "research/landmark-analysis-v31-clam.json",
+      "sourceBlob": "5dd6c496b7ec11008a2bda3d8c71d3f91a0facfe",
+      "landmarkCount": 20,
+      "pairs": 64,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M14-C:L1->P1",
+          "M14-C:L1->P2",
+          "M14-C:L2->P1",
+          "M14-C:L2->P2"
+        ],
+        "routes": [
+          "M14-C:spawn->P1",
+          "M14-C:spawn->P2",
+          "M14-C:P1->P2",
+          "M14-C:P2->P1",
+          "M14-C:P1->R",
+          "M14-C:P2->R"
+        ],
+        "objectives": [
+          "M14-C:P1",
+          "M14-C:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M14-H",
+      "stage": "ナンプラー遺跡",
+      "analysisFile": "research/landmark-analysis-v31-rainmaker.json",
+      "sourceBlob": "6cf4eef790276362226c6208cbad325efa1385e0",
+      "landmarkCount": 7,
+      "pairs": 14,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M14-H:L1->P1",
+          "M14-H:L1->P2",
+          "M14-H:L2->P1",
+          "M14-H:L2->P2"
+        ],
+        "routes": [
+          "M14-H:spawn->P1",
+          "M14-H:spawn->P2",
+          "M14-H:P1->P2",
+          "M14-H:P2->P1",
+          "M14-H:P1->R",
+          "M14-H:P2->R"
+        ],
+        "objectives": [
+          "M14-H:P1",
+          "M14-H:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M14-Y",
+      "stage": "ナンプラー遺跡",
+      "analysisFile": "research/landmark-analysis-v31-tower.json",
+      "sourceBlob": "baef43448700509dd1ad161b24223cbbfbd6ded8",
+      "landmarkCount": 10,
+      "pairs": 40,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M14-Y:L1->P1",
+          "M14-Y:L1->P2",
+          "M14-Y:L2->P1",
+          "M14-Y:L2->P2"
+        ],
+        "routes": [
+          "M14-Y:spawn->P1",
+          "M14-Y:spawn->P2",
+          "M14-Y:P1->P2",
+          "M14-Y:P2->P1",
+          "M14-Y:P1->R",
+          "M14-Y:P2->R"
+        ],
+        "objectives": [
+          "M14-Y:P1",
+          "M14-Y:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M14-Z",
+      "stage": "ナンプラー遺跡",
+      "analysisFile": "research/landmark-analysis-v31-zones.json",
+      "sourceBlob": "660f2e75303426a883cdc244efaea1201b64c976",
+      "landmarkCount": 14,
+      "pairs": 0,
+      "projectedPairs": 28,
+      "oldIds": {
+        "attack": [
+          "M14-Z:L1->P1",
+          "M14-Z:L1->P2",
+          "M14-Z:L2->P1",
+          "M14-Z:L2->P2"
+        ],
+        "routes": [
+          "M14-Z:spawn->P1",
+          "M14-Z:spawn->P2",
+          "M14-Z:P1->P2",
+          "M14-Z:P2->P1",
+          "M14-Z:P1->R",
+          "M14-Z:P2->R"
+        ],
+        "objectives": [
+          "M14-Z:P1",
+          "M14-Z:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M15-C",
+      "stage": "マヒマヒリゾート＆スパ",
+      "analysisFile": "research/landmark-analysis-v31-clam.json",
+      "sourceBlob": "31ec27eba35c1ca64f49956df41067cae9e2babe",
+      "landmarkCount": 16,
+      "pairs": 48,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M15-C:L1->P1",
+          "M15-C:L1->P2",
+          "M15-C:L2->P1",
+          "M15-C:L2->P2"
+        ],
+        "routes": [
+          "M15-C:spawn->P1",
+          "M15-C:spawn->P2",
+          "M15-C:P1->P2",
+          "M15-C:P2->P1",
+          "M15-C:P1->R",
+          "M15-C:P2->R"
+        ],
+        "objectives": [
+          "M15-C:P1",
+          "M15-C:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M15-H",
+      "stage": "マヒマヒリゾート＆スパ",
+      "analysisFile": "research/landmark-analysis-v31-rainmaker.json",
+      "sourceBlob": "0c9507a01de7e991c32a2fedf3ffac8019b64bac",
+      "landmarkCount": 9,
+      "pairs": 24,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M15-H:L1->P1",
+          "M15-H:L1->P2",
+          "M15-H:L2->P1",
+          "M15-H:L2->P2"
+        ],
+        "routes": [
+          "M15-H:spawn->P1",
+          "M15-H:spawn->P2",
+          "M15-H:P1->P2",
+          "M15-H:P2->P1",
+          "M15-H:P1->R",
+          "M15-H:P2->R"
+        ],
+        "objectives": [
+          "M15-H:P1",
+          "M15-H:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M15-Y",
+      "stage": "マヒマヒリゾート＆スパ",
+      "analysisFile": "research/landmark-analysis-v31-tower.json",
+      "sourceBlob": "d04d740e26df8b577f5fd5b45846b69634502e4b",
+      "landmarkCount": 10,
+      "pairs": 40,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M15-Y:L1->P1",
+          "M15-Y:L1->P2",
+          "M15-Y:L2->P1",
+          "M15-Y:L2->P2"
+        ],
+        "routes": [
+          "M15-Y:spawn->P1",
+          "M15-Y:spawn->P2",
+          "M15-Y:P1->P2",
+          "M15-Y:P2->P1",
+          "M15-Y:P1->R",
+          "M15-Y:P2->R"
+        ],
+        "objectives": [
+          "M15-Y:P1",
+          "M15-Y:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M15-Z",
+      "stage": "マヒマヒリゾート＆スパ",
+      "analysisFile": "research/landmark-analysis-v31-zones.json",
+      "sourceBlob": "d1d5835d5673719d079937f0ebf45c9375c301b6",
+      "landmarkCount": 10,
+      "pairs": 0,
+      "projectedPairs": 10,
+      "oldIds": {
+        "attack": [
+          "M15-Z:L1->P1",
+          "M15-Z:L1->P2",
+          "M15-Z:L2->P1",
+          "M15-Z:L2->P2"
+        ],
+        "routes": [
+          "M15-Z:spawn->P1",
+          "M15-Z:spawn->P2",
+          "M15-Z:P1->P2",
+          "M15-Z:P2->P1",
+          "M15-Z:P1->R",
+          "M15-Z:P2->R"
+        ],
+        "objectives": [
+          "M15-Z:P1",
+          "M15-Z:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M16-C",
+      "stage": "ザトウマーケット",
+      "analysisFile": "research/landmark-analysis-v31-clam.json",
+      "sourceBlob": "8b495fa58f55c3b65e2012416a284401f0601c18",
+      "landmarkCount": 19,
+      "pairs": 60,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M16-C:L1->P1",
+          "M16-C:L1->P2",
+          "M16-C:L2->P1",
+          "M16-C:L2->P2"
+        ],
+        "routes": [
+          "M16-C:spawn->P1",
+          "M16-C:spawn->P2",
+          "M16-C:P1->P2",
+          "M16-C:P2->P1",
+          "M16-C:P1->R",
+          "M16-C:P2->R"
+        ],
+        "objectives": [
+          "M16-C:P1",
+          "M16-C:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M16-H",
+      "stage": "ザトウマーケット",
+      "analysisFile": "research/landmark-analysis-v31-rainmaker.json",
+      "sourceBlob": "53efa587c9d20ad54e57769171dce7e4d9ecf41b",
+      "landmarkCount": 9,
+      "pairs": 24,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M16-H:L1->P1",
+          "M16-H:L1->P2",
+          "M16-H:L2->P1",
+          "M16-H:L2->P2"
+        ],
+        "routes": [
+          "M16-H:spawn->P1",
+          "M16-H:spawn->P2",
+          "M16-H:P1->P2",
+          "M16-H:P2->P1",
+          "M16-H:P1->R",
+          "M16-H:P2->R"
+        ],
+        "objectives": [
+          "M16-H:P1",
+          "M16-H:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M16-Y",
+      "stage": "ザトウマーケット",
+      "analysisFile": "research/landmark-analysis-v31-tower.json",
+      "sourceBlob": "20f32e89e08e2e505653f3877c6bd16ca0ff2d8c",
+      "landmarkCount": 10,
+      "pairs": 40,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M16-Y:L1->P1",
+          "M16-Y:L1->P2",
+          "M16-Y:L2->P1",
+          "M16-Y:L2->P2"
+        ],
+        "routes": [
+          "M16-Y:spawn->P1",
+          "M16-Y:spawn->P2",
+          "M16-Y:P1->P2",
+          "M16-Y:P2->P1",
+          "M16-Y:P1->R",
+          "M16-Y:P2->R"
+        ],
+        "objectives": [
+          "M16-Y:P1",
+          "M16-Y:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M16-Z",
+      "stage": "ザトウマーケット",
+      "analysisFile": "research/landmark-analysis-v31-zones.json",
+      "sourceBlob": "6eae639cef34b66bed84b3b1cc14d50708ce7ef3",
+      "landmarkCount": 8,
+      "pairs": 0,
+      "projectedPairs": 8,
+      "oldIds": {
+        "attack": [
+          "M16-Z:L1->P1",
+          "M16-Z:L1->P2",
+          "M16-Z:L2->P1",
+          "M16-Z:L2->P2"
+        ],
+        "routes": [
+          "M16-Z:spawn->P1",
+          "M16-Z:spawn->P2",
+          "M16-Z:P1->P2",
+          "M16-Z:P2->P1",
+          "M16-Z:P1->R",
+          "M16-Z:P2->R"
+        ],
+        "objectives": [
+          "M16-Z:P1",
+          "M16-Z:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M17-C",
+      "stage": "チョウザメ造船",
+      "analysisFile": "research/landmark-analysis-v31-clam.json",
+      "sourceBlob": "64166f8b02e03cde775181937dad5539b5d1147b",
+      "landmarkCount": 20,
+      "pairs": 64,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M17-C:L1->P1",
+          "M17-C:L1->P2",
+          "M17-C:L2->P1",
+          "M17-C:L2->P2"
+        ],
+        "routes": [
+          "M17-C:spawn->P1",
+          "M17-C:spawn->P2",
+          "M17-C:P1->P2",
+          "M17-C:P2->P1",
+          "M17-C:P1->R",
+          "M17-C:P2->R"
+        ],
+        "objectives": [
+          "M17-C:P1",
+          "M17-C:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M17-H",
+      "stage": "チョウザメ造船",
+      "analysisFile": "research/landmark-analysis-v31-rainmaker.json",
+      "sourceBlob": "031d20251fc64b9e240f7277dab33cd45694109f",
+      "landmarkCount": 9,
+      "pairs": 24,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M17-H:L1->P1",
+          "M17-H:L1->P2",
+          "M17-H:L2->P1",
+          "M17-H:L2->P2"
+        ],
+        "routes": [
+          "M17-H:spawn->P1",
+          "M17-H:spawn->P2",
+          "M17-H:P1->P2",
+          "M17-H:P2->P1",
+          "M17-H:P1->R",
+          "M17-H:P2->R"
+        ],
+        "objectives": [
+          "M17-H:P1",
+          "M17-H:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M17-Y",
+      "stage": "チョウザメ造船",
+      "analysisFile": "research/landmark-analysis-v31-tower.json",
+      "sourceBlob": "09406495dd81bcbd8c6bbcf83c9e37d7664c5655",
+      "landmarkCount": 8,
+      "pairs": 24,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M17-Y:L1->P1",
+          "M17-Y:L1->P2",
+          "M17-Y:L2->P1",
+          "M17-Y:L2->P2"
+        ],
+        "routes": [
+          "M17-Y:spawn->P1",
+          "M17-Y:spawn->P2",
+          "M17-Y:P1->P2",
+          "M17-Y:P2->P1",
+          "M17-Y:P1->R",
+          "M17-Y:P2->R"
+        ],
+        "objectives": [
+          "M17-Y:P1",
+          "M17-Y:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M17-Z",
+      "stage": "チョウザメ造船",
+      "analysisFile": "research/landmark-analysis-v31-zones.json",
+      "sourceBlob": "d8edf7fdca8105b54db2a6f1471970b3a13d48f4",
+      "landmarkCount": 4,
+      "pairs": 0,
+      "projectedPairs": 4,
+      "oldIds": {
+        "attack": [
+          "M17-Z:L1->P1",
+          "M17-Z:L1->P2",
+          "M17-Z:L2->P1",
+          "M17-Z:L2->P2"
+        ],
+        "routes": [
+          "M17-Z:spawn->P1",
+          "M17-Z:spawn->P2",
+          "M17-Z:P1->P2",
+          "M17-Z:P2->P1",
+          "M17-Z:P1->R",
+          "M17-Z:P2->R"
+        ],
+        "objectives": [
+          "M17-Z:P1",
+          "M17-Z:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M18-C",
+      "stage": "マンタマリア号",
+      "analysisFile": "research/landmark-analysis-v31-clam.json",
+      "sourceBlob": "fd8dff0697e3f48a75b5fc4c76d65207d45dce06",
+      "landmarkCount": 18,
+      "pairs": 56,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M18-C:L1->P1",
+          "M18-C:L1->P2",
+          "M18-C:L2->P1",
+          "M18-C:L2->P2"
+        ],
+        "routes": [
+          "M18-C:spawn->P1",
+          "M18-C:spawn->P2",
+          "M18-C:P1->P2",
+          "M18-C:P2->P1",
+          "M18-C:P1->R",
+          "M18-C:P2->R"
+        ],
+        "objectives": [
+          "M18-C:P1",
+          "M18-C:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M18-H",
+      "stage": "マンタマリア号",
+      "analysisFile": "research/landmark-analysis-v31-rainmaker.json",
+      "sourceBlob": "bcb0058fb0888ed9f307f419917fbc348e0c2d92",
+      "landmarkCount": 9,
+      "pairs": 24,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M18-H:L1->P1",
+          "M18-H:L1->P2",
+          "M18-H:L2->P1",
+          "M18-H:L2->P2"
+        ],
+        "routes": [
+          "M18-H:spawn->P1",
+          "M18-H:spawn->P2",
+          "M18-H:P1->P2",
+          "M18-H:P2->P1",
+          "M18-H:P1->R",
+          "M18-H:P2->R"
+        ],
+        "objectives": [
+          "M18-H:P1",
+          "M18-H:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M18-Y",
+      "stage": "マンタマリア号",
+      "analysisFile": "research/landmark-analysis-v31-tower.json",
+      "sourceBlob": "60d72e7a17839ec21e44935678f84ca912f6023c",
+      "landmarkCount": 10,
+      "pairs": 40,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M18-Y:L1->P1",
+          "M18-Y:L1->P2",
+          "M18-Y:L2->P1",
+          "M18-Y:L2->P2"
+        ],
+        "routes": [
+          "M18-Y:spawn->P1",
+          "M18-Y:spawn->P2",
+          "M18-Y:P1->P2",
+          "M18-Y:P2->P1",
+          "M18-Y:P1->R",
+          "M18-Y:P2->R"
+        ],
+        "objectives": [
+          "M18-Y:P1",
+          "M18-Y:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M18-Z",
+      "stage": "マンタマリア号",
+      "analysisFile": "research/landmark-analysis-v31-zones.json",
+      "sourceBlob": "b830b1535708114525c0c6a2828c3c0cb70e2428",
+      "landmarkCount": 6,
+      "pairs": 0,
+      "projectedPairs": 12,
+      "oldIds": {
+        "attack": [
+          "M18-Z:L1->P1",
+          "M18-Z:L1->P2",
+          "M18-Z:L2->P1",
+          "M18-Z:L2->P2"
+        ],
+        "routes": [
+          "M18-Z:spawn->P1",
+          "M18-Z:spawn->P2",
+          "M18-Z:P1->P2",
+          "M18-Z:P2->P1",
+          "M18-Z:P1->R",
+          "M18-Z:P2->R"
+        ],
+        "objectives": [
+          "M18-Z:P1",
+          "M18-Z:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M19-C",
+      "stage": "カジキ空港",
+      "analysisFile": "research/landmark-analysis-v31-clam.json",
+      "sourceBlob": "b6f65b4bb0bb8b508a18c3493b2a925ca26a8441",
+      "landmarkCount": 18,
+      "pairs": 56,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M19-C:L1->P1",
+          "M19-C:L1->P2",
+          "M19-C:L2->P1",
+          "M19-C:L2->P2"
+        ],
+        "routes": [
+          "M19-C:spawn->P1",
+          "M19-C:spawn->P2",
+          "M19-C:P1->P2",
+          "M19-C:P2->P1",
+          "M19-C:P1->R",
+          "M19-C:P2->R"
+        ],
+        "objectives": [
+          "M19-C:P1",
+          "M19-C:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M19-H",
+      "stage": "カジキ空港",
+      "analysisFile": "research/landmark-analysis-v31-rainmaker.json",
+      "sourceBlob": "4b0d95f5ae48135233fb2317b5b4401e11a007ce",
+      "landmarkCount": 7,
+      "pairs": 14,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M19-H:L1->P1",
+          "M19-H:L1->P2",
+          "M19-H:L2->P1",
+          "M19-H:L2->P2"
+        ],
+        "routes": [
+          "M19-H:spawn->P1",
+          "M19-H:spawn->P2",
+          "M19-H:P1->P2",
+          "M19-H:P2->P1",
+          "M19-H:P1->R",
+          "M19-H:P2->R"
+        ],
+        "objectives": [
+          "M19-H:P1",
+          "M19-H:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M19-Y",
+      "stage": "カジキ空港",
+      "analysisFile": "research/landmark-analysis-v31-tower.json",
+      "sourceBlob": "c00979c70553b1ff354b4ce86e2defd9dd785767",
+      "landmarkCount": 10,
+      "pairs": 40,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M19-Y:L1->P1",
+          "M19-Y:L1->P2",
+          "M19-Y:L2->P1",
+          "M19-Y:L2->P2"
+        ],
+        "routes": [
+          "M19-Y:spawn->P1",
+          "M19-Y:spawn->P2",
+          "M19-Y:P1->P2",
+          "M19-Y:P2->P1",
+          "M19-Y:P1->R",
+          "M19-Y:P2->R"
+        ],
+        "objectives": [
+          "M19-Y:P1",
+          "M19-Y:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M19-Z",
+      "stage": "カジキ空港",
+      "analysisFile": "research/landmark-analysis-v31-zones.json",
+      "sourceBlob": "dd69dfa0b976affe9047a4246857e77ac0356081",
+      "landmarkCount": 10,
+      "pairs": 0,
+      "projectedPairs": 10,
+      "oldIds": {
+        "attack": [
+          "M19-Z:L1->P1",
+          "M19-Z:L1->P2",
+          "M19-Z:L2->P1",
+          "M19-Z:L2->P2"
+        ],
+        "routes": [
+          "M19-Z:spawn->P1",
+          "M19-Z:spawn->P2",
+          "M19-Z:P1->P2",
+          "M19-Z:P2->P1",
+          "M19-Z:P1->R",
+          "M19-Z:P2->R"
+        ],
+        "objectives": [
+          "M19-Z:P1",
+          "M19-Z:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M20-C",
+      "stage": "ネギトロ炭鉱",
+      "analysisFile": "research/landmark-analysis-v31-clam.json",
+      "sourceBlob": "911cf85fe41a76950de70d01b9ed4749dbbc0d0d",
+      "landmarkCount": 18,
+      "pairs": 56,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M20-C:L1->P1",
+          "M20-C:L1->P2",
+          "M20-C:L2->P1",
+          "M20-C:L2->P2"
+        ],
+        "routes": [
+          "M20-C:spawn->P1",
+          "M20-C:spawn->P2",
+          "M20-C:P1->P2",
+          "M20-C:P2->P1",
+          "M20-C:P1->R",
+          "M20-C:P2->R"
+        ],
+        "objectives": [
+          "M20-C:P1",
+          "M20-C:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M20-H",
+      "stage": "ネギトロ炭鉱",
+      "analysisFile": "research/landmark-analysis-v31-rainmaker.json",
+      "sourceBlob": "1b45441c4752e048775e33a2ed8990b74d730924",
+      "landmarkCount": 9,
+      "pairs": 24,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M20-H:L1->P1",
+          "M20-H:L1->P2",
+          "M20-H:L2->P1",
+          "M20-H:L2->P2"
+        ],
+        "routes": [
+          "M20-H:spawn->P1",
+          "M20-H:spawn->P2",
+          "M20-H:P1->P2",
+          "M20-H:P2->P1",
+          "M20-H:P1->R",
+          "M20-H:P2->R"
+        ],
+        "objectives": [
+          "M20-H:P1",
+          "M20-H:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M20-Y",
+      "stage": "ネギトロ炭鉱",
+      "analysisFile": "research/landmark-analysis-v31-tower.json",
+      "sourceBlob": "8f58f6f4cd0b1a3a888b201a800988aca678776e",
+      "landmarkCount": 8,
+      "pairs": 24,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M20-Y:L1->P1",
+          "M20-Y:L1->P2",
+          "M20-Y:L2->P1",
+          "M20-Y:L2->P2"
+        ],
+        "routes": [
+          "M20-Y:spawn->P1",
+          "M20-Y:spawn->P2",
+          "M20-Y:P1->P2",
+          "M20-Y:P2->P1",
+          "M20-Y:P1->R",
+          "M20-Y:P2->R"
+        ],
+        "objectives": [
+          "M20-Y:P1",
+          "M20-Y:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M20-Z",
+      "stage": "ネギトロ炭鉱",
+      "analysisFile": "research/landmark-analysis-v31-zones.json",
+      "sourceBlob": "d115dbf761d670231191728983d90aff569156d6",
+      "landmarkCount": 14,
+      "pairs": 0,
+      "projectedPairs": 14,
+      "oldIds": {
+        "attack": [
+          "M20-Z:L1->P1",
+          "M20-Z:L1->P2",
+          "M20-Z:L2->P1",
+          "M20-Z:L2->P2"
+        ],
+        "routes": [
+          "M20-Z:spawn->P1",
+          "M20-Z:spawn->P2",
+          "M20-Z:P1->P2",
+          "M20-Z:P2->P1",
+          "M20-Z:P1->R",
+          "M20-Z:P2->R"
+        ],
+        "objectives": [
+          "M20-Z:P1",
+          "M20-Z:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M21-C",
+      "stage": "タラポートショッピングパーク",
+      "analysisFile": "research/landmark-analysis-v31-clam.json",
+      "sourceBlob": "080c5f8c8f975e420608fe09e40d9bcdb2c04e4d",
+      "landmarkCount": 20,
+      "pairs": 64,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M21-C:L1->P1",
+          "M21-C:L1->P2",
+          "M21-C:L2->P1",
+          "M21-C:L2->P2"
+        ],
+        "routes": [
+          "M21-C:spawn->P1",
+          "M21-C:spawn->P2",
+          "M21-C:P1->P2",
+          "M21-C:P2->P1",
+          "M21-C:P1->R",
+          "M21-C:P2->R"
+        ],
+        "objectives": [
+          "M21-C:P1",
+          "M21-C:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M21-H",
+      "stage": "タラポートショッピングパーク",
+      "analysisFile": "research/landmark-analysis-v31-rainmaker.json",
+      "sourceBlob": "3241005d304446615609676df5d1d57457cf7f9b",
+      "landmarkCount": 7,
+      "pairs": 14,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M21-H:L1->P1",
+          "M21-H:L1->P2",
+          "M21-H:L2->P1",
+          "M21-H:L2->P2"
+        ],
+        "routes": [
+          "M21-H:spawn->P1",
+          "M21-H:spawn->P2",
+          "M21-H:P1->P2",
+          "M21-H:P2->P1",
+          "M21-H:P1->R",
+          "M21-H:P2->R"
+        ],
+        "objectives": [
+          "M21-H:P1",
+          "M21-H:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M21-Y",
+      "stage": "タラポートショッピングパーク",
+      "analysisFile": "research/landmark-analysis-v31-tower.json",
+      "sourceBlob": "397934b6d7e667ce8fdcdc286c92ee7970b7d348",
+      "landmarkCount": 10,
+      "pairs": 40,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M21-Y:L1->P1",
+          "M21-Y:L1->P2",
+          "M21-Y:L2->P1",
+          "M21-Y:L2->P2"
+        ],
+        "routes": [
+          "M21-Y:spawn->P1",
+          "M21-Y:spawn->P2",
+          "M21-Y:P1->P2",
+          "M21-Y:P2->P1",
+          "M21-Y:P1->R",
+          "M21-Y:P2->R"
+        ],
+        "objectives": [
+          "M21-Y:P1",
+          "M21-Y:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M21-Z",
+      "stage": "タラポートショッピングパーク",
+      "analysisFile": "research/landmark-analysis-v31-zones.json",
+      "sourceBlob": "bd3ea2ea5e643f74b323f55db967d396f2c0a204",
+      "landmarkCount": 2,
+      "pairs": 0,
+      "projectedPairs": 2,
+      "oldIds": {
+        "attack": [
+          "M21-Z:L1->P1",
+          "M21-Z:L1->P2",
+          "M21-Z:L2->P1",
+          "M21-Z:L2->P2"
+        ],
+        "routes": [
+          "M21-Z:spawn->P1",
+          "M21-Z:spawn->P2",
+          "M21-Z:P1->P2",
+          "M21-Z:P2->P1",
+          "M21-Z:P1->R",
+          "M21-Z:P2->R"
+        ],
+        "objectives": [
+          "M21-Z:P1",
+          "M21-Z:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M22-C",
+      "stage": "タカアシ経済特区",
+      "analysisFile": "research/landmark-analysis-v31-clam.json",
+      "sourceBlob": "3bcac80a0c0cf550874e2fa3b431ebfe9a776da0",
+      "landmarkCount": 16,
+      "pairs": 48,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M22-C:L1->P1",
+          "M22-C:L1->P2",
+          "M22-C:L2->P1",
+          "M22-C:L2->P2"
+        ],
+        "routes": [
+          "M22-C:spawn->P1",
+          "M22-C:spawn->P2",
+          "M22-C:P1->P2",
+          "M22-C:P2->P1",
+          "M22-C:P1->R",
+          "M22-C:P2->R"
+        ],
+        "objectives": [
+          "M22-C:P1",
+          "M22-C:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M22-H",
+      "stage": "タカアシ経済特区",
+      "analysisFile": "research/landmark-analysis-v31-rainmaker.json",
+      "sourceBlob": "e98b59ee16c02687d5caea9f0adde4aa690e7571",
+      "landmarkCount": 9,
+      "pairs": 24,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M22-H:L1->P1",
+          "M22-H:L1->P2",
+          "M22-H:L2->P1",
+          "M22-H:L2->P2"
+        ],
+        "routes": [
+          "M22-H:spawn->P1",
+          "M22-H:spawn->P2",
+          "M22-H:P1->P2",
+          "M22-H:P2->P1",
+          "M22-H:P1->R",
+          "M22-H:P2->R"
+        ],
+        "objectives": [
+          "M22-H:P1",
+          "M22-H:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M22-Y",
+      "stage": "タカアシ経済特区",
+      "analysisFile": "research/landmark-analysis-v31-tower.json",
+      "sourceBlob": "39f4c62b405f1d18e913aebb2325595b3645c6bc",
+      "landmarkCount": 10,
+      "pairs": 40,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M22-Y:L1->P1",
+          "M22-Y:L1->P2",
+          "M22-Y:L2->P1",
+          "M22-Y:L2->P2"
+        ],
+        "routes": [
+          "M22-Y:spawn->P1",
+          "M22-Y:spawn->P2",
+          "M22-Y:P1->P2",
+          "M22-Y:P2->P1",
+          "M22-Y:P1->R",
+          "M22-Y:P2->R"
+        ],
+        "objectives": [
+          "M22-Y:P1",
+          "M22-Y:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M22-Z",
+      "stage": "タカアシ経済特区",
+      "analysisFile": "research/landmark-analysis-v31-zones.json",
+      "sourceBlob": "1127022bf1e8fdb730e351606fe0ad051d1e776f",
+      "landmarkCount": 10,
+      "pairs": 0,
+      "projectedPairs": 10,
+      "oldIds": {
+        "attack": [
+          "M22-Z:L1->P1",
+          "M22-Z:L1->P2",
+          "M22-Z:L2->P1",
+          "M22-Z:L2->P2"
+        ],
+        "routes": [
+          "M22-Z:spawn->P1",
+          "M22-Z:spawn->P2",
+          "M22-Z:P1->P2",
+          "M22-Z:P2->P1",
+          "M22-Z:P1->R",
+          "M22-Z:P2->R"
+        ],
+        "objectives": [
+          "M22-Z:P1",
+          "M22-Z:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M23-C",
+      "stage": "オヒョウ海運",
+      "analysisFile": "research/landmark-analysis-v31-clam.json",
+      "sourceBlob": "4d7b67e3bdeb60e8d62c962acbff069f1a94a96a",
+      "landmarkCount": 28,
+      "pairs": 96,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M23-C:L1->P1",
+          "M23-C:L1->P2",
+          "M23-C:L2->P1",
+          "M23-C:L2->P2"
+        ],
+        "routes": [
+          "M23-C:spawn->P1",
+          "M23-C:spawn->P2",
+          "M23-C:P1->P2",
+          "M23-C:P2->P1",
+          "M23-C:P1->R",
+          "M23-C:P2->R"
+        ],
+        "objectives": [
+          "M23-C:P1",
+          "M23-C:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M23-H",
+      "stage": "オヒョウ海運",
+      "analysisFile": "research/landmark-analysis-v31-rainmaker.json",
+      "sourceBlob": "94f9c088f2e96a9e6c020c1b2cee1d7e79c7e672",
+      "landmarkCount": 9,
+      "pairs": 24,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M23-H:L1->P1",
+          "M23-H:L1->P2",
+          "M23-H:L2->P1",
+          "M23-H:L2->P2"
+        ],
+        "routes": [
+          "M23-H:spawn->P1",
+          "M23-H:spawn->P2",
+          "M23-H:P1->P2",
+          "M23-H:P2->P1",
+          "M23-H:P1->R",
+          "M23-H:P2->R"
+        ],
+        "objectives": [
+          "M23-H:P1",
+          "M23-H:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M23-Y",
+      "stage": "オヒョウ海運",
+      "analysisFile": "research/landmark-analysis-v31-tower.json",
+      "sourceBlob": "bd706ed34c7e6653aaadc42a9dc454968e23ab30",
+      "landmarkCount": 8,
+      "pairs": 24,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M23-Y:L1->P1",
+          "M23-Y:L1->P2",
+          "M23-Y:L2->P1",
+          "M23-Y:L2->P2"
+        ],
+        "routes": [
+          "M23-Y:spawn->P1",
+          "M23-Y:spawn->P2",
+          "M23-Y:P1->P2",
+          "M23-Y:P2->P1",
+          "M23-Y:P1->R",
+          "M23-Y:P2->R"
+        ],
+        "objectives": [
+          "M23-Y:P1",
+          "M23-Y:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M23-Z",
+      "stage": "オヒョウ海運",
+      "analysisFile": "research/landmark-analysis-v31-zones.json",
+      "sourceBlob": "4eeda486e90ec8128abe593e3a61cd558b667120",
+      "landmarkCount": 16,
+      "pairs": 0,
+      "projectedPairs": 16,
+      "oldIds": {
+        "attack": [
+          "M23-Z:L1->P1",
+          "M23-Z:L1->P2",
+          "M23-Z:L2->P1",
+          "M23-Z:L2->P2"
+        ],
+        "routes": [
+          "M23-Z:spawn->P1",
+          "M23-Z:spawn->P2",
+          "M23-Z:P1->P2",
+          "M23-Z:P2->P1",
+          "M23-Z:P1->R",
+          "M23-Z:P2->R"
+        ],
+        "objectives": [
+          "M23-Z:P1",
+          "M23-Z:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M24-C",
+      "stage": "海女美術大学",
+      "analysisFile": "research/landmark-analysis-v31-clam.json",
+      "sourceBlob": "f4f113b5408d074e0d4da8b774b8b82321921529",
+      "landmarkCount": 24,
+      "pairs": 80,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M24-C:L1->P1",
+          "M24-C:L1->P2",
+          "M24-C:L2->P1",
+          "M24-C:L2->P2"
+        ],
+        "routes": [
+          "M24-C:spawn->P1",
+          "M24-C:spawn->P2",
+          "M24-C:P1->P2",
+          "M24-C:P2->P1",
+          "M24-C:P1->R",
+          "M24-C:P2->R"
+        ],
+        "objectives": [
+          "M24-C:P1",
+          "M24-C:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M24-H",
+      "stage": "海女美術大学",
+      "analysisFile": "research/landmark-analysis-v31-rainmaker.json",
+      "sourceBlob": "ed325ab53cca805f43f2eed30ffe7dc303dd1c08",
+      "landmarkCount": 7,
+      "pairs": 14,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M24-H:L1->P1",
+          "M24-H:L1->P2",
+          "M24-H:L2->P1",
+          "M24-H:L2->P2"
+        ],
+        "routes": [
+          "M24-H:spawn->P1",
+          "M24-H:spawn->P2",
+          "M24-H:P1->P2",
+          "M24-H:P2->P1",
+          "M24-H:P1->R",
+          "M24-H:P2->R"
+        ],
+        "objectives": [
+          "M24-H:P1",
+          "M24-H:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M24-Y",
+      "stage": "海女美術大学",
+      "analysisFile": "research/landmark-analysis-v31-tower.json",
+      "sourceBlob": "fb1137147da03723f66ae0b59f1e03aebc413357",
+      "landmarkCount": 10,
+      "pairs": 40,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M24-Y:L1->P1",
+          "M24-Y:L1->P2",
+          "M24-Y:L2->P1",
+          "M24-Y:L2->P2"
+        ],
+        "routes": [
+          "M24-Y:spawn->P1",
+          "M24-Y:spawn->P2",
+          "M24-Y:P1->P2",
+          "M24-Y:P2->P1",
+          "M24-Y:P1->R",
+          "M24-Y:P2->R"
+        ],
+        "objectives": [
+          "M24-Y:P1",
+          "M24-Y:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M24-Z",
+      "stage": "海女美術大学",
+      "analysisFile": "research/landmark-analysis-v31-zones.json",
+      "sourceBlob": "e269303ed2c145e6067d49445e28b22d1fad8d3b",
+      "landmarkCount": 6,
+      "pairs": 0,
+      "projectedPairs": 6,
+      "oldIds": {
+        "attack": [
+          "M24-Z:L1->P1",
+          "M24-Z:L1->P2",
+          "M24-Z:L2->P1",
+          "M24-Z:L2->P2"
+        ],
+        "routes": [
+          "M24-Z:spawn->P1",
+          "M24-Z:spawn->P2",
+          "M24-Z:P1->P2",
+          "M24-Z:P2->P1",
+          "M24-Z:P1->R",
+          "M24-Z:P2->R"
+        ],
+        "objectives": [
+          "M24-Z:P1",
+          "M24-Z:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M25-C",
+      "stage": "コンブトラック",
+      "analysisFile": "research/landmark-analysis-v31-clam.json",
+      "sourceBlob": "c67661267805c25de1acb2c4744659acd6900a56",
+      "landmarkCount": 17,
+      "pairs": 52,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M25-C:L1->P1",
+          "M25-C:L1->P2",
+          "M25-C:L2->P1",
+          "M25-C:L2->P2"
+        ],
+        "routes": [
+          "M25-C:spawn->P1",
+          "M25-C:spawn->P2",
+          "M25-C:P1->P2",
+          "M25-C:P2->P1",
+          "M25-C:P1->R",
+          "M25-C:P2->R"
+        ],
+        "objectives": [
+          "M25-C:P1",
+          "M25-C:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M25-H",
+      "stage": "コンブトラック",
+      "analysisFile": "research/landmark-analysis-v31-rainmaker.json",
+      "sourceBlob": "55dd7330f50b09e0ce995b6812e808db5938965b",
+      "landmarkCount": 9,
+      "pairs": 24,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M25-H:L1->P1",
+          "M25-H:L1->P2",
+          "M25-H:L2->P1",
+          "M25-H:L2->P2"
+        ],
+        "routes": [
+          "M25-H:spawn->P1",
+          "M25-H:spawn->P2",
+          "M25-H:P1->P2",
+          "M25-H:P2->P1",
+          "M25-H:P1->R",
+          "M25-H:P2->R"
+        ],
+        "objectives": [
+          "M25-H:P1",
+          "M25-H:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M25-Y",
+      "stage": "コンブトラック",
+      "analysisFile": "research/landmark-analysis-v31-tower.json",
+      "sourceBlob": "af39164d3e226b245d3c3f0e67f821a46b47d50e",
+      "landmarkCount": 10,
+      "pairs": 40,
+      "projectedPairs": 0,
+      "oldIds": {
+        "attack": [
+          "M25-Y:L1->P1",
+          "M25-Y:L1->P2",
+          "M25-Y:L2->P1",
+          "M25-Y:L2->P2"
+        ],
+        "routes": [
+          "M25-Y:spawn->P1",
+          "M25-Y:spawn->P2",
+          "M25-Y:P1->P2",
+          "M25-Y:P2->P1",
+          "M25-Y:P1->R",
+          "M25-Y:P2->R"
+        ],
+        "objectives": [
+          "M25-Y:P1",
+          "M25-Y:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    },
+    {
+      "layout": "M25-Z",
+      "stage": "コンブトラック",
+      "analysisFile": "research/landmark-analysis-v31-zones.json",
+      "sourceBlob": "063af020aca726371d09ad7cbae9741add917f12",
+      "landmarkCount": 6,
+      "pairs": 0,
+      "projectedPairs": 6,
+      "oldIds": {
+        "attack": [
+          "M25-Z:L1->P1",
+          "M25-Z:L1->P2",
+          "M25-Z:L2->P1",
+          "M25-Z:L2->P2"
+        ],
+        "routes": [
+          "M25-Z:spawn->P1",
+          "M25-Z:spawn->P2",
+          "M25-Z:P1->P2",
+          "M25-Z:P2->P1",
+          "M25-Z:P1->R",
+          "M25-Z:P2->R"
+        ],
+        "objectives": [
+          "M25-Z:P1",
+          "M25-Z:P2"
+        ]
+      },
+      "oldAnchorRegistration": "UNVERIFIED",
+      "physical": "NOT_VERIFIED"
+    }
+  ]
+}
