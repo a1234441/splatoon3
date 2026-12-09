@@ -1,0 +1,95 @@
+{
+  "note": "18 synthetic condition tests executed in JavaScript; not gameplay or geometry measurements",
+  "results": [
+    {
+      "name": "safe_kill",
+      "expected": "CANDIDATE_IN_MODEL",
+      "actual": "CANDIDATE_IN_MODEL"
+    },
+    {
+      "name": "incoming_second_enemy",
+      "expected": "NEED_OBSERVATION_OR_ALTERNATIVE",
+      "actual": "NEED_OBSERVATION_OR_ALTERNATIVE"
+    },
+    {
+      "name": "already_fired_bullet",
+      "expected": "NEED_OBSERVATION_OR_ALTERNATIVE",
+      "actual": "NEED_OBSERVATION_OR_ALTERNATIVE"
+    },
+    {
+      "name": "one_blast_plus_body_not_enough",
+      "expected": "REJECT_FOR_STATED_PURPOSE",
+      "actual": "REJECT_FOR_STATED_PURPOSE"
+    },
+    {
+      "name": "golden_mesh_no_blast",
+      "expected": "CANDIDATE_IN_MODEL",
+      "actual": "CANDIDATE_IN_MODEL"
+    },
+    {
+      "name": "SC_low_direct_plus_swirl",
+      "expected": "REJECT_FOR_STATED_PURPOSE",
+      "actual": "REJECT_FOR_STATED_PURPOSE"
+    },
+    {
+      "name": "SC_uncertain_direct_plus_swirl",
+      "expected": "NEED_OBSERVATION_OR_ALTERNATIVE",
+      "actual": "NEED_OBSERVATION_OR_ALTERNATIVE"
+    },
+    {
+      "name": "sensor_ink_cost",
+      "expected": "REJECT_FOR_STATED_PURPOSE",
+      "actual": "REJECT_FOR_STATED_PURPOSE"
+    },
+    {
+      "name": "unknown_rear_enemy",
+      "expected": "NEED_OBSERVATION_OR_ALTERNATIVE",
+      "actual": "NEED_OBSERVATION_OR_ALTERNATIVE"
+    },
+    {
+      "name": "unknown_exit_time",
+      "expected": "NEED_OBSERVATION_OR_ALTERNATIVE",
+      "actual": "NEED_OBSERVATION_OR_ALTERNATIVE"
+    },
+    {
+      "name": "overlap_equal",
+      "expected": "NEED_OBSERVATION_OR_ALTERNATIVE",
+      "actual": "NEED_OBSERVATION_OR_ALTERNATIVE"
+    },
+    {
+      "name": "emergency_stop",
+      "expected": "EMERGENCY_TRADE_CANDIDATE",
+      "actual": "EMERGENCY_TRADE_CANDIDATE"
+    },
+    {
+      "name": "emergency_too_late",
+      "expected": "REJECT_FOR_STATED_PURPOSE",
+      "actual": "REJECT_FOR_STATED_PURPOSE"
+    },
+    {
+      "name": "hit_not_stop",
+      "expected": "NEED_OBSERVATION_OR_ALTERNATIVE",
+      "actual": "NEED_OBSERVATION_OR_ALTERNATIVE"
+    },
+    {
+      "name": "blocked_route",
+      "expected": "REJECT_FOR_STATED_PURPOSE",
+      "actual": "REJECT_FOR_STATED_PURPOSE"
+    },
+    {
+      "name": "no_threat_but_unknown_ink",
+      "expected": "NEED_OBSERVATION_OR_ALTERNATIVE",
+      "actual": "NEED_OBSERVATION_OR_ALTERNATIVE"
+    },
+    {
+      "name": "no_threat_with_complete_observation",
+      "expected": "CANDIDATE_IN_MODEL",
+      "actual": "CANDIDATE_IN_MODEL"
+    },
+    {
+      "name": "objective_deadline_overlap",
+      "expected": "NEED_OBSERVATION_OR_ALTERNATIVE",
+      "actual": "NEED_OBSERVATION_OR_ALTERNATIVE"
+    }
+  ]
+}
