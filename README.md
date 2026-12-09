@@ -5,7 +5,18 @@
 ## 使用ブキ（現行）
 エクスプロッシャー無印（暫定）・スクリュースロッシャーネオの2ブキ。キャンピングシェルターは敵/味方対策のみ。[詳細と履歴の扱い](knowledge/weapon-scope.md)。
 
-## 地形・攻防時間統合 v13（最新）
+## ゲーム座標・部分遮蔽物検証 v14（最新）
+- [新しい公開座標資料・計算・限界](research/sendou-world-progress-v14.md) / [100地形・22別状態・200カードID索引](research/sendou-index-v14.json)
+- [アサリ371点（前半）](research/sendou-clam-v14-a.json) / [後半](research/sendou-clam-v14-b.json)
+- [ヤグラ50経路（前半）](research/sendou-tower-v14-a.json) / [後半](research/sendou-tower-v14-b.json)
+- [ホコ84関門（前半）](research/sendou-rainmaker-v14-a.json) / [後半](research/sendou-rainmaker-v14-b.json)
+- [エリアと遮蔽物（前半）](research/sendou-zones-v14-a.json) / [後半](research/sendou-zones-v14-b.json)
+- [可動状態12](research/sendou-states-v14-a.json) / [10](research/sendou-states-v14-b.json)
+- [部分遮蔽物検査コード](tools/partial_bunker_screen_v14.js) / [18テスト](research/partial-bunker-tests-v14.json) / [実座標ベース仮想線分前半](research/partial-bunker-screen-v14-a.json)・[後半](research/partial-bunker-screen-v14-b.json)
+
+Sendou.inkの公開データ基本100/100＋22別状態を取得、アサリ座標25/25・371点、ヤグラ50経路1,004経路点・142関門、ホコ84関門、エリア30画面ポリゴン。地形名照合100/100、旧ヤグラ関門図面22一致・3差。アサリ座標点間2,112組×3仮定高さの部分bunker交差検査（78組で1以上の交差、56組で全3高さ交差）。実機射線・歩行・世界地形の衝突メッシュとは異なる。元の実効射線0/400・経路0/600・目的地点0/200・映像E3=0。旧アンカーの座標同一性未確認。新公開座標の数値を旧目視推定より優先候補とする。
+
+## 地形・攻防時間統合 v13（保持）
 - [進捗と適用条件](research/objective-tactics-progress-v13.md)
 - [全100地形・117状態の目的地点データ](research/objective-geometry-v13.json) / [200攻略カードへの統合](knowledge/maps/objective-tactics-v13.json)
 - [ヤグラ25地形の関門照合](research/tower-count-audit-v13.json)
