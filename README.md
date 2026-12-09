@@ -5,7 +5,12 @@
 ## 使用ブキ（現行）
 エクスプロッシャー無印（暫定）・スクリュースロッシャーネオの2ブキ。キャンピングシェルターは敵/味方対策のみ。[詳細と履歴の扱い](knowledge/weapon-scope.md)。
 
-## 敵行動誘導・攻撃対象 v35（最新補遺）
+## 部分観測・索敵・奇襲対策 v36（最新補遺）
+- [研究報告](research/partial-observation-v36.md)・[幾何集計](research/partial-observation-geometry-v36.json)・[センサー条件](research/sensor-decision-v36.json)・[再現コード](tools/partial_observation_v36.js)
+
+20カード、未知敵1〜3人の242912仮定条件。退避経路全体で敵の拡大攻撃円を比較。センサー予算・情報時間1080条件。実機・映像検証ではない。
+
+## 敵行動誘導・攻撃対象 v35（履歴）
 - [研究報告](research/enemy-induction-v35.md)・[経路条件](research/induction-route-v35.json)・[ダメージ条件](research/induction-damage-v35.json)・[再現コード](tools/enemy_induction_v35.js)
 
 ホコ複数関門候補34側の1836仮定条件で最早到着の遅延を比較。直接ダメージ810条件。閉鎖・速度・経路・飛行時間は仮定であり実機検証ではない。

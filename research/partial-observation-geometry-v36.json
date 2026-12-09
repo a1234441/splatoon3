@@ -1,0 +1,415 @@
+{
+  "sourceBlobs": [
+    "9efd3b3347fbddac618223296be38766eaf29851",
+    "4a5128c091108412e961f7fdb79fbf3dd330089c"
+  ],
+  "scope": "Hypothetical expanding disks; aggregates only, not observations.",
+  "stats": {
+    "total": {
+      "n": 242912,
+      "exitNow": 50962,
+      "one": 14894,
+      "two": 2580,
+      "three": 568,
+      "stationaryOne": 40172,
+      "stationaryTwo": 10080,
+      "stationaryOnlyOne": 25278,
+      "stationaryOnlyTwo": 7500
+    },
+    "byUnknown": {
+      "1": {
+        "n": 5088,
+        "exitNow": 2398,
+        "one": 1358,
+        "two": 590,
+        "three": 244,
+        "stationaryOne": 2150,
+        "stationaryTwo": 1082,
+        "stationaryOnlyOne": 792,
+        "stationaryOnlyTwo": 492
+      },
+      "2": {
+        "n": 39328,
+        "exitNow": 11130,
+        "one": 4108,
+        "two": 912,
+        "three": 202,
+        "stationaryOne": 9294,
+        "stationaryTwo": 2960,
+        "stationaryOnlyOne": 5186,
+        "stationaryOnlyTwo": 2048
+      },
+      "3": {
+        "n": 198496,
+        "exitNow": 37434,
+        "one": 9428,
+        "two": 1078,
+        "three": 122,
+        "stationaryOne": 28728,
+        "stationaryTwo": 6038,
+        "stationaryOnlyOne": 19300,
+        "stationaryOnlyTwo": 4960
+      }
+    },
+    "byAge": {
+      "0": {
+        "n": 60728,
+        "exitNow": 30970,
+        "one": 10596,
+        "two": 1864,
+        "three": 414,
+        "stationaryOne": 24902,
+        "stationaryTwo": 6714,
+        "stationaryOnlyOne": 14306,
+        "stationaryOnlyTwo": 4850
+      },
+      "30": {
+        "n": 60728,
+        "exitNow": 14674,
+        "one": 3220,
+        "two": 526,
+        "three": 110,
+        "stationaryOne": 10410,
+        "stationaryTwo": 2488,
+        "stationaryOnlyOne": 7190,
+        "stationaryOnlyTwo": 1962
+      },
+      "60": {
+        "n": 60728,
+        "exitNow": 4964,
+        "one": 978,
+        "two": 170,
+        "three": 42,
+        "stationaryOne": 4226,
+        "stationaryTwo": 768,
+        "stationaryOnlyOne": 3248,
+        "stationaryOnlyTwo": 598
+      },
+      "120": {
+        "n": 60728,
+        "exitNow": 354,
+        "one": 100,
+        "two": 20,
+        "three": 2,
+        "stationaryOne": 634,
+        "stationaryTwo": 110,
+        "stationaryOnlyOne": 534,
+        "stationaryOnlyTwo": 90
+      }
+    },
+    "byWeapon": {
+      "EX": {
+        "n": 144896,
+        "exitNow": 27102,
+        "one": 5622,
+        "two": 578,
+        "three": 94,
+        "stationaryOne": 18978,
+        "stationaryTwo": 3554,
+        "stationaryOnlyOne": 13356,
+        "stationaryOnlyTwo": 2976
+      },
+      "SC": {
+        "n": 98016,
+        "exitNow": 23860,
+        "one": 9272,
+        "two": 2002,
+        "three": 474,
+        "stationaryOne": 21194,
+        "stationaryTwo": 6526,
+        "stationaryOnlyOne": 11922,
+        "stationaryOnlyTwo": 4524
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "M24-C-SC:resource9->19",
+      "candidates": 19,
+      "n": 18544,
+      "exitNow": 4927,
+      "one": 1813,
+      "two": 353,
+      "three": 72,
+      "stationaryOne": 3358,
+      "stationaryTwo": 1077,
+      "stationaryOnlyOne": 1545,
+      "stationaryOnlyTwo": 724
+    },
+    {
+      "id": "M24-C-SC:resource19->9",
+      "candidates": 19,
+      "n": 18544,
+      "exitNow": 4927,
+      "one": 1813,
+      "two": 353,
+      "three": 72,
+      "stationaryOne": 3358,
+      "stationaryTwo": 1077,
+      "stationaryOnlyOne": 1545,
+      "stationaryOnlyTwo": 724
+    },
+    {
+      "id": "M11-C-SC:resource3->10",
+      "candidates": 13,
+      "n": 6032,
+      "exitNow": 1265,
+      "one": 529,
+      "two": 82,
+      "three": 20,
+      "stationaryOne": 1020,
+      "stationaryTwo": 252,
+      "stationaryOnlyOne": 491,
+      "stationaryOnlyTwo": 170
+    },
+    {
+      "id": "M11-C-SC:resource10->3",
+      "candidates": 13,
+      "n": 6032,
+      "exitNow": 1265,
+      "one": 529,
+      "two": 82,
+      "three": 20,
+      "stationaryOne": 1020,
+      "stationaryTwo": 252,
+      "stationaryOnlyOne": 491,
+      "stationaryOnlyTwo": 170
+    },
+    {
+      "id": "M14-C-SC:resource4->0",
+      "candidates": 15,
+      "n": 9200,
+      "exitNow": 1535,
+      "one": 529,
+      "two": 69,
+      "three": 20,
+      "stationaryOne": 2395,
+      "stationaryTwo": 707,
+      "stationaryOnlyOne": 1866,
+      "stationaryOnlyTwo": 638
+    },
+    {
+      "id": "M14-C-SC:resource12->8",
+      "candidates": 15,
+      "n": 9200,
+      "exitNow": 1535,
+      "one": 529,
+      "two": 69,
+      "three": 20,
+      "stationaryOne": 2395,
+      "stationaryTwo": 707,
+      "stationaryOnlyOne": 1866,
+      "stationaryOnlyTwo": 638
+    },
+    {
+      "id": "M10-C-EX:resource1->8",
+      "candidates": 16,
+      "n": 11136,
+      "exitNow": 1240,
+      "one": 108,
+      "two": 1,
+      "three": 0,
+      "stationaryOne": 997,
+      "stationaryTwo": 67,
+      "stationaryOnlyOne": 889,
+      "stationaryOnlyTwo": 66
+    },
+    {
+      "id": "M10-C-EX:resource9->16",
+      "candidates": 16,
+      "n": 11136,
+      "exitNow": 1240,
+      "one": 108,
+      "two": 1,
+      "three": 0,
+      "stationaryOne": 997,
+      "stationaryTwo": 67,
+      "stationaryOnlyOne": 889,
+      "stationaryOnlyTwo": 66
+    },
+    {
+      "id": "M23-C-EX:resource2->14",
+      "candidates": 23,
+      "n": 32752,
+      "exitNow": 7722,
+      "one": 1476,
+      "two": 79,
+      "three": 11,
+      "stationaryOne": 2907,
+      "stationaryTwo": 224,
+      "stationaryOnlyOne": 1431,
+      "stationaryOnlyTwo": 145
+    },
+    {
+      "id": "M23-C-EX:resource14->2",
+      "candidates": 23,
+      "n": 32752,
+      "exitNow": 7722,
+      "one": 1476,
+      "two": 79,
+      "three": 11,
+      "stationaryOne": 2907,
+      "stationaryTwo": 224,
+      "stationaryOnlyOne": 1431,
+      "stationaryOnlyTwo": 145
+    },
+    {
+      "id": "M05-C-SC:resource4->0",
+      "candidates": 15,
+      "n": 9200,
+      "exitNow": 2626,
+      "one": 1212,
+      "two": 330,
+      "three": 68,
+      "stationaryOne": 2734,
+      "stationaryTwo": 911,
+      "stationaryOnlyOne": 1522,
+      "stationaryOnlyTwo": 581
+    },
+    {
+      "id": "M05-C-SC:resource12->8",
+      "candidates": 15,
+      "n": 9200,
+      "exitNow": 2626,
+      "one": 1212,
+      "two": 330,
+      "three": 68,
+      "stationaryOne": 2734,
+      "stationaryTwo": 911,
+      "stationaryOnlyOne": 1522,
+      "stationaryOnlyTwo": 581
+    },
+    {
+      "id": "M20-C-SC:resource4->11",
+      "candidates": 13,
+      "n": 6032,
+      "exitNow": 1577,
+      "one": 553,
+      "two": 167,
+      "three": 57,
+      "stationaryOne": 1090,
+      "stationaryTwo": 316,
+      "stationaryOnlyOne": 537,
+      "stationaryOnlyTwo": 149
+    },
+    {
+      "id": "M20-C-SC:resource11->4",
+      "candidates": 13,
+      "n": 6032,
+      "exitNow": 1577,
+      "one": 553,
+      "two": 167,
+      "three": 57,
+      "stationaryOne": 1090,
+      "stationaryTwo": 316,
+      "stationaryOnlyOne": 537,
+      "stationaryOnlyTwo": 149
+    },
+    {
+      "id": "M08-C-EX:resource11->2",
+      "candidates": 15,
+      "n": 9200,
+      "exitNow": 1474,
+      "one": 284,
+      "two": 39,
+      "three": 3,
+      "stationaryOne": 944,
+      "stationaryTwo": 121,
+      "stationaryOnlyOne": 660,
+      "stationaryOnlyTwo": 82
+    },
+    {
+      "id": "M08-C-EX:resource3->10",
+      "candidates": 15,
+      "n": 9200,
+      "exitNow": 1474,
+      "one": 284,
+      "two": 39,
+      "three": 3,
+      "stationaryOne": 944,
+      "stationaryTwo": 121,
+      "stationaryOnlyOne": 660,
+      "stationaryOnlyTwo": 82
+    },
+    {
+      "id": "M07-C-EX:resource5->6",
+      "candidates": 17,
+      "n": 13328,
+      "exitNow": 2382,
+      "one": 754,
+      "two": 158,
+      "three": 32,
+      "stationaryOne": 3847,
+      "stationaryTwo": 1239,
+      "stationaryOnlyOne": 3093,
+      "stationaryOnlyTwo": 1081
+    },
+    {
+      "id": "M07-C-EX:resource13->14",
+      "candidates": 17,
+      "n": 13328,
+      "exitNow": 2382,
+      "one": 754,
+      "two": 158,
+      "three": 32,
+      "stationaryOne": 3847,
+      "stationaryTwo": 1239,
+      "stationaryOnlyOne": 3093,
+      "stationaryOnlyTwo": 1081
+    },
+    {
+      "id": "M09-C-EX:resource4->0",
+      "candidates": 13,
+      "n": 6032,
+      "exitNow": 733,
+      "one": 189,
+      "two": 12,
+      "three": 1,
+      "stationaryOne": 794,
+      "stationaryTwo": 126,
+      "stationaryOnlyOne": 605,
+      "stationaryOnlyTwo": 114
+    },
+    {
+      "id": "M09-C-EX:resource11->7",
+      "candidates": 13,
+      "n": 6032,
+      "exitNow": 733,
+      "one": 189,
+      "two": 12,
+      "three": 1,
+      "stationaryOne": 794,
+      "stationaryTwo": 126,
+      "stationaryOnlyOne": 605,
+      "stationaryOnlyTwo": 114
+    }
+  ],
+  "examples": {
+    "pathChangesDecision": {
+      "card": "M24-C-SC:resource9->19",
+      "weapon": "SC",
+      "enemies": [
+        "resource0",
+        "resource1",
+        "resource4"
+      ],
+      "age": 0,
+      "speed": 0.18,
+      "R": 5,
+      "stationary": 109.4909277995103,
+      "paths": [
+        62.735397501002296,
+        -5.85977714912314,
+        -25.685103117101775
+      ],
+      "best": 62.735397501002296,
+      "departure": [
+        0,
+        32,
+        70,
+        108
+      ]
+    }
+  },
+  "tests": 5
+}
