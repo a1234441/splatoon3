@@ -1,0 +1,4591 @@
+{
+  "scope": "v19 offline triage, not new physical measurements; no symmetry dedup without verified geometry",
+  "sourceBlobs": {
+    "knowledge/maps/revised-arc-cards-v16.json": "84437625476a7c22b83897230078ff85db966b59",
+    "research/shared-aim-v16.json": "e9503892a046165f18dae86b3f2cea98c0ed895f",
+    "research/field-validation-queue-v10.json": "cb5a6bd708a66b18331c42f04dfac7fa2a414e1a",
+    "knowledge/maps/anchored-cards-v10.json": "c3d3977cd8bc4edf8a980a5f8098f4a20535aa20"
+  },
+  "counts": {
+    "cards": 20,
+    "groups": 100,
+    "attack": 400,
+    "routes": 600,
+    "objectives": 200,
+    "physicalVerified": 0
+  },
+  "cards": [
+    {
+      "id": "M24-C-SC:resource9->19",
+      "stage": "海女美術大学",
+      "weapon": "SC",
+      "shooter": {
+        "xyz": [
+          2.5,
+          4,
+          5.22
+        ],
+        "renderPixel": [
+          966.484,
+          622.821
+        ]
+      },
+      "target": {
+        "xyz": [
+          -2.5,
+          4,
+          -5.22
+        ],
+        "renderPixel": [
+          953.516,
+          545.022
+        ]
+      },
+      "offsets": [
+        1.2,
+        1.2
+      ],
+      "modelSpecificImpactSeconds": [
+        [
+          0.786,
+          0.843
+        ],
+        [
+          1.42,
+          1.477
+        ],
+        [
+          2.053,
+          2.11
+        ]
+      ],
+      "modelSpecificAngleRange": [
+        38.964,
+        42.235
+      ],
+      "sharedAngleHeightCounts": [
+        0,
+        0,
+        0
+      ],
+      "modelPriority": "D_NO_SHARED_SAMPLE",
+      "nearestRetreatEndpoint": {
+        "index": 8,
+        "xyz": [
+          -4.5,
+          4,
+          6.345
+        ],
+        "renderPixel": [
+          913.811,
+          616.223
+        ],
+        "horizontalDistance": 7.09,
+        "hypotheticalMinimumHorizontalFrames": 29.541,
+        "status": "NOT_VERIFIED_ROUTE"
+      },
+      "fieldStatus": "UNKNOWN",
+      "note": "Impact windows only under respective model-specific aim, stationary target; not hit, survival, or walking verification."
+    },
+    {
+      "id": "M24-C-SC:resource19->9",
+      "stage": "海女美術大学",
+      "weapon": "SC",
+      "shooter": {
+        "xyz": [
+          -2.5,
+          4,
+          -5.22
+        ],
+        "renderPixel": [
+          953.516,
+          545.022
+        ]
+      },
+      "target": {
+        "xyz": [
+          2.5,
+          4,
+          5.22
+        ],
+        "renderPixel": [
+          966.484,
+          622.821
+        ]
+      },
+      "offsets": [
+        1.2,
+        1.2
+      ],
+      "modelSpecificImpactSeconds": [
+        [
+          0.786,
+          0.843
+        ],
+        [
+          1.42,
+          1.477
+        ],
+        [
+          2.053,
+          2.11
+        ]
+      ],
+      "modelSpecificAngleRange": [
+        38.964,
+        42.235
+      ],
+      "sharedAngleHeightCounts": [
+        0,
+        0,
+        0
+      ],
+      "modelPriority": "D_NO_SHARED_SAMPLE",
+      "nearestRetreatEndpoint": {
+        "index": 18,
+        "xyz": [
+          4.5,
+          4,
+          -6.345
+        ],
+        "renderPixel": [
+          1006.189,
+          551.62
+        ],
+        "horizontalDistance": 7.09,
+        "hypotheticalMinimumHorizontalFrames": 29.541,
+        "status": "NOT_VERIFIED_ROUTE"
+      },
+      "fieldStatus": "UNKNOWN",
+      "note": "Impact windows only under respective model-specific aim, stationary target; not hit, survival, or walking verification."
+    },
+    {
+      "id": "M11-C-SC:resource3->10",
+      "stage": "リュウグウターミナル",
+      "weapon": "SC",
+      "shooter": {
+        "xyz": [
+          -23.25,
+          -2.25,
+          -6
+        ],
+        "renderPixel": [
+          1078.366,
+          362.491
+        ]
+      },
+      "target": {
+        "xyz": [
+          -23.25,
+          -2.25,
+          6
+        ],
+        "renderPixel": [
+          980.153,
+          330.093
+        ]
+      },
+      "offsets": [
+        1.2,
+        1.2
+      ],
+      "modelSpecificImpactSeconds": [
+        [
+          0.761,
+          0.821
+        ],
+        [
+          1.394,
+          1.454
+        ],
+        [
+          2.028,
+          2.088
+        ]
+      ],
+      "modelSpecificAngleRange": [
+        36.224,
+        39.839
+      ],
+      "sharedAngleHeightCounts": [
+        3,
+        3,
+        6
+      ],
+      "modelPriority": "A_NARROW_MODEL_TOLERANCE",
+      "nearestRetreatEndpoint": {
+        "index": 11,
+        "xyz": [
+          -33,
+          2.25,
+          -8.25
+        ],
+        "renderPixel": [
+          1125.825,
+          279.68
+        ],
+        "horizontalDistance": 10.006,
+        "hypotheticalMinimumHorizontalFrames": 41.693,
+        "status": "NOT_VERIFIED_ROUTE"
+      },
+      "fieldStatus": "UNKNOWN",
+      "note": "Impact windows only under respective model-specific aim, stationary target; not hit, survival, or walking verification."
+    },
+    {
+      "id": "M11-C-SC:resource10->3",
+      "stage": "リュウグウターミナル",
+      "weapon": "SC",
+      "shooter": {
+        "xyz": [
+          -23.25,
+          -2.25,
+          6
+        ],
+        "renderPixel": [
+          980.153,
+          330.093
+        ]
+      },
+      "target": {
+        "xyz": [
+          -23.25,
+          -2.25,
+          -6
+        ],
+        "renderPixel": [
+          1078.366,
+          362.491
+        ]
+      },
+      "offsets": [
+        1.2,
+        1.2
+      ],
+      "modelSpecificImpactSeconds": [
+        [
+          0.761,
+          0.821
+        ],
+        [
+          1.394,
+          1.454
+        ],
+        [
+          2.028,
+          2.088
+        ]
+      ],
+      "modelSpecificAngleRange": [
+        36.224,
+        39.839
+      ],
+      "sharedAngleHeightCounts": [
+        3,
+        3,
+        6
+      ],
+      "modelPriority": "A_NARROW_MODEL_TOLERANCE",
+      "nearestRetreatEndpoint": {
+        "index": 0,
+        "xyz": [
+          -33,
+          2.25,
+          8.25
+        ],
+        "renderPixel": [
+          990.782,
+          235.133
+        ],
+        "horizontalDistance": 10.006,
+        "hypotheticalMinimumHorizontalFrames": 41.693,
+        "status": "NOT_VERIFIED_ROUTE"
+      },
+      "fieldStatus": "UNKNOWN",
+      "note": "Impact windows only under respective model-specific aim, stationary target; not hit, survival, or walking verification."
+    },
+    {
+      "id": "M14-C-SC:resource4->0",
+      "stage": "ナンプラー遺跡",
+      "weapon": "SC",
+      "shooter": {
+        "xyz": [
+          -12.5,
+          7.5,
+          5.75
+        ],
+        "renderPixel": [
+          891.726,
+          502.547
+        ]
+      },
+      "target": {
+        "xyz": [
+          -6.188,
+          6,
+          18.25
+        ],
+        "renderPixel": [
+          835.376,
+          571.552
+        ]
+      },
+      "offsets": [
+        1.2,
+        1.2
+      ],
+      "modelSpecificImpactSeconds": [
+        [
+          0.641,
+          0.747
+        ],
+        [
+          1.274,
+          1.381
+        ],
+        [
+          1.907,
+          2.014
+        ]
+      ],
+      "modelSpecificAngleRange": [
+        18.241,
+        26.099
+      ],
+      "sharedAngleHeightCounts": [
+        0,
+        0,
+        2
+      ],
+      "modelPriority": "C_WIDE_MODEL_TOLERANCE",
+      "nearestRetreatEndpoint": {
+        "index": 15,
+        "xyz": [
+          -9.25,
+          7.5,
+          -0.25
+        ],
+        "renderPixel": [
+          936.041,
+          504.963
+        ],
+        "horizontalDistance": 6.824,
+        "hypotheticalMinimumHorizontalFrames": 28.432,
+        "status": "NOT_VERIFIED_ROUTE"
+      },
+      "fieldStatus": "UNKNOWN",
+      "note": "Impact windows only under respective model-specific aim, stationary target; not hit, survival, or walking verification."
+    },
+    {
+      "id": "M14-C-SC:resource12->8",
+      "stage": "ナンプラー遺跡",
+      "weapon": "SC",
+      "shooter": {
+        "xyz": [
+          12.5,
+          7.5,
+          -5.75
+        ],
+        "renderPixel": [
+          1028.274,
+          607.49
+        ]
+      },
+      "target": {
+        "xyz": [
+          6.188,
+          6,
+          -18.25
+        ],
+        "renderPixel": [
+          1084.624,
+          546.733
+        ]
+      },
+      "offsets": [
+        1.2,
+        1.2
+      ],
+      "modelSpecificImpactSeconds": [
+        [
+          0.641,
+          0.747
+        ],
+        [
+          1.274,
+          1.381
+        ],
+        [
+          1.907,
+          2.014
+        ]
+      ],
+      "modelSpecificAngleRange": [
+        18.241,
+        26.099
+      ],
+      "sharedAngleHeightCounts": [
+        0,
+        0,
+        2
+      ],
+      "modelPriority": "C_WIDE_MODEL_TOLERANCE",
+      "nearestRetreatEndpoint": {
+        "index": 7,
+        "xyz": [
+          9.25,
+          7.5,
+          0.25
+        ],
+        "renderPixel": [
+          983.959,
+          605.073
+        ],
+        "horizontalDistance": 6.824,
+        "hypotheticalMinimumHorizontalFrames": 28.432,
+        "status": "NOT_VERIFIED_ROUTE"
+      },
+      "fieldStatus": "UNKNOWN",
+      "note": "Impact windows only under respective model-specific aim, stationary target; not hit, survival, or walking verification."
+    },
+    {
+      "id": "M10-C-EX:resource1->8",
+      "stage": "キンメダイ美術館",
+      "weapon": "EX",
+      "shooter": {
+        "xyz": [
+          5,
+          2.5,
+          10
+        ],
+        "renderPixel": [
+          867.726,
+          578.987
+        ]
+      },
+      "target": {
+        "xyz": [
+          -8.5,
+          7,
+          17.5
+        ],
+        "renderPixel": [
+          847.535,
+          448.358
+        ]
+      },
+      "offsets": [
+        1.2,
+        1.2
+      ],
+      "modelSpecificImpactSeconds": [
+        [
+          0.916,
+          0.954
+        ],
+        [
+          1.833,
+          1.871
+        ],
+        [
+          2.749,
+          2.788
+        ]
+      ],
+      "modelSpecificAngleRange": [
+        42.995,
+        44.66
+      ],
+      "sharedAngleHeightCounts": [
+        0,
+        0,
+        0
+      ],
+      "modelPriority": "D_NO_SHARED_SAMPLE",
+      "nearestRetreatEndpoint": {
+        "index": 4,
+        "xyz": [
+          8.5,
+          4,
+          3
+        ],
+        "renderPixel": [
+          912.428,
+          616.51
+        ],
+        "horizontalDistance": 7.826,
+        "hypotheticalMinimumHorizontalFrames": 32.609,
+        "status": "NOT_VERIFIED_ROUTE"
+      },
+      "fieldStatus": "UNKNOWN",
+      "note": "Impact windows only under respective model-specific aim, stationary target; not hit, survival, or walking verification."
+    },
+    {
+      "id": "M10-C-EX:resource9->16",
+      "stage": "キンメダイ美術館",
+      "weapon": "EX",
+      "shooter": {
+        "xyz": [
+          -5,
+          2.5,
+          -10
+        ],
+        "renderPixel": [
+          1052.274,
+          559.738
+        ]
+      },
+      "target": {
+        "xyz": [
+          8.5,
+          7,
+          -17.5
+        ],
+        "renderPixel": [
+          1072.465,
+          658.769
+        ]
+      },
+      "offsets": [
+        1.2,
+        1.2
+      ],
+      "modelSpecificImpactSeconds": [
+        [
+          0.916,
+          0.954
+        ],
+        [
+          1.833,
+          1.871
+        ],
+        [
+          2.749,
+          2.788
+        ]
+      ],
+      "modelSpecificAngleRange": [
+        42.995,
+        44.66
+      ],
+      "sharedAngleHeightCounts": [
+        0,
+        0,
+        0
+      ],
+      "modelPriority": "D_NO_SHARED_SAMPLE",
+      "nearestRetreatEndpoint": {
+        "index": 12,
+        "xyz": [
+          -8.5,
+          4,
+          -3
+        ],
+        "renderPixel": [
+          1007.572,
+          511.682
+        ],
+        "horizontalDistance": 7.826,
+        "hypotheticalMinimumHorizontalFrames": 32.609,
+        "status": "NOT_VERIFIED_ROUTE"
+      },
+      "fieldStatus": "UNKNOWN",
+      "note": "Impact windows only under respective model-specific aim, stationary target; not hit, survival, or walking verification."
+    },
+    {
+      "id": "M23-C-EX:resource2->14",
+      "stage": "オヒョウ海運",
+      "weapon": "EX",
+      "shooter": {
+        "xyz": [
+          -4.25,
+          3,
+          8.25
+        ],
+        "renderPixel": [
+          899.109,
+          561.355
+        ]
+      },
+      "target": {
+        "xyz": [
+          4.25,
+          3,
+          -8.25
+        ],
+        "renderPixel": [
+          1036.011,
+          534.539
+        ]
+      },
+      "offsets": [
+        1.2,
+        1.8
+      ],
+      "modelSpecificImpactSeconds": [
+        [
+          0.895,
+          0.95
+        ],
+        [
+          1.812,
+          1.867
+        ],
+        [
+          2.729,
+          2.783
+        ]
+      ],
+      "modelSpecificAngleRange": [
+        28.303,
+        31.234
+      ],
+      "sharedAngleHeightCounts": [
+        0,
+        0,
+        0
+      ],
+      "modelPriority": "D_NO_SHARED_SAMPLE",
+      "nearestRetreatEndpoint": {
+        "index": 11,
+        "xyz": [
+          -9,
+          3,
+          11.75
+        ],
+        "renderPixel": [
+          855.744,
+          552.258
+        ],
+        "horizontalDistance": 5.9,
+        "hypotheticalMinimumHorizontalFrames": 24.584,
+        "status": "NOT_VERIFIED_ROUTE"
+      },
+      "fieldStatus": "UNKNOWN",
+      "note": "Impact windows only under respective model-specific aim, stationary target; not hit, survival, or walking verification."
+    },
+    {
+      "id": "M23-C-EX:resource14->2",
+      "stage": "オヒョウ海運",
+      "weapon": "EX",
+      "shooter": {
+        "xyz": [
+          4.25,
+          3,
+          -8.25
+        ],
+        "renderPixel": [
+          1036.011,
+          534.539
+        ]
+      },
+      "target": {
+        "xyz": [
+          -4.25,
+          3,
+          8.25
+        ],
+        "renderPixel": [
+          899.109,
+          561.355
+        ]
+      },
+      "offsets": [
+        1.2,
+        1.8
+      ],
+      "modelSpecificImpactSeconds": [
+        [
+          0.895,
+          0.95
+        ],
+        [
+          1.812,
+          1.867
+        ],
+        [
+          2.729,
+          2.783
+        ]
+      ],
+      "modelSpecificAngleRange": [
+        28.303,
+        31.234
+      ],
+      "sharedAngleHeightCounts": [
+        0,
+        0,
+        0
+      ],
+      "modelPriority": "D_NO_SHARED_SAMPLE",
+      "nearestRetreatEndpoint": {
+        "index": 23,
+        "xyz": [
+          9,
+          3,
+          -11.75
+        ],
+        "renderPixel": [
+          1079.376,
+          543.635
+        ],
+        "horizontalDistance": 5.9,
+        "hypotheticalMinimumHorizontalFrames": 24.584,
+        "status": "NOT_VERIFIED_ROUTE"
+      },
+      "fieldStatus": "UNKNOWN",
+      "note": "Impact windows only under respective model-specific aim, stationary target; not hit, survival, or walking verification."
+    },
+    {
+      "id": "M05-C-SC:resource4->0",
+      "stage": "ナメロウ金属",
+      "weapon": "SC",
+      "shooter": {
+        "xyz": [
+          -3,
+          6,
+          21
+        ],
+        "renderPixel": [
+          851.401,
+          655.272
+        ]
+      },
+      "target": {
+        "xyz": [
+          -10,
+          1.5,
+          10.5
+        ],
+        "renderPixel": [
+          860.936,
+          596.063
+        ]
+      },
+      "offsets": [
+        0.75,
+        1.2
+      ],
+      "modelSpecificImpactSeconds": [
+        [
+          0.392,
+          0.41
+        ],
+        [
+          1.025,
+          1.044
+        ],
+        [
+          1.658,
+          1.677
+        ]
+      ],
+      "modelSpecificAngleRange": [
+        -13.502,
+        -11.814
+      ],
+      "sharedAngleHeightCounts": [
+        0,
+        2,
+        2
+      ],
+      "modelPriority": "B_MEDIUM_MODEL_TOLERANCE",
+      "nearestRetreatEndpoint": {
+        "index": 6,
+        "xyz": [
+          3,
+          1.5,
+          12
+        ],
+        "renderPixel": [
+          922.771,
+          652.655
+        ],
+        "horizontalDistance": 10.817,
+        "hypotheticalMinimumHorizontalFrames": 45.069,
+        "status": "NOT_VERIFIED_ROUTE"
+      },
+      "fieldStatus": "UNKNOWN",
+      "note": "Impact windows only under respective model-specific aim, stationary target; not hit, survival, or walking verification."
+    },
+    {
+      "id": "M05-C-SC:resource12->8",
+      "stage": "ナメロウ金属",
+      "weapon": "SC",
+      "shooter": {
+        "xyz": [
+          3,
+          6,
+          -21
+        ],
+        "renderPixel": [
+          1068.599,
+          486.679
+        ]
+      },
+      "target": {
+        "xyz": [
+          10,
+          1.5,
+          -10.5
+        ],
+        "renderPixel": [
+          1059.064,
+          576.825
+        ]
+      },
+      "offsets": [
+        0.75,
+        1.2
+      ],
+      "modelSpecificImpactSeconds": [
+        [
+          0.392,
+          0.41
+        ],
+        [
+          1.025,
+          1.044
+        ],
+        [
+          1.658,
+          1.677
+        ]
+      ],
+      "modelSpecificAngleRange": [
+        -13.502,
+        -11.814
+      ],
+      "sharedAngleHeightCounts": [
+        0,
+        2,
+        2
+      ],
+      "modelPriority": "B_MEDIUM_MODEL_TOLERANCE",
+      "nearestRetreatEndpoint": {
+        "index": 14,
+        "xyz": [
+          -3,
+          1.5,
+          -12
+        ],
+        "renderPixel": [
+          997.229,
+          520.233
+        ],
+        "horizontalDistance": 10.817,
+        "hypotheticalMinimumHorizontalFrames": 45.069,
+        "status": "NOT_VERIFIED_ROUTE"
+      },
+      "fieldStatus": "UNKNOWN",
+      "note": "Impact windows only under respective model-specific aim, stationary target; not hit, survival, or walking verification."
+    },
+    {
+      "id": "M20-C-SC:resource4->11",
+      "stage": "ネギトロ炭鉱",
+      "weapon": "SC",
+      "shooter": {
+        "xyz": [
+          6.971,
+          3,
+          0.079
+        ],
+        "renderPixel": [
+          992.895,
+          592.289
+        ]
+      },
+      "target": {
+        "xyz": [
+          -6.971,
+          3,
+          -0.079
+        ],
+        "renderPixel": [
+          927.105,
+          531.295
+        ]
+      },
+      "offsets": [
+        1.8,
+        0.75
+      ],
+      "modelSpecificImpactSeconds": [
+        [
+          0.623,
+          0.731
+        ],
+        [
+          1.256,
+          1.365
+        ],
+        [
+          1.89,
+          1.998
+        ]
+      ],
+      "modelSpecificAngleRange": [
+        18.555,
+        26.513
+      ],
+      "sharedAngleHeightCounts": [
+        0,
+        0,
+        0
+      ],
+      "modelPriority": "D_NO_SHARED_SAMPLE",
+      "nearestRetreatEndpoint": {
+        "index": 2,
+        "xyz": [
+          11.861,
+          3,
+          -9.443
+        ],
+        "renderPixel": [
+          1061.683,
+          572.252
+        ],
+        "horizontalDistance": 10.704,
+        "hypotheticalMinimumHorizontalFrames": 44.601,
+        "status": "NOT_VERIFIED_ROUTE"
+      },
+      "fieldStatus": "UNKNOWN",
+      "note": "Impact windows only under respective model-specific aim, stationary target; not hit, survival, or walking verification."
+    },
+    {
+      "id": "M20-C-SC:resource11->4",
+      "stage": "ネギトロ炭鉱",
+      "weapon": "SC",
+      "shooter": {
+        "xyz": [
+          -6.971,
+          3,
+          -0.079
+        ],
+        "renderPixel": [
+          927.105,
+          531.295
+        ]
+      },
+      "target": {
+        "xyz": [
+          6.971,
+          3,
+          0.079
+        ],
+        "renderPixel": [
+          992.895,
+          592.289
+        ]
+      },
+      "offsets": [
+        1.8,
+        0.75
+      ],
+      "modelSpecificImpactSeconds": [
+        [
+          0.623,
+          0.731
+        ],
+        [
+          1.256,
+          1.365
+        ],
+        [
+          1.89,
+          1.998
+        ]
+      ],
+      "modelSpecificAngleRange": [
+        18.555,
+        26.513
+      ],
+      "sharedAngleHeightCounts": [
+        0,
+        0,
+        0
+      ],
+      "modelPriority": "D_NO_SHARED_SAMPLE",
+      "nearestRetreatEndpoint": {
+        "index": 9,
+        "xyz": [
+          -11.861,
+          3,
+          9.443
+        ],
+        "renderPixel": [
+          858.317,
+          551.332
+        ],
+        "horizontalDistance": 10.704,
+        "hypotheticalMinimumHorizontalFrames": 44.601,
+        "status": "NOT_VERIFIED_ROUTE"
+      },
+      "fieldStatus": "UNKNOWN",
+      "note": "Impact windows only under respective model-specific aim, stationary target; not hit, survival, or walking verification."
+    },
+    {
+      "id": "M08-C-EX:resource11->2",
+      "stage": "マサバ海峡大橋",
+      "weapon": "EX",
+      "shooter": {
+        "xyz": [
+          -8.25,
+          10,
+          -1
+        ],
+        "renderPixel": [
+          961.796,
+          518.189
+        ]
+      },
+      "target": {
+        "xyz": [
+          -5.75,
+          11.5,
+          15.25
+        ],
+        "renderPixel": [
+          914.308,
+          592.09
+        ]
+      },
+      "offsets": [
+        0.75,
+        1.8
+      ],
+      "modelSpecificImpactSeconds": [
+        [
+          0.951,
+          0.992
+        ],
+        [
+          1.868,
+          1.908
+        ],
+        [
+          2.785,
+          2.825
+        ]
+      ],
+      "modelSpecificAngleRange": [
+        39.017,
+        40.893
+      ],
+      "sharedAngleHeightCounts": [
+        0,
+        0,
+        0
+      ],
+      "modelPriority": "D_NO_SHARED_SAMPLE",
+      "nearestRetreatEndpoint": {
+        "index": 15,
+        "xyz": [
+          -1.5,
+          10,
+          -10
+        ],
+        "renderPixel": [
+          1022.787,
+          504.385
+        ],
+        "horizontalDistance": 11.25,
+        "hypotheticalMinimumHorizontalFrames": 46.875,
+        "status": "NOT_VERIFIED_ROUTE"
+      },
+      "fieldStatus": "UNKNOWN",
+      "note": "Impact windows only under respective model-specific aim, stationary target; not hit, survival, or walking verification."
+    },
+    {
+      "id": "M08-C-EX:resource3->10",
+      "stage": "マサバ海峡大橋",
+      "weapon": "EX",
+      "shooter": {
+        "xyz": [
+          8.25,
+          10,
+          1
+        ],
+        "renderPixel": [
+          1025.004,
+          583.755
+        ]
+      },
+      "target": {
+        "xyz": [
+          5.75,
+          11.5,
+          -15.25
+        ],
+        "renderPixel": [
+          1072.492,
+          505.814
+        ]
+      },
+      "offsets": [
+        0.75,
+        1.8
+      ],
+      "modelSpecificImpactSeconds": [
+        [
+          0.951,
+          0.992
+        ],
+        [
+          1.868,
+          1.908
+        ],
+        [
+          2.785,
+          2.825
+        ]
+      ],
+      "modelSpecificAngleRange": [
+        39.017,
+        40.893
+      ],
+      "sharedAngleHeightCounts": [
+        0,
+        0,
+        0
+      ],
+      "modelPriority": "D_NO_SHARED_SAMPLE",
+      "nearestRetreatEndpoint": {
+        "index": 7,
+        "xyz": [
+          1.5,
+          10,
+          10
+        ],
+        "renderPixel": [
+          964.013,
+          597.559
+        ],
+        "horizontalDistance": 11.25,
+        "hypotheticalMinimumHorizontalFrames": 46.875,
+        "status": "NOT_VERIFIED_ROUTE"
+      },
+      "fieldStatus": "UNKNOWN",
+      "note": "Impact windows only under respective model-specific aim, stationary target; not hit, survival, or walking verification."
+    },
+    {
+      "id": "M07-C-EX:resource5->6",
+      "stage": "ヒラメが丘団地",
+      "weapon": "EX",
+      "shooter": {
+        "xyz": [
+          -27,
+          16.58,
+          -1
+        ],
+        "renderPixel": [
+          782.857,
+          409.569
+        ]
+      },
+      "target": {
+        "xyz": [
+          -40.729,
+          9,
+          13.25
+        ],
+        "renderPixel": [
+          646.839,
+          477.901
+        ]
+      },
+      "offsets": [
+        1.8,
+        1.2
+      ],
+      "modelSpecificImpactSeconds": [
+        [
+          0.651,
+          0.683
+        ],
+        [
+          1.567,
+          1.6
+        ],
+        [
+          2.484,
+          2.517
+        ]
+      ],
+      "modelSpecificAngleRange": [
+        -13.075,
+        -10.881
+      ],
+      "sharedAngleHeightCounts": [
+        0,
+        0,
+        2
+      ],
+      "modelPriority": "C_WIDE_MODEL_TOLERANCE",
+      "nearestRetreatEndpoint": {
+        "index": 9,
+        "xyz": [
+          -16.75,
+          15,
+          -0.75
+        ],
+        "renderPixel": [
+          850.51,
+          445.103
+        ],
+        "horizontalDistance": 10.253,
+        "hypotheticalMinimumHorizontalFrames": 42.721,
+        "status": "NOT_VERIFIED_ROUTE"
+      },
+      "fieldStatus": "UNKNOWN",
+      "note": "Impact windows only under respective model-specific aim, stationary target; not hit, survival, or walking verification."
+    },
+    {
+      "id": "M07-C-EX:resource13->14",
+      "stage": "ヒラメが丘団地",
+      "weapon": "EX",
+      "shooter": {
+        "xyz": [
+          27,
+          16.58,
+          1
+        ],
+        "renderPixel": [
+          1137.143,
+          580.087
+        ]
+      },
+      "target": {
+        "xyz": [
+          40.729,
+          9,
+          -13.25
+        ],
+        "renderPixel": [
+          1273.161,
+          549.949
+        ]
+      },
+      "offsets": [
+        1.8,
+        1.2
+      ],
+      "modelSpecificImpactSeconds": [
+        [
+          0.651,
+          0.683
+        ],
+        [
+          1.567,
+          1.6
+        ],
+        [
+          2.484,
+          2.517
+        ]
+      ],
+      "modelSpecificAngleRange": [
+        -13.075,
+        -10.881
+      ],
+      "sharedAngleHeightCounts": [
+        0,
+        0,
+        2
+      ],
+      "modelPriority": "C_WIDE_MODEL_TOLERANCE",
+      "nearestRetreatEndpoint": {
+        "index": 17,
+        "xyz": [
+          16.75,
+          15,
+          0.75
+        ],
+        "renderPixel": [
+          1069.49,
+          552.514
+        ],
+        "horizontalDistance": 10.253,
+        "hypotheticalMinimumHorizontalFrames": 42.721,
+        "status": "NOT_VERIFIED_ROUTE"
+      },
+      "fieldStatus": "UNKNOWN",
+      "note": "Impact windows only under respective model-specific aim, stationary target; not hit, survival, or walking verification."
+    },
+    {
+      "id": "M09-C-EX:resource4->0",
+      "stage": "スメーシーワールド",
+      "weapon": "EX",
+      "shooter": {
+        "xyz": [
+          -3.5,
+          6.5,
+          -14.18
+        ],
+        "renderPixel": [
+          876.28,
+          485.76
+        ]
+      },
+      "target": {
+        "xyz": [
+          -18.85,
+          13.75,
+          -15.3
+        ],
+        "renderPixel": [
+          798.29,
+          526.311
+        ]
+      },
+      "offsets": [
+        1.8,
+        1.8
+      ],
+      "modelSpecificImpactSeconds": [
+        [
+          0.784,
+          0.83
+        ],
+        [
+          1.7,
+          1.746
+        ],
+        [
+          2.617,
+          2.663
+        ]
+      ],
+      "modelSpecificAngleRange": [
+        42.191,
+        44.206
+      ],
+      "sharedAngleHeightCounts": [
+        0,
+        0,
+        0
+      ],
+      "modelPriority": "D_NO_SHARED_SAMPLE",
+      "nearestRetreatEndpoint": {
+        "index": 12,
+        "xyz": [
+          6,
+          13,
+          -12.91
+        ],
+        "renderPixel": [
+          927.279,
+          432.043
+        ],
+        "horizontalDistance": 9.585,
+        "hypotheticalMinimumHorizontalFrames": 39.935,
+        "status": "NOT_VERIFIED_ROUTE"
+      },
+      "fieldStatus": "UNKNOWN",
+      "note": "Impact windows only under respective model-specific aim, stationary target; not hit, survival, or walking verification."
+    },
+    {
+      "id": "M09-C-EX:resource11->7",
+      "stage": "スメーシーワールド",
+      "weapon": "EX",
+      "shooter": {
+        "xyz": [
+          3.5,
+          6.5,
+          14.18
+        ],
+        "renderPixel": [
+          1043.72,
+          577.429
+        ]
+      },
+      "target": {
+        "xyz": [
+          18.85,
+          13.75,
+          15.3
+        ],
+        "renderPixel": [
+          1121.71,
+          495.84
+        ]
+      },
+      "offsets": [
+        1.8,
+        1.8
+      ],
+      "modelSpecificImpactSeconds": [
+        [
+          0.784,
+          0.83
+        ],
+        [
+          1.7,
+          1.746
+        ],
+        [
+          2.617,
+          2.663
+        ]
+      ],
+      "modelSpecificAngleRange": [
+        42.191,
+        44.206
+      ],
+      "sharedAngleHeightCounts": [
+        0,
+        0,
+        0
+      ],
+      "modelPriority": "D_NO_SHARED_SAMPLE",
+      "nearestRetreatEndpoint": {
+        "index": 5,
+        "xyz": [
+          -6,
+          13,
+          12.91
+        ],
+        "renderPixel": [
+          992.721,
+          594.353
+        ],
+        "horizontalDistance": 9.585,
+        "hypotheticalMinimumHorizontalFrames": 39.935,
+        "status": "NOT_VERIFIED_ROUTE"
+      },
+      "fieldStatus": "UNKNOWN",
+      "note": "Impact windows only under respective model-specific aim, stationary target; not hit, survival, or walking verification."
+    }
+  ],
+  "groups": [
+    {
+      "layout": "M01-C",
+      "stage": "ユノハナ大渓谷",
+      "mode": "アサリ",
+      "cardIds": [
+        "M01-C-EX",
+        "M01-C-SC"
+      ],
+      "attack": [
+        "M01-C:L1->P1",
+        "M01-C:L1->P2",
+        "M01-C:L2->P1",
+        "M01-C:L2->P2"
+      ],
+      "routes": [
+        "M01-C:spawn->P1",
+        "M01-C:spawn->P2",
+        "M01-C:P1->P2",
+        "M01-C:P2->P1",
+        "M01-C:P1->R",
+        "M01-C:P2->R"
+      ],
+      "objectives": [
+        "M01-C:P1",
+        "M01-C:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M01-H",
+      "stage": "ユノハナ大渓谷",
+      "mode": "ホコ",
+      "cardIds": [
+        "M01-H-EX",
+        "M01-H-SC"
+      ],
+      "attack": [
+        "M01-H:L1->P1",
+        "M01-H:L1->P2",
+        "M01-H:L2->P1",
+        "M01-H:L2->P2"
+      ],
+      "routes": [
+        "M01-H:spawn->P1",
+        "M01-H:spawn->P2",
+        "M01-H:P1->P2",
+        "M01-H:P2->P1",
+        "M01-H:P1->R",
+        "M01-H:P2->R"
+      ],
+      "objectives": [
+        "M01-H:P1",
+        "M01-H:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M01-Y",
+      "stage": "ユノハナ大渓谷",
+      "mode": "ヤグラ",
+      "cardIds": [
+        "M01-Y-EX",
+        "M01-Y-SC"
+      ],
+      "attack": [
+        "M01-Y:L1->P1",
+        "M01-Y:L1->P2",
+        "M01-Y:L2->P1",
+        "M01-Y:L2->P2"
+      ],
+      "routes": [
+        "M01-Y:spawn->P1",
+        "M01-Y:spawn->P2",
+        "M01-Y:P1->P2",
+        "M01-Y:P2->P1",
+        "M01-Y:P1->R",
+        "M01-Y:P2->R"
+      ],
+      "objectives": [
+        "M01-Y:P1",
+        "M01-Y:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M01-Z",
+      "stage": "ユノハナ大渓谷",
+      "mode": "エリア",
+      "cardIds": [
+        "M01-Z-EX",
+        "M01-Z-SC"
+      ],
+      "attack": [
+        "M01-Z:L1->P1",
+        "M01-Z:L1->P2",
+        "M01-Z:L2->P1",
+        "M01-Z:L2->P2"
+      ],
+      "routes": [
+        "M01-Z:spawn->P1",
+        "M01-Z:spawn->P2",
+        "M01-Z:P1->P2",
+        "M01-Z:P2->P1",
+        "M01-Z:P1->R",
+        "M01-Z:P2->R"
+      ],
+      "objectives": [
+        "M01-Z:P1",
+        "M01-Z:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M02-C",
+      "stage": "ゴンズイ地区",
+      "mode": "アサリ",
+      "cardIds": [
+        "M02-C-EX",
+        "M02-C-SC"
+      ],
+      "attack": [
+        "M02-C:L1->P1",
+        "M02-C:L1->P2",
+        "M02-C:L2->P1",
+        "M02-C:L2->P2"
+      ],
+      "routes": [
+        "M02-C:spawn->P1",
+        "M02-C:spawn->P2",
+        "M02-C:P1->P2",
+        "M02-C:P2->P1",
+        "M02-C:P1->R",
+        "M02-C:P2->R"
+      ],
+      "objectives": [
+        "M02-C:P1",
+        "M02-C:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M02-H",
+      "stage": "ゴンズイ地区",
+      "mode": "ホコ",
+      "cardIds": [
+        "M02-H-EX",
+        "M02-H-SC"
+      ],
+      "attack": [
+        "M02-H:L1->P1",
+        "M02-H:L1->P2",
+        "M02-H:L2->P1",
+        "M02-H:L2->P2"
+      ],
+      "routes": [
+        "M02-H:spawn->P1",
+        "M02-H:spawn->P2",
+        "M02-H:P1->P2",
+        "M02-H:P2->P1",
+        "M02-H:P1->R",
+        "M02-H:P2->R"
+      ],
+      "objectives": [
+        "M02-H:P1",
+        "M02-H:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M02-Y",
+      "stage": "ゴンズイ地区",
+      "mode": "ヤグラ",
+      "cardIds": [
+        "M02-Y-EX",
+        "M02-Y-SC"
+      ],
+      "attack": [
+        "M02-Y:L1->P1",
+        "M02-Y:L1->P2",
+        "M02-Y:L2->P1",
+        "M02-Y:L2->P2"
+      ],
+      "routes": [
+        "M02-Y:spawn->P1",
+        "M02-Y:spawn->P2",
+        "M02-Y:P1->P2",
+        "M02-Y:P2->P1",
+        "M02-Y:P1->R",
+        "M02-Y:P2->R"
+      ],
+      "objectives": [
+        "M02-Y:P1",
+        "M02-Y:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M02-Z",
+      "stage": "ゴンズイ地区",
+      "mode": "エリア",
+      "cardIds": [
+        "M02-Z-EX",
+        "M02-Z-SC"
+      ],
+      "attack": [
+        "M02-Z:L1->P1",
+        "M02-Z:L1->P2",
+        "M02-Z:L2->P1",
+        "M02-Z:L2->P2"
+      ],
+      "routes": [
+        "M02-Z:spawn->P1",
+        "M02-Z:spawn->P2",
+        "M02-Z:P1->P2",
+        "M02-Z:P2->P1",
+        "M02-Z:P1->R",
+        "M02-Z:P2->R"
+      ],
+      "objectives": [
+        "M02-Z:P1",
+        "M02-Z:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M03-C",
+      "stage": "ヤガラ市場",
+      "mode": "アサリ",
+      "cardIds": [
+        "M03-C-EX",
+        "M03-C-SC"
+      ],
+      "attack": [
+        "M03-C:L1->P1",
+        "M03-C:L1->P2",
+        "M03-C:L2->P1",
+        "M03-C:L2->P2"
+      ],
+      "routes": [
+        "M03-C:spawn->P1",
+        "M03-C:spawn->P2",
+        "M03-C:P1->P2",
+        "M03-C:P2->P1",
+        "M03-C:P1->R",
+        "M03-C:P2->R"
+      ],
+      "objectives": [
+        "M03-C:P1",
+        "M03-C:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M03-H",
+      "stage": "ヤガラ市場",
+      "mode": "ホコ",
+      "cardIds": [
+        "M03-H-EX",
+        "M03-H-SC"
+      ],
+      "attack": [
+        "M03-H:L1->P1",
+        "M03-H:L1->P2",
+        "M03-H:L2->P1",
+        "M03-H:L2->P2"
+      ],
+      "routes": [
+        "M03-H:spawn->P1",
+        "M03-H:spawn->P2",
+        "M03-H:P1->P2",
+        "M03-H:P2->P1",
+        "M03-H:P1->R",
+        "M03-H:P2->R"
+      ],
+      "objectives": [
+        "M03-H:P1",
+        "M03-H:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M03-Y",
+      "stage": "ヤガラ市場",
+      "mode": "ヤグラ",
+      "cardIds": [
+        "M03-Y-EX",
+        "M03-Y-SC"
+      ],
+      "attack": [
+        "M03-Y:L1->P1",
+        "M03-Y:L1->P2",
+        "M03-Y:L2->P1",
+        "M03-Y:L2->P2"
+      ],
+      "routes": [
+        "M03-Y:spawn->P1",
+        "M03-Y:spawn->P2",
+        "M03-Y:P1->P2",
+        "M03-Y:P2->P1",
+        "M03-Y:P1->R",
+        "M03-Y:P2->R"
+      ],
+      "objectives": [
+        "M03-Y:P1",
+        "M03-Y:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M03-Z",
+      "stage": "ヤガラ市場",
+      "mode": "エリア",
+      "cardIds": [
+        "M03-Z-EX",
+        "M03-Z-SC"
+      ],
+      "attack": [
+        "M03-Z:L1->P1",
+        "M03-Z:L1->P2",
+        "M03-Z:L2->P1",
+        "M03-Z:L2->P2"
+      ],
+      "routes": [
+        "M03-Z:spawn->P1",
+        "M03-Z:spawn->P2",
+        "M03-Z:P1->P2",
+        "M03-Z:P2->P1",
+        "M03-Z:P1->R",
+        "M03-Z:P2->R"
+      ],
+      "objectives": [
+        "M03-Z:P1",
+        "M03-Z:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M04-C",
+      "stage": "マテガイ放水路",
+      "mode": "アサリ",
+      "cardIds": [
+        "M04-C-EX",
+        "M04-C-SC"
+      ],
+      "attack": [
+        "M04-C:L1->P1",
+        "M04-C:L1->P2",
+        "M04-C:L2->P1",
+        "M04-C:L2->P2"
+      ],
+      "routes": [
+        "M04-C:spawn->P1",
+        "M04-C:spawn->P2",
+        "M04-C:P1->P2",
+        "M04-C:P2->P1",
+        "M04-C:P1->R",
+        "M04-C:P2->R"
+      ],
+      "objectives": [
+        "M04-C:P1",
+        "M04-C:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M04-H",
+      "stage": "マテガイ放水路",
+      "mode": "ホコ",
+      "cardIds": [
+        "M04-H-EX",
+        "M04-H-SC"
+      ],
+      "attack": [
+        "M04-H:L1->P1",
+        "M04-H:L1->P2",
+        "M04-H:L2->P1",
+        "M04-H:L2->P2"
+      ],
+      "routes": [
+        "M04-H:spawn->P1",
+        "M04-H:spawn->P2",
+        "M04-H:P1->P2",
+        "M04-H:P2->P1",
+        "M04-H:P1->R",
+        "M04-H:P2->R"
+      ],
+      "objectives": [
+        "M04-H:P1",
+        "M04-H:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M04-Y",
+      "stage": "マテガイ放水路",
+      "mode": "ヤグラ",
+      "cardIds": [
+        "M04-Y-EX",
+        "M04-Y-SC"
+      ],
+      "attack": [
+        "M04-Y:L1->P1",
+        "M04-Y:L1->P2",
+        "M04-Y:L2->P1",
+        "M04-Y:L2->P2"
+      ],
+      "routes": [
+        "M04-Y:spawn->P1",
+        "M04-Y:spawn->P2",
+        "M04-Y:P1->P2",
+        "M04-Y:P2->P1",
+        "M04-Y:P1->R",
+        "M04-Y:P2->R"
+      ],
+      "objectives": [
+        "M04-Y:P1",
+        "M04-Y:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M04-Z",
+      "stage": "マテガイ放水路",
+      "mode": "エリア",
+      "cardIds": [
+        "M04-Z-EX",
+        "M04-Z-SC"
+      ],
+      "attack": [
+        "M04-Z:L1->P1",
+        "M04-Z:L1->P2",
+        "M04-Z:L2->P1",
+        "M04-Z:L2->P2"
+      ],
+      "routes": [
+        "M04-Z:spawn->P1",
+        "M04-Z:spawn->P2",
+        "M04-Z:P1->P2",
+        "M04-Z:P2->P1",
+        "M04-Z:P1->R",
+        "M04-Z:P2->R"
+      ],
+      "objectives": [
+        "M04-Z:P1",
+        "M04-Z:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M05-C",
+      "stage": "ナメロウ金属",
+      "mode": "アサリ",
+      "cardIds": [
+        "M05-C-EX",
+        "M05-C-SC"
+      ],
+      "attack": [
+        "M05-C:L1->P1",
+        "M05-C:L1->P2",
+        "M05-C:L2->P1",
+        "M05-C:L2->P2"
+      ],
+      "routes": [
+        "M05-C:spawn->P1",
+        "M05-C:spawn->P2",
+        "M05-C:P1->P2",
+        "M05-C:P2->P1",
+        "M05-C:P1->R",
+        "M05-C:P2->R"
+      ],
+      "objectives": [
+        "M05-C:P1",
+        "M05-C:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [
+        "M05-C-SC:resource4->0",
+        "M05-C-SC:resource12->8"
+      ],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M05-H",
+      "stage": "ナメロウ金属",
+      "mode": "ホコ",
+      "cardIds": [
+        "M05-H-EX",
+        "M05-H-SC"
+      ],
+      "attack": [
+        "M05-H:L1->P1",
+        "M05-H:L1->P2",
+        "M05-H:L2->P1",
+        "M05-H:L2->P2"
+      ],
+      "routes": [
+        "M05-H:spawn->P1",
+        "M05-H:spawn->P2",
+        "M05-H:P1->P2",
+        "M05-H:P2->P1",
+        "M05-H:P1->R",
+        "M05-H:P2->R"
+      ],
+      "objectives": [
+        "M05-H:P1",
+        "M05-H:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M05-Y",
+      "stage": "ナメロウ金属",
+      "mode": "ヤグラ",
+      "cardIds": [
+        "M05-Y-EX",
+        "M05-Y-SC"
+      ],
+      "attack": [
+        "M05-Y:L1->P1",
+        "M05-Y:L1->P2",
+        "M05-Y:L2->P1",
+        "M05-Y:L2->P2"
+      ],
+      "routes": [
+        "M05-Y:spawn->P1",
+        "M05-Y:spawn->P2",
+        "M05-Y:P1->P2",
+        "M05-Y:P2->P1",
+        "M05-Y:P1->R",
+        "M05-Y:P2->R"
+      ],
+      "objectives": [
+        "M05-Y:P1",
+        "M05-Y:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M05-Z",
+      "stage": "ナメロウ金属",
+      "mode": "エリア",
+      "cardIds": [
+        "M05-Z-EX",
+        "M05-Z-SC"
+      ],
+      "attack": [
+        "M05-Z:L1->P1",
+        "M05-Z:L1->P2",
+        "M05-Z:L2->P1",
+        "M05-Z:L2->P2"
+      ],
+      "routes": [
+        "M05-Z:spawn->P1",
+        "M05-Z:spawn->P2",
+        "M05-Z:P1->P2",
+        "M05-Z:P2->P1",
+        "M05-Z:P1->R",
+        "M05-Z:P2->R"
+      ],
+      "objectives": [
+        "M05-Z:P1",
+        "M05-Z:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M06-C",
+      "stage": "クサヤ温泉",
+      "mode": "アサリ",
+      "cardIds": [
+        "M06-C-EX",
+        "M06-C-SC"
+      ],
+      "attack": [
+        "M06-C:L1->P1",
+        "M06-C:L1->P2",
+        "M06-C:L2->P1",
+        "M06-C:L2->P2"
+      ],
+      "routes": [
+        "M06-C:spawn->P1",
+        "M06-C:spawn->P2",
+        "M06-C:P1->P2",
+        "M06-C:P2->P1",
+        "M06-C:P1->R",
+        "M06-C:P2->R"
+      ],
+      "objectives": [
+        "M06-C:P1",
+        "M06-C:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M06-H",
+      "stage": "クサヤ温泉",
+      "mode": "ホコ",
+      "cardIds": [
+        "M06-H-EX",
+        "M06-H-SC"
+      ],
+      "attack": [
+        "M06-H:L1->P1",
+        "M06-H:L1->P2",
+        "M06-H:L2->P1",
+        "M06-H:L2->P2"
+      ],
+      "routes": [
+        "M06-H:spawn->P1",
+        "M06-H:spawn->P2",
+        "M06-H:P1->P2",
+        "M06-H:P2->P1",
+        "M06-H:P1->R",
+        "M06-H:P2->R"
+      ],
+      "objectives": [
+        "M06-H:P1",
+        "M06-H:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M06-Y",
+      "stage": "クサヤ温泉",
+      "mode": "ヤグラ",
+      "cardIds": [
+        "M06-Y-EX",
+        "M06-Y-SC"
+      ],
+      "attack": [
+        "M06-Y:L1->P1",
+        "M06-Y:L1->P2",
+        "M06-Y:L2->P1",
+        "M06-Y:L2->P2"
+      ],
+      "routes": [
+        "M06-Y:spawn->P1",
+        "M06-Y:spawn->P2",
+        "M06-Y:P1->P2",
+        "M06-Y:P2->P1",
+        "M06-Y:P1->R",
+        "M06-Y:P2->R"
+      ],
+      "objectives": [
+        "M06-Y:P1",
+        "M06-Y:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M06-Z",
+      "stage": "クサヤ温泉",
+      "mode": "エリア",
+      "cardIds": [
+        "M06-Z-EX",
+        "M06-Z-SC"
+      ],
+      "attack": [
+        "M06-Z:L1->P1",
+        "M06-Z:L1->P2",
+        "M06-Z:L2->P1",
+        "M06-Z:L2->P2"
+      ],
+      "routes": [
+        "M06-Z:spawn->P1",
+        "M06-Z:spawn->P2",
+        "M06-Z:P1->P2",
+        "M06-Z:P2->P1",
+        "M06-Z:P1->R",
+        "M06-Z:P2->R"
+      ],
+      "objectives": [
+        "M06-Z:P1",
+        "M06-Z:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M07-C",
+      "stage": "ヒラメが丘団地",
+      "mode": "アサリ",
+      "cardIds": [
+        "M07-C-EX",
+        "M07-C-SC"
+      ],
+      "attack": [
+        "M07-C:L1->P1",
+        "M07-C:L1->P2",
+        "M07-C:L2->P1",
+        "M07-C:L2->P2"
+      ],
+      "routes": [
+        "M07-C:spawn->P1",
+        "M07-C:spawn->P2",
+        "M07-C:P1->P2",
+        "M07-C:P2->P1",
+        "M07-C:P1->R",
+        "M07-C:P2->R"
+      ],
+      "objectives": [
+        "M07-C:P1",
+        "M07-C:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [
+        "M07-C-EX:resource5->6",
+        "M07-C-EX:resource13->14"
+      ],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M07-H",
+      "stage": "ヒラメが丘団地",
+      "mode": "ホコ",
+      "cardIds": [
+        "M07-H-EX",
+        "M07-H-SC"
+      ],
+      "attack": [
+        "M07-H:L1->P1",
+        "M07-H:L1->P2",
+        "M07-H:L2->P1",
+        "M07-H:L2->P2"
+      ],
+      "routes": [
+        "M07-H:spawn->P1",
+        "M07-H:spawn->P2",
+        "M07-H:P1->P2",
+        "M07-H:P2->P1",
+        "M07-H:P1->R",
+        "M07-H:P2->R"
+      ],
+      "objectives": [
+        "M07-H:P1",
+        "M07-H:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M07-Y",
+      "stage": "ヒラメが丘団地",
+      "mode": "ヤグラ",
+      "cardIds": [
+        "M07-Y-EX",
+        "M07-Y-SC"
+      ],
+      "attack": [
+        "M07-Y:L1->P1",
+        "M07-Y:L1->P2",
+        "M07-Y:L2->P1",
+        "M07-Y:L2->P2"
+      ],
+      "routes": [
+        "M07-Y:spawn->P1",
+        "M07-Y:spawn->P2",
+        "M07-Y:P1->P2",
+        "M07-Y:P2->P1",
+        "M07-Y:P1->R",
+        "M07-Y:P2->R"
+      ],
+      "objectives": [
+        "M07-Y:P1",
+        "M07-Y:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M07-Z",
+      "stage": "ヒラメが丘団地",
+      "mode": "エリア",
+      "cardIds": [
+        "M07-Z-EX",
+        "M07-Z-SC"
+      ],
+      "attack": [
+        "M07-Z:L1->P1",
+        "M07-Z:L1->P2",
+        "M07-Z:L2->P1",
+        "M07-Z:L2->P2"
+      ],
+      "routes": [
+        "M07-Z:spawn->P1",
+        "M07-Z:spawn->P2",
+        "M07-Z:P1->P2",
+        "M07-Z:P2->P1",
+        "M07-Z:P1->R",
+        "M07-Z:P2->R"
+      ],
+      "objectives": [
+        "M07-Z:P1",
+        "M07-Z:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M08-C",
+      "stage": "マサバ海峡大橋",
+      "mode": "アサリ",
+      "cardIds": [
+        "M08-C-EX",
+        "M08-C-SC"
+      ],
+      "attack": [
+        "M08-C:L1->P1",
+        "M08-C:L1->P2",
+        "M08-C:L2->P1",
+        "M08-C:L2->P2"
+      ],
+      "routes": [
+        "M08-C:spawn->P1",
+        "M08-C:spawn->P2",
+        "M08-C:P1->P2",
+        "M08-C:P2->P1",
+        "M08-C:P1->R",
+        "M08-C:P2->R"
+      ],
+      "objectives": [
+        "M08-C:P1",
+        "M08-C:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [
+        "M08-C-EX:resource11->2",
+        "M08-C-EX:resource3->10"
+      ],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M08-H",
+      "stage": "マサバ海峡大橋",
+      "mode": "ホコ",
+      "cardIds": [
+        "M08-H-EX",
+        "M08-H-SC"
+      ],
+      "attack": [
+        "M08-H:L1->P1",
+        "M08-H:L1->P2",
+        "M08-H:L2->P1",
+        "M08-H:L2->P2"
+      ],
+      "routes": [
+        "M08-H:spawn->P1",
+        "M08-H:spawn->P2",
+        "M08-H:P1->P2",
+        "M08-H:P2->P1",
+        "M08-H:P1->R",
+        "M08-H:P2->R"
+      ],
+      "objectives": [
+        "M08-H:P1",
+        "M08-H:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M08-Y",
+      "stage": "マサバ海峡大橋",
+      "mode": "ヤグラ",
+      "cardIds": [
+        "M08-Y-EX",
+        "M08-Y-SC"
+      ],
+      "attack": [
+        "M08-Y:L1->P1",
+        "M08-Y:L1->P2",
+        "M08-Y:L2->P1",
+        "M08-Y:L2->P2"
+      ],
+      "routes": [
+        "M08-Y:spawn->P1",
+        "M08-Y:spawn->P2",
+        "M08-Y:P1->P2",
+        "M08-Y:P2->P1",
+        "M08-Y:P1->R",
+        "M08-Y:P2->R"
+      ],
+      "objectives": [
+        "M08-Y:P1",
+        "M08-Y:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M08-Z",
+      "stage": "マサバ海峡大橋",
+      "mode": "エリア",
+      "cardIds": [
+        "M08-Z-EX",
+        "M08-Z-SC"
+      ],
+      "attack": [
+        "M08-Z:L1->P1",
+        "M08-Z:L1->P2",
+        "M08-Z:L2->P1",
+        "M08-Z:L2->P2"
+      ],
+      "routes": [
+        "M08-Z:spawn->P1",
+        "M08-Z:spawn->P2",
+        "M08-Z:P1->P2",
+        "M08-Z:P2->P1",
+        "M08-Z:P1->R",
+        "M08-Z:P2->R"
+      ],
+      "objectives": [
+        "M08-Z:P1",
+        "M08-Z:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M09-C",
+      "stage": "スメーシーワールド",
+      "mode": "アサリ",
+      "cardIds": [
+        "M09-C-EX",
+        "M09-C-SC"
+      ],
+      "attack": [
+        "M09-C:L1->P1",
+        "M09-C:L1->P2",
+        "M09-C:L2->P1",
+        "M09-C:L2->P2"
+      ],
+      "routes": [
+        "M09-C:spawn->P1",
+        "M09-C:spawn->P2",
+        "M09-C:P1->P2",
+        "M09-C:P2->P1",
+        "M09-C:P1->R",
+        "M09-C:P2->R"
+      ],
+      "objectives": [
+        "M09-C:P1",
+        "M09-C:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [
+        "M09-C-EX:resource4->0",
+        "M09-C-EX:resource11->7"
+      ],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M09-H",
+      "stage": "スメーシーワールド",
+      "mode": "ホコ",
+      "cardIds": [
+        "M09-H-EX",
+        "M09-H-SC"
+      ],
+      "attack": [
+        "M09-H:L1->P1",
+        "M09-H:L1->P2",
+        "M09-H:L2->P1",
+        "M09-H:L2->P2"
+      ],
+      "routes": [
+        "M09-H:spawn->P1",
+        "M09-H:spawn->P2",
+        "M09-H:P1->P2",
+        "M09-H:P2->P1",
+        "M09-H:P1->R",
+        "M09-H:P2->R"
+      ],
+      "objectives": [
+        "M09-H:P1",
+        "M09-H:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M09-Y",
+      "stage": "スメーシーワールド",
+      "mode": "ヤグラ",
+      "cardIds": [
+        "M09-Y-EX",
+        "M09-Y-SC"
+      ],
+      "attack": [
+        "M09-Y:L1->P1",
+        "M09-Y:L1->P2",
+        "M09-Y:L2->P1",
+        "M09-Y:L2->P2"
+      ],
+      "routes": [
+        "M09-Y:spawn->P1",
+        "M09-Y:spawn->P2",
+        "M09-Y:P1->P2",
+        "M09-Y:P2->P1",
+        "M09-Y:P1->R",
+        "M09-Y:P2->R"
+      ],
+      "objectives": [
+        "M09-Y:P1",
+        "M09-Y:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M09-Z",
+      "stage": "スメーシーワールド",
+      "mode": "エリア",
+      "cardIds": [
+        "M09-Z-EX",
+        "M09-Z-SC"
+      ],
+      "attack": [
+        "M09-Z:L1->P1",
+        "M09-Z:L1->P2",
+        "M09-Z:L2->P1",
+        "M09-Z:L2->P2"
+      ],
+      "routes": [
+        "M09-Z:spawn->P1",
+        "M09-Z:spawn->P2",
+        "M09-Z:P1->P2",
+        "M09-Z:P2->P1",
+        "M09-Z:P1->R",
+        "M09-Z:P2->R"
+      ],
+      "objectives": [
+        "M09-Z:P1",
+        "M09-Z:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M10-C",
+      "stage": "キンメダイ美術館",
+      "mode": "アサリ",
+      "cardIds": [
+        "M10-C-EX",
+        "M10-C-SC"
+      ],
+      "attack": [
+        "M10-C:L1->P1",
+        "M10-C:L1->P2",
+        "M10-C:L2->P1",
+        "M10-C:L2->P2"
+      ],
+      "routes": [
+        "M10-C:spawn->P1",
+        "M10-C:spawn->P2",
+        "M10-C:P1->P2",
+        "M10-C:P2->P1",
+        "M10-C:P1->R",
+        "M10-C:P2->R"
+      ],
+      "objectives": [
+        "M10-C:P1",
+        "M10-C:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [
+        "M10-C-EX:resource1->8",
+        "M10-C-EX:resource9->16"
+      ],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M10-H",
+      "stage": "キンメダイ美術館",
+      "mode": "ホコ",
+      "cardIds": [
+        "M10-H-EX",
+        "M10-H-SC"
+      ],
+      "attack": [
+        "M10-H:L1->P1",
+        "M10-H:L1->P2",
+        "M10-H:L2->P1",
+        "M10-H:L2->P2"
+      ],
+      "routes": [
+        "M10-H:spawn->P1",
+        "M10-H:spawn->P2",
+        "M10-H:P1->P2",
+        "M10-H:P2->P1",
+        "M10-H:P1->R",
+        "M10-H:P2->R"
+      ],
+      "objectives": [
+        "M10-H:P1",
+        "M10-H:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M10-Y",
+      "stage": "キンメダイ美術館",
+      "mode": "ヤグラ",
+      "cardIds": [
+        "M10-Y-EX",
+        "M10-Y-SC"
+      ],
+      "attack": [
+        "M10-Y:L1->P1",
+        "M10-Y:L1->P2",
+        "M10-Y:L2->P1",
+        "M10-Y:L2->P2"
+      ],
+      "routes": [
+        "M10-Y:spawn->P1",
+        "M10-Y:spawn->P2",
+        "M10-Y:P1->P2",
+        "M10-Y:P2->P1",
+        "M10-Y:P1->R",
+        "M10-Y:P2->R"
+      ],
+      "objectives": [
+        "M10-Y:P1",
+        "M10-Y:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M10-Z",
+      "stage": "キンメダイ美術館",
+      "mode": "エリア",
+      "cardIds": [
+        "M10-Z-EX",
+        "M10-Z-SC"
+      ],
+      "attack": [
+        "M10-Z:L1->P1",
+        "M10-Z:L1->P2",
+        "M10-Z:L2->P1",
+        "M10-Z:L2->P2"
+      ],
+      "routes": [
+        "M10-Z:spawn->P1",
+        "M10-Z:spawn->P2",
+        "M10-Z:P1->P2",
+        "M10-Z:P2->P1",
+        "M10-Z:P1->R",
+        "M10-Z:P2->R"
+      ],
+      "objectives": [
+        "M10-Z:P1",
+        "M10-Z:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M11-C",
+      "stage": "リュウグウターミナル",
+      "mode": "アサリ",
+      "cardIds": [
+        "M11-C-EX",
+        "M11-C-SC"
+      ],
+      "attack": [
+        "M11-C:L1->P1",
+        "M11-C:L1->P2",
+        "M11-C:L2->P1",
+        "M11-C:L2->P2"
+      ],
+      "routes": [
+        "M11-C:spawn->P1",
+        "M11-C:spawn->P2",
+        "M11-C:P1->P2",
+        "M11-C:P2->P1",
+        "M11-C:P1->R",
+        "M11-C:P2->R"
+      ],
+      "objectives": [
+        "M11-C:P1",
+        "M11-C:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [
+        "M11-C-SC:resource3->10",
+        "M11-C-SC:resource10->3"
+      ],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M11-H",
+      "stage": "リュウグウターミナル",
+      "mode": "ホコ",
+      "cardIds": [
+        "M11-H-EX",
+        "M11-H-SC"
+      ],
+      "attack": [
+        "M11-H:L1->P1",
+        "M11-H:L1->P2",
+        "M11-H:L2->P1",
+        "M11-H:L2->P2"
+      ],
+      "routes": [
+        "M11-H:spawn->P1",
+        "M11-H:spawn->P2",
+        "M11-H:P1->P2",
+        "M11-H:P2->P1",
+        "M11-H:P1->R",
+        "M11-H:P2->R"
+      ],
+      "objectives": [
+        "M11-H:P1",
+        "M11-H:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M11-Y",
+      "stage": "リュウグウターミナル",
+      "mode": "ヤグラ",
+      "cardIds": [
+        "M11-Y-EX",
+        "M11-Y-SC"
+      ],
+      "attack": [
+        "M11-Y:L1->P1",
+        "M11-Y:L1->P2",
+        "M11-Y:L2->P1",
+        "M11-Y:L2->P2"
+      ],
+      "routes": [
+        "M11-Y:spawn->P1",
+        "M11-Y:spawn->P2",
+        "M11-Y:P1->P2",
+        "M11-Y:P2->P1",
+        "M11-Y:P1->R",
+        "M11-Y:P2->R"
+      ],
+      "objectives": [
+        "M11-Y:P1",
+        "M11-Y:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M11-Z",
+      "stage": "リュウグウターミナル",
+      "mode": "エリア",
+      "cardIds": [
+        "M11-Z-EX",
+        "M11-Z-SC"
+      ],
+      "attack": [
+        "M11-Z:L1->P1",
+        "M11-Z:L1->P2",
+        "M11-Z:L2->P1",
+        "M11-Z:L2->P2"
+      ],
+      "routes": [
+        "M11-Z:spawn->P1",
+        "M11-Z:spawn->P2",
+        "M11-Z:P1->P2",
+        "M11-Z:P2->P1",
+        "M11-Z:P1->R",
+        "M11-Z:P2->R"
+      ],
+      "objectives": [
+        "M11-Z:P1",
+        "M11-Z:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M12-C",
+      "stage": "デカライン高架下",
+      "mode": "アサリ",
+      "cardIds": [
+        "M12-C-EX",
+        "M12-C-SC"
+      ],
+      "attack": [
+        "M12-C:L1->P1",
+        "M12-C:L1->P2",
+        "M12-C:L2->P1",
+        "M12-C:L2->P2"
+      ],
+      "routes": [
+        "M12-C:spawn->P1",
+        "M12-C:spawn->P2",
+        "M12-C:P1->P2",
+        "M12-C:P2->P1",
+        "M12-C:P1->R",
+        "M12-C:P2->R"
+      ],
+      "objectives": [
+        "M12-C:P1",
+        "M12-C:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M12-H",
+      "stage": "デカライン高架下",
+      "mode": "ホコ",
+      "cardIds": [
+        "M12-H-EX",
+        "M12-H-SC"
+      ],
+      "attack": [
+        "M12-H:L1->P1",
+        "M12-H:L1->P2",
+        "M12-H:L2->P1",
+        "M12-H:L2->P2"
+      ],
+      "routes": [
+        "M12-H:spawn->P1",
+        "M12-H:spawn->P2",
+        "M12-H:P1->P2",
+        "M12-H:P2->P1",
+        "M12-H:P1->R",
+        "M12-H:P2->R"
+      ],
+      "objectives": [
+        "M12-H:P1",
+        "M12-H:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M12-Y",
+      "stage": "デカライン高架下",
+      "mode": "ヤグラ",
+      "cardIds": [
+        "M12-Y-EX",
+        "M12-Y-SC"
+      ],
+      "attack": [
+        "M12-Y:L1->P1",
+        "M12-Y:L1->P2",
+        "M12-Y:L2->P1",
+        "M12-Y:L2->P2"
+      ],
+      "routes": [
+        "M12-Y:spawn->P1",
+        "M12-Y:spawn->P2",
+        "M12-Y:P1->P2",
+        "M12-Y:P2->P1",
+        "M12-Y:P1->R",
+        "M12-Y:P2->R"
+      ],
+      "objectives": [
+        "M12-Y:P1",
+        "M12-Y:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M12-Z",
+      "stage": "デカライン高架下",
+      "mode": "エリア",
+      "cardIds": [
+        "M12-Z-EX",
+        "M12-Z-SC"
+      ],
+      "attack": [
+        "M12-Z:L1->P1",
+        "M12-Z:L1->P2",
+        "M12-Z:L2->P1",
+        "M12-Z:L2->P2"
+      ],
+      "routes": [
+        "M12-Z:spawn->P1",
+        "M12-Z:spawn->P2",
+        "M12-Z:P1->P2",
+        "M12-Z:P2->P1",
+        "M12-Z:P1->R",
+        "M12-Z:P2->R"
+      ],
+      "objectives": [
+        "M12-Z:P1",
+        "M12-Z:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M13-C",
+      "stage": "バイガイ亭",
+      "mode": "アサリ",
+      "cardIds": [
+        "M13-C-EX",
+        "M13-C-SC"
+      ],
+      "attack": [
+        "M13-C:L1->P1",
+        "M13-C:L1->P2",
+        "M13-C:L2->P1",
+        "M13-C:L2->P2"
+      ],
+      "routes": [
+        "M13-C:spawn->P1",
+        "M13-C:spawn->P2",
+        "M13-C:P1->P2",
+        "M13-C:P2->P1",
+        "M13-C:P1->R",
+        "M13-C:P2->R"
+      ],
+      "objectives": [
+        "M13-C:P1",
+        "M13-C:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M13-H",
+      "stage": "バイガイ亭",
+      "mode": "ホコ",
+      "cardIds": [
+        "M13-H-EX",
+        "M13-H-SC"
+      ],
+      "attack": [
+        "M13-H:L1->P1",
+        "M13-H:L1->P2",
+        "M13-H:L2->P1",
+        "M13-H:L2->P2"
+      ],
+      "routes": [
+        "M13-H:spawn->P1",
+        "M13-H:spawn->P2",
+        "M13-H:P1->P2",
+        "M13-H:P2->P1",
+        "M13-H:P1->R",
+        "M13-H:P2->R"
+      ],
+      "objectives": [
+        "M13-H:P1",
+        "M13-H:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M13-Y",
+      "stage": "バイガイ亭",
+      "mode": "ヤグラ",
+      "cardIds": [
+        "M13-Y-EX",
+        "M13-Y-SC"
+      ],
+      "attack": [
+        "M13-Y:L1->P1",
+        "M13-Y:L1->P2",
+        "M13-Y:L2->P1",
+        "M13-Y:L2->P2"
+      ],
+      "routes": [
+        "M13-Y:spawn->P1",
+        "M13-Y:spawn->P2",
+        "M13-Y:P1->P2",
+        "M13-Y:P2->P1",
+        "M13-Y:P1->R",
+        "M13-Y:P2->R"
+      ],
+      "objectives": [
+        "M13-Y:P1",
+        "M13-Y:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M13-Z",
+      "stage": "バイガイ亭",
+      "mode": "エリア",
+      "cardIds": [
+        "M13-Z-EX",
+        "M13-Z-SC"
+      ],
+      "attack": [
+        "M13-Z:L1->P1",
+        "M13-Z:L1->P2",
+        "M13-Z:L2->P1",
+        "M13-Z:L2->P2"
+      ],
+      "routes": [
+        "M13-Z:spawn->P1",
+        "M13-Z:spawn->P2",
+        "M13-Z:P1->P2",
+        "M13-Z:P2->P1",
+        "M13-Z:P1->R",
+        "M13-Z:P2->R"
+      ],
+      "objectives": [
+        "M13-Z:P1",
+        "M13-Z:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M14-C",
+      "stage": "ナンプラー遺跡",
+      "mode": "アサリ",
+      "cardIds": [
+        "M14-C-EX",
+        "M14-C-SC"
+      ],
+      "attack": [
+        "M14-C:L1->P1",
+        "M14-C:L1->P2",
+        "M14-C:L2->P1",
+        "M14-C:L2->P2"
+      ],
+      "routes": [
+        "M14-C:spawn->P1",
+        "M14-C:spawn->P2",
+        "M14-C:P1->P2",
+        "M14-C:P2->P1",
+        "M14-C:P1->R",
+        "M14-C:P2->R"
+      ],
+      "objectives": [
+        "M14-C:P1",
+        "M14-C:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [
+        "M14-C-SC:resource4->0",
+        "M14-C-SC:resource12->8"
+      ],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M14-H",
+      "stage": "ナンプラー遺跡",
+      "mode": "ホコ",
+      "cardIds": [
+        "M14-H-EX",
+        "M14-H-SC"
+      ],
+      "attack": [
+        "M14-H:L1->P1",
+        "M14-H:L1->P2",
+        "M14-H:L2->P1",
+        "M14-H:L2->P2"
+      ],
+      "routes": [
+        "M14-H:spawn->P1",
+        "M14-H:spawn->P2",
+        "M14-H:P1->P2",
+        "M14-H:P2->P1",
+        "M14-H:P1->R",
+        "M14-H:P2->R"
+      ],
+      "objectives": [
+        "M14-H:P1",
+        "M14-H:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M14-Y",
+      "stage": "ナンプラー遺跡",
+      "mode": "ヤグラ",
+      "cardIds": [
+        "M14-Y-EX",
+        "M14-Y-SC"
+      ],
+      "attack": [
+        "M14-Y:L1->P1",
+        "M14-Y:L1->P2",
+        "M14-Y:L2->P1",
+        "M14-Y:L2->P2"
+      ],
+      "routes": [
+        "M14-Y:spawn->P1",
+        "M14-Y:spawn->P2",
+        "M14-Y:P1->P2",
+        "M14-Y:P2->P1",
+        "M14-Y:P1->R",
+        "M14-Y:P2->R"
+      ],
+      "objectives": [
+        "M14-Y:P1",
+        "M14-Y:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M14-Z",
+      "stage": "ナンプラー遺跡",
+      "mode": "エリア",
+      "cardIds": [
+        "M14-Z-EX",
+        "M14-Z-SC"
+      ],
+      "attack": [
+        "M14-Z:L1->P1",
+        "M14-Z:L1->P2",
+        "M14-Z:L2->P1",
+        "M14-Z:L2->P2"
+      ],
+      "routes": [
+        "M14-Z:spawn->P1",
+        "M14-Z:spawn->P2",
+        "M14-Z:P1->P2",
+        "M14-Z:P2->P1",
+        "M14-Z:P1->R",
+        "M14-Z:P2->R"
+      ],
+      "objectives": [
+        "M14-Z:P1",
+        "M14-Z:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M15-C",
+      "stage": "マヒマヒリゾート＆スパ",
+      "mode": "アサリ",
+      "cardIds": [
+        "M15-C-EX",
+        "M15-C-SC"
+      ],
+      "attack": [
+        "M15-C:L1->P1",
+        "M15-C:L1->P2",
+        "M15-C:L2->P1",
+        "M15-C:L2->P2"
+      ],
+      "routes": [
+        "M15-C:spawn->P1",
+        "M15-C:spawn->P2",
+        "M15-C:P1->P2",
+        "M15-C:P2->P1",
+        "M15-C:P1->R",
+        "M15-C:P2->R"
+      ],
+      "objectives": [
+        "M15-C:P1",
+        "M15-C:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M15-H",
+      "stage": "マヒマヒリゾート＆スパ",
+      "mode": "ホコ",
+      "cardIds": [
+        "M15-H-EX",
+        "M15-H-SC"
+      ],
+      "attack": [
+        "M15-H:L1->P1",
+        "M15-H:L1->P2",
+        "M15-H:L2->P1",
+        "M15-H:L2->P2"
+      ],
+      "routes": [
+        "M15-H:spawn->P1",
+        "M15-H:spawn->P2",
+        "M15-H:P1->P2",
+        "M15-H:P2->P1",
+        "M15-H:P1->R",
+        "M15-H:P2->R"
+      ],
+      "objectives": [
+        "M15-H:P1",
+        "M15-H:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M15-Y",
+      "stage": "マヒマヒリゾート＆スパ",
+      "mode": "ヤグラ",
+      "cardIds": [
+        "M15-Y-EX",
+        "M15-Y-SC"
+      ],
+      "attack": [
+        "M15-Y:L1->P1",
+        "M15-Y:L1->P2",
+        "M15-Y:L2->P1",
+        "M15-Y:L2->P2"
+      ],
+      "routes": [
+        "M15-Y:spawn->P1",
+        "M15-Y:spawn->P2",
+        "M15-Y:P1->P2",
+        "M15-Y:P2->P1",
+        "M15-Y:P1->R",
+        "M15-Y:P2->R"
+      ],
+      "objectives": [
+        "M15-Y:P1",
+        "M15-Y:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M15-Z",
+      "stage": "マヒマヒリゾート＆スパ",
+      "mode": "エリア",
+      "cardIds": [
+        "M15-Z-EX",
+        "M15-Z-SC"
+      ],
+      "attack": [
+        "M15-Z:L1->P1",
+        "M15-Z:L1->P2",
+        "M15-Z:L2->P1",
+        "M15-Z:L2->P2"
+      ],
+      "routes": [
+        "M15-Z:spawn->P1",
+        "M15-Z:spawn->P2",
+        "M15-Z:P1->P2",
+        "M15-Z:P2->P1",
+        "M15-Z:P1->R",
+        "M15-Z:P2->R"
+      ],
+      "objectives": [
+        "M15-Z:P1",
+        "M15-Z:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M16-C",
+      "stage": "ザトウマーケット",
+      "mode": "アサリ",
+      "cardIds": [
+        "M16-C-EX",
+        "M16-C-SC"
+      ],
+      "attack": [
+        "M16-C:L1->P1",
+        "M16-C:L1->P2",
+        "M16-C:L2->P1",
+        "M16-C:L2->P2"
+      ],
+      "routes": [
+        "M16-C:spawn->P1",
+        "M16-C:spawn->P2",
+        "M16-C:P1->P2",
+        "M16-C:P2->P1",
+        "M16-C:P1->R",
+        "M16-C:P2->R"
+      ],
+      "objectives": [
+        "M16-C:P1",
+        "M16-C:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M16-H",
+      "stage": "ザトウマーケット",
+      "mode": "ホコ",
+      "cardIds": [
+        "M16-H-EX",
+        "M16-H-SC"
+      ],
+      "attack": [
+        "M16-H:L1->P1",
+        "M16-H:L1->P2",
+        "M16-H:L2->P1",
+        "M16-H:L2->P2"
+      ],
+      "routes": [
+        "M16-H:spawn->P1",
+        "M16-H:spawn->P2",
+        "M16-H:P1->P2",
+        "M16-H:P2->P1",
+        "M16-H:P1->R",
+        "M16-H:P2->R"
+      ],
+      "objectives": [
+        "M16-H:P1",
+        "M16-H:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M16-Y",
+      "stage": "ザトウマーケット",
+      "mode": "ヤグラ",
+      "cardIds": [
+        "M16-Y-EX",
+        "M16-Y-SC"
+      ],
+      "attack": [
+        "M16-Y:L1->P1",
+        "M16-Y:L1->P2",
+        "M16-Y:L2->P1",
+        "M16-Y:L2->P2"
+      ],
+      "routes": [
+        "M16-Y:spawn->P1",
+        "M16-Y:spawn->P2",
+        "M16-Y:P1->P2",
+        "M16-Y:P2->P1",
+        "M16-Y:P1->R",
+        "M16-Y:P2->R"
+      ],
+      "objectives": [
+        "M16-Y:P1",
+        "M16-Y:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M16-Z",
+      "stage": "ザトウマーケット",
+      "mode": "エリア",
+      "cardIds": [
+        "M16-Z-EX",
+        "M16-Z-SC"
+      ],
+      "attack": [
+        "M16-Z:L1->P1",
+        "M16-Z:L1->P2",
+        "M16-Z:L2->P1",
+        "M16-Z:L2->P2"
+      ],
+      "routes": [
+        "M16-Z:spawn->P1",
+        "M16-Z:spawn->P2",
+        "M16-Z:P1->P2",
+        "M16-Z:P2->P1",
+        "M16-Z:P1->R",
+        "M16-Z:P2->R"
+      ],
+      "objectives": [
+        "M16-Z:P1",
+        "M16-Z:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M17-C",
+      "stage": "チョウザメ造船",
+      "mode": "アサリ",
+      "cardIds": [
+        "M17-C-EX",
+        "M17-C-SC"
+      ],
+      "attack": [
+        "M17-C:L1->P1",
+        "M17-C:L1->P2",
+        "M17-C:L2->P1",
+        "M17-C:L2->P2"
+      ],
+      "routes": [
+        "M17-C:spawn->P1",
+        "M17-C:spawn->P2",
+        "M17-C:P1->P2",
+        "M17-C:P2->P1",
+        "M17-C:P1->R",
+        "M17-C:P2->R"
+      ],
+      "objectives": [
+        "M17-C:P1",
+        "M17-C:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M17-H",
+      "stage": "チョウザメ造船",
+      "mode": "ホコ",
+      "cardIds": [
+        "M17-H-EX",
+        "M17-H-SC"
+      ],
+      "attack": [
+        "M17-H:L1->P1",
+        "M17-H:L1->P2",
+        "M17-H:L2->P1",
+        "M17-H:L2->P2"
+      ],
+      "routes": [
+        "M17-H:spawn->P1",
+        "M17-H:spawn->P2",
+        "M17-H:P1->P2",
+        "M17-H:P2->P1",
+        "M17-H:P1->R",
+        "M17-H:P2->R"
+      ],
+      "objectives": [
+        "M17-H:P1",
+        "M17-H:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M17-Y",
+      "stage": "チョウザメ造船",
+      "mode": "ヤグラ",
+      "cardIds": [
+        "M17-Y-EX",
+        "M17-Y-SC"
+      ],
+      "attack": [
+        "M17-Y:L1->P1",
+        "M17-Y:L1->P2",
+        "M17-Y:L2->P1",
+        "M17-Y:L2->P2"
+      ],
+      "routes": [
+        "M17-Y:spawn->P1",
+        "M17-Y:spawn->P2",
+        "M17-Y:P1->P2",
+        "M17-Y:P2->P1",
+        "M17-Y:P1->R",
+        "M17-Y:P2->R"
+      ],
+      "objectives": [
+        "M17-Y:P1",
+        "M17-Y:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M17-Z",
+      "stage": "チョウザメ造船",
+      "mode": "エリア",
+      "cardIds": [
+        "M17-Z-EX",
+        "M17-Z-SC"
+      ],
+      "attack": [
+        "M17-Z:L1->P1",
+        "M17-Z:L1->P2",
+        "M17-Z:L2->P1",
+        "M17-Z:L2->P2"
+      ],
+      "routes": [
+        "M17-Z:spawn->P1",
+        "M17-Z:spawn->P2",
+        "M17-Z:P1->P2",
+        "M17-Z:P2->P1",
+        "M17-Z:P1->R",
+        "M17-Z:P2->R"
+      ],
+      "objectives": [
+        "M17-Z:P1",
+        "M17-Z:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M18-C",
+      "stage": "マンタマリア号",
+      "mode": "アサリ",
+      "cardIds": [
+        "M18-C-EX",
+        "M18-C-SC"
+      ],
+      "attack": [
+        "M18-C:L1->P1",
+        "M18-C:L1->P2",
+        "M18-C:L2->P1",
+        "M18-C:L2->P2"
+      ],
+      "routes": [
+        "M18-C:spawn->P1",
+        "M18-C:spawn->P2",
+        "M18-C:P1->P2",
+        "M18-C:P2->P1",
+        "M18-C:P1->R",
+        "M18-C:P2->R"
+      ],
+      "objectives": [
+        "M18-C:P1",
+        "M18-C:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M18-H",
+      "stage": "マンタマリア号",
+      "mode": "ホコ",
+      "cardIds": [
+        "M18-H-EX",
+        "M18-H-SC"
+      ],
+      "attack": [
+        "M18-H:L1->P1",
+        "M18-H:L1->P2",
+        "M18-H:L2->P1",
+        "M18-H:L2->P2"
+      ],
+      "routes": [
+        "M18-H:spawn->P1",
+        "M18-H:spawn->P2",
+        "M18-H:P1->P2",
+        "M18-H:P2->P1",
+        "M18-H:P1->R",
+        "M18-H:P2->R"
+      ],
+      "objectives": [
+        "M18-H:P1",
+        "M18-H:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M18-Y",
+      "stage": "マンタマリア号",
+      "mode": "ヤグラ",
+      "cardIds": [
+        "M18-Y-EX",
+        "M18-Y-SC"
+      ],
+      "attack": [
+        "M18-Y:L1->P1",
+        "M18-Y:L1->P2",
+        "M18-Y:L2->P1",
+        "M18-Y:L2->P2"
+      ],
+      "routes": [
+        "M18-Y:spawn->P1",
+        "M18-Y:spawn->P2",
+        "M18-Y:P1->P2",
+        "M18-Y:P2->P1",
+        "M18-Y:P1->R",
+        "M18-Y:P2->R"
+      ],
+      "objectives": [
+        "M18-Y:P1",
+        "M18-Y:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M18-Z",
+      "stage": "マンタマリア号",
+      "mode": "エリア",
+      "cardIds": [
+        "M18-Z-EX",
+        "M18-Z-SC"
+      ],
+      "attack": [
+        "M18-Z:L1->P1",
+        "M18-Z:L1->P2",
+        "M18-Z:L2->P1",
+        "M18-Z:L2->P2"
+      ],
+      "routes": [
+        "M18-Z:spawn->P1",
+        "M18-Z:spawn->P2",
+        "M18-Z:P1->P2",
+        "M18-Z:P2->P1",
+        "M18-Z:P1->R",
+        "M18-Z:P2->R"
+      ],
+      "objectives": [
+        "M18-Z:P1",
+        "M18-Z:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M19-C",
+      "stage": "カジキ空港",
+      "mode": "アサリ",
+      "cardIds": [
+        "M19-C-EX",
+        "M19-C-SC"
+      ],
+      "attack": [
+        "M19-C:L1->P1",
+        "M19-C:L1->P2",
+        "M19-C:L2->P1",
+        "M19-C:L2->P2"
+      ],
+      "routes": [
+        "M19-C:spawn->P1",
+        "M19-C:spawn->P2",
+        "M19-C:P1->P2",
+        "M19-C:P2->P1",
+        "M19-C:P1->R",
+        "M19-C:P2->R"
+      ],
+      "objectives": [
+        "M19-C:P1",
+        "M19-C:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M19-H",
+      "stage": "カジキ空港",
+      "mode": "ホコ",
+      "cardIds": [
+        "M19-H-EX",
+        "M19-H-SC"
+      ],
+      "attack": [
+        "M19-H:L1->P1",
+        "M19-H:L1->P2",
+        "M19-H:L2->P1",
+        "M19-H:L2->P2"
+      ],
+      "routes": [
+        "M19-H:spawn->P1",
+        "M19-H:spawn->P2",
+        "M19-H:P1->P2",
+        "M19-H:P2->P1",
+        "M19-H:P1->R",
+        "M19-H:P2->R"
+      ],
+      "objectives": [
+        "M19-H:P1",
+        "M19-H:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M19-Y",
+      "stage": "カジキ空港",
+      "mode": "ヤグラ",
+      "cardIds": [
+        "M19-Y-EX",
+        "M19-Y-SC"
+      ],
+      "attack": [
+        "M19-Y:L1->P1",
+        "M19-Y:L1->P2",
+        "M19-Y:L2->P1",
+        "M19-Y:L2->P2"
+      ],
+      "routes": [
+        "M19-Y:spawn->P1",
+        "M19-Y:spawn->P2",
+        "M19-Y:P1->P2",
+        "M19-Y:P2->P1",
+        "M19-Y:P1->R",
+        "M19-Y:P2->R"
+      ],
+      "objectives": [
+        "M19-Y:P1",
+        "M19-Y:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M19-Z",
+      "stage": "カジキ空港",
+      "mode": "エリア",
+      "cardIds": [
+        "M19-Z-EX",
+        "M19-Z-SC"
+      ],
+      "attack": [
+        "M19-Z:L1->P1",
+        "M19-Z:L1->P2",
+        "M19-Z:L2->P1",
+        "M19-Z:L2->P2"
+      ],
+      "routes": [
+        "M19-Z:spawn->P1",
+        "M19-Z:spawn->P2",
+        "M19-Z:P1->P2",
+        "M19-Z:P2->P1",
+        "M19-Z:P1->R",
+        "M19-Z:P2->R"
+      ],
+      "objectives": [
+        "M19-Z:P1",
+        "M19-Z:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M20-C",
+      "stage": "ネギトロ炭鉱",
+      "mode": "アサリ",
+      "cardIds": [
+        "M20-C-EX",
+        "M20-C-SC"
+      ],
+      "attack": [
+        "M20-C:L1->P1",
+        "M20-C:L1->P2",
+        "M20-C:L2->P1",
+        "M20-C:L2->P2"
+      ],
+      "routes": [
+        "M20-C:spawn->P1",
+        "M20-C:spawn->P2",
+        "M20-C:P1->P2",
+        "M20-C:P2->P1",
+        "M20-C:P1->R",
+        "M20-C:P2->R"
+      ],
+      "objectives": [
+        "M20-C:P1",
+        "M20-C:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [
+        "M20-C-SC:resource4->11",
+        "M20-C-SC:resource11->4"
+      ],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M20-H",
+      "stage": "ネギトロ炭鉱",
+      "mode": "ホコ",
+      "cardIds": [
+        "M20-H-EX",
+        "M20-H-SC"
+      ],
+      "attack": [
+        "M20-H:L1->P1",
+        "M20-H:L1->P2",
+        "M20-H:L2->P1",
+        "M20-H:L2->P2"
+      ],
+      "routes": [
+        "M20-H:spawn->P1",
+        "M20-H:spawn->P2",
+        "M20-H:P1->P2",
+        "M20-H:P2->P1",
+        "M20-H:P1->R",
+        "M20-H:P2->R"
+      ],
+      "objectives": [
+        "M20-H:P1",
+        "M20-H:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M20-Y",
+      "stage": "ネギトロ炭鉱",
+      "mode": "ヤグラ",
+      "cardIds": [
+        "M20-Y-EX",
+        "M20-Y-SC"
+      ],
+      "attack": [
+        "M20-Y:L1->P1",
+        "M20-Y:L1->P2",
+        "M20-Y:L2->P1",
+        "M20-Y:L2->P2"
+      ],
+      "routes": [
+        "M20-Y:spawn->P1",
+        "M20-Y:spawn->P2",
+        "M20-Y:P1->P2",
+        "M20-Y:P2->P1",
+        "M20-Y:P1->R",
+        "M20-Y:P2->R"
+      ],
+      "objectives": [
+        "M20-Y:P1",
+        "M20-Y:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M20-Z",
+      "stage": "ネギトロ炭鉱",
+      "mode": "エリア",
+      "cardIds": [
+        "M20-Z-EX",
+        "M20-Z-SC"
+      ],
+      "attack": [
+        "M20-Z:L1->P1",
+        "M20-Z:L1->P2",
+        "M20-Z:L2->P1",
+        "M20-Z:L2->P2"
+      ],
+      "routes": [
+        "M20-Z:spawn->P1",
+        "M20-Z:spawn->P2",
+        "M20-Z:P1->P2",
+        "M20-Z:P2->P1",
+        "M20-Z:P1->R",
+        "M20-Z:P2->R"
+      ],
+      "objectives": [
+        "M20-Z:P1",
+        "M20-Z:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M21-C",
+      "stage": "タラポートショッピングパーク",
+      "mode": "アサリ",
+      "cardIds": [
+        "M21-C-EX",
+        "M21-C-SC"
+      ],
+      "attack": [
+        "M21-C:L1->P1",
+        "M21-C:L1->P2",
+        "M21-C:L2->P1",
+        "M21-C:L2->P2"
+      ],
+      "routes": [
+        "M21-C:spawn->P1",
+        "M21-C:spawn->P2",
+        "M21-C:P1->P2",
+        "M21-C:P2->P1",
+        "M21-C:P1->R",
+        "M21-C:P2->R"
+      ],
+      "objectives": [
+        "M21-C:P1",
+        "M21-C:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M21-H",
+      "stage": "タラポートショッピングパーク",
+      "mode": "ホコ",
+      "cardIds": [
+        "M21-H-EX",
+        "M21-H-SC"
+      ],
+      "attack": [
+        "M21-H:L1->P1",
+        "M21-H:L1->P2",
+        "M21-H:L2->P1",
+        "M21-H:L2->P2"
+      ],
+      "routes": [
+        "M21-H:spawn->P1",
+        "M21-H:spawn->P2",
+        "M21-H:P1->P2",
+        "M21-H:P2->P1",
+        "M21-H:P1->R",
+        "M21-H:P2->R"
+      ],
+      "objectives": [
+        "M21-H:P1",
+        "M21-H:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M21-Y",
+      "stage": "タラポートショッピングパーク",
+      "mode": "ヤグラ",
+      "cardIds": [
+        "M21-Y-EX",
+        "M21-Y-SC"
+      ],
+      "attack": [
+        "M21-Y:L1->P1",
+        "M21-Y:L1->P2",
+        "M21-Y:L2->P1",
+        "M21-Y:L2->P2"
+      ],
+      "routes": [
+        "M21-Y:spawn->P1",
+        "M21-Y:spawn->P2",
+        "M21-Y:P1->P2",
+        "M21-Y:P2->P1",
+        "M21-Y:P1->R",
+        "M21-Y:P2->R"
+      ],
+      "objectives": [
+        "M21-Y:P1",
+        "M21-Y:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M21-Z",
+      "stage": "タラポートショッピングパーク",
+      "mode": "エリア",
+      "cardIds": [
+        "M21-Z-EX",
+        "M21-Z-SC"
+      ],
+      "attack": [
+        "M21-Z:L1->P1",
+        "M21-Z:L1->P2",
+        "M21-Z:L2->P1",
+        "M21-Z:L2->P2"
+      ],
+      "routes": [
+        "M21-Z:spawn->P1",
+        "M21-Z:spawn->P2",
+        "M21-Z:P1->P2",
+        "M21-Z:P2->P1",
+        "M21-Z:P1->R",
+        "M21-Z:P2->R"
+      ],
+      "objectives": [
+        "M21-Z:P1",
+        "M21-Z:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M22-C",
+      "stage": "タカアシ経済特区",
+      "mode": "アサリ",
+      "cardIds": [
+        "M22-C-EX",
+        "M22-C-SC"
+      ],
+      "attack": [
+        "M22-C:L1->P1",
+        "M22-C:L1->P2",
+        "M22-C:L2->P1",
+        "M22-C:L2->P2"
+      ],
+      "routes": [
+        "M22-C:spawn->P1",
+        "M22-C:spawn->P2",
+        "M22-C:P1->P2",
+        "M22-C:P2->P1",
+        "M22-C:P1->R",
+        "M22-C:P2->R"
+      ],
+      "objectives": [
+        "M22-C:P1",
+        "M22-C:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M22-H",
+      "stage": "タカアシ経済特区",
+      "mode": "ホコ",
+      "cardIds": [
+        "M22-H-EX",
+        "M22-H-SC"
+      ],
+      "attack": [
+        "M22-H:L1->P1",
+        "M22-H:L1->P2",
+        "M22-H:L2->P1",
+        "M22-H:L2->P2"
+      ],
+      "routes": [
+        "M22-H:spawn->P1",
+        "M22-H:spawn->P2",
+        "M22-H:P1->P2",
+        "M22-H:P2->P1",
+        "M22-H:P1->R",
+        "M22-H:P2->R"
+      ],
+      "objectives": [
+        "M22-H:P1",
+        "M22-H:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M22-Y",
+      "stage": "タカアシ経済特区",
+      "mode": "ヤグラ",
+      "cardIds": [
+        "M22-Y-EX",
+        "M22-Y-SC"
+      ],
+      "attack": [
+        "M22-Y:L1->P1",
+        "M22-Y:L1->P2",
+        "M22-Y:L2->P1",
+        "M22-Y:L2->P2"
+      ],
+      "routes": [
+        "M22-Y:spawn->P1",
+        "M22-Y:spawn->P2",
+        "M22-Y:P1->P2",
+        "M22-Y:P2->P1",
+        "M22-Y:P1->R",
+        "M22-Y:P2->R"
+      ],
+      "objectives": [
+        "M22-Y:P1",
+        "M22-Y:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M22-Z",
+      "stage": "タカアシ経済特区",
+      "mode": "エリア",
+      "cardIds": [
+        "M22-Z-EX",
+        "M22-Z-SC"
+      ],
+      "attack": [
+        "M22-Z:L1->P1",
+        "M22-Z:L1->P2",
+        "M22-Z:L2->P1",
+        "M22-Z:L2->P2"
+      ],
+      "routes": [
+        "M22-Z:spawn->P1",
+        "M22-Z:spawn->P2",
+        "M22-Z:P1->P2",
+        "M22-Z:P2->P1",
+        "M22-Z:P1->R",
+        "M22-Z:P2->R"
+      ],
+      "objectives": [
+        "M22-Z:P1",
+        "M22-Z:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M23-C",
+      "stage": "オヒョウ海運",
+      "mode": "アサリ",
+      "cardIds": [
+        "M23-C-EX",
+        "M23-C-SC"
+      ],
+      "attack": [
+        "M23-C:L1->P1",
+        "M23-C:L1->P2",
+        "M23-C:L2->P1",
+        "M23-C:L2->P2"
+      ],
+      "routes": [
+        "M23-C:spawn->P1",
+        "M23-C:spawn->P2",
+        "M23-C:P1->P2",
+        "M23-C:P2->P1",
+        "M23-C:P1->R",
+        "M23-C:P2->R"
+      ],
+      "objectives": [
+        "M23-C:P1",
+        "M23-C:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [
+        "M23-C-EX:resource2->14",
+        "M23-C-EX:resource14->2"
+      ],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M23-H",
+      "stage": "オヒョウ海運",
+      "mode": "ホコ",
+      "cardIds": [
+        "M23-H-EX",
+        "M23-H-SC"
+      ],
+      "attack": [
+        "M23-H:L1->P1",
+        "M23-H:L1->P2",
+        "M23-H:L2->P1",
+        "M23-H:L2->P2"
+      ],
+      "routes": [
+        "M23-H:spawn->P1",
+        "M23-H:spawn->P2",
+        "M23-H:P1->P2",
+        "M23-H:P2->P1",
+        "M23-H:P1->R",
+        "M23-H:P2->R"
+      ],
+      "objectives": [
+        "M23-H:P1",
+        "M23-H:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M23-Y",
+      "stage": "オヒョウ海運",
+      "mode": "ヤグラ",
+      "cardIds": [
+        "M23-Y-EX",
+        "M23-Y-SC"
+      ],
+      "attack": [
+        "M23-Y:L1->P1",
+        "M23-Y:L1->P2",
+        "M23-Y:L2->P1",
+        "M23-Y:L2->P2"
+      ],
+      "routes": [
+        "M23-Y:spawn->P1",
+        "M23-Y:spawn->P2",
+        "M23-Y:P1->P2",
+        "M23-Y:P2->P1",
+        "M23-Y:P1->R",
+        "M23-Y:P2->R"
+      ],
+      "objectives": [
+        "M23-Y:P1",
+        "M23-Y:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M23-Z",
+      "stage": "オヒョウ海運",
+      "mode": "エリア",
+      "cardIds": [
+        "M23-Z-EX",
+        "M23-Z-SC"
+      ],
+      "attack": [
+        "M23-Z:L1->P1",
+        "M23-Z:L1->P2",
+        "M23-Z:L2->P1",
+        "M23-Z:L2->P2"
+      ],
+      "routes": [
+        "M23-Z:spawn->P1",
+        "M23-Z:spawn->P2",
+        "M23-Z:P1->P2",
+        "M23-Z:P2->P1",
+        "M23-Z:P1->R",
+        "M23-Z:P2->R"
+      ],
+      "objectives": [
+        "M23-Z:P1",
+        "M23-Z:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M24-C",
+      "stage": "海女美術大学",
+      "mode": "アサリ",
+      "cardIds": [
+        "M24-C-EX",
+        "M24-C-SC"
+      ],
+      "attack": [
+        "M24-C:L1->P1",
+        "M24-C:L1->P2",
+        "M24-C:L2->P1",
+        "M24-C:L2->P2"
+      ],
+      "routes": [
+        "M24-C:spawn->P1",
+        "M24-C:spawn->P2",
+        "M24-C:P1->P2",
+        "M24-C:P2->P1",
+        "M24-C:P1->R",
+        "M24-C:P2->R"
+      ],
+      "objectives": [
+        "M24-C:P1",
+        "M24-C:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [
+        "M24-C-SC:resource9->19",
+        "M24-C-SC:resource19->9"
+      ],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M24-H",
+      "stage": "海女美術大学",
+      "mode": "ホコ",
+      "cardIds": [
+        "M24-H-EX",
+        "M24-H-SC"
+      ],
+      "attack": [
+        "M24-H:L1->P1",
+        "M24-H:L1->P2",
+        "M24-H:L2->P1",
+        "M24-H:L2->P2"
+      ],
+      "routes": [
+        "M24-H:spawn->P1",
+        "M24-H:spawn->P2",
+        "M24-H:P1->P2",
+        "M24-H:P2->P1",
+        "M24-H:P1->R",
+        "M24-H:P2->R"
+      ],
+      "objectives": [
+        "M24-H:P1",
+        "M24-H:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M24-Y",
+      "stage": "海女美術大学",
+      "mode": "ヤグラ",
+      "cardIds": [
+        "M24-Y-EX",
+        "M24-Y-SC"
+      ],
+      "attack": [
+        "M24-Y:L1->P1",
+        "M24-Y:L1->P2",
+        "M24-Y:L2->P1",
+        "M24-Y:L2->P2"
+      ],
+      "routes": [
+        "M24-Y:spawn->P1",
+        "M24-Y:spawn->P2",
+        "M24-Y:P1->P2",
+        "M24-Y:P2->P1",
+        "M24-Y:P1->R",
+        "M24-Y:P2->R"
+      ],
+      "objectives": [
+        "M24-Y:P1",
+        "M24-Y:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M24-Z",
+      "stage": "海女美術大学",
+      "mode": "エリア",
+      "cardIds": [
+        "M24-Z-EX",
+        "M24-Z-SC"
+      ],
+      "attack": [
+        "M24-Z:L1->P1",
+        "M24-Z:L1->P2",
+        "M24-Z:L2->P1",
+        "M24-Z:L2->P2"
+      ],
+      "routes": [
+        "M24-Z:spawn->P1",
+        "M24-Z:spawn->P2",
+        "M24-Z:P1->P2",
+        "M24-Z:P2->P1",
+        "M24-Z:P1->R",
+        "M24-Z:P2->R"
+      ],
+      "objectives": [
+        "M24-Z:P1",
+        "M24-Z:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M25-C",
+      "stage": "コンブトラック",
+      "mode": "アサリ",
+      "cardIds": [
+        "M25-C-EX",
+        "M25-C-SC"
+      ],
+      "attack": [
+        "M25-C:L1->P1",
+        "M25-C:L1->P2",
+        "M25-C:L2->P1",
+        "M25-C:L2->P2"
+      ],
+      "routes": [
+        "M25-C:spawn->P1",
+        "M25-C:spawn->P2",
+        "M25-C:P1->P2",
+        "M25-C:P2->P1",
+        "M25-C:P1->R",
+        "M25-C:P2->R"
+      ],
+      "objectives": [
+        "M25-C:P1",
+        "M25-C:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M25-H",
+      "stage": "コンブトラック",
+      "mode": "ホコ",
+      "cardIds": [
+        "M25-H-EX",
+        "M25-H-SC"
+      ],
+      "attack": [
+        "M25-H:L1->P1",
+        "M25-H:L1->P2",
+        "M25-H:L2->P1",
+        "M25-H:L2->P2"
+      ],
+      "routes": [
+        "M25-H:spawn->P1",
+        "M25-H:spawn->P2",
+        "M25-H:P1->P2",
+        "M25-H:P2->P1",
+        "M25-H:P1->R",
+        "M25-H:P2->R"
+      ],
+      "objectives": [
+        "M25-H:P1",
+        "M25-H:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M25-Y",
+      "stage": "コンブトラック",
+      "mode": "ヤグラ",
+      "cardIds": [
+        "M25-Y-EX",
+        "M25-Y-SC"
+      ],
+      "attack": [
+        "M25-Y:L1->P1",
+        "M25-Y:L1->P2",
+        "M25-Y:L2->P1",
+        "M25-Y:L2->P2"
+      ],
+      "routes": [
+        "M25-Y:spawn->P1",
+        "M25-Y:spawn->P2",
+        "M25-Y:P1->P2",
+        "M25-Y:P2->P1",
+        "M25-Y:P1->R",
+        "M25-Y:P2->R"
+      ],
+      "objectives": [
+        "M25-Y:P1",
+        "M25-Y:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    },
+    {
+      "layout": "M25-Z",
+      "stage": "コンブトラック",
+      "mode": "エリア",
+      "cardIds": [
+        "M25-Z-EX",
+        "M25-Z-SC"
+      ],
+      "attack": [
+        "M25-Z:L1->P1",
+        "M25-Z:L1->P2",
+        "M25-Z:L2->P1",
+        "M25-Z:L2->P2"
+      ],
+      "routes": [
+        "M25-Z:spawn->P1",
+        "M25-Z:spawn->P2",
+        "M25-Z:P1->P2",
+        "M25-Z:P2->P1",
+        "M25-Z:P1->R",
+        "M25-Z:P2->R"
+      ],
+      "objectives": [
+        "M25-Z:P1",
+        "M25-Z:P2"
+      ],
+      "sharedCapture": "record same layout/side/state and capture route, both positions and objective together; each ID requires its own evidence",
+      "arcCandidates": [],
+      "priority": "verify actual standability and P/L anchor correspondence before testing combat; objective-critical position and escape first",
+      "status": "BLOCKED_FIELD_OR_EQUIVALENT_GEOMETRY"
+    }
+  ]
+}

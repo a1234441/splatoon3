@@ -5,7 +5,13 @@
 ## 使用ブキ（現行）
 エクスプロッシャー無印（暫定）・スクリュースロッシャーネオの2ブキ。キャンピングシェルターは敵/味方対策のみ。[詳細と履歴の扱い](knowledge/weapon-scope.md)。
 
-## 実戦用教科書・意味統合 v18（最新）
+## 外部根拠・検証優先順位 v19（最新補遺）
+- [根拠照合・20曲射候補の再選別・検証手順](research/field-evidence-triage-v19.md)
+- [全100地形・1200検証IDの作業束](research/field-triage-v19.json)
+
+公開本文10限定照合、曲射20方向の既存モデルの再選別、全1200 IDの地形別束ね。実効射線0/400・移動0/600・目的地点0/200、映像E3=0。実戦用教科書本体はv18。
+
+## 実戦用教科書・意味統合 v18
 - **[実戦用教科書：5問で一手を決める](knowledge/field-handbook-v18.md)**
 - [65クラスタ→10判断体系の索引](research/semantic-cluster-index-v18.json)
 - [735規則の原文・個別注記対応 A75](research/semantic-rule-index-v18-a.json) / [B150](research/semantic-rule-index-v18-b.json) / [C220](research/semantic-rule-index-v18-c.json) / [D76](research/semantic-rule-index-v18-d.json) / [E92](research/semantic-rule-index-v18-e.json) / [F122](research/semantic-rule-index-v18-f.json)
