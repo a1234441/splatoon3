@@ -1,0 +1,1518 @@
+{
+  "version": "v12",
+  "method": "Manual diagram projections; direct ruler or explicitly indirect scale. No current-version or physical reachability validation.",
+  "counts": {
+    "expected": 100,
+    "actual": 100,
+    "missing": [],
+    "extra": [],
+    "direct": 98,
+    "indirect": 2,
+    "states": 117
+  },
+  "layouts": [
+    {
+      "id": "M01-Z",
+      "sources": [
+        {
+          "file": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M01-Y",
+      "sources": [
+        {
+          "file": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M01-H",
+      "sources": [
+        {
+          "file": "research/blueprint-rainmaker-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M01-C",
+      "sources": [
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M02-Z",
+      "sources": [
+        {
+          "file": "research/blueprint-gonzui-zones-v12.json",
+          "state": "normal",
+          "calibration": "indirect",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M02-Y",
+      "sources": [
+        {
+          "file": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M02-H",
+      "sources": [
+        {
+          "file": "research/blueprint-rainmaker-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M02-C",
+      "sources": [
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "water_shown",
+          "calibration": "indirect",
+          "version_verified": false
+        },
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "water_omitted",
+          "calibration": "indirect",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M03-Z",
+      "sources": [
+        {
+          "file": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M03-Y",
+      "sources": [
+        {
+          "file": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M03-H",
+      "sources": [
+        {
+          "file": "research/blueprint-rainmaker-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M03-C",
+      "sources": [
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M04-Z",
+      "sources": [
+        {
+          "file": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M04-Y",
+      "sources": [
+        {
+          "file": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M04-H",
+      "sources": [
+        {
+          "file": "research/blueprint-rainmaker-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M04-C",
+      "sources": [
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M05-Z",
+      "sources": [
+        {
+          "file": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M05-Y",
+      "sources": [
+        {
+          "file": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M05-H",
+      "sources": [
+        {
+          "file": "research/blueprint-rainmaker-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M05-C",
+      "sources": [
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M06-Z",
+      "sources": [
+        {
+          "file": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M06-Y",
+      "sources": [
+        {
+          "file": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M06-H",
+      "sources": [
+        {
+          "file": "research/blueprint-distances-v10.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M06-C",
+      "sources": [
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M07-Z",
+      "sources": [
+        {
+          "file": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M07-Y",
+      "sources": [
+        {
+          "file": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M07-H",
+      "sources": [
+        {
+          "file": "research/blueprint-distances-v10.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M07-C",
+      "sources": [
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M08-Z",
+      "sources": [
+        {
+          "file": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M08-Y",
+      "sources": [
+        {
+          "file": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M08-H",
+      "sources": [
+        {
+          "file": "research/blueprint-rainmaker-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M08-C",
+      "sources": [
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M09-Z",
+      "sources": [
+        {
+          "file": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M09-Y",
+      "sources": [
+        {
+          "file": "research/blueprint-tower-v12.json",
+          "state": "timed",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M09-H",
+      "sources": [
+        {
+          "file": "research/blueprint-rainmaker-v11.json",
+          "state": "timed_diagram",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M09-C",
+      "sources": [
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "timed",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M10-Z",
+      "sources": [
+        {
+          "file": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M10-Y",
+      "sources": [
+        {
+          "file": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M10-H",
+      "sources": [
+        {
+          "file": "research/blueprint-rainmaker-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M10-C",
+      "sources": [
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M11-Z",
+      "sources": [
+        {
+          "file": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M11-Y",
+      "sources": [
+        {
+          "file": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M11-H",
+      "sources": [
+        {
+          "file": "research/blueprint-rainmaker-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M11-C",
+      "sources": [
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M12-Z",
+      "sources": [
+        {
+          "file": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M12-Y",
+      "sources": [
+        {
+          "file": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M12-H",
+      "sources": [
+        {
+          "file": "research/blueprint-rainmaker-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M12-C",
+      "sources": [
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M13-Z",
+      "sources": [
+        {
+          "file": "research/blueprint-zones-v11.json",
+          "state": "upper",
+          "calibration": "direct",
+          "version_verified": false
+        },
+        {
+          "file": "research/blueprint-zones-v11.json",
+          "state": "lower",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M13-Y",
+      "sources": [
+        {
+          "file": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M13-H",
+      "sources": [
+        {
+          "file": "research/blueprint-rainmaker-v11.json",
+          "state": "upper",
+          "calibration": "direct",
+          "version_verified": false
+        },
+        {
+          "file": "research/blueprint-rainmaker-v11.json",
+          "state": "lower",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M13-C",
+      "sources": [
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "upper",
+          "calibration": "direct",
+          "version_verified": false
+        },
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "lower",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M14-Z",
+      "sources": [
+        {
+          "file": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M14-Y",
+      "sources": [
+        {
+          "file": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M14-H",
+      "sources": [
+        {
+          "file": "research/blueprint-distances-v10.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M14-C",
+      "sources": [
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M15-Z",
+      "sources": [
+        {
+          "file": "research/blueprint-zones-v11.json",
+          "state": "high_water",
+          "calibration": "direct",
+          "version_verified": false
+        },
+        {
+          "file": "research/blueprint-zones-v11.json",
+          "state": "low_water",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M15-Y",
+      "sources": [
+        {
+          "file": "research/blueprint-tower-v12.json",
+          "state": "old_high_water",
+          "calibration": "direct",
+          "version_verified": false
+        },
+        {
+          "file": "research/blueprint-tower-v12.json",
+          "state": "old_low_water",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M15-H",
+      "sources": [
+        {
+          "file": "research/blueprint-rainmaker-v11.json",
+          "state": "pre_checkpoint_old",
+          "calibration": "direct",
+          "version_verified": false
+        },
+        {
+          "file": "research/blueprint-rainmaker-v11.json",
+          "state": "post_checkpoint_old",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M15-C",
+      "sources": [
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "high_water",
+          "calibration": "direct",
+          "version_verified": false
+        },
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "low_water",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M16-Z",
+      "sources": [
+        {
+          "file": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M16-Y",
+      "sources": [
+        {
+          "file": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M16-H",
+      "sources": [
+        {
+          "file": "research/blueprint-rainmaker-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M16-C",
+      "sources": [
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M17-Z",
+      "sources": [
+        {
+          "file": "research/blueprint-zones-v11.json",
+          "state": "state1",
+          "calibration": "direct",
+          "version_verified": false
+        },
+        {
+          "file": "research/blueprint-zones-v11.json",
+          "state": "state2",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M17-Y",
+      "sources": [
+        {
+          "file": "research/blueprint-tower-v12.json",
+          "state": "state1",
+          "calibration": "direct",
+          "version_verified": false
+        },
+        {
+          "file": "research/blueprint-tower-v12.json",
+          "state": "state2",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M17-H",
+      "sources": [
+        {
+          "file": "research/blueprint-rainmaker-v11.json",
+          "state": "pre_checkpoint",
+          "calibration": "direct",
+          "version_verified": false
+        },
+        {
+          "file": "research/blueprint-rainmaker-v11.json",
+          "state": "post_checkpoint",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M17-C",
+      "sources": [
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "state1",
+          "calibration": "direct",
+          "version_verified": false
+        },
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "state2",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M18-Z",
+      "sources": [
+        {
+          "file": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M18-Y",
+      "sources": [
+        {
+          "file": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M18-H",
+      "sources": [
+        {
+          "file": "research/blueprint-distances-v10.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M18-C",
+      "sources": [
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M19-Z",
+      "sources": [
+        {
+          "file": "research/blueprint-zones-v11.json",
+          "state": "lift_1",
+          "calibration": "direct",
+          "version_verified": false
+        },
+        {
+          "file": "research/blueprint-zones-v11.json",
+          "state": "lift_2",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M19-Y",
+      "sources": [
+        {
+          "file": "research/blueprint-tower-v12.json",
+          "state": "lift1",
+          "calibration": "direct",
+          "version_verified": false
+        },
+        {
+          "file": "research/blueprint-tower-v12.json",
+          "state": "lift2",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M19-H",
+      "sources": [
+        {
+          "file": "research/blueprint-rainmaker-v11.json",
+          "state": "lift_1",
+          "calibration": "direct",
+          "version_verified": false
+        },
+        {
+          "file": "research/blueprint-rainmaker-v11.json",
+          "state": "lift_2",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M19-C",
+      "sources": [
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "lift1",
+          "calibration": "direct",
+          "version_verified": false
+        },
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "lift2",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M20-Z",
+      "sources": [
+        {
+          "file": "research/blueprint-zones-v11.json",
+          "state": "stop",
+          "calibration": "direct",
+          "version_verified": false
+        },
+        {
+          "file": "research/blueprint-zones-v11.json",
+          "state": "count_progress",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M20-Y",
+      "sources": [
+        {
+          "file": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M20-H",
+      "sources": [
+        {
+          "file": "research/blueprint-rainmaker-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M20-C",
+      "sources": [
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M21-Z",
+      "sources": [
+        {
+          "file": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M21-Y",
+      "sources": [
+        {
+          "file": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M21-H",
+      "sources": [
+        {
+          "file": "research/blueprint-distances-v10.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M21-C",
+      "sources": [
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M22-Z",
+      "sources": [
+        {
+          "file": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M22-Y",
+      "sources": [
+        {
+          "file": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M22-H",
+      "sources": [
+        {
+          "file": "research/blueprint-rainmaker-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M22-C",
+      "sources": [
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M23-Z",
+      "sources": [
+        {
+          "file": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M23-Y",
+      "sources": [
+        {
+          "file": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M23-H",
+      "sources": [
+        {
+          "file": "research/blueprint-rainmaker-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M23-C",
+      "sources": [
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M24-Z",
+      "sources": [
+        {
+          "file": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M24-Y",
+      "sources": [
+        {
+          "file": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M24-H",
+      "sources": [
+        {
+          "file": "research/blueprint-rainmaker-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M24-C",
+      "sources": [
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M25-Z",
+      "sources": [
+        {
+          "file": "research/blueprint-zones-v11.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M25-Y",
+      "sources": [
+        {
+          "file": "research/blueprint-tower-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M25-H",
+      "sources": [
+        {
+          "file": "research/blueprint-distances-v10.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    },
+    {
+      "id": "M25-C",
+      "sources": [
+        {
+          "file": "research/blueprint-clams-v12.json",
+          "state": "normal",
+          "calibration": "direct",
+          "version_verified": false
+        }
+      ],
+      "attack_verified": false,
+      "route_verified": false,
+      "objective_attack_verified": false
+    }
+  ],
+  "correction": "v11 progress used T suffix in remaining list; canonical suffix is Y."
+}
