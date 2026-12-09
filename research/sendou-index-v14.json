@@ -1,0 +1,3051 @@
+{
+  "scope": "Reference index for 100 source data files and 22 state variants. 200 tactic IDs joined by layout only; earlier P1/P2/L1/L2 coordinate identity still unverified. Source data is a public game-coordinate dataset; not an independent in-game measurement.",
+  "counts": {
+    "base": 100,
+    "variants": 22,
+    "clams": 371,
+    "initialAreas": 232,
+    "towerPaths": 50,
+    "towerWaypoints": 1004,
+    "towerCheckpoints": 142,
+    "rainCheckpoints": 84,
+    "rainCountAreas": 1240,
+    "rainCountPoints": 432,
+    "zones": 30,
+    "bunkerMarks": 394,
+    "zoneBunkers": 109,
+    "railMarks": 120,
+    "spongeMarks": 138,
+    "screenPairs": 2112,
+    "anyBlock": 78,
+    "allBlock": 56,
+    "byOffset": [
+      59,
+      63,
+      75
+    ]
+  },
+  "layouts": [
+    {
+      "id": "M01-C",
+      "sendouId": 0,
+      "sourcePath": "app/features/map-planner/maps/0-CB.json",
+      "sourceBlob": "6249e994559e0cebff16811ef083905dafe489f8",
+      "analysisFile": "research/sendou-clam-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M01-C-EX",
+        "M01-C-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M01-H",
+      "sendouId": 0,
+      "sourcePath": "app/features/map-planner/maps/0-RM.json",
+      "sourceBlob": "2f37846429f31d14ebc266397c4bceb50966c3e4",
+      "analysisFile": "research/sendou-rainmaker-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M01-H-EX",
+        "M01-H-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M01-Y",
+      "sendouId": 0,
+      "sourcePath": "app/features/map-planner/maps/0-TC.json",
+      "sourceBlob": "c551b0fdb1f6aa7fe0fcffc05a00801cdee3405d",
+      "analysisFile": "research/sendou-tower-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M01-Y-EX",
+        "M01-Y-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M01-Z",
+      "sendouId": 0,
+      "sourcePath": "app/features/map-planner/maps/0-SZ.json",
+      "sourceBlob": "1ccc2cafbe096a6a939b4b89c6eab7f5df0f2441",
+      "analysisFile": "research/sendou-zones-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M01-Z-EX",
+        "M01-Z-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M02-C",
+      "sendouId": 1,
+      "sourcePath": "app/features/map-planner/maps/1-CB.json",
+      "sourceBlob": "1a8e05bfc023739933a081aad9e100a8a32d9937",
+      "analysisFile": "research/sendou-clam-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M02-C-EX",
+        "M02-C-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M02-H",
+      "sendouId": 1,
+      "sourcePath": "app/features/map-planner/maps/1-RM.json",
+      "sourceBlob": "14d49dec723a6c3b515f66ee5783e60aedc353c9",
+      "analysisFile": "research/sendou-rainmaker-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M02-H-EX",
+        "M02-H-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M02-Y",
+      "sendouId": 1,
+      "sourcePath": "app/features/map-planner/maps/1-TC.json",
+      "sourceBlob": "d9a971ffa982a902f5e0d5dfe97a3797106b4350",
+      "analysisFile": "research/sendou-tower-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M02-Y-EX",
+        "M02-Y-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M02-Z",
+      "sendouId": 1,
+      "sourcePath": "app/features/map-planner/maps/1-SZ.json",
+      "sourceBlob": "5ef8f91eb9fef4b48f81e65ae38919b67ceebd9a",
+      "analysisFile": "research/sendou-zones-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M02-Z-EX",
+        "M02-Z-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M03-C",
+      "sendouId": 2,
+      "sourcePath": "app/features/map-planner/maps/2-CB.json",
+      "sourceBlob": "a5de2a45ae60267164923eb3d9993efebed2e83e",
+      "analysisFile": "research/sendou-clam-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M03-C-EX",
+        "M03-C-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M03-H",
+      "sendouId": 2,
+      "sourcePath": "app/features/map-planner/maps/2-RM.json",
+      "sourceBlob": "ee16b02abee56e0d192fab1194095cb194c739df",
+      "analysisFile": "research/sendou-rainmaker-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M03-H-EX",
+        "M03-H-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M03-Y",
+      "sendouId": 2,
+      "sourcePath": "app/features/map-planner/maps/2-TC.json",
+      "sourceBlob": "7847ee79f6f5f380c85446608f2c6dc30d1d11e6",
+      "analysisFile": "research/sendou-tower-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M03-Y-EX",
+        "M03-Y-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M03-Z",
+      "sendouId": 2,
+      "sourcePath": "app/features/map-planner/maps/2-SZ.json",
+      "sourceBlob": "ca70244f2eedb70a8641f008d4fc2c91d95c9e13",
+      "analysisFile": "research/sendou-zones-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M03-Z-EX",
+        "M03-Z-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M04-C",
+      "sendouId": 3,
+      "sourcePath": "app/features/map-planner/maps/3-CB.json",
+      "sourceBlob": "8f5fbf623b84559ea2a49121111253c8d52f8604",
+      "analysisFile": "research/sendou-clam-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M04-C-EX",
+        "M04-C-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M04-H",
+      "sendouId": 3,
+      "sourcePath": "app/features/map-planner/maps/3-RM.json",
+      "sourceBlob": "1ffde43feb7021bb284f7d8b3ba45c66ac169860",
+      "analysisFile": "research/sendou-rainmaker-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M04-H-EX",
+        "M04-H-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M04-Y",
+      "sendouId": 3,
+      "sourcePath": "app/features/map-planner/maps/3-TC.json",
+      "sourceBlob": "358736083c6101ad156eafe5fb1f293d340240d2",
+      "analysisFile": "research/sendou-tower-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M04-Y-EX",
+        "M04-Y-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M04-Z",
+      "sendouId": 3,
+      "sourcePath": "app/features/map-planner/maps/3-SZ.json",
+      "sourceBlob": "5b6272b9840cf832b802f3befc6abb6c564b0243",
+      "analysisFile": "research/sendou-zones-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M04-Z-EX",
+        "M04-Z-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M05-C",
+      "sendouId": 4,
+      "sourcePath": "app/features/map-planner/maps/4-CB.json",
+      "sourceBlob": "450473ede69964b67ece3b683e67cf304aa4c2d1",
+      "analysisFile": "research/sendou-clam-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M05-C-EX",
+        "M05-C-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M05-H",
+      "sendouId": 4,
+      "sourcePath": "app/features/map-planner/maps/4-RM.json",
+      "sourceBlob": "26204b903268c516e3c1aaa68874b929cff0a16f",
+      "analysisFile": "research/sendou-rainmaker-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M05-H-EX",
+        "M05-H-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M05-Y",
+      "sendouId": 4,
+      "sourcePath": "app/features/map-planner/maps/4-TC.json",
+      "sourceBlob": "be68246f1685356fc48f347fd9307cfdd1a7dc9e",
+      "analysisFile": "research/sendou-tower-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M05-Y-EX",
+        "M05-Y-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M05-Z",
+      "sendouId": 4,
+      "sourcePath": "app/features/map-planner/maps/4-SZ.json",
+      "sourceBlob": "1d849ed04c077e0fc215bbd0e6e05d056703057f",
+      "analysisFile": "research/sendou-zones-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M05-Z-EX",
+        "M05-Z-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M06-C",
+      "sendouId": 13,
+      "sourcePath": "app/features/map-planner/maps/13-CB.json",
+      "sourceBlob": "879891554684a75161dd5509b1ef04de644c049a",
+      "analysisFile": "research/sendou-clam-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M06-C-EX",
+        "M06-C-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M06-H",
+      "sendouId": 13,
+      "sourcePath": "app/features/map-planner/maps/13-RM.json",
+      "sourceBlob": "62bc1c8be033e824df73c6b017ff70a01526e2a4",
+      "analysisFile": "research/sendou-rainmaker-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M06-H-EX",
+        "M06-H-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M06-Y",
+      "sendouId": 13,
+      "sourcePath": "app/features/map-planner/maps/13-TC.json",
+      "sourceBlob": "396606984e80d9220403abe1dc1614237c50a8cc",
+      "analysisFile": "research/sendou-tower-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M06-Y-EX",
+        "M06-Y-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M06-Z",
+      "sendouId": 13,
+      "sourcePath": "app/features/map-planner/maps/13-SZ.json",
+      "sourceBlob": "aa7144869b04f1dfa86750a04f7618bb0e9573b2",
+      "analysisFile": "research/sendou-zones-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M06-Z-EX",
+        "M06-Z-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M07-C",
+      "sendouId": 12,
+      "sourcePath": "app/features/map-planner/maps/12-CB.json",
+      "sourceBlob": "8ee923e4ac0173697e7c73c738296f285217cdff",
+      "analysisFile": "research/sendou-clam-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M07-C-EX",
+        "M07-C-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M07-H",
+      "sendouId": 12,
+      "sourcePath": "app/features/map-planner/maps/12-RM.json",
+      "sourceBlob": "f905abaaf85f622637cc035811197349fafdc500",
+      "analysisFile": "research/sendou-rainmaker-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M07-H-EX",
+        "M07-H-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M07-Y",
+      "sendouId": 12,
+      "sourcePath": "app/features/map-planner/maps/12-TC.json",
+      "sourceBlob": "2c61f98a8f9f77baabcdc86f8f0388e7dab27504",
+      "analysisFile": "research/sendou-tower-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M07-Y-EX",
+        "M07-Y-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M07-Z",
+      "sendouId": 12,
+      "sourcePath": "app/features/map-planner/maps/12-SZ.json",
+      "sourceBlob": "bfc1bc99f501241c65ec0adb464b862cc99232ba",
+      "analysisFile": "research/sendou-zones-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M07-Z-EX",
+        "M07-Z-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M08-C",
+      "sendouId": 5,
+      "sourcePath": "app/features/map-planner/maps/5-CB.json",
+      "sourceBlob": "c6fa51f96c04f55fc3dfaed6ac0ba49a807adabe",
+      "analysisFile": "research/sendou-clam-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M08-C-EX",
+        "M08-C-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M08-H",
+      "sendouId": 5,
+      "sourcePath": "app/features/map-planner/maps/5-RM.json",
+      "sourceBlob": "4f9c9d228f3eb395af0be97d6593d8c5df79127e",
+      "analysisFile": "research/sendou-rainmaker-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M08-H-EX",
+        "M08-H-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M08-Y",
+      "sendouId": 5,
+      "sourcePath": "app/features/map-planner/maps/5-TC.json",
+      "sourceBlob": "4dc19f2427a87a1e8b0f6ba901a86a592125ecc1",
+      "analysisFile": "research/sendou-tower-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M08-Y-EX",
+        "M08-Y-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M08-Z",
+      "sendouId": 5,
+      "sourcePath": "app/features/map-planner/maps/5-SZ.json",
+      "sourceBlob": "90a5a10a7eba828364083255c4e3d3a79ce8cbdb",
+      "analysisFile": "research/sendou-zones-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M08-Z-EX",
+        "M08-Z-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M09-C",
+      "sendouId": 11,
+      "sourcePath": "app/features/map-planner/maps/11-CB.json",
+      "sourceBlob": "2ca77be520d139ca2874e0e8ece65c832d81f720",
+      "analysisFile": "research/sendou-clam-v14-a.json",
+      "variantSources": [
+        {
+          "state": "bridges-moved",
+          "path": "app/features/map-planner/maps/11-CB-bridges-moved.json",
+          "blob": "2ca77be520d139ca2874e0e8ece65c832d81f720",
+          "file": "research/sendou-states-v14-b.json"
+        }
+      ],
+      "tacticIds": [
+        "M09-C-EX",
+        "M09-C-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M09-H",
+      "sendouId": 11,
+      "sourcePath": "app/features/map-planner/maps/11-RM.json",
+      "sourceBlob": "ecb49348505245a1b429e7940594aceee018dba2",
+      "analysisFile": "research/sendou-rainmaker-v14-a.json",
+      "variantSources": [
+        {
+          "state": "bridges-moved",
+          "path": "app/features/map-planner/maps/11-RM-bridges-moved.json",
+          "blob": "ecb49348505245a1b429e7940594aceee018dba2",
+          "file": "research/sendou-states-v14-b.json"
+        }
+      ],
+      "tacticIds": [
+        "M09-H-EX",
+        "M09-H-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M09-Y",
+      "sendouId": 11,
+      "sourcePath": "app/features/map-planner/maps/11-TC.json",
+      "sourceBlob": "fca4c1959cb23c602b279426e15260a69f5ddf8d",
+      "analysisFile": "research/sendou-tower-v14-a.json",
+      "variantSources": [
+        {
+          "state": "bridges-moved",
+          "path": "app/features/map-planner/maps/11-TC-bridges-moved.json",
+          "blob": "fca4c1959cb23c602b279426e15260a69f5ddf8d",
+          "file": "research/sendou-states-v14-b.json"
+        }
+      ],
+      "tacticIds": [
+        "M09-Y-EX",
+        "M09-Y-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M09-Z",
+      "sendouId": 11,
+      "sourcePath": "app/features/map-planner/maps/11-SZ.json",
+      "sourceBlob": "bebf15d41e107428e36947f4a6bd706f33ed030e",
+      "analysisFile": "research/sendou-zones-v14-a.json",
+      "variantSources": [
+        {
+          "state": "bridges-moved",
+          "path": "app/features/map-planner/maps/11-SZ-bridges-moved.json",
+          "blob": "bebf15d41e107428e36947f4a6bd706f33ed030e",
+          "file": "research/sendou-states-v14-b.json"
+        }
+      ],
+      "tacticIds": [
+        "M09-Z-EX",
+        "M09-Z-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M10-C",
+      "sendouId": 6,
+      "sourcePath": "app/features/map-planner/maps/6-CB.json",
+      "sourceBlob": "9237803e18ff02502bb657a489ae091fddfdab96",
+      "analysisFile": "research/sendou-clam-v14-a.json",
+      "variantSources": [
+        {
+          "state": "mid-turn",
+          "path": "app/features/map-planner/maps/6-CB-mid-turn.json",
+          "blob": "9237803e18ff02502bb657a489ae091fddfdab96",
+          "file": "research/sendou-states-v14-a.json"
+        },
+        {
+          "state": "turned",
+          "path": "app/features/map-planner/maps/6-CB-turned.json",
+          "blob": "9237803e18ff02502bb657a489ae091fddfdab96",
+          "file": "research/sendou-states-v14-a.json"
+        }
+      ],
+      "tacticIds": [
+        "M10-C-EX",
+        "M10-C-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M10-H",
+      "sendouId": 6,
+      "sourcePath": "app/features/map-planner/maps/6-RM.json",
+      "sourceBlob": "c1d52f2ec5fcfb5a4d45b1ee2fecae6ba228ffd9",
+      "analysisFile": "research/sendou-rainmaker-v14-a.json",
+      "variantSources": [
+        {
+          "state": "mid-turn",
+          "path": "app/features/map-planner/maps/6-RM-mid-turn.json",
+          "blob": "ed2a732b06f4afdaa372ed36a567851f9c124dfb",
+          "file": "research/sendou-states-v14-a.json"
+        },
+        {
+          "state": "turned",
+          "path": "app/features/map-planner/maps/6-RM-turned.json",
+          "blob": "2841ba92074b91d1a96a55e5006c1b71a0a517ea",
+          "file": "research/sendou-states-v14-a.json"
+        }
+      ],
+      "tacticIds": [
+        "M10-H-EX",
+        "M10-H-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M10-Y",
+      "sendouId": 6,
+      "sourcePath": "app/features/map-planner/maps/6-TC.json",
+      "sourceBlob": "b5300ca44e9ad939b9fb587d301e0ce7d0e7ef0d",
+      "analysisFile": "research/sendou-tower-v14-a.json",
+      "variantSources": [
+        {
+          "state": "mid-turn",
+          "path": "app/features/map-planner/maps/6-TC-mid-turn.json",
+          "blob": "23b6a7ad0c46e6df641dfc3de481868557ced656",
+          "file": "research/sendou-states-v14-a.json"
+        },
+        {
+          "state": "turned",
+          "path": "app/features/map-planner/maps/6-TC-turned.json",
+          "blob": "a705782faf7c6a636e7a9911f7b5ed31ee48e066",
+          "file": "research/sendou-states-v14-a.json"
+        }
+      ],
+      "tacticIds": [
+        "M10-Y-EX",
+        "M10-Y-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M10-Z",
+      "sendouId": 6,
+      "sourcePath": "app/features/map-planner/maps/6-SZ.json",
+      "sourceBlob": "68d483f8fde6e5565c1bd7ae2e7a5d51ca9076ac",
+      "analysisFile": "research/sendou-zones-v14-a.json",
+      "variantSources": [
+        {
+          "state": "mid-turn",
+          "path": "app/features/map-planner/maps/6-SZ-mid-turn.json",
+          "blob": "9e3a3ffad4b6410d9b3fd626f8b00ed3954e03fb",
+          "file": "research/sendou-states-v14-a.json"
+        },
+        {
+          "state": "turned",
+          "path": "app/features/map-planner/maps/6-SZ-turned.json",
+          "blob": "3394b5f190216495835b1e532854d0aae6dc15aa",
+          "file": "research/sendou-states-v14-a.json"
+        }
+      ],
+      "tacticIds": [
+        "M10-Z-EX",
+        "M10-Z-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M11-C",
+      "sendouId": 23,
+      "sourcePath": "app/features/map-planner/maps/23-CB.json",
+      "sourceBlob": "1a9b50a8fbf34d264d5fc1ae4446e99ca1cc1759",
+      "analysisFile": "research/sendou-clam-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M11-C-EX",
+        "M11-C-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M11-H",
+      "sendouId": 23,
+      "sourcePath": "app/features/map-planner/maps/23-RM.json",
+      "sourceBlob": "0a3c82008b8594ff01e68aaccbfa3a356f6b0bc7",
+      "analysisFile": "research/sendou-rainmaker-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M11-H-EX",
+        "M11-H-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M11-Y",
+      "sendouId": 23,
+      "sourcePath": "app/features/map-planner/maps/23-TC.json",
+      "sourceBlob": "d10b8fa3fabe080ce2fbedabac996a05933fe1fb",
+      "analysisFile": "research/sendou-tower-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M11-Y-EX",
+        "M11-Y-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M11-Z",
+      "sendouId": 23,
+      "sourcePath": "app/features/map-planner/maps/23-SZ.json",
+      "sourceBlob": "5ff2da81582ae6ea0c6ea665231d82ffaa7d490c",
+      "analysisFile": "research/sendou-zones-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M11-Z-EX",
+        "M11-Z-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M12-C",
+      "sendouId": 24,
+      "sourcePath": "app/features/map-planner/maps/24-CB.json",
+      "sourceBlob": "bca3902e5c13f7662a999d53d45c0130fb9776b6",
+      "analysisFile": "research/sendou-clam-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M12-C-EX",
+        "M12-C-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M12-H",
+      "sendouId": 24,
+      "sourcePath": "app/features/map-planner/maps/24-RM.json",
+      "sourceBlob": "d6bab4920f2b082603cd127eeaa692d86d0a98a6",
+      "analysisFile": "research/sendou-rainmaker-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M12-H-EX",
+        "M12-H-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M12-Y",
+      "sendouId": 24,
+      "sourcePath": "app/features/map-planner/maps/24-TC.json",
+      "sourceBlob": "867417d4bdf67eee59fd6b8f07bddcbe84cf77ef",
+      "analysisFile": "research/sendou-tower-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M12-Y-EX",
+        "M12-Y-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M12-Z",
+      "sendouId": 24,
+      "sourcePath": "app/features/map-planner/maps/24-SZ.json",
+      "sourceBlob": "e1c176dd4686f4d03d47cbd8ead1601306b709ba",
+      "analysisFile": "research/sendou-zones-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M12-Z-EX",
+        "M12-Z-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M13-C",
+      "sendouId": 21,
+      "sourcePath": "app/features/map-planner/maps/21-CB.json",
+      "sourceBlob": "b86afa38f57b80c161b5380d07f4cbbe91408db3",
+      "analysisFile": "research/sendou-clam-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M13-C-EX",
+        "M13-C-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M13-H",
+      "sendouId": 21,
+      "sourcePath": "app/features/map-planner/maps/21-RM.json",
+      "sourceBlob": "8232bd37e2d80da08993f38e7f535779cb7b468c",
+      "analysisFile": "research/sendou-rainmaker-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M13-H-EX",
+        "M13-H-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M13-Y",
+      "sendouId": 21,
+      "sourcePath": "app/features/map-planner/maps/21-TC.json",
+      "sourceBlob": "b9bee97ffccd429c86c16443100caa8f76a30930",
+      "analysisFile": "research/sendou-tower-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M13-Y-EX",
+        "M13-Y-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M13-Z",
+      "sendouId": 21,
+      "sourcePath": "app/features/map-planner/maps/21-SZ.json",
+      "sourceBlob": "bed2ae25cc57339d9d62abbeac9b6370552b4950",
+      "analysisFile": "research/sendou-zones-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M13-Z-EX",
+        "M13-Z-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M14-C",
+      "sendouId": 15,
+      "sourcePath": "app/features/map-planner/maps/15-CB.json",
+      "sourceBlob": "5dd6c496b7ec11008a2bda3d8c71d3f91a0facfe",
+      "analysisFile": "research/sendou-clam-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M14-C-EX",
+        "M14-C-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M14-H",
+      "sendouId": 15,
+      "sourcePath": "app/features/map-planner/maps/15-RM.json",
+      "sourceBlob": "6cf4eef790276362226c6208cbad325efa1385e0",
+      "analysisFile": "research/sendou-rainmaker-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M14-H-EX",
+        "M14-H-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M14-Y",
+      "sendouId": 15,
+      "sourcePath": "app/features/map-planner/maps/15-TC.json",
+      "sourceBlob": "baef43448700509dd1ad161b24223cbbfbd6ded8",
+      "analysisFile": "research/sendou-tower-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M14-Y-EX",
+        "M14-Y-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M14-Z",
+      "sendouId": 15,
+      "sourcePath": "app/features/map-planner/maps/15-SZ.json",
+      "sourceBlob": "660f2e75303426a883cdc244efaea1201b64c976",
+      "analysisFile": "research/sendou-zones-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M14-Z-EX",
+        "M14-Z-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M15-C",
+      "sendouId": 7,
+      "sourcePath": "app/features/map-planner/maps/7-CB.json",
+      "sourceBlob": "31ec27eba35c1ca64f49956df41067cae9e2babe",
+      "analysisFile": "research/sendou-clam-v14-a.json",
+      "variantSources": [
+        {
+          "state": "low-tide",
+          "path": "app/features/map-planner/maps/7-CB-low-tide.json",
+          "blob": "17dc80990e1c4654bcd5e40535250df75eea7999",
+          "file": "research/sendou-states-v14-a.json"
+        }
+      ],
+      "tacticIds": [
+        "M15-C-EX",
+        "M15-C-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M15-H",
+      "sendouId": 7,
+      "sourcePath": "app/features/map-planner/maps/7-RM.json",
+      "sourceBlob": "0c9507a01de7e991c32a2fedf3ffac8019b64bac",
+      "analysisFile": "research/sendou-rainmaker-v14-a.json",
+      "variantSources": [
+        {
+          "state": "low-tide",
+          "path": "app/features/map-planner/maps/7-RM-low-tide.json",
+          "blob": "227b441cba5cfb8ca3a3ab942a3728fc4ad27506",
+          "file": "research/sendou-states-v14-a.json"
+        }
+      ],
+      "tacticIds": [
+        "M15-H-EX",
+        "M15-H-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M15-Y",
+      "sendouId": 7,
+      "sourcePath": "app/features/map-planner/maps/7-TC.json",
+      "sourceBlob": "d04d740e26df8b577f5fd5b45846b69634502e4b",
+      "analysisFile": "research/sendou-tower-v14-a.json",
+      "variantSources": [
+        {
+          "state": "low-tide",
+          "path": "app/features/map-planner/maps/7-TC-low-tide.json",
+          "blob": "9959974f00fde5bbdd6140f4a048cd9ef46d2c2e",
+          "file": "research/sendou-states-v14-a.json"
+        }
+      ],
+      "tacticIds": [
+        "M15-Y-EX",
+        "M15-Y-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M15-Z",
+      "sendouId": 7,
+      "sourcePath": "app/features/map-planner/maps/7-SZ.json",
+      "sourceBlob": "d1d5835d5673719d079937f0ebf45c9375c301b6",
+      "analysisFile": "research/sendou-zones-v14-a.json",
+      "variantSources": [
+        {
+          "state": "low-tide",
+          "path": "app/features/map-planner/maps/7-SZ-low-tide.json",
+          "blob": "ca9e962416050e433f1772f90835d07a9aefa229",
+          "file": "research/sendou-states-v14-a.json"
+        }
+      ],
+      "tacticIds": [
+        "M15-Z-EX",
+        "M15-Z-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M16-C",
+      "sendouId": 10,
+      "sourcePath": "app/features/map-planner/maps/10-CB.json",
+      "sourceBlob": "8b495fa58f55c3b65e2012416a284401f0601c18",
+      "analysisFile": "research/sendou-clam-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M16-C-EX",
+        "M16-C-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M16-H",
+      "sendouId": 10,
+      "sourcePath": "app/features/map-planner/maps/10-RM.json",
+      "sourceBlob": "53efa587c9d20ad54e57769171dce7e4d9ecf41b",
+      "analysisFile": "research/sendou-rainmaker-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M16-H-EX",
+        "M16-H-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M16-Y",
+      "sendouId": 10,
+      "sourcePath": "app/features/map-planner/maps/10-TC.json",
+      "sourceBlob": "20f32e89e08e2e505653f3877c6bd16ca0ff2d8c",
+      "analysisFile": "research/sendou-tower-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M16-Y-EX",
+        "M16-Y-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M16-Z",
+      "sendouId": 10,
+      "sourcePath": "app/features/map-planner/maps/10-SZ.json",
+      "sourceBlob": "6eae639cef34b66bed84b3b1cc14d50708ce7ef3",
+      "analysisFile": "research/sendou-zones-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M16-Z-EX",
+        "M16-Z-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M17-C",
+      "sendouId": 9,
+      "sourcePath": "app/features/map-planner/maps/9-CB.json",
+      "sourceBlob": "64166f8b02e03cde775181937dad5539b5d1147b",
+      "analysisFile": "research/sendou-clam-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M17-C-EX",
+        "M17-C-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M17-H",
+      "sendouId": 9,
+      "sourcePath": "app/features/map-planner/maps/9-RM.json",
+      "sourceBlob": "031d20251fc64b9e240f7277dab33cd45694109f",
+      "analysisFile": "research/sendou-rainmaker-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M17-H-EX",
+        "M17-H-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M17-Y",
+      "sendouId": 9,
+      "sourcePath": "app/features/map-planner/maps/9-TC.json",
+      "sourceBlob": "09406495dd81bcbd8c6bbcf83c9e37d7664c5655",
+      "analysisFile": "research/sendou-tower-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M17-Y-EX",
+        "M17-Y-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M17-Z",
+      "sendouId": 9,
+      "sourcePath": "app/features/map-planner/maps/9-SZ.json",
+      "sourceBlob": "d8edf7fdca8105b54db2a6f1471970b3a13d48f4",
+      "analysisFile": "research/sendou-zones-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M17-Z-EX",
+        "M17-Z-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M18-C",
+      "sendouId": 14,
+      "sourcePath": "app/features/map-planner/maps/14-CB.json",
+      "sourceBlob": "fd8dff0697e3f48a75b5fc4c76d65207d45dce06",
+      "analysisFile": "research/sendou-clam-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M18-C-EX",
+        "M18-C-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M18-H",
+      "sendouId": 14,
+      "sourcePath": "app/features/map-planner/maps/14-RM.json",
+      "sourceBlob": "bcb0058fb0888ed9f307f419917fbc348e0c2d92",
+      "analysisFile": "research/sendou-rainmaker-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M18-H-EX",
+        "M18-H-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M18-Y",
+      "sendouId": 14,
+      "sourcePath": "app/features/map-planner/maps/14-TC.json",
+      "sourceBlob": "60d72e7a17839ec21e44935678f84ca912f6023c",
+      "analysisFile": "research/sendou-tower-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M18-Y-EX",
+        "M18-Y-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M18-Z",
+      "sendouId": 14,
+      "sourcePath": "app/features/map-planner/maps/14-SZ.json",
+      "sourceBlob": "b830b1535708114525c0c6a2828c3c0cb70e2428",
+      "analysisFile": "research/sendou-zones-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M18-Z-EX",
+        "M18-Z-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M19-C",
+      "sendouId": 22,
+      "sourcePath": "app/features/map-planner/maps/22-CB.json",
+      "sourceBlob": "b6f65b4bb0bb8b508a18c3493b2a925ca26a8441",
+      "analysisFile": "research/sendou-clam-v14-b.json",
+      "variantSources": [
+        {
+          "state": "propellers-moved",
+          "path": "app/features/map-planner/maps/22-CB-propellers-moved.json",
+          "blob": "ecd233ea10007bc3b4393c126156fbd406d41638",
+          "file": "research/sendou-states-v14-b.json"
+        }
+      ],
+      "tacticIds": [
+        "M19-C-EX",
+        "M19-C-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M19-H",
+      "sendouId": 22,
+      "sourcePath": "app/features/map-planner/maps/22-RM.json",
+      "sourceBlob": "4b0d95f5ae48135233fb2317b5b4401e11a007ce",
+      "analysisFile": "research/sendou-rainmaker-v14-b.json",
+      "variantSources": [
+        {
+          "state": "propellers-moved",
+          "path": "app/features/map-planner/maps/22-RM-propellers-moved.json",
+          "blob": "6fe5234492b301dabadb790bc2cc4d7180c8f486",
+          "file": "research/sendou-states-v14-b.json"
+        }
+      ],
+      "tacticIds": [
+        "M19-H-EX",
+        "M19-H-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M19-Y",
+      "sendouId": 22,
+      "sourcePath": "app/features/map-planner/maps/22-TC.json",
+      "sourceBlob": "c00979c70553b1ff354b4ce86e2defd9dd785767",
+      "analysisFile": "research/sendou-tower-v14-b.json",
+      "variantSources": [
+        {
+          "state": "propellers-moved",
+          "path": "app/features/map-planner/maps/22-TC-propellers-moved.json",
+          "blob": "1722d88713e9de32f6769def205fc75c2b53803d",
+          "file": "research/sendou-states-v14-b.json"
+        }
+      ],
+      "tacticIds": [
+        "M19-Y-EX",
+        "M19-Y-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M19-Z",
+      "sendouId": 22,
+      "sourcePath": "app/features/map-planner/maps/22-SZ.json",
+      "sourceBlob": "dd69dfa0b976affe9047a4246857e77ac0356081",
+      "analysisFile": "research/sendou-zones-v14-b.json",
+      "variantSources": [
+        {
+          "state": "propellers-moved",
+          "path": "app/features/map-planner/maps/22-SZ-propellers-moved.json",
+          "blob": "6199ebba334183544a2a42c870a58f51598f7f5c",
+          "file": "research/sendou-states-v14-b.json"
+        }
+      ],
+      "tacticIds": [
+        "M19-Z-EX",
+        "M19-Z-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M20-C",
+      "sendouId": 20,
+      "sourcePath": "app/features/map-planner/maps/20-CB.json",
+      "sourceBlob": "911cf85fe41a76950de70d01b9ed4749dbbc0d0d",
+      "analysisFile": "research/sendou-clam-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M20-C-EX",
+        "M20-C-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M20-H",
+      "sendouId": 20,
+      "sourcePath": "app/features/map-planner/maps/20-RM.json",
+      "sourceBlob": "1b45441c4752e048775e33a2ed8990b74d730924",
+      "analysisFile": "research/sendou-rainmaker-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M20-H-EX",
+        "M20-H-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M20-Y",
+      "sendouId": 20,
+      "sourcePath": "app/features/map-planner/maps/20-TC.json",
+      "sourceBlob": "8f58f6f4cd0b1a3a888b201a800988aca678776e",
+      "analysisFile": "research/sendou-tower-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M20-Y-EX",
+        "M20-Y-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M20-Z",
+      "sendouId": 20,
+      "sourcePath": "app/features/map-planner/maps/20-SZ.json",
+      "sourceBlob": "d115dbf761d670231191728983d90aff569156d6",
+      "analysisFile": "research/sendou-zones-v14-b.json",
+      "variantSources": [
+        {
+          "state": "centre-left",
+          "path": "app/features/map-planner/maps/20-SZ-centre-left.json",
+          "blob": "002f95768368a517a183c7b7a29df61c1eb21692",
+          "file": "research/sendou-states-v14-b.json"
+        },
+        {
+          "state": "centre-right",
+          "path": "app/features/map-planner/maps/20-SZ-centre-right.json",
+          "blob": "fb911355fb5f25d440ffbb8eb3e4d065505932b1",
+          "file": "research/sendou-states-v14-b.json"
+        }
+      ],
+      "tacticIds": [
+        "M20-Z-EX",
+        "M20-Z-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M21-C",
+      "sendouId": 17,
+      "sourcePath": "app/features/map-planner/maps/17-CB.json",
+      "sourceBlob": "080c5f8c8f975e420608fe09e40d9bcdb2c04e4d",
+      "analysisFile": "research/sendou-clam-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M21-C-EX",
+        "M21-C-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M21-H",
+      "sendouId": 17,
+      "sourcePath": "app/features/map-planner/maps/17-RM.json",
+      "sourceBlob": "3241005d304446615609676df5d1d57457cf7f9b",
+      "analysisFile": "research/sendou-rainmaker-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M21-H-EX",
+        "M21-H-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M21-Y",
+      "sendouId": 17,
+      "sourcePath": "app/features/map-planner/maps/17-TC.json",
+      "sourceBlob": "397934b6d7e667ce8fdcdc286c92ee7970b7d348",
+      "analysisFile": "research/sendou-tower-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M21-Y-EX",
+        "M21-Y-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M21-Z",
+      "sendouId": 17,
+      "sourcePath": "app/features/map-planner/maps/17-SZ.json",
+      "sourceBlob": "bd3ea2ea5e643f74b323f55db967d396f2c0a204",
+      "analysisFile": "research/sendou-zones-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M21-Z-EX",
+        "M21-Z-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M22-C",
+      "sendouId": 18,
+      "sourcePath": "app/features/map-planner/maps/18-CB.json",
+      "sourceBlob": "3bcac80a0c0cf550874e2fa3b431ebfe9a776da0",
+      "analysisFile": "research/sendou-clam-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M22-C-EX",
+        "M22-C-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M22-H",
+      "sendouId": 18,
+      "sourcePath": "app/features/map-planner/maps/18-RM.json",
+      "sourceBlob": "e98b59ee16c02687d5caea9f0adde4aa690e7571",
+      "analysisFile": "research/sendou-rainmaker-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M22-H-EX",
+        "M22-H-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M22-Y",
+      "sendouId": 18,
+      "sourcePath": "app/features/map-planner/maps/18-TC.json",
+      "sourceBlob": "39f4c62b405f1d18e913aebb2325595b3645c6bc",
+      "analysisFile": "research/sendou-tower-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M22-Y-EX",
+        "M22-Y-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M22-Z",
+      "sendouId": 18,
+      "sourcePath": "app/features/map-planner/maps/18-SZ.json",
+      "sourceBlob": "1127022bf1e8fdb730e351606fe0ad051d1e776f",
+      "analysisFile": "research/sendou-zones-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M22-Z-EX",
+        "M22-Z-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M23-C",
+      "sendouId": 19,
+      "sourcePath": "app/features/map-planner/maps/19-CB.json",
+      "sourceBlob": "4d7b67e3bdeb60e8d62c962acbff069f1a94a96a",
+      "analysisFile": "research/sendou-clam-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M23-C-EX",
+        "M23-C-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M23-H",
+      "sendouId": 19,
+      "sourcePath": "app/features/map-planner/maps/19-RM.json",
+      "sourceBlob": "94f9c088f2e96a9e6c020c1b2cee1d7e79c7e672",
+      "analysisFile": "research/sendou-rainmaker-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M23-H-EX",
+        "M23-H-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M23-Y",
+      "sendouId": 19,
+      "sourcePath": "app/features/map-planner/maps/19-TC.json",
+      "sourceBlob": "bd706ed34c7e6653aaadc42a9dc454968e23ab30",
+      "analysisFile": "research/sendou-tower-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M23-Y-EX",
+        "M23-Y-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M23-Z",
+      "sendouId": 19,
+      "sourcePath": "app/features/map-planner/maps/19-SZ.json",
+      "sourceBlob": "4eeda486e90ec8128abe593e3a61cd558b667120",
+      "analysisFile": "research/sendou-zones-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M23-Z-EX",
+        "M23-Z-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M24-C",
+      "sendouId": 8,
+      "sourcePath": "app/features/map-planner/maps/8-CB.json",
+      "sourceBlob": "f4f113b5408d074e0d4da8b774b8b82321921529",
+      "analysisFile": "research/sendou-clam-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M24-C-EX",
+        "M24-C-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M24-H",
+      "sendouId": 8,
+      "sourcePath": "app/features/map-planner/maps/8-RM.json",
+      "sourceBlob": "ed325ab53cca805f43f2eed30ffe7dc303dd1c08",
+      "analysisFile": "research/sendou-rainmaker-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M24-H-EX",
+        "M24-H-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M24-Y",
+      "sendouId": 8,
+      "sourcePath": "app/features/map-planner/maps/8-TC.json",
+      "sourceBlob": "fb1137147da03723f66ae0b59f1e03aebc413357",
+      "analysisFile": "research/sendou-tower-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M24-Y-EX",
+        "M24-Y-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M24-Z",
+      "sendouId": 8,
+      "sourcePath": "app/features/map-planner/maps/8-SZ.json",
+      "sourceBlob": "e269303ed2c145e6067d49445e28b22d1fad8d3b",
+      "analysisFile": "research/sendou-zones-v14-a.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M24-Z-EX",
+        "M24-Z-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M25-C",
+      "sendouId": 16,
+      "sourcePath": "app/features/map-planner/maps/16-CB.json",
+      "sourceBlob": "c67661267805c25de1acb2c4744659acd6900a56",
+      "analysisFile": "research/sendou-clam-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M25-C-EX",
+        "M25-C-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M25-H",
+      "sendouId": 16,
+      "sourcePath": "app/features/map-planner/maps/16-RM.json",
+      "sourceBlob": "55dd7330f50b09e0ce995b6812e808db5938965b",
+      "analysisFile": "research/sendou-rainmaker-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M25-H-EX",
+        "M25-H-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M25-Y",
+      "sendouId": 16,
+      "sourcePath": "app/features/map-planner/maps/16-TC.json",
+      "sourceBlob": "af39164d3e226b245d3c3f0e67f821a46b47d50e",
+      "analysisFile": "research/sendou-tower-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M25-Y-EX",
+        "M25-Y-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    },
+    {
+      "id": "M25-Z",
+      "sendouId": 16,
+      "sourcePath": "app/features/map-planner/maps/16-SZ.json",
+      "sourceBlob": "063af020aca726371d09ad7cbae9741add917f12",
+      "analysisFile": "research/sendou-zones-v14-b.json",
+      "variantSources": [],
+      "tacticIds": [
+        "M25-Z-EX",
+        "M25-Z-SC"
+      ],
+      "physicalAttackVerification": "UNKNOWN",
+      "physicalRouteVerification": "UNKNOWN",
+      "originalAnchorRegistration": "UNVERIFIED"
+    }
+  ],
+  "compareTower": [
+    {
+      "id": "M01-Y",
+      "sendouCounts": [
+        [
+          79,
+          67
+        ],
+        [
+          53,
+          43
+        ],
+        [
+          12,
+          6
+        ]
+      ],
+      "oldDiagramCounts": [
+        [
+          79,
+          67
+        ],
+        [
+          53,
+          43
+        ],
+        [
+          12,
+          6
+        ]
+      ],
+      "oldHistoricalCounts": [
+        [
+          79,
+          67
+        ],
+        [
+          53,
+          43
+        ],
+        [
+          12,
+          6
+        ]
+      ],
+      "diagramCountsMatch": true,
+      "historicalCountsMatch": true,
+      "oldDiagramChordSum": 75.55,
+      "sourcePath3D": 103.038,
+      "pathToOldChordRatio": 1.364,
+      "note": "path length and old diagram chord sum are different quantities; ratio includes approximation/version differences."
+    },
+    {
+      "id": "M02-Y",
+      "sendouCounts": [
+        [
+          96,
+          88
+        ],
+        [
+          63,
+          51
+        ],
+        [
+          29,
+          17
+        ]
+      ],
+      "oldDiagramCounts": [
+        [
+          96,
+          88
+        ],
+        [
+          63,
+          51
+        ],
+        [
+          29,
+          17
+        ]
+      ],
+      "oldHistoricalCounts": [
+        [
+          96,
+          88
+        ],
+        [
+          63,
+          51
+        ],
+        [
+          29,
+          17
+        ]
+      ],
+      "diagramCountsMatch": true,
+      "historicalCountsMatch": true,
+      "oldDiagramChordSum": 61.58,
+      "sourcePath3D": 76.5,
+      "pathToOldChordRatio": 1.242,
+      "note": "path length and old diagram chord sum are different quantities; ratio includes approximation/version differences."
+    },
+    {
+      "id": "M03-Y",
+      "sendouCounts": [
+        [
+          73,
+          61
+        ],
+        [
+          40,
+          30
+        ],
+        [
+          18,
+          8
+        ]
+      ],
+      "oldDiagramCounts": [
+        [
+          73,
+          61
+        ],
+        [
+          40,
+          30
+        ],
+        [
+          18,
+          8
+        ]
+      ],
+      "oldHistoricalCounts": [
+        [
+          73,
+          61
+        ],
+        [
+          40,
+          30
+        ],
+        [
+          18,
+          8
+        ]
+      ],
+      "diagramCountsMatch": true,
+      "historicalCountsMatch": true,
+      "oldDiagramChordSum": 72.41,
+      "sourcePath3D": 92.204,
+      "pathToOldChordRatio": 1.273,
+      "note": "path length and old diagram chord sum are different quantities; ratio includes approximation/version differences."
+    },
+    {
+      "id": "M04-Y",
+      "sendouCounts": [
+        [
+          96,
+          86
+        ],
+        [
+          59,
+          47
+        ],
+        [
+          24,
+          12
+        ]
+      ],
+      "oldDiagramCounts": [
+        [
+          96,
+          86
+        ],
+        [
+          59,
+          47
+        ],
+        [
+          24,
+          12
+        ]
+      ],
+      "oldHistoricalCounts": [
+        [
+          96,
+          86
+        ],
+        [
+          59,
+          47
+        ],
+        [
+          24,
+          12
+        ]
+      ],
+      "diagramCountsMatch": true,
+      "historicalCountsMatch": true,
+      "oldDiagramChordSum": 61.71,
+      "sourcePath3D": 79.854,
+      "pathToOldChordRatio": 1.294,
+      "note": "path length and old diagram chord sum are different quantities; ratio includes approximation/version differences."
+    },
+    {
+      "id": "M05-Y",
+      "sendouCounts": [
+        [
+          90,
+          80
+        ],
+        [
+          46,
+          36
+        ],
+        [
+          21,
+          11
+        ]
+      ],
+      "oldDiagramCounts": [
+        [
+          90,
+          80
+        ],
+        [
+          46,
+          36
+        ],
+        [
+          21,
+          11
+        ]
+      ],
+      "oldHistoricalCounts": [
+        [
+          88,
+          78
+        ],
+        [
+          49,
+          39
+        ],
+        [
+          21,
+          11
+        ]
+      ],
+      "diagramCountsMatch": true,
+      "historicalCountsMatch": false,
+      "oldDiagramChordSum": 87.01,
+      "sourcePath3D": 103.71,
+      "pathToOldChordRatio": 1.192,
+      "note": "path length and old diagram chord sum are different quantities; ratio includes approximation/version differences."
+    },
+    {
+      "id": "M08-Y",
+      "sendouCounts": [
+        [
+          90,
+          80
+        ],
+        [
+          56,
+          44
+        ],
+        [
+          26,
+          14
+        ]
+      ],
+      "oldDiagramCounts": [
+        [
+          90,
+          80
+        ],
+        [
+          56,
+          44
+        ],
+        [
+          26,
+          14
+        ]
+      ],
+      "oldHistoricalCounts": [
+        [
+          90,
+          80
+        ],
+        [
+          56,
+          44
+        ],
+        [
+          26,
+          14
+        ]
+      ],
+      "diagramCountsMatch": true,
+      "historicalCountsMatch": true,
+      "oldDiagramChordSum": 66.81,
+      "sourcePath3D": 91.489,
+      "pathToOldChordRatio": 1.369,
+      "note": "path length and old diagram chord sum are different quantities; ratio includes approximation/version differences."
+    },
+    {
+      "id": "M10-Y",
+      "sendouCounts": [
+        [
+          85,
+          77
+        ],
+        [
+          53,
+          41
+        ],
+        [
+          18,
+          12
+        ]
+      ],
+      "oldDiagramCounts": [
+        [
+          85,
+          77
+        ],
+        [
+          53,
+          41
+        ],
+        [
+          18,
+          12
+        ]
+      ],
+      "oldHistoricalCounts": [
+        [
+          85,
+          77
+        ],
+        [
+          53,
+          41
+        ],
+        [
+          18,
+          12
+        ]
+      ],
+      "diagramCountsMatch": true,
+      "historicalCountsMatch": true,
+      "oldDiagramChordSum": 68.72,
+      "sourcePath3D": 96.863,
+      "pathToOldChordRatio": 1.41,
+      "note": "path length and old diagram chord sum are different quantities; ratio includes approximation/version differences."
+    },
+    {
+      "id": "M15-Y",
+      "sendouCounts": [
+        [
+          89,
+          83
+        ],
+        [
+          65,
+          51
+        ],
+        [
+          21,
+          13
+        ]
+      ],
+      "oldDiagramCounts": [
+        [
+          89,
+          83
+        ],
+        [
+          65,
+          51
+        ],
+        [
+          21,
+          13
+        ]
+      ],
+      "oldHistoricalCounts": [
+        [
+          94,
+          84
+        ],
+        [
+          63,
+          51
+        ],
+        [
+          24,
+          16
+        ]
+      ],
+      "diagramCountsMatch": true,
+      "historicalCountsMatch": false,
+      "oldDiagramChordSum": 60.08,
+      "sourcePath3D": 67.501,
+      "pathToOldChordRatio": 1.124,
+      "note": "path length and old diagram chord sum are different quantities; ratio includes approximation/version differences."
+    },
+    {
+      "id": "M24-Y",
+      "sendouCounts": [
+        [
+          86,
+          76
+        ],
+        [
+          55,
+          45
+        ],
+        [
+          20,
+          12
+        ]
+      ],
+      "oldDiagramCounts": [
+        [
+          86,
+          76
+        ],
+        [
+          20,
+          12
+        ],
+        [
+          55,
+          45
+        ]
+      ],
+      "oldHistoricalCounts": [
+        [
+          86,
+          76
+        ],
+        [
+          55,
+          45
+        ],
+        [
+          20,
+          12
+        ]
+      ],
+      "diagramCountsMatch": false,
+      "historicalCountsMatch": true,
+      "oldDiagramChordSum": 71.04,
+      "sourcePath3D": 104.237,
+      "pathToOldChordRatio": 1.467,
+      "note": "path length and old diagram chord sum are different quantities; ratio includes approximation/version differences."
+    },
+    {
+      "id": "M17-Y",
+      "sendouCounts": [
+        [
+          76,
+          64
+        ],
+        [
+          33,
+          23
+        ]
+      ],
+      "oldDiagramCounts": [
+        [
+          76,
+          64
+        ],
+        [
+          33,
+          23
+        ]
+      ],
+      "oldHistoricalCounts": [
+        [
+          76,
+          64
+        ],
+        [
+          33,
+          23
+        ]
+      ],
+      "diagramCountsMatch": true,
+      "historicalCountsMatch": true,
+      "oldDiagramChordSum": 60.89,
+      "sourcePath3D": 83.894,
+      "pathToOldChordRatio": 1.378,
+      "note": "path length and old diagram chord sum are different quantities; ratio includes approximation/version differences."
+    },
+    {
+      "id": "M16-Y",
+      "sendouCounts": [
+        [
+          83,
+          73
+        ],
+        [
+          39,
+          31
+        ],
+        [
+          15,
+          9
+        ]
+      ],
+      "oldDiagramCounts": [
+        [
+          83,
+          73
+        ],
+        [
+          39,
+          31
+        ],
+        [
+          15,
+          9
+        ]
+      ],
+      "oldHistoricalCounts": [
+        [
+          83,
+          73
+        ],
+        [
+          39,
+          31
+        ],
+        [
+          15,
+          9
+        ]
+      ],
+      "diagramCountsMatch": true,
+      "historicalCountsMatch": true,
+      "oldDiagramChordSum": 66.68,
+      "sourcePath3D": 89.8,
+      "pathToOldChordRatio": 1.347,
+      "note": "path length and old diagram chord sum are different quantities; ratio includes approximation/version differences."
+    },
+    {
+      "id": "M09-Y",
+      "sendouCounts": [
+        [
+          84,
+          72
+        ],
+        [
+          42,
+          34
+        ],
+        [
+          12,
+          6
+        ]
+      ],
+      "oldDiagramCounts": [
+        [
+          84,
+          72
+        ],
+        [
+          42,
+          34
+        ],
+        [
+          12,
+          6
+        ]
+      ],
+      "oldHistoricalCounts": [
+        [
+          84,
+          72
+        ],
+        [
+          42,
+          34
+        ],
+        [
+          12,
+          6
+        ]
+      ],
+      "diagramCountsMatch": true,
+      "historicalCountsMatch": true,
+      "oldDiagramChordSum": 72.58,
+      "sourcePath3D": 122.322,
+      "pathToOldChordRatio": 1.685,
+      "note": "path length and old diagram chord sum are different quantities; ratio includes approximation/version differences."
+    },
+    {
+      "id": "M07-Y",
+      "sendouCounts": [
+        [
+          88,
+          78
+        ],
+        [
+          60,
+          47
+        ],
+        [
+          31,
+          19
+        ]
+      ],
+      "oldDiagramCounts": [
+        [
+          88,
+          78
+        ],
+        [
+          60,
+          47
+        ],
+        [
+          31,
+          19
+        ]
+      ],
+      "oldHistoricalCounts": [
+        [
+          88,
+          78
+        ],
+        [
+          60,
+          47
+        ],
+        [
+          31,
+          19
+        ]
+      ],
+      "diagramCountsMatch": true,
+      "historicalCountsMatch": true,
+      "oldDiagramChordSum": 67.77,
+      "sourcePath3D": 86.36,
+      "pathToOldChordRatio": 1.274,
+      "note": "path length and old diagram chord sum are different quantities; ratio includes approximation/version differences."
+    },
+    {
+      "id": "M06-Y",
+      "sendouCounts": [
+        [
+          90,
+          80
+        ],
+        [
+          61,
+          48
+        ],
+        [
+          16,
+          8
+        ]
+      ],
+      "oldDiagramCounts": [
+        [
+          90,
+          80
+        ],
+        [
+          61,
+          48
+        ],
+        [
+          16,
+          8
+        ]
+      ],
+      "oldHistoricalCounts": [
+        [
+          88,
+          75
+        ],
+        [
+          34,
+          21
+        ]
+      ],
+      "diagramCountsMatch": true,
+      "historicalCountsMatch": false,
+      "oldDiagramChordSum": 68.81,
+      "sourcePath3D": 90.002,
+      "pathToOldChordRatio": 1.308,
+      "note": "path length and old diagram chord sum are different quantities; ratio includes approximation/version differences."
+    },
+    {
+      "id": "M18-Y",
+      "sendouCounts": [
+        [
+          89,
+          79
+        ],
+        [
+          58,
+          48
+        ],
+        [
+          17,
+          9
+        ]
+      ],
+      "oldDiagramCounts": [
+        [
+          89,
+          79
+        ],
+        [
+          58,
+          48
+        ],
+        [
+          17,
+          9
+        ]
+      ],
+      "oldHistoricalCounts": [
+        [
+          89,
+          79
+        ],
+        [
+          58,
+          48
+        ],
+        [
+          17,
+          9
+        ]
+      ],
+      "diagramCountsMatch": true,
+      "historicalCountsMatch": true,
+      "oldDiagramChordSum": 65.81,
+      "sourcePath3D": 94.264,
+      "pathToOldChordRatio": 1.432,
+      "note": "path length and old diagram chord sum are different quantities; ratio includes approximation/version differences."
+    },
+    {
+      "id": "M14-Y",
+      "sendouCounts": [
+        [
+          92,
+          82
+        ],
+        [
+          58,
+          44
+        ],
+        [
+          20,
+          12
+        ]
+      ],
+      "oldDiagramCounts": [
+        [
+          92,
+          82
+        ],
+        [
+          58,
+          44
+        ],
+        [
+          20,
+          12
+        ]
+      ],
+      "oldHistoricalCounts": [
+        [
+          91,
+          81
+        ],
+        [
+          40,
+          28
+        ]
+      ],
+      "diagramCountsMatch": true,
+      "historicalCountsMatch": false,
+      "oldDiagramChordSum": 53.89,
+      "sourcePath3D": 82.803,
+      "pathToOldChordRatio": 1.537,
+      "note": "path length and old diagram chord sum are different quantities; ratio includes approximation/version differences."
+    },
+    {
+      "id": "M25-Y",
+      "sendouCounts": [
+        [
+          86,
+          74
+        ],
+        [
+          51,
+          41
+        ],
+        [
+          19,
+          11
+        ]
+      ],
+      "oldDiagramCounts": [
+        [
+          86,
+          74
+        ],
+        [
+          51,
+          41
+        ],
+        [
+          19,
+          11
+        ]
+      ],
+      "oldHistoricalCounts": [
+        [
+          86,
+          74
+        ],
+        [
+          51,
+          41
+        ],
+        [
+          19,
+          11
+        ]
+      ],
+      "diagramCountsMatch": true,
+      "historicalCountsMatch": true,
+      "oldDiagramChordSum": 56.36,
+      "sourcePath3D": 88.249,
+      "pathToOldChordRatio": 1.566,
+      "note": "path length and old diagram chord sum are different quantities; ratio includes approximation/version differences."
+    },
+    {
+      "id": "M21-Y",
+      "sendouCounts": [
+        [
+          90,
+          78
+        ],
+        [
+          61,
+          49
+        ],
+        [
+          31,
+          23
+        ]
+      ],
+      "oldDiagramCounts": [
+        [
+          31,
+          23
+        ],
+        [
+          61,
+          49
+        ],
+        [
+          90,
+          78
+        ]
+      ],
+      "oldHistoricalCounts": [
+        [
+          90,
+          75
+        ],
+        [
+          45,
+          33
+        ]
+      ],
+      "diagramCountsMatch": false,
+      "historicalCountsMatch": false,
+      "oldDiagramChordSum": 57.59,
+      "sourcePath3D": 82.237,
+      "pathToOldChordRatio": 1.428,
+      "note": "path length and old diagram chord sum are different quantities; ratio includes approximation/version differences."
+    },
+    {
+      "id": "M22-Y",
+      "sendouCounts": [
+        [
+          90,
+          78
+        ],
+        [
+          50,
+          35
+        ],
+        [
+          17,
+          9
+        ]
+      ],
+      "oldDiagramCounts": [
+        [
+          90,
+          78
+        ],
+        [
+          50,
+          35
+        ],
+        [
+          17,
+          9
+        ]
+      ],
+      "oldHistoricalCounts": [
+        [
+          90,
+          78
+        ],
+        [
+          50,
+          35
+        ],
+        [
+          17,
+          9
+        ]
+      ],
+      "diagramCountsMatch": true,
+      "historicalCountsMatch": true,
+      "oldDiagramChordSum": 65.2,
+      "sourcePath3D": 106.47,
+      "pathToOldChordRatio": 1.633,
+      "note": "path length and old diagram chord sum are different quantities; ratio includes approximation/version differences."
+    },
+    {
+      "id": "M23-Y",
+      "sendouCounts": [
+        [
+          78,
+          63
+        ],
+        [
+          28,
+          18
+        ]
+      ],
+      "oldDiagramCounts": [
+        [
+          78,
+          63
+        ],
+        [
+          28,
+          18
+        ]
+      ],
+      "oldHistoricalCounts": [
+        [
+          78,
+          63
+        ],
+        [
+          28,
+          18
+        ]
+      ],
+      "diagramCountsMatch": true,
+      "historicalCountsMatch": true,
+      "oldDiagramChordSum": 76.76,
+      "sourcePath3D": 98.684,
+      "pathToOldChordRatio": 1.286,
+      "note": "path length and old diagram chord sum are different quantities; ratio includes approximation/version differences."
+    },
+    {
+      "id": "M20-Y",
+      "sendouCounts": [
+        [
+          88,
+          73
+        ],
+        [
+          41,
+          29
+        ]
+      ],
+      "oldDiagramCounts": [
+        [
+          88,
+          73
+        ],
+        [
+          41,
+          29
+        ]
+      ],
+      "oldHistoricalCounts": [
+        [
+          88,
+          73
+        ],
+        [
+          41,
+          29
+        ]
+      ],
+      "diagramCountsMatch": true,
+      "historicalCountsMatch": true,
+      "oldDiagramChordSum": 60.56,
+      "sourcePath3D": 84,
+      "pathToOldChordRatio": 1.387,
+      "note": "path length and old diagram chord sum are different quantities; ratio includes approximation/version differences."
+    },
+    {
+      "id": "M13-Y",
+      "sendouCounts": [
+        [
+          84,
+          74
+        ],
+        [
+          58,
+          50
+        ],
+        [
+          17,
+          9
+        ]
+      ],
+      "oldDiagramCounts": [
+        [
+          84,
+          74
+        ],
+        [
+          59,
+          50
+        ],
+        [
+          17,
+          9
+        ]
+      ],
+      "oldHistoricalCounts": [
+        [
+          84,
+          74
+        ],
+        [
+          58,
+          50
+        ],
+        [
+          17,
+          9
+        ]
+      ],
+      "diagramCountsMatch": false,
+      "historicalCountsMatch": true,
+      "oldDiagramChordSum": 68.02,
+      "sourcePath3D": 97.303,
+      "pathToOldChordRatio": 1.431,
+      "note": "path length and old diagram chord sum are different quantities; ratio includes approximation/version differences."
+    },
+    {
+      "id": "M19-Y",
+      "sendouCounts": [
+        [
+          91,
+          77
+        ],
+        [
+          49,
+          37
+        ],
+        [
+          24,
+          14
+        ]
+      ],
+      "oldDiagramCounts": [
+        [
+          91,
+          77
+        ],
+        [
+          49,
+          37
+        ],
+        [
+          24,
+          14
+        ]
+      ],
+      "oldHistoricalCounts": [
+        [
+          91,
+          77
+        ],
+        [
+          49,
+          37
+        ],
+        [
+          24,
+          14
+        ]
+      ],
+      "diagramCountsMatch": true,
+      "historicalCountsMatch": true,
+      "oldDiagramChordSum": 70.4,
+      "sourcePath3D": 91.078,
+      "pathToOldChordRatio": 1.294,
+      "note": "path length and old diagram chord sum are different quantities; ratio includes approximation/version differences."
+    },
+    {
+      "id": "M11-Y",
+      "sendouCounts": [
+        [
+          88,
+          76
+        ],
+        [
+          50,
+          38
+        ],
+        [
+          18,
+          9
+        ]
+      ],
+      "oldDiagramCounts": [
+        [
+          88,
+          76
+        ],
+        [
+          50,
+          38
+        ],
+        [
+          18,
+          9
+        ]
+      ],
+      "oldHistoricalCounts": null,
+      "diagramCountsMatch": true,
+      "historicalCountsMatch": null,
+      "oldDiagramChordSum": 69.95,
+      "sourcePath3D": 96.522,
+      "pathToOldChordRatio": 1.38,
+      "note": "path length and old diagram chord sum are different quantities; ratio includes approximation/version differences."
+    },
+    {
+      "id": "M12-Y",
+      "sendouCounts": [
+        [
+          81,
+          66
+        ],
+        [
+          37,
+          27
+        ]
+      ],
+      "oldDiagramCounts": [
+        [
+          81,
+          66
+        ],
+        [
+          37,
+          27
+        ]
+      ],
+      "oldHistoricalCounts": null,
+      "diagramCountsMatch": true,
+      "historicalCountsMatch": null,
+      "oldDiagramChordSum": 85.55,
+      "sourcePath3D": 120.094,
+      "pathToOldChordRatio": 1.404,
+      "note": "path length and old diagram chord sum are different quantities; ratio includes approximation/version differences."
+    }
+  ],
+  "compareClam": [
+    {
+      "id": "M25-C",
+      "oldDiagram": 58.56,
+      "sourceHorizontal": 66.753,
+      "difference": 8.193,
+      "relativePercent": 13.991
+    },
+    {
+      "id": "M18-C",
+      "oldDiagram": 87.39,
+      "sourceHorizontal": 95.273,
+      "difference": 7.883,
+      "relativePercent": 9.02
+    },
+    {
+      "id": "M21-C",
+      "oldDiagram": 85.97,
+      "sourceHorizontal": 93.704,
+      "difference": 7.734,
+      "relativePercent": 8.996
+    },
+    {
+      "id": "M22-C",
+      "oldDiagram": 74.8,
+      "sourceHorizontal": 81.492,
+      "difference": 6.692,
+      "relativePercent": 8.947
+    },
+    {
+      "id": "M09-C",
+      "oldDiagram": 93.9,
+      "sourceHorizontal": 86.332,
+      "difference": -7.568,
+      "relativePercent": -8.06
+    },
+    {
+      "id": "M06-C",
+      "oldDiagram": 58.78,
+      "sourceHorizontal": 62.678,
+      "difference": 3.898,
+      "relativePercent": 6.632
+    },
+    {
+      "id": "M14-C",
+      "oldDiagram": 73.35,
+      "sourceHorizontal": 77.282,
+      "difference": 3.932,
+      "relativePercent": 5.361
+    },
+    {
+      "id": "M04-C",
+      "oldDiagram": 77.45,
+      "sourceHorizontal": 73.505,
+      "difference": -3.945,
+      "relativePercent": -5.094
+    },
+    {
+      "id": "M12-C",
+      "oldDiagram": 107.32,
+      "sourceHorizontal": 102.142,
+      "difference": -5.178,
+      "relativePercent": -4.825
+    },
+    {
+      "id": "M01-C",
+      "oldDiagram": 78.29,
+      "sourceHorizontal": 74.741,
+      "difference": -3.549,
+      "relativePercent": -4.533
+    },
+    {
+      "id": "M20-C",
+      "oldDiagram": 93.53,
+      "sourceHorizontal": 89.844,
+      "difference": -3.686,
+      "relativePercent": -3.941
+    },
+    {
+      "id": "M05-C",
+      "oldDiagram": 76.74,
+      "sourceHorizontal": 74.035,
+      "difference": -2.705,
+      "relativePercent": -3.525
+    },
+    {
+      "id": "M17-C",
+      "oldDiagram": 69.48,
+      "sourceHorizontal": 71.766,
+      "difference": 2.286,
+      "relativePercent": 3.29
+    },
+    {
+      "id": "M08-C",
+      "oldDiagram": 82.53,
+      "sourceHorizontal": 85.053,
+      "difference": 2.523,
+      "relativePercent": 3.057
+    },
+    {
+      "id": "M03-C",
+      "oldDiagram": 90.35,
+      "sourceHorizontal": 87.741,
+      "difference": -2.609,
+      "relativePercent": -2.888
+    },
+    {
+      "id": "M02-C",
+      "oldDiagram": 81.64,
+      "sourceHorizontal": 79.412,
+      "difference": -2.228,
+      "relativePercent": -2.729
+    },
+    {
+      "id": "M23-C",
+      "oldDiagram": 87.33,
+      "sourceHorizontal": 85.131,
+      "difference": -2.199,
+      "relativePercent": -2.518
+    },
+    {
+      "id": "M07-C",
+      "oldDiagram": 89.22,
+      "sourceHorizontal": 87.207,
+      "difference": -2.013,
+      "relativePercent": -2.256
+    },
+    {
+      "id": "M16-C",
+      "oldDiagram": 69.23,
+      "sourceHorizontal": 68.066,
+      "difference": -1.164,
+      "relativePercent": -1.681
+    },
+    {
+      "id": "M10-C",
+      "oldDiagram": 78.08,
+      "sourceHorizontal": 76.844,
+      "difference": -1.236,
+      "relativePercent": -1.583
+    },
+    {
+      "id": "M11-C",
+      "oldDiagram": 89.68,
+      "sourceHorizontal": 88.5,
+      "difference": -1.18,
+      "relativePercent": -1.316
+    },
+    {
+      "id": "M24-C",
+      "oldDiagram": 77.18,
+      "sourceHorizontal": 76.297,
+      "difference": -0.883,
+      "relativePercent": -1.144
+    },
+    {
+      "id": "M15-C",
+      "oldDiagram": 74.57,
+      "sourceHorizontal": 73.839,
+      "difference": -0.731,
+      "relativePercent": -0.98
+    },
+    {
+      "id": "M13-C",
+      "oldDiagram": 92.47,
+      "sourceHorizontal": 92.229,
+      "difference": -0.241,
+      "relativePercent": -0.261
+    },
+    {
+      "id": "M19-C",
+      "oldDiagram": 84.41,
+      "sourceHorizontal": 84.55,
+      "difference": 0.14,
+      "relativePercent": 0.166
+    }
+  ]
+}
