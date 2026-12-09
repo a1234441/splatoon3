@@ -5,7 +5,16 @@
 ## 使用ブキ（現行）
 エクスプロッシャー無印（暫定）・スクリュースロッシャーネオの2ブキ。キャンピングシェルターは敵/味方対策のみ。[詳細と履歴の扱い](knowledge/weapon-scope.md)。
 
-## ゲーム座標・部分遮蔽物検証 v14（最新）
+## 遮蔽物・曲射統合 v15（最新）
+- [研究結果・制約](research/partial-arc-progress-v15.md)
+- [弾道交差コード](tools/partial_arc_screen_v15.js) / [6合成テスト](research/partial-arc-tests-v15.json)
+- [936条件前半](research/partial-arc-screen-v15-a.json) / [後半](research/partial-arc-screen-v15-b.json)
+- [高さ144条件](research/arc-sensitivity-v15.json) / [物理解釈576条件](research/arc-physics-sensitivity-v15.json)
+- [世界座標付き16候補カード・48退避端点](knowledge/maps/arc-candidate-cards-v15.json)
+
+登録bunkerに交差する直線から部分遮蔽物を回避する弾道288条件、任意45F/45度フィルタ32。16方向の高さ・物理感度を追加検査。SC4方向が4仮定×9高さ全て通過（ナンプラー・海女美）。EX6方向は別初速仮定で通らず物理同定が必要。実機での攻撃・安全・歩行は保証しない。旧アンカー同一性未確認、元射線0/400、経路0/600、目的地点0/200、映像E3=0。
+
+## ゲーム座標・部分遮蔽物検証 v14（保持）
 - [新しい公開座標資料・計算・限界](research/sendou-world-progress-v14.md) / [100地形・22別状態・200カードID索引](research/sendou-index-v14.json)
 - [アサリ371点（前半）](research/sendou-clam-v14-a.json) / [後半](research/sendou-clam-v14-b.json)
 - [ヤグラ50経路（前半）](research/sendou-tower-v14-a.json) / [後半](research/sendou-tower-v14-b.json)
