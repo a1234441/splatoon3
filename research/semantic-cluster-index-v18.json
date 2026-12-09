@@ -1,0 +1,1777 @@
+{
+ "scope": "65 audited semantic clusters routed to 10 decision modules; not a proof of equivalence between all 735 rules. Preserve every boundary and rule ID. Original field equality after whitespace/slash normalization, no original termination field invented.",
+ "stats": [
+  {
+   "id": "Q1",
+   "name": "勝敗期限・直接得点",
+   "clusters": 4,
+   "rules": 39
+  },
+  {
+   "id": "Q2",
+   "name": "観測と不確実性",
+   "clusters": 9,
+   "rules": 70
+  },
+  {
+   "id": "Q3",
+   "name": "位置・射線・退路",
+   "clusters": 9,
+   "rules": 83
+  },
+  {
+   "id": "Q4",
+   "name": "対面・射撃・対象選択",
+   "clusters": 6,
+   "rules": 95
+  },
+  {
+   "id": "Q5",
+   "name": "味方・ヘイト・連携",
+   "clusters": 5,
+   "rules": 62
+  },
+  {
+   "id": "Q6",
+   "name": "インク・SP・行動手段",
+   "clusters": 7,
+   "rules": 65
+  },
+  {
+   "id": "Q7",
+   "name": "初動・抑え・打開・再設計",
+   "clusters": 13,
+   "rules": 160
+  },
+  {
+   "id": "Q8",
+   "name": "デス・復帰・ジャンプ",
+   "clusters": 5,
+   "rules": 39
+  },
+  {
+   "id": "Q9",
+   "name": "ルール別の状態遷移",
+   "clusters": 4,
+   "rules": 52
+  },
+  {
+   "id": "Q10",
+   "name": "自ブキ固有条件・使用範囲",
+   "clusters": 3,
+   "rules": 70
+  }
+ ],
+ "clusters": [
+  {
+   "id": "A01",
+   "name": "緊急阻止・逆転",
+   "module": "Q1",
+   "reason": "敗北期限で生存優先を解除する条件",
+   "file": "research/priority-audit-v2.md",
+   "blob": "8b6cb78140d3a5908c619c9eb3a860181859c2a5",
+   "headingLine": 5,
+   "definition": [
+    "統合: 通常の生存・準備よりも期限内の勝敗への干渉を候補にする。",
+    "適用境界・修正: 逆転されることと即敗北を区別。延長条件を確認。短い停止も後続が間に合うなら価値あり。G02の次の防衛準備は即敗北の場合は成立しない。"
+   ],
+   "members": [
+    "G01",
+    "G02",
+    "G28",
+    "G53",
+    "V3-B05-TIME-002",
+    "V3-B05-TIME-004",
+    "V3-B05-TIME-005",
+    "V3-B05-TIME-006"
+   ]
+  },
+  {
+   "id": "A02",
+   "name": "得点窓と操作役",
+   "module": "Q1",
+   "reason": "得点窓と操作担当を比較",
+   "file": "research/priority-audit-v2.md",
+   "blob": "8b6cb78140d3a5908c619c9eb3a860181859c2a5",
+   "headingLine": 20,
+   "definition": [
+    "統合: キル・護衛・操作・次防衛を得点窓の長さから比較する。",
+    "適用境界・修正: 全滅でも設置物・残存SPはあり得る。必要カウント到達後も追加得点の利益が大きければ継続。"
+   ],
+   "members": [
+    "V3-WIN-004",
+    "V3-WIN-008",
+    "V3-WIN-009",
+    "V3-B04-WIN-002",
+    "V3-B04-WIN-005",
+    "V3-B04-WIN-008",
+    "V3-B05-TIME-003",
+    "V3-B05-TIME-008"
+   ]
+  },
+  {
+   "id": "A03",
+   "name": "防衛経路と攻撃期限",
+   "module": "Q1",
+   "reason": "敵の得点期限と必須経路",
+   "file": "research/priority-audit-v2.md",
+   "blob": "8b6cb78140d3a5908c619c9eb3a860181859c2a5",
+   "headingLine": 35,
+   "definition": [
+    "統合: 敵の最短得点経路と妨害地点を見つけ必要な防衛機能を残す。",
+    "適用境界・修正: 必要な攻撃回数を固定できない。遠隔SP・別経路・復帰者で変わる。"
+   ],
+   "members": [
+    "G52",
+    "V3-WIN-001",
+    "V3-WIN-002",
+    "V3-WIN-005",
+    "V3-B04-WIN-001",
+    "V3-B04-WIN-003",
+    "V3-B05-TIME-001"
+   ]
+  },
+  {
+   "id": "A04",
+   "name": "敵資源・防衛SP",
+   "module": "Q6",
+   "reason": "敵SP消費と再確保",
+   "file": "research/priority-audit-v2.md",
+   "blob": "8b6cb78140d3a5908c619c9eb3a860181859c2a5",
+   "headingLine": 49,
+   "definition": [
+    "統合: 敵SP消耗と自軍の再防衛を比較。",
+    "適用境界・修正: 敵SPを吐かせること自体は利益でない。塗り返しで敵SPが増える場合もある。"
+   ],
+   "members": [
+    "V3-WIN-003",
+    "V3-B04-WIN-004",
+    "V3-B04-WIN-007",
+    "V3-B05-TIME-007"
+   ]
+  },
+  {
+   "id": "A05",
+   "name": "作戦再設計",
+   "module": "Q7",
+   "reason": "失敗原因を変更",
+   "file": "research/priority-audit-v2.md",
+   "blob": "8b6cb78140d3a5908c619c9eb3a860181859c2a5",
+   "headingLine": 60,
+   "definition": [
+    "統合: 敵の対策と味方の圧から得点経路を変更。",
+    "適用境界・修正: 二度失敗するまで待つ必要はない。一度でも原因が判明すれば更新。"
+   ],
+   "members": [
+    "V3-WIN-006",
+    "V3-WIN-007",
+    "V3-WIN-010",
+    "V3-B04-WIN-006"
+   ]
+  },
+  {
+   "id": "A06",
+   "name": "復帰判断の観測",
+   "module": "Q8",
+   "reason": "復帰前後の観測",
+   "file": "research/priority-audit-v2.md",
+   "blob": "8b6cb78140d3a5908c619c9eb3a860181859c2a5",
+   "headingLine": 71,
+   "definition": [
+    "統合: 復活待ちに状況・着地候補を整理。選択直前と着地前に更新。",
+    "適用境界・修正: 飛行中に着地先を自由に変えられるとしない。見える情報に限る。"
+   ],
+   "members": [
+    "D015",
+    "D016",
+    "D026"
+   ]
+  },
+  {
+   "id": "A07",
+   "name": "着地危険と実効復帰",
+   "module": "Q8",
+   "reason": "着地と実効復帰時間",
+   "file": "research/priority-audit-v2.md",
+   "blob": "8b6cb78140d3a5908c619c9eb3a860181859c2a5",
+   "headingLine": 81,
+   "definition": [
+    "統合: 着地時の被攻撃・準備・担当地点への到達・徒歩の塗り価値で全候補を比較。",
+    "適用境界・修正: 敵の侵入を完全否定できないことだけでジャンプを排除しない。交戦中でも敵の干渉が間に合わないなら候補。"
+   ],
+   "members": [
+    "G54",
+    "G55",
+    "D017",
+    "D018",
+    "D020",
+    "D021",
+    "D022",
+    "D023",
+    "V3-RET-001",
+    "V3-RET-002",
+    "V3-RET-003",
+    "V3-RET-004",
+    "V3-RET-006",
+    "V3-RET-008",
+    "V3-B03-REC-003",
+    "V3-B03-REC-004",
+    "V3-B03-REC-006"
+   ]
+  },
+  {
+   "id": "A08",
+   "name": "露見・着地後・緊急例外",
+   "module": "Q8",
+   "reason": "露見と緊急例外",
+   "file": "research/priority-audit-v2.md",
+   "blob": "8b6cb78140d3a5908c619c9eb3a860181859c2a5",
+   "headingLine": 105,
+   "definition": [
+    "統合: 着地マーカーの情報漏洩と着地後第一行動を用意。",
+    "適用境界・修正: 潜伏中の味方に飛ぶことを常に禁止しない。ギア・着地・期限を考慮。"
+   ],
+   "members": [
+    "D019",
+    "D027",
+    "D029",
+    "V3-RET-005"
+   ]
+  },
+  {
+   "id": "A09",
+   "name": "復帰支点・帰還・合流",
+   "module": "Q8",
+   "reason": "合流・支点・帰還",
+   "file": "research/priority-audit-v2.md",
+   "blob": "8b6cb78140d3a5908c619c9eb3a860181859c2a5",
+   "headingLine": 116,
+   "definition": [
+    "統合: 生存者の支点と安全な合流を敵の到達時間と比較。",
+    "適用境界・修正: 自分まで落ちるなら着地点を守らない。帰還ジャンプの準備中の危険も考慮。"
+   ],
+   "members": [
+    "G42",
+    "D024",
+    "D025",
+    "D028",
+    "D030",
+    "V3-RET-007",
+    "V3-RET-009",
+    "V3-B03-REC-007",
+    "V3-B03-REC-009",
+    "V3-B03-REC-010"
+   ]
+  },
+  {
+   "id": "A10",
+   "name": "復帰経路の敵・ビーコン",
+   "module": "Q8",
+   "reason": "ビーコンと復帰妨害",
+   "file": "research/priority-audit-v2.md",
+   "blob": "8b6cb78140d3a5908c619c9eb3a860181859c2a5",
+   "headingLine": 133,
+   "definition": [
+    "統合: 復帰を妨げる敵やビーコンを期限と位置から処理。",
+    "適用境界・修正: 塗りは敵の身体位置ではない。着地狩りが危険なら出口を監視。"
+   ],
+   "members": [
+    "V3-RET-010",
+    "V3-B03-REC-001",
+    "V3-B03-REC-002",
+    "V3-B03-REC-005",
+    "V3-B03-REC-008"
+   ]
+  },
+  {
+   "id": "A11",
+   "name": "SP準備・合わせ・対抗",
+   "module": "Q6",
+   "reason": "SPの到達・味方利用・終了後",
+   "file": "research/priority-audit-v2.md",
+   "blob": "8b6cb78140d3a5908c619c9eb3a860181859c2a5",
+   "headingLine": 145,
+   "definition": [
+    "統合: 効果到達と期限、敵の回避、味方の利用、終了後を評価。",
+    "適用境界・修正: 待つ間に失点するなら単独使用。敵退避と占有を分ける。"
+   ],
+   "members": [
+    "G31",
+    "G32",
+    "G33",
+    "G34",
+    "G35"
+   ]
+  },
+  {
+   "id": "B01",
+   "name": "必要情報と探索の打ち切り",
+   "module": "Q2",
+   "reason": "情報で行動が変わるか",
+   "file": "research/spatial-audit-v2.md",
+   "blob": "8aa5bcdc877ac6ca25041ac54ef34d1550425b48",
+   "headingLine": 5,
+   "definition": [
+    "- 統合原理：予定行動に影響する敵と情報を特定。探索後に何が変わるかを先に決める。",
+    "- 境界：情報が不足しても全候補で同じ一手が成立するなら追加探索不要。探索自体の露出と時間を費用にする。"
+   ],
+   "members": [
+    "G08",
+    "G09",
+    "V3-OBS-001",
+    "V3-OBS-002",
+    "V3-OBS-010",
+    "V3-B03-TRACK-002",
+    "V3-B03-TRACK-006",
+    "V3-B07-CLEAR-005"
+   ]
+  },
+  {
+   "id": "B02",
+   "name": "位置情報の時間更新",
+   "module": "Q2",
+   "reason": "時刻付き敵位置候補",
+   "file": "research/spatial-audit-v2.md",
+   "blob": "8aa5bcdc877ac6ca25041ac54ef34d1550425b48",
+   "headingLine": 19,
+   "definition": [
+    "- 統合原理：敵の位置を時刻付き候補集合として扱い、復帰・移動・観測によって更新する。",
+    "- 境界：現在位置を断定できる証拠と、過去の痕跡を分ける。全員目視済みでも情報は古くなる。"
+   ],
+   "members": [
+    "G16",
+    "V3-OBS-008",
+    "V3-OBS-009",
+    "V3-B03-TRACK-001",
+    "V3-B03-TRACK-007",
+    "V3-B03-TRACK-008",
+    "V3-B03-TRACK-010"
+   ]
+  },
+  {
+   "id": "B03",
+   "name": "間接証拠と個体識別",
+   "module": "Q2",
+   "reason": "間接情報の発生源",
+   "file": "research/spatial-audit-v2.md",
+   "blob": "8aa5bcdc877ac6ca25041ac54ef34d1550425b48",
+   "headingLine": 32,
+   "definition": [
+    "- 統合原理：塗り・音・弾道から可能な発生源を逆算し、複数証拠を照合する。",
+    "- 境界：弾が飛んだ場所と身体位置は別。同一ブキを一人にまとめない。音で方向を確定しない。"
+   ],
+   "members": [
+    "G10",
+    "V3-OBS-004",
+    "V3-B03-TRACK-003",
+    "V3-B03-TRACK-004",
+    "V3-B03-TRACK-005",
+    "V3-B03-TRACK-009",
+    "V3-B07-CLEAR-004"
+   ]
+  },
+  {
+   "id": "B04",
+   "name": "観測の死角と負の証拠",
+   "module": "Q2",
+   "reason": "非検出を不在にしない",
+   "file": "research/spatial-audit-v2.md",
+   "blob": "8aa5bcdc877ac6ca25041ac54ef34d1550425b48",
+   "headingLine": 45,
+   "definition": [
+    "- 統合原理：索敵範囲・実際に攻撃判定が届いた範囲・敵の逃走可能範囲を区別する。",
+    "- 境界：無反応・マークなし・塗り変化なしは不在証明ではない。攻撃の種類によって遮蔽も変わる。"
+   ],
+   "members": [
+    "V3-OBS-007",
+    "V3-B07-CLEAR-001",
+    "V3-B07-CLEAR-002",
+    "V3-B07-CLEAR-003",
+    "V3-B07-CLEAR-006"
+   ]
+  },
+  {
+   "id": "B05",
+   "name": "注視の切替と次弾",
+   "module": "Q2",
+   "reason": "注視対象の切替",
+   "file": "research/spatial-audit-v2.md",
+   "blob": "8aa5bcdc877ac6ca25041ac54ef34d1550425b48",
+   "headingLine": 56,
+   "definition": [
+    "- 統合原理：攻撃対象が有効でなくなったら、次の動作を妨害する方向へ視点を戻す。",
+    "- 境界：敵を見失っただけで追撃が不要とは限らない。カウント阻止、次の露出、味方の援護も比較。"
+   ],
+   "members": [
+    "V3-OBS-003",
+    "V3-OBS-005",
+    "V3-OBS-006"
+   ]
+  },
+  {
+   "id": "B06",
+   "name": "移動前の索敵",
+   "module": "Q2",
+   "reason": "不可逆移動の前の観測",
+   "file": "research/spatial-audit-v2.md",
+   "blob": "8aa5bcdc877ac6ca25041ac54ef34d1550425b48",
+   "headingLine": 65,
+   "definition": [
+    "- 統合原理：不可逆な降下・角・敵インク横断の前に手前の攻撃可能地点と出口を確認。",
+    "- 境界：すべての敵を確認する必要はない。敵色でも歩行可能な場合あり。確認のための露出が本来の移動より危険なら別手段。"
+   ],
+   "members": [
+    "G23",
+    "G37",
+    "D031",
+    "D032",
+    "D033",
+    "D034",
+    "D035",
+    "V3-B03-CAM-006",
+    "V3-B03-CAM-010"
+   ]
+  },
+  {
+   "id": "B07",
+   "name": "視点と照準の時間配分",
+   "module": "Q2",
+   "reason": "確認と照準復帰の時間配分",
+   "file": "research/spatial-audit-v2.md",
+   "blob": "8aa5bcdc877ac6ca25041ac54ef34d1550425b48",
+   "headingLine": 80,
+   "definition": [
+    "- 統合原理：基本視点を脅威の入口、照準を次の攻撃点、確認視点を足元・味方・HUDに分ける。",
+    "- 境界：視点の向きは実際の眼球の注視と異なる。射撃間の確認にも照準復帰と敵反撃の時間が必要。"
+   ],
+   "members": [
+    "D036",
+    "D044",
+    "D045",
+    "V3-B03-CAM-001",
+    "V3-B03-CAM-002",
+    "V3-B03-CAM-003",
+    "V3-B03-CAM-004",
+    "V3-B03-CAM-008",
+    "V3-B06-GAZE-001",
+    "V3-B06-GAZE-002",
+    "V3-B06-GAZE-003",
+    "V3-B06-GAZE-004",
+    "V3-B06-GAZE-006",
+    "V3-B06-GAZE-007",
+    "V3-B06-GAZE-008"
+   ]
+  },
+  {
+   "id": "B08",
+   "name": "味方と敵の行動から観測",
+   "module": "Q2",
+   "reason": "味方の動きからの推定",
+   "file": "research/spatial-audit-v2.md",
+   "blob": "8aa5bcdc877ac6ca25041ac54ef34d1550425b48",
+   "headingLine": 101,
+   "definition": [
+    "- 統合原理：味方の射撃・後退・デス、敵の弾・音を観測し、攻撃元と次の干渉点を推定。",
+    "- 境界：味方の意図や敵の注意を断定しない。デス地点へ急ぐよりそこを攻撃した敵の位置を考える。"
+   ],
+   "members": [
+    "D037",
+    "D038",
+    "D039",
+    "D040",
+    "D041",
+    "D042",
+    "D043",
+    "V3-B03-CAM-007",
+    "V3-B03-CAM-009"
+   ]
+  },
+  {
+   "id": "B09",
+   "name": "マップ・HUD・センサーの使い分け",
+   "module": "Q2",
+   "reason": "HUD・マップ・センサーの費用",
+   "file": "research/spatial-audit-v2.md",
+   "blob": "8aa5bcdc877ac6ca25041ac54ef34d1550425b48",
+   "headingLine": 116,
+   "definition": [
+    "- 統合原理：画面上の直接情報を失う費用、得られる情報の範囲、使用後の安全を比較。",
+    "- 境界：近接危険があるときは通常は遮蔽が先。ただし即時得点の情報が必要な場合は最短のHUD確認を残す。"
+   ],
+   "members": [
+    "D046",
+    "D047",
+    "D048",
+    "D049",
+    "D050",
+    "V3-B03-CAM-005",
+    "V3-B06-GAZE-005"
+   ]
+  },
+  {
+   "id": "B10",
+   "name": "射線を切る立ち位置",
+   "module": "Q3",
+   "reason": "相互攻撃の非対称性",
+   "file": "research/spatial-audit-v2.md",
+   "blob": "8aa5bcdc877ac6ca25041ac54ef34d1550425b48",
+   "headingLine": 129,
+   "definition": [
+    "- 統合原理：自分の攻撃を成立させつつ、敵の同時攻撃を地形で分離する。",
+    "- 境界：視認範囲と攻撃範囲は別。低い壁・発射口・爆風・曲射・接触を個別評価。"
+   ],
+   "members": [
+    "G04",
+    "G22",
+    "V3-B06-GEO-001",
+    "V3-B06-GEO-002",
+    "V3-B06-GEO-004",
+    "V3-B06-GEO-008",
+    "V3-B06-THREAT-001",
+    "V3-B06-THREAT-002"
+   ]
+  },
+  {
+   "id": "B11",
+   "name": "高低差・通路・足場",
+   "module": "Q3",
+   "reason": "高さと移動機能",
+   "file": "research/spatial-audit-v2.md",
+   "blob": "8aa5bcdc877ac6ca25041ac54ef34d1550425b48",
+   "headingLine": 143,
+   "definition": [
+    "- 統合原理：地点の高さではなく攻撃・視界・進退の機能で位置を比較。",
+    "- 境界：高台の真下の敵、登り口、塗りの色と射線を区別する。高台の縁で偵察すること自体が危険なら一段奥や別視点。"
+   ],
+   "members": [
+    "V3-B06-GEO-003",
+    "V3-B06-GEO-005",
+    "V3-B06-GEO-006",
+    "V3-B06-GEO-007"
+   ]
+  },
+  {
+   "id": "B12",
+   "name": "ブキ固有の射線・防護",
+   "module": "Q3",
+   "reason": "武器固有遮蔽の境界",
+   "file": "research/spatial-audit-v2.md",
+   "blob": "8aa5bcdc877ac6ca25041ac54ef34d1550425b48",
+   "headingLine": 153,
+   "definition": [
+    "- 統合原理：着弾面・当たり判定・盾・吸引の方向と限界を区別。",
+    "- 境界：現行性能の個別検証が必要。以下は機能の条件付き整理で、対SP相互作用を全て実証したわけではない。"
+   ],
+   "members": [
+    "V3-B06-THREAT-003",
+    "V3-B06-THREAT-004",
+    "V3-B06-THREAT-005",
+    "V3-B06-THREAT-006",
+    "V3-B06-THREAT-007",
+    "V3-B06-THREAT-008"
+   ]
+  },
+  {
+   "id": "B13",
+   "name": "目的地点と進出の価値",
+   "module": "Q3",
+   "reason": "目的へ届く位置の利益",
+   "file": "research/spatial-audit-v2.md",
+   "blob": "8aa5bcdc877ac6ca25041ac54ef34d1550425b48",
+   "headingLine": 165,
+   "definition": [
+    "- 統合原理：次の得点・援護・監視に作用できる場所を選択。敵不在・高台という属性だけでは決めない。",
+    "- 境界：現位置で目的を満たすなら移動不要。空いた領域が重要でなければ取得しない。"
+   ],
+   "members": [
+    "G11",
+    "G59",
+    "M01",
+    "M03",
+    "M15",
+    "M16",
+    "D051",
+    "D057",
+    "V3-MOVE-008",
+    "V3-B03-ROUTE-010"
+   ]
+  },
+  {
+   "id": "B14",
+   "name": "通過中の安全と地形制約",
+   "module": "Q3",
+   "reason": "移動経路中の被攻撃",
+   "file": "research/spatial-audit-v2.md",
+   "blob": "8aa5bcdc877ac6ca25041ac54ef34d1550425b48",
+   "headingLine": 181,
+   "definition": [
+    "- 統合原理：終点だけでなく全経路の露出時間と敵の攻撃可能性を比較する。",
+    "- 境界：安全な終点へ向かう途中に攻撃されることがある。敵射撃の停止だけで安全確定ではない。"
+   ],
+   "members": [
+    "M02",
+    "M05",
+    "M07",
+    "M09",
+    "M11",
+    "D052",
+    "D054",
+    "V3-MOVE-001",
+    "V3-MOVE-005",
+    "V3-MOVE-009",
+    "V3-B03-ROUTE-007",
+    "V3-B06-MOTION-003",
+    "V3-B06-MOTION-005"
+   ]
+  },
+  {
+   "id": "B15",
+   "name": "撤退・段差・第二退路",
+   "module": "Q3",
+   "reason": "不可逆進出と退路",
+   "file": "research/spatial-audit-v2.md",
+   "blob": "8aa5bcdc877ac6ca25041ac54ef34d1550425b48",
+   "headingLine": 200,
+   "definition": [
+    "- 統合原理：進出前に離脱可能性、戻れない場合の利益、次の迎撃地点を決める。",
+    "- 境界：退路がないから常に前進禁止ではない。KO・緊急阻止・味方への再接続が十分な場合は例外。"
+   ],
+   "members": [
+    "M04",
+    "M13",
+    "D053",
+    "D061",
+    "D062",
+    "V3-MOVE-006",
+    "V3-MOVE-007",
+    "V3-B03-ROUTE-003",
+    "V3-B03-ROUTE-009",
+    "V3-B06-MOTION-004"
+   ]
+  },
+  {
+   "id": "B16",
+   "name": "横展開と味方との接続",
+   "module": "Q3",
+   "reason": "横移動の時間と援護",
+   "file": "research/spatial-audit-v2.md",
+   "blob": "8aa5bcdc877ac6ca25041ac54ef34d1550425b48",
+   "headingLine": 216,
+   "definition": [
+    "- 統合原理：正面・横・裏の経路を到達時間・作用点・味方との効果の重なりから比較。",
+    "- 境界：横展開の目的をクロスと退路遮断だけに限定しない。空き地点の取得、直接得点、敵注意の分散も候補。"
+   ],
+   "members": [
+    "M08",
+    "M10",
+    "D055",
+    "D056",
+    "D058",
+    "D059",
+    "D060",
+    "D063",
+    "D064",
+    "D065",
+    "V3-MOVE-002",
+    "V3-MOVE-003",
+    "V3-B03-ROUTE-001",
+    "V3-B03-ROUTE-002",
+    "V3-B03-ROUTE-004",
+    "V3-B03-ROUTE-005",
+    "V3-B03-ROUTE-006",
+    "V3-B03-ROUTE-008"
+   ]
+  },
+  {
+   "id": "B17",
+   "name": "入口制御と敵の対策",
+   "module": "Q3",
+   "reason": "入口・出口の制御",
+   "file": "research/spatial-audit-v2.md",
+   "blob": "8aa5bcdc877ac6ca25041ac54ef34d1550425b48",
+   "headingLine": 240,
+   "definition": [
+    "- 統合原理：敵の必要入口・退避先に圧をかけ、敵の置き撃ちや先回りを観測して手を変える。",
+    "- 境界：敵が対応したから必ず別ルートではない。元の経路の障害が消失した場合は再利用可能。"
+   ],
+   "members": [
+    "M06",
+    "M12",
+    "M14",
+    "D066",
+    "V3-MOVE-004",
+    "V3-MOVE-010"
+   ]
+  },
+  {
+   "id": "B18",
+   "name": "射撃・移動・回復の順番",
+   "module": "Q6",
+   "reason": "射撃と移動と回復の順序",
+   "file": "research/spatial-audit-v2.md",
+   "blob": "8aa5bcdc877ac6ca25041ac54ef34d1550425b48",
+   "headingLine": 252,
+   "definition": [
+    "- 統合原理：先に撃つ、先に移動、両立、回復を効果到達・硬直・敵反撃・終了位置で比較。",
+    "- 境界：射撃と移動が可能な速度・方向はブキ依存。回復中にも遠隔攻撃は届き得る。"
+   ],
+   "members": [
+    "V3-B06-MOTION-001",
+    "V3-B06-MOTION-002",
+    "V3-B06-MOTION-006",
+    "V3-B06-MOTION-007",
+    "V3-B06-MOTION-008"
+   ]
+  },
+  {
+   "id": "C01",
+   "name": "味方への直接・間接援護",
+   "module": "Q5",
+   "reason": "直接と間接援護の比較",
+   "file": "research/team-combat-audit-v2.md",
+   "blob": "0f9cd2d5db522f66f8ddde2fd8ff0bb39e94a6dd",
+   "headingLine": 5,
+   "definition": [
+    "統合原理：味方が敵を倒すまでの時間だけでなく、味方の生存・移動・次の得点を改善する手段を選ぶ。",
+    "適用境界：援護が遅いなら別任務へ。敵への一発で撃破が早まる場合、退路塗りより直接援護が有効。"
+   ],
+   "members": [
+    "G12",
+    "G13",
+    "G14",
+    "G15",
+    "G27",
+    "D119",
+    "D120",
+    "D123",
+    "D124",
+    "V3-TEAM-001",
+    "V3-TEAM-002",
+    "V3-TEAM-003",
+    "V3-TEAM-005",
+    "V3-TEAM-006",
+    "V3-TEAM-008",
+    "V3-TEAM-009",
+    "V3-TEAM-010"
+   ]
+  },
+  {
+   "id": "C02",
+   "name": "役割の交代とルール関与",
+   "module": "Q1",
+   "reason": "操作役と護衛役を再配分",
+   "file": "research/team-combat-audit-v2.md",
+   "blob": "0f9cd2d5db522f66f8ddde2fd8ff0bb39e94a6dd",
+   "headingLine": 29,
+   "definition": [
+    "統合原理：必要な機能を観測し、不足している仕事を補う。担当者の固定を避ける。",
+    "適用境界：得点役がいる場合でも護衛が不要とは限らない。味方が理想的に動く前提を置かない。"
+   ],
+   "members": [
+    "D121",
+    "D122",
+    "D125",
+    "D126",
+    "D127",
+    "D128",
+    "V3-TEAM-004",
+    "V3-TEAM-007",
+    "V3-B02-SHIFT-001",
+    "V3-B02-SHIFT-002",
+    "V3-B02-SHIFT-003",
+    "V3-B02-SHIFT-004",
+    "V3-B02-SHIFT-005",
+    "V3-B02-SHIFT-006",
+    "V3-B02-SHIFT-007",
+    "V3-B02-SHIFT-008"
+   ]
+  },
+  {
+   "id": "C03",
+   "name": "支援ネットワーク",
+   "module": "Q5",
+   "reason": "味方が実際に作用できる時間",
+   "file": "research/team-combat-audit-v2.md",
+   "blob": "0f9cd2d5db522f66f8ddde2fd8ff0bb39e94a6dd",
+   "headingLine": 52,
+   "definition": [
+    "統合原理：援護は位置だけでなく、効果到達時刻・対象の持続可能時間・援護後の状態で判断する。",
+    "適用境界：移動支援と射撃支援を区別。味方に待機や越境中止を命令できない。"
+   ],
+   "members": [
+    "V3-B04-NET-001",
+    "V3-B04-NET-002",
+    "V3-B04-NET-003",
+    "V3-B04-NET-004",
+    "V3-B04-NET-005",
+    "V3-B04-NET-006",
+    "V3-B04-NET-007",
+    "V3-B04-NET-008"
+   ]
+  },
+  {
+   "id": "C04",
+   "name": "野良での協力の不確実性",
+   "module": "Q5",
+   "reason": "野良の不確実な応答",
+   "file": "research/team-combat-audit-v2.md",
+   "blob": "0f9cd2d5db522f66f8ddde2fd8ff0bb39e94a6dd",
+   "headingLine": 67,
+   "definition": [
+    "統合原理：味方の観測行動に応じて自分の役割を切替え、味方が予定外でも成立する第二案を残す。",
+    "適用境界：味方の能力・意図を断定しない。単独成立案だけに固執せず連携窓を利用。"
+   ],
+   "members": [
+    "V3-B05-SOLO-001",
+    "V3-B05-SOLO-002",
+    "V3-B05-SOLO-003",
+    "V3-B05-SOLO-004",
+    "V3-B05-SOLO-005",
+    "V3-B05-SOLO-006",
+    "V3-B05-SOLO-007",
+    "V3-B05-SOLO-008",
+    "V3-B07-SOLO-001",
+    "V3-B07-SOLO-002",
+    "V3-B07-SOLO-003",
+    "V3-B07-SOLO-004",
+    "V3-B07-SOLO-005",
+    "V3-B07-SOLO-006"
+   ]
+  },
+  {
+   "id": "C05",
+   "name": "効果の時間同期",
+   "module": "Q5",
+   "reason": "効果時刻の同期",
+   "file": "research/team-combat-audit-v2.md",
+   "blob": "0f9cd2d5db522f66f8ddde2fd8ff0bb39e94a6dd",
+   "headingLine": 88,
+   "definition": [
+    "統合原理：味方と同時に入力するのでなく、敵に作用する時間区間と順序を合わせる。",
+    "適用境界：同時・先行・後続・交互のどれがよいかは敵応答と期限で変わる。"
+   ],
+   "members": [
+    "V3-B04-SYNC-001",
+    "V3-B04-SYNC-002",
+    "V3-B04-SYNC-003",
+    "V3-B04-SYNC-004",
+    "V3-B04-SYNC-005",
+    "V3-B04-SYNC-006",
+    "V3-B04-SYNC-007",
+    "V3-B04-SYNC-008"
+   ]
+  },
+  {
+   "id": "C06",
+   "name": "交戦の時間・射程条件",
+   "module": "Q4",
+   "reason": "着弾・反撃・離脱期限",
+   "file": "research/team-combat-audit-v2.md",
+   "blob": "0f9cd2d5db522f66f8ddde2fd8ff0bb39e94a6dd",
+   "headingLine": 103,
+   "definition": [
+    "統合原理：射程差を有効攻撃到達・硬直・移動・退避の時間差として扱う。",
+    "適用境界：先制は命中・撃破保証でない。敵が攻撃後でも別手段や別敵がある。直線接近を常に禁止しない。"
+   ],
+   "members": [
+    "G03",
+    "G18",
+    "G19",
+    "G20",
+    "G21",
+    "G41",
+    "V3-B05-RANGE-001",
+    "V3-B05-RANGE-002",
+    "V3-B05-RANGE-003",
+    "V3-B05-RANGE-004",
+    "V3-B05-RANGE-005",
+    "V3-B05-RANGE-006",
+    "V3-B05-RANGE-007",
+    "V3-B05-RANGE-008"
+   ]
+  },
+  {
+   "id": "C07",
+   "name": "武器特性による対面",
+   "module": "Q4",
+   "reason": "相対射程と例外",
+   "file": "research/team-combat-audit-v2.md",
+   "blob": "0f9cd2d5db522f66f8ddde2fd8ff0bb39e94a6dd",
+   "headingLine": 124,
+   "definition": [
+    "統合原理：敵の攻撃方式と接近方法を識別し、エクスロ・スクネオそれぞれで有効な距離と地形を選ぶ。",
+    "適用境界：旧D01–16のキャンプ自操作欄は歴史資料として保持し、使用ブキから除外。対面の数値・個別ブキ仕様は未検証。"
+   ],
+   "members": [
+    "D01",
+    "D02",
+    "D03",
+    "D04",
+    "D05",
+    "D06",
+    "D07",
+    "D08",
+    "D09",
+    "D10",
+    "D11",
+    "D12",
+    "D13",
+    "D14",
+    "D15",
+    "D16"
+   ]
+  },
+  {
+   "id": "C08",
+   "name": "局所戦力と複数人戦",
+   "module": "Q4",
+   "reason": "同時作用できる局所戦力",
+   "file": "research/team-combat-audit-v2.md",
+   "blob": "0f9cd2d5db522f66f8ddde2fd8ff0bb39e94a6dd",
+   "headingLine": 147,
+   "definition": [
+    "統合原理：同じ時間に効果が届く敵味方の数と角度を比較し、敵の攻撃を分離し味方の効果を集中。",
+    "適用境界：人数有利は十分条件でない。横展開を常に優先せず即時集中と比較。"
+   ],
+   "members": [
+    "V3-B02-ANGLE-001",
+    "V3-B02-ANGLE-002",
+    "V3-B02-ANGLE-003",
+    "V3-B02-ANGLE-004",
+    "V3-B02-ANGLE-005",
+    "V3-B02-ANGLE-006",
+    "V3-B02-ANGLE-007",
+    "V3-B02-ANGLE-008",
+    "V3-B07-DUEL-001",
+    "V3-B07-DUEL-002",
+    "V3-B07-DUEL-003",
+    "V3-B07-DUEL-004",
+    "V3-B07-DUEL-005",
+    "V3-B07-DUEL-006"
+   ]
+  },
+  {
+   "id": "C09",
+   "name": "交戦対象と終わり方",
+   "module": "Q4",
+   "reason": "対象の放置損失と次弾利益",
+   "file": "research/team-combat-audit-v2.md",
+   "blob": "0f9cd2d5db522f66f8ddde2fd8ff0bb39e94a6dd",
+   "headingLine": 168,
+   "definition": [
+    "統合原理：敵の放置損失、期限、追加弾の効果、味方だけでの処理可能性で対象を比較。",
+    "適用境界：倒しやすさだけで選ばない。味方を狙う敵への攻撃が常に最優先とは限らず、即敗北期限を優先候補。"
+   ],
+   "members": [
+    "G17",
+    "G30",
+    "G60",
+    "D129",
+    "D132",
+    "V3-B05-TARGET-001",
+    "V3-B05-TARGET-002",
+    "V3-B05-TARGET-003",
+    "V3-B05-TARGET-004",
+    "V3-B05-TARGET-005",
+    "V3-B05-TARGET-006",
+    "V3-B05-TARGET-007",
+    "V3-B05-TARGET-008",
+    "V3-B07-GATE-001",
+    "V3-B07-GATE-002",
+    "V3-B07-GATE-003",
+    "V3-B07-GATE-004",
+    "V3-B07-GATE-005",
+    "V3-B07-GATE-006"
+   ]
+  },
+  {
+   "id": "C10",
+   "name": "手段選択と情報・資源",
+   "module": "Q6",
+   "reason": "目的に対する代替手段",
+   "file": "research/team-combat-audit-v2.md",
+   "blob": "0f9cd2d5db522f66f8ddde2fd8ff0bb39e94a6dd",
+   "headingLine": 194,
+   "definition": [
+    "統合原理：同じ目的のメイン・センサー・SP・移動・潜伏・回復を、効果到達・インク・露出・終了位置で比較。",
+    "適用境界：情報不足のみで移動を全面禁止しない。SP温存も絶対でない。キャンプ専用操作は休止。"
+   ],
+   "members": [
+    "D133",
+    "D134",
+    "D135",
+    "V3-B02-EXEC-001",
+    "V3-B02-EXEC-003",
+    "V3-B02-EXEC-004",
+    "V3-B02-EXEC-005",
+    "V3-B02-EXEC-006",
+    "V3-B02-EXEC-007",
+    "V3-B02-EXEC-008",
+    "V3-B05-TOOL-001",
+    "V3-B05-TOOL-002",
+    "V3-B05-TOOL-003",
+    "V3-B05-TOOL-004",
+    "V3-B05-TOOL-005",
+    "V3-B05-TOOL-006",
+    "V3-B05-TOOL-007",
+    "V3-B05-TOOL-008"
+   ]
+  },
+  {
+   "id": "C11",
+   "name": "着弾予測と空間への攻撃",
+   "module": "Q4",
+   "reason": "着弾点と敵の移動候補",
+   "file": "research/team-combat-audit-v2.md",
+   "blob": "0f9cd2d5db522f66f8ddde2fd8ff0bb39e94a6dd",
+   "headingLine": 219,
+   "definition": [
+    "統合原理：敵本体、次の露出点、通路、足元、逃げ先を目的に合わせて攻撃。",
+    "適用境界：未来位置は候補。敵が予測通り移動しない場合も評価。着弾点の塗りとダメージ範囲は別。"
+   ],
+   "members": [
+    "G24",
+    "D130",
+    "D131",
+    "V3-B02-EXEC-002",
+    "V3-B06-LEAD-001",
+    "V3-B06-LEAD-002",
+    "V3-B06-LEAD-003",
+    "V3-B06-LEAD-004",
+    "V3-B06-LEAD-005",
+    "V3-B06-LEAD-006",
+    "V3-B06-LEAD-007",
+    "V3-B06-LEAD-008"
+   ]
+  },
+  {
+   "id": "C12",
+   "name": "潜伏と情報露見",
+   "module": "Q4",
+   "reason": "潜伏による先制と待機費用",
+   "file": "research/team-combat-audit-v2.md",
+   "blob": "0f9cd2d5db522f66f8ddde2fd8ff0bb39e94a6dd",
+   "headingLine": 238,
+   "definition": [
+    "統合原理：潜伏を敵の反応時間を削る手段とし、待機時間・露見・味方の実質人数を比較。",
+    "適用境界：潜伏は常に有利でも常に消極的でもない。即時排除・得点なら露見を受容。"
+   ],
+   "members": [
+    "D136",
+    "D137",
+    "D138",
+    "D139",
+    "D140",
+    "G25",
+    "G26",
+    "G43",
+    "D112",
+    "V3-MIND-006",
+    "V3-B03-SHARK-001",
+    "V3-B03-SHARK-002",
+    "V3-B03-SHARK-003",
+    "V3-B03-SHARK-004",
+    "V3-B03-SHARK-005",
+    "V3-B03-SHARK-006",
+    "V3-B03-SHARK-007",
+    "V3-B03-SHARK-008",
+    "V3-B03-SHARK-009",
+    "V3-B03-SHARK-010"
+   ]
+  },
+  {
+   "id": "C13",
+   "name": "注意の誘導・囮",
+   "module": "Q5",
+   "reason": "向く・無視・別行動の利益",
+   "file": "research/team-combat-audit-v2.md",
+   "blob": "0f9cd2d5db522f66f8ddde2fd8ff0bb39e94a6dd",
+   "headingLine": 265,
+   "definition": [
+    "統合原理：敵がこちらへ向けば味方の窓、無視すれば自分の実効攻撃となる脅威を作る。",
+    "適用境界：敵の内心を断定しない。敵の注視を稼ぐこと自体が得点に貢献するとは限らない。"
+   ],
+   "members": [
+    "D105",
+    "D106",
+    "D107",
+    "D108",
+    "D109",
+    "D115",
+    "V3-MIND-004",
+    "V3-MIND-005",
+    "V3-MIND-007",
+    "V3-MIND-010",
+    "V3-B05-ADAPT-003",
+    "V3-B05-ADAPT-005",
+    "V3-B05-ADAPT-006",
+    "V3-B06-BAIT-006",
+    "V3-B06-BAIT-007"
+   ]
+  },
+  {
+   "id": "C14",
+   "name": "相手の対策への適応",
+   "module": "Q7",
+   "reason": "敵の対策への適応",
+   "file": "research/team-combat-audit-v2.md",
+   "blob": "0f9cd2d5db522f66f8ddde2fd8ff0bb39e94a6dd",
+   "headingLine": 287,
+   "definition": [
+    "統合原理：敵の予測、先回り、置き撃ち、回復狩りに対して位置・時刻・対象を変える。",
+    "適用境界：変化自体は目的ではない。単なるフェイントでなく相手の対応が空けた利益を利用。"
+   ],
+   "members": [
+    "D110",
+    "D111",
+    "D113",
+    "D114",
+    "D116",
+    "D117",
+    "D118",
+    "V3-MIND-001",
+    "V3-MIND-002",
+    "V3-MIND-003",
+    "V3-MIND-008",
+    "V3-MIND-009",
+    "V3-B05-ADAPT-001",
+    "V3-B05-ADAPT-002",
+    "V3-B05-ADAPT-004",
+    "V3-B05-ADAPT-007",
+    "V3-B05-ADAPT-008",
+    "V3-B06-BAIT-001",
+    "V3-B06-BAIT-002",
+    "V3-B06-BAIT-003",
+    "V3-B06-BAIT-004",
+    "V3-B06-BAIT-005",
+    "V3-B06-BAIT-008",
+    "V3-B07-REPEAT-001",
+    "V3-B07-REPEAT-002",
+    "V3-B07-REPEAT-003",
+    "V3-B07-REPEAT-004",
+    "V3-B07-REPEAT-005",
+    "V3-B07-REPEAT-006"
+   ]
+  },
+  {
+   "id": "D01",
+   "name": "塗りで接続を操作する",
+   "module": "Q6",
+   "reason": "塗りで接続・移動費用を変える",
+   "file": "research/opening-resource-audit-v2.md",
+   "blob": "3f2f42fc9c937b3d246cdf9496203178aab0ea23",
+   "headingLine": 5,
+   "definition": [
+    "統合：必要地点への到達・退路・敵の移動費用を変える塗りを優先候補とする。",
+    "境界：敵インクでも通行できる場合があり、自色でも敵射線が通る。面積や最短時間だけでは安全を保証しない。"
+   ],
+   "members": [
+    "G05",
+    "G29",
+    "V3-B07-PAINT-001",
+    "V3-B07-PAINT-002",
+    "V3-B07-PAINT-003",
+    "V3-B07-PAINT-004",
+    "V3-B07-PAINT-005",
+    "V3-B07-PAINT-006"
+   ]
+  },
+  {
+   "id": "D02",
+   "name": "資源で行動列を選ぶ",
+   "module": "Q6",
+   "reason": "必要インクと回復時間",
+   "file": "research/opening-resource-audit-v2.md",
+   "blob": "3f2f42fc9c937b3d246cdf9496203178aab0ea23",
+   "headingLine": 20,
+   "definition": [
+    "統合：次の行動・離脱に必要な残量と回復可能時間を比較する。",
+    "境界：固定残量や満タンを絶対条件にしない。体力回復・インク回復・回復開始条件を別扱い。緊急阻止の例外を残す。"
+   ],
+   "members": [
+    "G06",
+    "G07",
+    "V3-B07-INK-001",
+    "V3-B07-INK-002",
+    "V3-B07-INK-003",
+    "V3-B07-INK-004",
+    "V3-B07-INK-005",
+    "V3-B07-INK-006"
+   ]
+  },
+  {
+   "id": "D03",
+   "name": "初動の先着と最初の位置",
+   "module": "Q7",
+   "reason": "初動の有効先着",
+   "file": "research/opening-resource-audit-v2.md",
+   "blob": "3f2f42fc9c937b3d246cdf9496203178aab0ea23",
+   "headingLine": 35,
+   "definition": [
+    "統合：初動を必要地点に先着して有効な攻撃・得点の条件を作る過程として扱う。",
+    "境界：最速中央到達は目的ではない。先着の安全と味方支援、初回SP準備を比較。敵編成から実際のルートを断定しない。"
+   ],
+   "members": [
+    "G56",
+    "G57",
+    "G58",
+    "D001",
+    "D002",
+    "D003",
+    "D004",
+    "D005",
+    "D006",
+    "D007",
+    "D008",
+    "D009",
+    "D010",
+    "D011"
+   ]
+  },
+  {
+   "id": "D04",
+   "name": "初動の接敵と最初の交換",
+   "module": "Q7",
+   "reason": "初弾・初デス後の更新",
+   "file": "research/opening-resource-audit-v2.md",
+   "blob": "3f2f42fc9c937b3d246cdf9496203178aab0ea23",
+   "headingLine": 56,
+   "definition": [
+    "統合：初弾・敵の配置・最初のデスで初動計画を更新し、得点へ変換する。",
+    "境界：敵の先着・初弾外れ・味方デスだけで一律に後退しない。次の効果を比較。"
+   ],
+   "members": [
+    "D012",
+    "D013",
+    "D014",
+    "V3-OPEN-001",
+    "V3-OPEN-002",
+    "V3-OPEN-003",
+    "V3-OPEN-004",
+    "V3-OPEN-005",
+    "V3-OPEN-006",
+    "V3-OPEN-007",
+    "V3-OPEN-008",
+    "V3-OPEN-009",
+    "V3-OPEN-010"
+   ]
+  },
+  {
+   "id": "D05",
+   "name": "編成と初動の機能補完",
+   "module": "Q7",
+   "reason": "編成の不足機能",
+   "file": "research/opening-resource-audit-v2.md",
+   "blob": "3f2f42fc9c937b3d246cdf9496203178aab0ea23",
+   "headingLine": 76,
+   "definition": [
+    "統合：自軍に欠ける機能と敵の突破方法を初動で補う。",
+    "境界：編成は可能な行動を示すだけで実際の行動を保証しない。パッチごとの性能値は未検証。"
+   ],
+   "members": [
+    "V3-B03-START-001",
+    "V3-B03-START-002",
+    "V3-B03-START-003",
+    "V3-B03-START-004",
+    "V3-B03-START-005",
+    "V3-B03-START-006",
+    "V3-B03-START-007",
+    "V3-B03-START-008",
+    "V3-B03-START-009",
+    "V3-B03-START-010",
+    "V3-B07-COMP-001",
+    "V3-B07-COMP-002",
+    "V3-B07-COMP-003",
+    "V3-B07-COMP-004",
+    "V3-B07-COMP-005",
+    "V3-B07-COMP-006"
+   ]
+  },
+  {
+   "id": "D06",
+   "name": "均衡突破と資源交換",
+   "module": "Q6",
+   "reason": "制約解除の資源交換",
+   "file": "research/opening-resource-audit-v2.md",
+   "blob": "3f2f42fc9c937b3d246cdf9496203178aab0ea23",
+   "headingLine": 99,
+   "definition": [
+    "統合：現在の得点を止めている制約を少ない費用で解除し、得点・占有に変換する。",
+    "境界：敵を倒しても領域が変わらない場合に利益がないとは限らない。復帰、SP減少、時間、得点に波及し得る。"
+   ],
+   "members": [
+    "G36",
+    "V3-B02-TRADE-001",
+    "V3-B02-TRADE-002",
+    "V3-B02-TRADE-003",
+    "V3-B02-TRADE-004",
+    "V3-B02-TRADE-005",
+    "V3-B02-TRADE-006",
+    "V3-B02-TRADE-007",
+    "V3-B02-TRADE-008",
+    "V3-B04-NEUT-001",
+    "V3-B04-NEUT-002",
+    "V3-B04-NEUT-003",
+    "V3-B04-NEUT-004",
+    "V3-B04-NEUT-005",
+    "V3-B04-NEUT-006",
+    "V3-B04-NEUT-007",
+    "V3-B04-NEUT-008"
+   ]
+  },
+  {
+   "id": "E01",
+   "name": "抑えの位置と準備",
+   "module": "Q7",
+   "reason": "抑えの準備",
+   "file": "research/hold-break-audit-v2.md",
+   "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+   "headingLine": 5,
+   "definition": [
+    "統合：得点対象への敵の干渉を遅らせられる位置から、敵復帰前に退路・資源・次の監視先を準備する。",
+    "境界：前方へ行くほどよいとは限らない。対象への遠隔干渉と戻る時間を含む。"
+   ],
+   "members": [
+    "G39",
+    "G48",
+    "G49",
+    "D067",
+    "D068",
+    "D069",
+    "D070",
+    "D071",
+    "D072"
+   ]
+  },
+  {
+   "id": "E02",
+   "name": "敵の進入と抑えの多層構造",
+   "module": "Q7",
+   "reason": "多層防衛・進入",
+   "file": "research/hold-break-audit-v2.md",
+   "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+   "headingLine": 21,
+   "definition": [
+    "統合：敵が前線を突破する前に次の防衛位置へ接続し、敵の進入時間を継続的に消費させる。",
+    "境界：敵のSPは退避すれば無害とは限らず、直接対象への効果・追撃が残る。複数の進入を一人で処理する前提を置かない。"
+   ],
+   "members": [
+    "G50",
+    "G51",
+    "D073",
+    "D074",
+    "D075",
+    "D076",
+    "D077",
+    "D078",
+    "D079",
+    "D080",
+    "D081",
+    "D082",
+    "D083",
+    "D084"
+   ]
+  },
+  {
+   "id": "E03",
+   "name": "抑え中の敵復帰・資源・入口",
+   "module": "Q7",
+   "reason": "復帰とSPの更新",
+   "file": "research/hold-break-audit-v2.md",
+   "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+   "headingLine": 42,
+   "definition": [
+    "統合：敵の復帰順、SPと塗り、左右の侵入から現在の防衛線を更新する。",
+    "境界：前線位置・敵のインク色・SP表示のいずれも単独では安全を保証しない。"
+   ],
+   "members": [
+    "V3-LOCK-001",
+    "V3-LOCK-002",
+    "V3-LOCK-003",
+    "V3-LOCK-004",
+    "V3-LOCK-005",
+    "V3-LOCK-006",
+    "V3-LOCK-007",
+    "V3-LOCK-008",
+    "V3-LOCK-009",
+    "V3-LOCK-010"
+   ]
+  },
+  {
+   "id": "E04",
+   "name": "領域支配と入口制御",
+   "module": "Q3",
+   "reason": "占有と実際の領域制御",
+   "file": "research/hold-break-audit-v2.md",
+   "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+   "headingLine": 59,
+   "definition": [
+    "統合：地点に立つことではなく、必要経路・攻撃・侵入を制御できることを領域支配とする。",
+    "境界：侵入を防げる場合と侵入後に排除できる場合を分離。複数方向への同時干渉は保証しない。"
+   ],
+   "members": [
+    "V3-B02-COVER-001",
+    "V3-B02-COVER-002",
+    "V3-B02-COVER-003",
+    "V3-B02-COVER-004",
+    "V3-B02-COVER-005",
+    "V3-B02-COVER-006",
+    "V3-B02-COVER-007",
+    "V3-B02-COVER-008"
+   ]
+  },
+  {
+   "id": "E05",
+   "name": "防衛役の連携と資源交換",
+   "module": "Q7",
+   "reason": "防衛役と資源の連携",
+   "file": "research/hold-break-audit-v2.md",
+   "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+   "headingLine": 74,
+   "definition": [
+    "統合：防衛線を段階的に接続し、味方の効果と回復をずらして敵に空白を与えにくくする。",
+    "境界：味方に分担・回復順を命令できない。実際の味方の行動に合わせる。"
+   ],
+   "members": [
+    "V3-B04-HOLD-001",
+    "V3-B04-HOLD-002",
+    "V3-B04-HOLD-003",
+    "V3-B04-HOLD-004",
+    "V3-B04-HOLD-005",
+    "V3-B04-HOLD-006",
+    "V3-B04-HOLD-007",
+    "V3-B04-HOLD-008"
+   ]
+  },
+  {
+   "id": "E06",
+   "name": "打開の準備と手前処理",
+   "module": "Q7",
+   "reason": "打開の手前制約",
+   "file": "research/hold-break-audit-v2.md",
+   "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+   "headingLine": 89,
+   "definition": [
+    "統合：即敗北期限を確認し、復帰・足場・情報を接続して次の攻撃を妨害する手前の制約を解除。",
+    "境界：手前敵を全員排除することは必要条件でない。直接阻止・別経路の短い窓も残す。"
+   ],
+   "members": [
+    "G40",
+    "G44",
+    "G45",
+    "G46",
+    "G47",
+    "D085",
+    "D086",
+    "D087",
+    "D088",
+    "D089",
+    "D090",
+    "D091",
+    "D092",
+    "D093"
+   ]
+  },
+  {
+   "id": "E07",
+   "name": "打開中の占有と連携",
+   "module": "Q7",
+   "reason": "空いた地点の占有",
+   "file": "research/hold-break-audit-v2.md",
+   "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+   "headingLine": 110,
+   "definition": [
+    "統合：敵が退避した時間に必要地点を取り、再侵入を防ぎながら次の制約を解除する。",
+    "境界：SP終了を待つだけでは空きが失われる。安全な一時通過や直接得点だけでも利益がある。"
+   ],
+   "members": [
+    "D094",
+    "D095",
+    "D096",
+    "D097",
+    "D098",
+    "D099",
+    "D100",
+    "D101",
+    "D102",
+    "D103",
+    "D104"
+   ]
+  },
+  {
+   "id": "E08",
+   "name": "打開の障害別戦術",
+   "module": "Q7",
+   "reason": "障害別の解決手段",
+   "file": "research/hold-break-audit-v2.md",
+   "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+   "headingLine": 128,
+   "definition": [
+    "統合：最初に進行を妨害する射線・潜伏・足場・SP・敵配置を特定し、対応手段を比較する。",
+    "境界：安全に索敵する時間がない緊急局面や、全敵排除なしの直接停止を残す。"
+   ],
+   "members": [
+    "V3-BREAK-001",
+    "V3-BREAK-002",
+    "V3-BREAK-003",
+    "V3-BREAK-004",
+    "V3-BREAK-005",
+    "V3-BREAK-006",
+    "V3-BREAK-007",
+    "V3-BREAK-008",
+    "V3-BREAK-009",
+    "V3-BREAK-010"
+   ]
+  },
+  {
+   "id": "E09",
+   "name": "失敗後の戦線再構築",
+   "module": "Q7",
+   "reason": "失敗からの再構築",
+   "file": "research/hold-break-audit-v2.md",
+   "blob": "361ee2a370221780d4be56954d180cbe9e3ec0f6",
+   "headingLine": 145,
+   "definition": [
+    "統合：援護・足場・位置の失敗原因を観測し、攻撃計画を縮小・変更・再試行する。",
+    "境界：同じ手の再試行を一律禁止しない。相手の配置・資源・味方の行動が変われば再評価する。"
+   ],
+   "members": [
+    "V3-B04-RESET-001",
+    "V3-B04-RESET-002",
+    "V3-B04-RESET-003",
+    "V3-B04-RESET-004",
+    "V3-B04-RESET-005",
+    "V3-B04-RESET-006",
+    "V3-B04-RESET-007",
+    "V3-B04-RESET-008"
+   ]
+  },
+  {
+   "id": "F01",
+   "name": "エリア",
+   "module": "Q9",
+   "reason": "エリア中立・確保・ペナルティ",
+   "file": "research/rule-weapon-audit-v2.md",
+   "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+   "headingLine": 5,
+   "definition": [
+    "統合：中立化・確保・保持・ペナルティ消化を区別し、得点期限と直接塗り・敵の塗り能力を比較する。",
+    "境界：中立化が延長の即終了と同義ではない。常時エリア内に立つ必要はない。"
+   ],
+   "members": [
+    "G38",
+    "Z01",
+    "Z02",
+    "Z03",
+    "Z04",
+    "Z05",
+    "Z06",
+    "Z07",
+    "Z08",
+    "Z09",
+    "Z10",
+    "V3-B02-RULE-001",
+    "V3-B02-RULE-002"
+   ]
+  },
+  {
+   "id": "F02",
+   "name": "ヤグラ",
+   "module": "Q9",
+   "reason": "ヤグラ乗員・関門・確保",
+   "file": "research/rule-weapon-audit-v2.md",
+   "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+   "headingLine": 25,
+   "definition": [
+    "統合：乗員・進行先の射線・関門・帰還・確保状態を分けて扱う。",
+    "境界：通常区間の複数乗車では進行速度は増えない。関門では複数乗車で突破が速くなる。停止と中立化・確保は別。"
+   ],
+   "members": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06",
+    "T07",
+    "T08",
+    "T09",
+    "T10",
+    "V3-B02-RULE-003",
+    "V3-B02-RULE-004"
+   ]
+  },
+  {
+   "id": "F03",
+   "name": "ホコ",
+   "module": "Q9",
+   "reason": "ホコバリア・持ち手・関門",
+   "file": "research/rule-weapon-audit-v2.md",
+   "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+   "headingLine": 44,
+   "definition": [
+    "統合：バリア・持ち手・関門・進行経路・残り保持時間・敵の再取得を分離する。",
+    "境界：割り勝ちだけで進行は保証されない。関門を経由する条件、ルート別のカウント、延長を確認。"
+   ],
+   "members": [
+    "H01",
+    "H02",
+    "H03",
+    "H04",
+    "H05",
+    "H06",
+    "H07",
+    "H08",
+    "H09",
+    "H10",
+    "H11",
+    "H12",
+    "V3-B02-RULE-005",
+    "V3-B02-RULE-006",
+    "V3-B02-RULE-007",
+    "V3-B02-RULE-008"
+   ]
+  },
+  {
+   "id": "F04",
+   "name": "アサリ",
+   "module": "Q9",
+   "reason": "アサリ収集・開門・投入",
+   "file": "research/rule-weapon-audit-v2.md",
+   "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+   "headingLine": 67,
+   "definition": [
+    "統合：得点資源の収集・ガチアサリ生成・開門・追加投入・閉門・反撃資源を区別する。",
+    "境界：人数有利でも得点資源・投入口・期限が不足すれば得点できない。終盤は反撃ガチアサリの発生と延長を比較。"
+   ],
+   "members": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11"
+   ]
+  },
+  {
+   "id": "F05",
+   "name": "エクスロの攻撃と位置",
+   "module": "Q10",
+   "reason": "EX直撃・爆風・硬直",
+   "file": "research/rule-weapon-audit-v2.md",
+   "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+   "headingLine": 85,
+   "definition": [
+    "統合：長い射程・着弾爆風・曲射の価値を必要地点に作用させ、長い硬直による近接危険を管理する。",
+    "境界：直撃・爆風・両方の判定と塗りを分ける。敵の反撃が届かないという条件を明確化。正確なフレームや地形判定は未実測。"
+   ],
+   "members": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "D141",
+    "D142",
+    "D143",
+    "D144",
+    "D145",
+    "D146",
+    "V3-WEAP-001",
+    "V3-WEAP-002",
+    "V3-WEAP-003",
+    "V3-WEAP-004"
+   ]
+  },
+  {
+   "id": "F06",
+   "name": "スクネオの攻撃と位置",
+   "module": "Q10",
+   "reason": "SC芯・渦・SP",
+   "file": "research/rule-weapon-audit-v2.md",
+   "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+   "headingLine": 117,
+   "definition": [
+    "統合：曲射・直撃・渦・センサー・ウルショを敵の射線と接近時間に応じて選択する。",
+    "境界：正確な実効射程・ダメージ・硬直と障害物の判定は個別検証。敵をマークしても命中や安全は保証しない。"
+   ],
+   "members": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "D147",
+    "D148",
+    "D149",
+    "D150",
+    "D151",
+    "V3-WEAP-005",
+    "V3-WEAP-006",
+    "V3-WEAP-007"
+   ]
+  },
+  {
+   "id": "F07",
+   "name": "キャンプ自操作の休止",
+   "module": "Q10",
+   "reason": "キャンプ自操作休止",
+   "file": "research/rule-weapon-audit-v2.md",
+   "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+   "headingLine": 144,
+   "definition": [
+    "統合：キャンピングシェルターは使用ブキから除外。敵・味方としての機能に変換できる部分を別注記する。",
+    "境界：全25件は使用手順として休止し、監査済みという件数は履歴上の処理完了を指す。対策の実証ではない。"
+   ],
+   "members": [
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "B05",
+    "B06",
+    "B07",
+    "B08",
+    "B09",
+    "B10",
+    "B11",
+    "B12",
+    "B13",
+    "B14",
+    "B15",
+    "D152",
+    "D153",
+    "D154",
+    "D155",
+    "D156",
+    "D157",
+    "D158",
+    "V3-WEAP-008",
+    "V3-WEAP-009",
+    "V3-WEAP-010"
+   ]
+  }
+ ]
+}
