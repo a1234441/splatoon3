@@ -1,0 +1,213 @@
+{
+  "scope": "public textual/metadata evidence, no frame observations",
+  "sources": [
+    {
+      "id": "V40-01",
+      "url": "https://www.nicozon.net/watch/ss47116192",
+      "type": "AUTHOR_DESCRIPTION_SEARCH_EXTRACT",
+      "date": "2026-12 (search publication relative)",
+      "rank": "XP3036 self-reported, weapon top self-reported; no independent ranking",
+      "kit": "Explosher, kit not independently established",
+      "findings": [
+        "Avoid direct flat ground engagements against longer effective range; use elevation and retreat space.",
+        "Place shots at enemy's anticipated route.",
+        "Use intervals when enemy is attacking elsewhere."
+      ],
+      "principles": [
+        "P09",
+        "P10",
+        "P14",
+        "P15",
+        "P17"
+      ],
+      "limit": "Not a frame observation; no claim of exact success or universal matchup rule."
+    },
+    {
+      "id": "V40-02",
+      "url": "https://www.nicozon.net/watch/sm47084658",
+      "type": "AUTHOR_CHAPTERS_SEARCH_EXTRACT",
+      "rank": "XP2874 self-reported",
+      "kit": "Explosher, not independently established",
+      "chapters": [
+        "01:28 terrain and retreat",
+        "02:09 route prediction",
+        "02:36 attention window",
+        "03:10 Mincemeat Metalworks Tower Control",
+        "08:36 summary"
+      ],
+      "findings": [
+        "Same author and advice as V40-01; not independent confirmation."
+      ],
+      "principles": [
+        "P09",
+        "P10",
+        "P14",
+        "P17"
+      ],
+      "limit": "Full match frames inaccessible."
+    },
+    {
+      "id": "V40-03",
+      "url": "https://www.nicozon.net/watch/sm47112543",
+      "type": "AUTHOR_DESCRIPTION_SEARCH_EXTRACT",
+      "date": "2026-12-02",
+      "rank": "XP3036 self-reported",
+      "kit": "Explosher, not independently established",
+      "chapters": [
+        "00:43 mechanism",
+        "02:17 disadvantages",
+        "02:34 method",
+        "04:06 three clips",
+        "04:59 summary"
+      ],
+      "findings": [
+        "After confirming damage, briefly check map for damaged opponent position, then update curved-shot aim.",
+        "Do not sacrifice observation of near threats or objective deadline."
+      ],
+      "principles": [
+        "P06",
+        "P07",
+        "P08",
+        "P15"
+      ],
+      "limit": "Three clips advertised, not observed. Exact map duration/threshold not measured."
+    },
+    {
+      "id": "V40-04",
+      "url": "https://www.nicozon.net/watch/sm47087414",
+      "type": "METADATA_ONLY",
+      "rank": "XP2874 self-reported",
+      "findings": [
+        "Clam Blitz decision explanation exists; contents not extracted."
+      ],
+      "principles": [],
+      "limit": "No tactical conclusions from title."
+    },
+    {
+      "id": "V40-05",
+      "url": "https://corocoro-news.jp/news/353409/",
+      "type": "PUBLISHED_INTERVIEW",
+      "date": "2022",
+      "rank": "Interview identifies competitive achievements (different weapon in Splatoon 2 and Splatoon 3 tournament), not current EX-only XP",
+      "findings": [
+        "Ink Storm helps advance line; older team-game context.",
+        "Choose decisive strategic changes at the appropriate moment.",
+        "Anticipatory aim discussed by other player; not EX-specific empirical result."
+      ],
+      "principles": [
+        "P03",
+        "P08",
+        "P20",
+        "P22"
+      ],
+      "limit": "Older version, team setting. Not actual VOD."
+    },
+    {
+      "id": "V40-06",
+      "url": "https://note.com/tera4576/n/nc24215b5e001",
+      "type": "AUTHOR_ARTICLE",
+      "date": "2024-02-21",
+      "rank": "Author reports XP2000 all modes; NOT upper-tier XP3000 evidence",
+      "findings": [
+        "Use reach and curved trajectory to attack without reciprocal exposure.",
+        "Move early and remain close enough to influence frontline.",
+        "Do not require solo kills."
+      ],
+      "principles": [
+        "P09",
+        "P10",
+        "P14",
+        "P17"
+      ],
+      "limit": "Old version; categorical claims of certain death at close range are not adopted."
+    },
+    {
+      "id": "V40-07",
+      "url": "https://sendou.ink/vods/154",
+      "video": "https://www.youtube.com/watch?v=cJtAURm2iic",
+      "type": "VOD_METADATA",
+      "rank": "Ryan, rank not established",
+      "kit": "Explosher icon (vanilla)",
+      "mode": "Zones",
+      "chapters": [
+        "0:02",
+        "6:16",
+        "12:00"
+      ],
+      "findings": [],
+      "limit": "Selected chapter starts, not match observation."
+    },
+    {
+      "id": "V40-08",
+      "url": "https://sendou.ink/vods/155",
+      "video": "https://www.youtube.com/watch?v=EY83489KcJM",
+      "type": "VOD_METADATA",
+      "rank": "Ryan, rank not established",
+      "kit": "Explosher icon (vanilla)",
+      "mode": "Tower",
+      "chapters": [
+        "0:32",
+        "2:47",
+        "5:12",
+        "8:59",
+        "12:40"
+      ],
+      "findings": [],
+      "limit": "Chapter starts, not match observation."
+    },
+    {
+      "id": "V40-09",
+      "url": "https://sendou.ink/vods/307",
+      "video": "https://www.youtube.com/watch?v=f7LJenaKyOI",
+      "type": "VOD_METADATA",
+      "rank": "Ryan, rank not established",
+      "kit": "Explosher icon (vanilla)",
+      "mode": "Clam",
+      "chapters": [
+        "0:29",
+        "10:21",
+        "16:22",
+        "19:27"
+      ],
+      "findings": [],
+      "limit": "Selected chapter starts, not match observation."
+    },
+    {
+      "id": "V40-10",
+      "url": "https://wikiwiki.jp/splatoon3mix/システム詳細仕様",
+      "type": "COMMUNITY_MECHANISM",
+      "findings": [
+        "Damage can expose opponent icon on map; search extract gives 18.0 threshold, treat precise condition as needing verification."
+      ],
+      "principles": [
+        "P06",
+        "P07"
+      ],
+      "limit": "Not official proof of exact duration; no absence inference."
+    },
+    {
+      "id": "V40-11",
+      "url": "https://w.atwiki.jp/splatoon3strategy/pages/125.html",
+      "type": "COMMUNITY_GUIDE",
+      "findings": [
+        "Rain can interrupt routes and displace long range guards; line advance is distinct from kills.",
+        "Clam advance to goal while retaining retreat; avoid needless forced deposits."
+      ],
+      "principles": [
+        "P03",
+        "P17",
+        "P22",
+        "P23"
+      ],
+      "limit": "General advice, not rank-verified video or universal rule."
+    }
+  ],
+  "observations": [],
+  "E3": 0,
+  "accessFailures": [
+    "Nicozon and Nicovideo full pages",
+    "YouTube embed and watch pages",
+    "container DNS"
+  ],
+  "rankVerifiedVODs": 0
+}

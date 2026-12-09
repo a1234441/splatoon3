@@ -5,7 +5,13 @@
 ## 使用ブキ（現行）
 エクスプロッシャー無印のみ（v37から一旦集中）。スクネオの自操作研究は休止、既存資料は履歴保持。キャンピングシェルターは敵/味方対策のみ。[詳細と履歴の扱い](knowledge/weapon-scope.md)。
 
-## EX専用・検証前5項目 v39（現行研究補遺）
+## EX無印・全体意思決定と統合 v40（現行）
+- **[試合中の意思決定・短縮版](knowledge/ex-decision-v40.md)** ／ **[実戦攻略教科書 v40](knowledge/ex-handbook-v40.md)**
+- [上位者解説・VOD取得監査](research/ex-vod-review-v40.md)・[資料台帳](research/ex-vod-evidence-v40.json)・[735 ID・25原理・36競合の意思決定索引](research/ex-decision-index-v40.json)・[進捗](research/ex-completion-v40.json)
+
+目的→邪魔→位置→手段→更新の5問。雨は打開・抑えの領域制御。上位者自己申告の公開説明とVOD章情報を照合したが本編取得失敗、E3=0。実機0/1200。暫定統合版であり最終実証は未完。
+
+## EX専用・検証前5項目 v39（研究補遺）
 - [検証前研究報告](research/ex-prevalidation-v39.md)・[100地形の7局面・6条件](knowledge/maps/ex-prevalidation-v39.json)
 - [エリア](knowledge/maps/ex-zones-v39.md)・[ヤグラ](knowledge/maps/ex-tower-v39.md)・[ホコ](knowledge/maps/ex-rainmaker-v39.md)・[アサリ](knowledge/maps/ex-clam-v39.md)
 - [偏差計算](research/ex-aim-v39.json)・[再現コード](tools/ex_prevalidation_v39.js)・[進捗](research/ex-completion-v39.json)
