@@ -1,0 +1,1477 @@
+{
+  "scope": "Manual approximate readings of 30 third-party PDF sheets, 25 distinct layouts. 24 direct ruler; M02-C two depictions lack ruler, inferred from same-size M02-Y rendered stage boundary and spawn landmarks, not a direct calibration. Scale 7 lines=35 internal m. Straight horizontal projection only; no route, standability, attack, resource spawn or game version verification. Circular markers without defined legend are not classified as clam spawns. Goal midpoint is purely geometric.",
+  "alignment_M02": {
+    "reference": "research/blueprint-tower-v12.json M02-Y",
+    "ruler_px": [
+      123,
+      348
+    ],
+    "common_approx_pixels": [
+      [
+        79,
+        492
+      ],
+      [
+        280,
+        356
+      ],
+      [
+        650,
+        326
+      ],
+      [
+        1338,
+        373
+      ],
+      [
+        1338,
+        580
+      ],
+      [
+        138,
+        539
+      ],
+      [
+        1309,
+        485
+      ]
+    ],
+    "method": "visual correspondence of outer boundary and spawn markers at 1447x1024; no fitted transform or independent ruler; approximate only"
+  },
+  "rows": [
+    {
+      "id": "M01-C",
+      "url": "https://note.com/api/v2/attachments/download/0c29134b5324565c3f1c0af4dc45b5e8",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        94,
+        353
+      ],
+      "scale_basis": "direct ruler",
+      "meters_per_pixel": 0.13513513513513514,
+      "spawn_markers": [
+        [
+          125,
+          324
+        ],
+        [
+          1322,
+          700
+        ]
+      ],
+      "goals": [
+        [
+          530,
+          296
+        ],
+        [
+          916,
+          728
+        ]
+      ],
+      "goal_midpoint": [
+        723,
+        512
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 54.86,
+        "right_spawn_to_right_goal": 55,
+        "left_spawn_to_right_goal": 120.03,
+        "right_spawn_to_left_goal": 120.15,
+        "goal_separation": 78.29
+      },
+      "clam_spawn_positions": null,
+      "note": "中央台・金網"
+    },
+    {
+      "id": "M02-C",
+      "url": "https://note.com/api/v2/attachments/download/4b947802b85ed138d85c8160092dcaf3",
+      "state": "water_shown",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": null,
+      "scale_basis": "indirect M02-Y same rendered outer boundary/spawn alignment; not independently calibrated",
+      "meters_per_pixel": 0.15555555555555556,
+      "spawn_markers": [
+        [
+          138,
+          539
+        ],
+        [
+          1309,
+          485
+        ]
+      ],
+      "goals": [
+        [
+          464,
+          473
+        ],
+        [
+          983,
+          551
+        ]
+      ],
+      "goal_midpoint": [
+        723.5,
+        512
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 51.74,
+        "right_spawn_to_right_goal": 51.74,
+        "left_spawn_to_right_goal": 131.46,
+        "right_spawn_to_left_goal": 131.46,
+        "goal_separation": 81.64
+      },
+      "clam_spawn_positions": null,
+      "note": "図面に射程目盛りなし"
+    },
+    {
+      "id": "M02-C",
+      "url": "https://note.com/api/v2/attachments/download/7244bb10942008effa5bad8fa89feafc",
+      "state": "water_omitted",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": null,
+      "scale_basis": "indirect M02-Y same rendered outer boundary/spawn alignment; not independently calibrated",
+      "meters_per_pixel": 0.15555555555555556,
+      "spawn_markers": [
+        [
+          138,
+          539
+        ],
+        [
+          1309,
+          485
+        ]
+      ],
+      "goals": [
+        [
+          464,
+          473
+        ],
+        [
+          983,
+          551
+        ]
+      ],
+      "goal_midpoint": [
+        723.5,
+        512
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 51.74,
+        "right_spawn_to_right_goal": 51.74,
+        "left_spawn_to_right_goal": 131.46,
+        "right_spawn_to_left_goal": 131.46,
+        "goal_separation": 81.64
+      },
+      "clam_spawn_positions": null,
+      "note": "水色省略版、実際の状態変化ではない"
+    },
+    {
+      "id": "M03-C",
+      "url": "https://note.com/api/v2/attachments/download/b076975d5fc33d4d36589f702281052b",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        94,
+        353
+      ],
+      "scale_basis": "direct ruler",
+      "meters_per_pixel": 0.13513513513513514,
+      "spawn_markers": [
+        [
+          160,
+          535
+        ],
+        [
+          1286,
+          489
+        ]
+      ],
+      "goals": [
+        [
+          390,
+          489
+        ],
+        [
+          1057,
+          535
+        ]
+      ],
+      "goal_midpoint": [
+        723.5,
+        512
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 31.7,
+        "right_spawn_to_right_goal": 31.56,
+        "left_spawn_to_right_goal": 121.22,
+        "right_spawn_to_left_goal": 121.08,
+        "goal_separation": 90.35
+      },
+      "clam_spawn_positions": null,
+      "note": ""
+    },
+    {
+      "id": "M04-C",
+      "url": "https://note.com/api/v2/attachments/download/1a0dbe8208e62de76f8670d956d9dd6f",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        123,
+        403
+      ],
+      "scale_basis": "direct ruler",
+      "meters_per_pixel": 0.125,
+      "spawn_markers": [
+        [
+          226,
+          267
+        ],
+        [
+          1220,
+          756
+        ]
+      ],
+      "goals": [
+        [
+          466,
+          339
+        ],
+        [
+          980,
+          685
+        ]
+      ],
+      "goal_midpoint": [
+        723,
+        512
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 31.32,
+        "right_spawn_to_right_goal": 31.29,
+        "left_spawn_to_right_goal": 107.76,
+        "right_spawn_to_left_goal": 107.7,
+        "goal_separation": 77.45
+      },
+      "clam_spawn_positions": null,
+      "note": ""
+    },
+    {
+      "id": "M05-C",
+      "url": "https://note.com/api/v2/attachments/download/f43dfd75baaca467946f51308b319333",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        1050,
+        1323
+      ],
+      "scale_basis": "direct ruler",
+      "meters_per_pixel": 0.1282051282051282,
+      "spawn_markers": [
+        [
+          172,
+          587
+        ],
+        [
+          1275,
+          436
+        ]
+      ],
+      "goals": [
+        [
+          452,
+          639
+        ],
+        [
+          994,
+          385
+        ]
+      ],
+      "goal_midpoint": [
+        723,
+        512
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 36.51,
+        "right_spawn_to_right_goal": 36.61,
+        "left_spawn_to_right_goal": 108.52,
+        "right_spawn_to_left_goal": 108.68,
+        "goal_separation": 76.74
+      },
+      "clam_spawn_positions": null,
+      "note": ""
+    },
+    {
+      "id": "M08-C",
+      "url": "https://note.com/api/v2/attachments/download/82df5293f47876e3f5d0ef3d3f038cec",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        150,
+        372
+      ],
+      "scale_basis": "direct ruler",
+      "meters_per_pixel": 0.15765765765765766,
+      "spawn_markers": [
+        [
+          141,
+          496
+        ],
+        [
+          1305,
+          527
+        ]
+      ],
+      "goals": [
+        [
+          462,
+          523
+        ],
+        [
+          985,
+          501
+        ]
+      ],
+      "goal_midpoint": [
+        723.5,
+        512
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 50.79,
+        "right_spawn_to_right_goal": 50.62,
+        "left_spawn_to_right_goal": 133.07,
+        "right_spawn_to_left_goal": 132.91,
+        "goal_separation": 82.53
+      },
+      "clam_spawn_positions": null,
+      "note": ""
+    },
+    {
+      "id": "M10-C",
+      "url": "https://note.com/api/v2/attachments/download/49e5bc1efeedae0f71422e1744a3a335",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        108,
+        338
+      ],
+      "scale_basis": "direct ruler",
+      "meters_per_pixel": 0.15217391304347827,
+      "spawn_markers": [
+        [
+          318,
+          173
+        ],
+        [
+          1129,
+          851
+        ]
+      ],
+      "goals": [
+        [
+          580,
+          299
+        ],
+        [
+          866,
+          725
+        ]
+      ],
+      "goal_midpoint": [
+        723,
+        512
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 44.24,
+        "right_spawn_to_right_goal": 44.38,
+        "left_spawn_to_right_goal": 118.36,
+        "right_spawn_to_left_goal": 118.47,
+        "goal_separation": 78.08
+      },
+      "clam_spawn_positions": null,
+      "note": "回転地形"
+    },
+    {
+      "id": "M15-C",
+      "url": "https://note.com/api/v2/attachments/download/1e5076bdc9182823e44ddcf2eb376721",
+      "state": "high_water",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        137,
+        416
+      ],
+      "scale_basis": "direct ruler",
+      "meters_per_pixel": 0.12544802867383512,
+      "spawn_markers": [
+        [
+          160,
+          287
+        ],
+        [
+          1287,
+          736
+        ]
+      ],
+      "goals": [
+        [
+          432,
+          570
+        ],
+        [
+          1015,
+          454
+        ]
+      ],
+      "goal_midpoint": [
+        723.5,
+        512
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 49.24,
+        "right_spawn_to_right_goal": 49.15,
+        "left_spawn_to_right_goal": 109.28,
+        "right_spawn_to_left_goal": 109.26,
+        "goal_separation": 74.57
+      },
+      "clam_spawn_positions": null,
+      "note": "2025/3/22修正、現行未照合"
+    },
+    {
+      "id": "M15-C",
+      "url": "https://note.com/api/v2/attachments/download/25bdf035113e52b7646b45cbf977fcc7",
+      "state": "low_water",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        137,
+        416
+      ],
+      "scale_basis": "direct ruler",
+      "meters_per_pixel": 0.12544802867383512,
+      "spawn_markers": [
+        [
+          160,
+          287
+        ],
+        [
+          1287,
+          736
+        ]
+      ],
+      "goals": [
+        [
+          432,
+          570
+        ],
+        [
+          1015,
+          454
+        ]
+      ],
+      "goal_midpoint": [
+        723.5,
+        512
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 49.24,
+        "right_spawn_to_right_goal": 49.15,
+        "left_spawn_to_right_goal": 109.28,
+        "right_spawn_to_left_goal": 109.26,
+        "goal_separation": 74.57
+      },
+      "clam_spawn_positions": null,
+      "note": "水位別"
+    },
+    {
+      "id": "M24-C",
+      "url": "https://note.com/api/v2/attachments/download/27f30fc3506553055f82ce47393a0a71",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        189,
+        455
+      ],
+      "scale_basis": "direct ruler",
+      "meters_per_pixel": 0.13157894736842105,
+      "spawn_markers": [
+        [
+          235,
+          167
+        ],
+        [
+          1211,
+          857
+        ]
+      ],
+      "goals": [
+        [
+          434,
+          462
+        ],
+        [
+          1012,
+          562
+        ]
+      ],
+      "goal_midpoint": [
+        723,
+        512
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 46.82,
+        "right_spawn_to_right_goal": 46.82,
+        "left_spawn_to_right_goal": 114.69,
+        "right_spawn_to_left_goal": 114.69,
+        "goal_separation": 77.18
+      },
+      "clam_spawn_positions": null,
+      "note": "v8旧資料ルール不一致の補完"
+    },
+    {
+      "id": "M17-C",
+      "url": "https://note.com/api/v2/attachments/download/c5f1e149570a0eaa9128c41213ec5bfb",
+      "state": "state1",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        1068,
+        1323
+      ],
+      "scale_basis": "direct ruler",
+      "meters_per_pixel": 0.13725490196078433,
+      "spawn_markers": [
+        [
+          162,
+          643
+        ],
+        [
+          1284,
+          381
+        ]
+      ],
+      "goals": [
+        [
+          474,
+          557
+        ],
+        [
+          972,
+          466
+        ]
+      ],
+      "goal_midpoint": [
+        723,
+        511.5
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 44.42,
+        "right_spawn_to_right_goal": 44.38,
+        "left_spawn_to_right_goal": 113.8,
+        "right_spawn_to_left_goal": 113.77,
+        "goal_separation": 69.48
+      },
+      "clam_spawn_positions": null,
+      "note": "可動床"
+    },
+    {
+      "id": "M17-C",
+      "url": "https://note.com/api/v2/attachments/download/4112c59838f556efc45c9c1f47697090",
+      "state": "state2",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        1068,
+        1323
+      ],
+      "scale_basis": "direct ruler",
+      "meters_per_pixel": 0.13725490196078433,
+      "spawn_markers": [
+        [
+          162,
+          643
+        ],
+        [
+          1284,
+          381
+        ]
+      ],
+      "goals": [
+        [
+          474,
+          557
+        ],
+        [
+          972,
+          466
+        ]
+      ],
+      "goal_midpoint": [
+        723,
+        511.5
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 44.42,
+        "right_spawn_to_right_goal": 44.38,
+        "left_spawn_to_right_goal": 113.8,
+        "right_spawn_to_left_goal": 113.77,
+        "goal_separation": 69.48
+      },
+      "clam_spawn_positions": null,
+      "note": "可動床"
+    },
+    {
+      "id": "M16-C",
+      "url": "https://note.com/api/v2/attachments/download/0ba6ab086959d53ba98b6d3c7eb4fd01",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        123,
+        397
+      ],
+      "scale_basis": "direct ruler",
+      "meters_per_pixel": 0.12773722627737227,
+      "spawn_markers": [
+        [
+          270,
+          585
+        ],
+        [
+          1176,
+          438
+        ]
+      ],
+      "goals": [
+        [
+          452,
+          512
+        ],
+        [
+          994,
+          512
+        ]
+      ],
+      "goal_midpoint": [
+        723,
+        512
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 25.05,
+        "right_spawn_to_right_goal": 25.1,
+        "left_spawn_to_right_goal": 92.95,
+        "right_spawn_to_left_goal": 92.96,
+        "goal_separation": 69.23
+      },
+      "clam_spawn_positions": null,
+      "note": ""
+    },
+    {
+      "id": "M09-C",
+      "url": "https://note.com/api/v2/attachments/download/2142e16f9f1f4b856ddef9bdb0b53732",
+      "state": "timed",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        123,
+        349
+      ],
+      "scale_basis": "direct ruler",
+      "meters_per_pixel": 0.15486725663716813,
+      "spawn_markers": [
+        [
+          147,
+          469
+        ],
+        [
+          1300,
+          554
+        ]
+      ],
+      "goals": [
+        [
+          423,
+          472
+        ],
+        [
+          1024,
+          552
+        ]
+      ],
+      "goal_midpoint": [
+        723.5,
+        512
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 42.75,
+        "right_spawn_to_right_goal": 42.74,
+        "left_spawn_to_right_goal": 136.43,
+        "right_spawn_to_left_goal": 136.41,
+        "goal_separation": 93.9
+      },
+      "clam_spawn_positions": null,
+      "note": "床閉じ0–7、壁開始7、半周33、突出停止33–60図面表記のみ"
+    },
+    {
+      "id": "M06-C",
+      "url": "https://note.com/api/v2/attachments/download/bebd54837fba0c9e040d8f39b0201f41",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        1059,
+        1334
+      ],
+      "scale_basis": "direct ruler",
+      "meters_per_pixel": 0.12727272727272726,
+      "spawn_markers": [
+        [
+          230,
+          703
+        ],
+        [
+          1217,
+          321
+        ]
+      ],
+      "goals": [
+        [
+          632,
+          724
+        ],
+        [
+          815,
+          300
+        ]
+      ],
+      "goal_midpoint": [
+        723.5,
+        512
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 51.23,
+        "right_spawn_to_right_goal": 51.23,
+        "left_spawn_to_right_goal": 90.41,
+        "right_spawn_to_left_goal": 90.41,
+        "goal_separation": 58.78
+      },
+      "clam_spawn_positions": null,
+      "note": "Yの目盛りと位置が異なるためCの実目盛り使用"
+    },
+    {
+      "id": "M07-C",
+      "url": "https://note.com/api/v2/attachments/download/31815dffa297021c29a97f750337e925",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        123,
+        365
+      ],
+      "scale_basis": "direct ruler",
+      "meters_per_pixel": 0.1446280991735537,
+      "spawn_markers": [
+        [
+          155,
+          305
+        ],
+        [
+          1292,
+          719
+        ]
+      ],
+      "goals": [
+        [
+          487,
+          314
+        ],
+        [
+          960,
+          710
+        ]
+      ],
+      "goal_midpoint": [
+        723.5,
+        512
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 48.03,
+        "right_spawn_to_right_goal": 48.03,
+        "left_spawn_to_right_goal": 130.33,
+        "right_spawn_to_left_goal": 130.33,
+        "goal_separation": 89.22
+      },
+      "clam_spawn_positions": null,
+      "note": ""
+    },
+    {
+      "id": "M14-C",
+      "url": "https://note.com/api/v2/attachments/download/f6449aed0c7d77fcb1e27fc3fedcec7e",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        934,
+        1202
+      ],
+      "scale_basis": "direct ruler",
+      "meters_per_pixel": 0.13059701492537312,
+      "spawn_markers": [
+        [
+          172,
+          799
+        ],
+        [
+          1275,
+          225
+        ]
+      ],
+      "goals": [
+        [
+          540,
+          725
+        ],
+        [
+          906,
+          299
+        ]
+      ],
+      "goal_midpoint": [
+        723,
+        512
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 49.02,
+        "right_spawn_to_right_goal": 49.15,
+        "left_spawn_to_right_goal": 115.99,
+        "right_spawn_to_left_goal": 116.09,
+        "goal_separation": 73.35
+      },
+      "clam_spawn_positions": null,
+      "note": ""
+    },
+    {
+      "id": "M18-C",
+      "url": "https://note.com/api/v2/attachments/download/0d674a016abbeffa4dfa2db2de319c18",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        907,
+        1195
+      ],
+      "scale_basis": "direct ruler",
+      "meters_per_pixel": 0.12152777777777778,
+      "spawn_markers": [
+        [
+          85,
+          558
+        ],
+        [
+          1361,
+          466
+        ]
+      ],
+      "goals": [
+        [
+          386,
+          388
+        ],
+        [
+          1061,
+          636
+        ]
+      ],
+      "goal_midpoint": [
+        723.5,
+        512
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 42.01,
+        "right_spawn_to_right_goal": 41.91,
+        "left_spawn_to_right_goal": 118.99,
+        "right_spawn_to_left_goal": 118.87,
+        "goal_separation": 87.39
+      },
+      "clam_spawn_positions": null,
+      "note": ""
+    },
+    {
+      "id": "M21-C",
+      "url": "https://note.com/api/v2/attachments/download/02af94daffc535c107b23f0a4b7e722c",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        914,
+        1202
+      ],
+      "scale_basis": "direct ruler",
+      "meters_per_pixel": 0.12152777777777778,
+      "spawn_markers": [
+        [
+          145,
+          710
+        ],
+        [
+          1301,
+          314
+        ]
+      ],
+      "goals": [
+        [
+          438,
+          721
+        ],
+        [
+          1008,
+          302
+        ]
+      ],
+      "goal_midpoint": [
+        723,
+        511.5
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 35.63,
+        "right_spawn_to_right_goal": 35.64,
+        "left_spawn_to_right_goal": 116.01,
+        "right_spawn_to_left_goal": 115.96,
+        "goal_separation": 85.97
+      },
+      "clam_spawn_positions": null,
+      "note": ""
+    },
+    {
+      "id": "M25-C",
+      "url": "https://note.com/api/v2/attachments/download/624151c52e95ee0fb83b462e89be8b3e",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        59,
+        388
+      ],
+      "scale_basis": "direct ruler",
+      "meters_per_pixel": 0.10638297872340426,
+      "spawn_markers": [
+        [
+          232,
+          476
+        ],
+        [
+          1215,
+          548
+        ]
+      ],
+      "goals": [
+        [
+          450,
+          543
+        ],
+        [
+          997,
+          481
+        ]
+      ],
+      "goal_midpoint": [
+        723.5,
+        512
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 24.26,
+        "right_spawn_to_right_goal": 24.26,
+        "left_spawn_to_right_goal": 81.38,
+        "right_spawn_to_left_goal": 81.38,
+        "goal_separation": 58.56
+      },
+      "clam_spawn_positions": null,
+      "note": "起伏"
+    },
+    {
+      "id": "M22-C",
+      "url": "https://note.com/api/v2/attachments/download/b3f5b29606d43f1d6b8c8459ac372aaa",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        123,
+        419
+      ],
+      "scale_basis": "direct ruler",
+      "meters_per_pixel": 0.11824324324324324,
+      "spawn_markers": [
+        [
+          209,
+          324
+        ],
+        [
+          1238,
+          700
+        ]
+      ],
+      "goals": [
+        [
+          444,
+          363
+        ],
+        [
+          1002,
+          661
+        ]
+      ],
+      "goal_midpoint": [
+        723,
+        512
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 28.17,
+        "right_spawn_to_right_goal": 28.28,
+        "left_spawn_to_right_goal": 101.88,
+        "right_spawn_to_left_goal": 101.99,
+        "goal_separation": 74.8
+      },
+      "clam_spawn_positions": null,
+      "note": ""
+    },
+    {
+      "id": "M23-C",
+      "url": "https://note.com/api/v2/attachments/download/95f5cf32113abfd99e80672cf0bee420",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        927,
+        1198
+      ],
+      "scale_basis": "direct ruler",
+      "meters_per_pixel": 0.12915129151291513,
+      "spawn_markers": [
+        [
+          196,
+          544
+        ],
+        [
+          1250,
+          479
+        ]
+      ],
+      "goals": [
+        [
+          396,
+          596
+        ],
+        [
+          1051,
+          428
+        ]
+      ],
+      "goal_midpoint": [
+        723.5,
+        512
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 26.69,
+        "right_spawn_to_right_goal": 26.53,
+        "left_spawn_to_right_goal": 111.44,
+        "right_spawn_to_left_goal": 111.33,
+        "goal_separation": 87.33
+      },
+      "clam_spawn_positions": null,
+      "note": ""
+    },
+    {
+      "id": "M13-C",
+      "url": "https://note.com/api/v2/attachments/download/b0af8b85febe9c474ebb215b9b5a9604",
+      "state": "upper",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        1045,
+        1323
+      ],
+      "scale_basis": "direct ruler",
+      "meters_per_pixel": 0.12589928057553956,
+      "spawn_markers": [
+        [
+          194,
+          683
+        ],
+        [
+          1252,
+          341
+        ]
+      ],
+      "goals": [
+        [
+          416,
+          713
+        ],
+        [
+          1030,
+          310
+        ]
+      ],
+      "goal_midpoint": [
+        723,
+        511.5
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 28.2,
+        "right_spawn_to_right_goal": 28.22,
+        "left_spawn_to_right_goal": 115.25,
+        "right_spawn_to_left_goal": 115.2,
+        "goal_separation": 92.47
+      },
+      "clam_spawn_positions": null,
+      "note": "上下層の投影は同一"
+    },
+    {
+      "id": "M13-C",
+      "url": "https://note.com/api/v2/attachments/download/cf9f6bdd76c102e9441c4c5d9ed8c1a6",
+      "state": "lower",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        1045,
+        1323
+      ],
+      "scale_basis": "direct ruler",
+      "meters_per_pixel": 0.12589928057553956,
+      "spawn_markers": [
+        [
+          194,
+          683
+        ],
+        [
+          1252,
+          341
+        ]
+      ],
+      "goals": [
+        [
+          416,
+          713
+        ],
+        [
+          1030,
+          310
+        ]
+      ],
+      "goal_midpoint": [
+        723,
+        511.5
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 28.2,
+        "right_spawn_to_right_goal": 28.22,
+        "left_spawn_to_right_goal": 115.25,
+        "right_spawn_to_left_goal": 115.2,
+        "goal_separation": 92.47
+      },
+      "clam_spawn_positions": null,
+      "note": "上下層の投影は同一"
+    },
+    {
+      "id": "M20-C",
+      "url": "https://note.com/api/v2/attachments/download/05392faefc47488e459b3dde6b015581",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        1054,
+        1323
+      ],
+      "scale_basis": "direct ruler",
+      "meters_per_pixel": 0.13011152416356878,
+      "spawn_markers": [
+        [
+          149,
+          640
+        ],
+        [
+          1297,
+          383
+        ]
+      ],
+      "goals": [
+        [
+          377,
+          607
+        ],
+        [
+          1070,
+          416
+        ]
+      ],
+      "goal_midpoint": [
+        723.5,
+        511.5
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 29.97,
+        "right_spawn_to_right_goal": 29.85,
+        "left_spawn_to_right_goal": 123.33,
+        "right_spawn_to_left_goal": 123.2,
+        "goal_separation": 93.53
+      },
+      "clam_spawn_positions": null,
+      "note": "EV・水域"
+    },
+    {
+      "id": "M19-C",
+      "url": "https://note.com/api/v2/attachments/download/14c38a64de344688620ca51276e854c1",
+      "state": "lift1",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        1081,
+        1320
+      ],
+      "scale_basis": "direct ruler",
+      "meters_per_pixel": 0.14644351464435146,
+      "spawn_markers": [
+        [
+          254,
+          813
+        ],
+        [
+          1193,
+          211
+        ]
+      ],
+      "goals": [
+        [
+          455,
+          618
+        ],
+        [
+          991,
+          406
+        ]
+      ],
+      "goal_midpoint": [
+        723,
+        512
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 41.01,
+        "right_spawn_to_right_goal": 41.12,
+        "left_spawn_to_right_goal": 123.29,
+        "right_spawn_to_left_goal": 123.42,
+        "goal_separation": 84.41
+      },
+      "clam_spawn_positions": null,
+      "note": "リフト状態"
+    },
+    {
+      "id": "M19-C",
+      "url": "https://note.com/api/v2/attachments/download/0c19a9d08a56372ed45d3800b7437776",
+      "state": "lift2",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        1081,
+        1320
+      ],
+      "scale_basis": "direct ruler",
+      "meters_per_pixel": 0.14644351464435146,
+      "spawn_markers": [
+        [
+          254,
+          813
+        ],
+        [
+          1193,
+          211
+        ]
+      ],
+      "goals": [
+        [
+          455,
+          618
+        ],
+        [
+          991,
+          406
+        ]
+      ],
+      "goal_midpoint": [
+        723,
+        512
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 41.01,
+        "right_spawn_to_right_goal": 41.12,
+        "left_spawn_to_right_goal": 123.29,
+        "right_spawn_to_left_goal": 123.42,
+        "goal_separation": 84.41
+      },
+      "clam_spawn_positions": null,
+      "note": "リフト状態"
+    },
+    {
+      "id": "M11-C",
+      "url": "https://note.com/api/v2/attachments/download/63d01df1976303374150468bea889b7e",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        1095,
+        1392
+      ],
+      "scale_basis": "direct ruler",
+      "meters_per_pixel": 0.11784511784511785,
+      "spawn_markers": [
+        [
+          411,
+          832
+        ],
+        [
+          1035,
+          832
+        ]
+      ],
+      "goals": [
+        [
+          343,
+          531
+        ],
+        [
+          1104,
+          531
+        ]
+      ],
+      "goal_midpoint": [
+        723.5,
+        531
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 36.37,
+        "right_spawn_to_right_goal": 36.39,
+        "left_spawn_to_right_goal": 89.04,
+        "right_spawn_to_left_goal": 88.93,
+        "goal_separation": 89.68
+      },
+      "clam_spawn_positions": null,
+      "note": "左右対称、ゴール中点は床・前線を意味しない"
+    },
+    {
+      "id": "M12-C",
+      "url": "https://note.com/api/v2/attachments/download/909a1924505c4f6b9a3ecc4dea0a701a",
+      "state": "normal",
+      "pixels": [
+        1447,
+        1024
+      ],
+      "ruler_px": [
+        1054,
+        1258
+      ],
+      "scale_basis": "direct ruler",
+      "meters_per_pixel": 0.1715686274509804,
+      "spawn_markers": [
+        [
+          98,
+          606
+        ],
+        [
+          1349,
+          418
+        ]
+      ],
+      "goals": [
+        [
+          427,
+          613
+        ],
+        [
+          1019,
+          411
+        ]
+      ],
+      "goal_midpoint": [
+        723,
+        512
+      ],
+      "distances_m": {
+        "left_spawn_to_left_goal": 56.46,
+        "right_spawn_to_right_goal": 56.63,
+        "left_spawn_to_right_goal": 161.52,
+        "right_spawn_to_left_goal": 161.69,
+        "goal_separation": 107.32
+      },
+      "clam_spawn_positions": null,
+      "note": "水域"
+    }
+  ]
+}
