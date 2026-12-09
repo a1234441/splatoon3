@@ -5,7 +5,15 @@
 ## 使用ブキ（現行）
 エクスプロッシャー無印（暫定）・スクリュースロッシャーネオの2ブキ。キャンピングシェルターは敵/味方対策のみ。[詳細と履歴の扱い](knowledge/weapon-scope.md)。
 
-## 縮尺図面分析 v12（最新）
+## 地形・攻防時間統合 v13（最新）
+- [進捗と適用条件](research/objective-tactics-progress-v13.md)
+- [全100地形・117状態の目的地点データ](research/objective-geometry-v13.json) / [200攻略カードへの統合](knowledge/maps/objective-tactics-v13.json)
+- [ヤグラ25地形の関門照合](research/tower-count-audit-v13.json)
+- [交戦時間モデル](tools/engagement_window_v13.js) / [24条件テスト・90仮定射撃列](research/engagement-window-v13.json)
+
+全地形の投影値を既存カードにIDで接続。ヤグラ25地形の資料比較は16一致・7差・2未収録。平面中心の距離に基づく分担仮説、相対射程と接近・離脱条件の計算を追加。実地形座標登録・射線・経路は未確認。実効射線0/400、経路実測0/600、目的地点0/200、映像E3=0。通常アサリ座標1/25。暫定設計であり実戦最適性を保証しない。
+
+## 縮尺図面分析 v12（保持）
 - [100/100投影データ進捗・限界](research/blueprint-progress-v12.md) / [全100 ID索引](research/blueprint-index-v12.json)
 - [ヤグラ25・28図面・107関門区間](research/blueprint-tower-v12.json)
 - [アサリ25・30図面・150距離](research/blueprint-clams-v12.json)
