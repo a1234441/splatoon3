@@ -1,0 +1,1196 @@
+{
+  "version": 21,
+  "date": "2026-12-09",
+  "baseIndex": "6211d2a4499c5372530559e217825d918310a89a",
+  "baseOriginal": "676ebce9a0aec22d4fb492787d887c691039482d",
+  "scope": "個別原文に対する機構または報告の限定照合。戦術の勝率・最適性は未検証。既出40と重複なし。",
+  "sources": {
+    "O": [
+      "https://splatoonwiki.org/wiki/Overtime",
+      "延長の開始・終了。アサリ0-0の3分/5分記述が同ページで矛盾するため時間は専用ページと公式修正を優先。"
+    ],
+    "T": [
+      "https://splatoonwiki.org/wiki/Tower_Control",
+      "ヤグラ乗車・無人から中立・延長・関門。"
+    ],
+    "C": [
+      "https://splatoonwiki.org/wiki/Clam_Blitz",
+      "投入・延長・0-0特別延長3分。"
+    ],
+    "N": [
+      "https://en-americas-support.nintendo.com/app/answers/detail/a_id/61257/~/splatoon-3-update-history",
+      "公式更新履歴。3.0.0のアサリ無得点延長3分の修正記述。"
+    ],
+    "J": [
+      "https://splatoonwiki.org/wiki/Super_Jump",
+      "準備中の行動不能・着地マーカー・通知・ギア・一部SP中の制約。"
+    ],
+    "M": [
+      "https://splatoonwiki.org/wiki/Map",
+      "マップによる塗り/味方/ジャンプ先情報。"
+    ],
+    "B": [
+      "https://wikiwiki.jp/splatoon3mix/ブキ/サブウェポン/ジャンプビーコン",
+      "索敵範囲・着地周辺・後続巻き添えの説明。検索取得本文抜粋のみ。"
+    ],
+    "K": [
+      "https://www.splatoonstronghold.com/news/superjump-8",
+      "2026-12-08頃の大会記事。記者の二次報告、映像ではない。"
+    ]
+  },
+  "counts": {
+    "new": 54,
+    "cumulative": 94,
+    "pending": 616,
+    "archived": 25,
+    "E3": 0
+  },
+  "records": [
+    {
+      "id": "G01",
+      "cluster": "A01",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 40,
+        "fields": [
+          "敵が今の進行で逆転・KO、他の味方は間に合わない",
+          "届く位置からオブジェクト停止、必要ならSP",
+          "停止したら生存と次の敵を再評価"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "O",
+        "T"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "逆転と即敗北を別にする。延長ヤグラでは無人後も支配が残るため停止効果を再確認。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "G02",
+      "cluster": "A01",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 41,
+        "fields": [
+          "自分だけで直行しても間に合わない",
+          "届く射線・SP・最短の防衛位置を探索",
+          "有効手がなければ次の防衛を準備"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "O"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "延長の終了が確定した後に防衛準備は無効。遠隔作用が間に合うことは未証明。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "G28",
+      "cluster": "A01",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 67,
+        "fields": [
+          "潜伏中だが敵が別ルートで得点へ向かう",
+          "潜伏解除、阻止可能な射線へ",
+          "対象停止"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "O"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "敵に逆転可能な期限がある場合に潜伏解除を比較。解除が常に最善という根拠はない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "G53",
+      "cluster": "A01",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 92,
+        "fields": [
+          "残り時間で劣勢、安全行動だけでは逆転不能",
+          "得点に必要な攻撃へリスクを配分",
+          "得点・時間切れ条件変化"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "O",
+        "C"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "残時間だけでなく延長資格を確認。無得点アサリも別状態。危険負担の最適量は不明。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B05-TIME-002",
+      "cluster": "A01",
+      "original": {
+        "file": "knowledge/common-v3-b05.md",
+        "blob": "679d15486e467fefdbbb8df1632a5d61016955b9",
+        "line": 81,
+        "fields": [
+          "ビハインドで残り時間が減りSPまでの必要塗りが多い",
+          "SP完成と効果到達が逆転期限に間に合うかを確認し、間に合わない場合はメイン・直接関与へ",
+          "延長可能条件を満たせるならその条件を優先"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "O"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "延長資格の維持が逆転時間を増やす。SP効果到達時刻は資料外のモデル。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B05-TIME-004",
+      "cluster": "A01",
+      "original": {
+        "file": "knowledge/common-v3-b05.md",
+        "blob": "679d15486e467fefdbbb8df1632a5d61016955b9",
+        "line": 83,
+        "fields": [
+          "自軍のカウントが一度の小さな進行で逆転する",
+          "大量キルの準備より必要カウントだけ得る経路・操作と、その後の防衛を比較",
+          "逆転後も即奪い返されるなら次の防衛支点を確保"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "O",
+        "K"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "大会の僅差逆転例と整合。通常時間の逆転は勝利確定ではない。エリア・アサリのペナルティを含める。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B05-TIME-005",
+      "cluster": "A01",
+      "original": {
+        "file": "knowledge/common-v3-b05.md",
+        "blob": "679d15486e467fefdbbb8df1632a5d61016955b9",
+        "line": 84,
+        "fields": [
+          "味方が倒れ敵が即得点できるが自分の復帰支点を残したい",
+          "自分が止めない場合に敗北するかを最初に判定し、敗北が迫れば高リスクの阻止を残す",
+          "他の味方が間に合うなら支点保持も候補"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "O"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "延長逆転で即終了する条件を支持。支点放棄による勝率改善は未検証。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B05-TIME-006",
+      "cluster": "A01",
+      "original": {
+        "file": "knowledge/common-v3-b05.md",
+        "blob": "679d15486e467fefdbbb8df1632a5d61016955b9",
+        "line": 85,
+        "fields": [
+          "敵への一発で得点妨害できるが次の射撃に時間がかかる",
+          "その一発の効果が敵の進行をどれだけ遅らせ、味方復帰を間に合わせるかを評価",
+          "効果が短く間に合わないなら別の阻止手段"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "T",
+        "O"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "ヤグラから敵を一度降ろすことと中立化は異なる。無人5秒の資料値。再乗車を考慮。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-WIN-004",
+      "cluster": "A02",
+      "original": {
+        "file": "knowledge/common-v3-b01.md",
+        "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+        "line": 12,
+        "fields": [
+          "自軍の得点機会が短く、敵をもう一人追うか迷う",
+          "追撃で増える時間と今すぐ得点する時間を比較し、必要カウントが取れるなら得点を選ぶ",
+          "敵の直接阻止が可能なら護衛へ"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "K",
+        "T"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "大会報告では逆転後にホコ防衛へ移行。追加追撃と得点の一般比較は独自仮説。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-WIN-008",
+      "cluster": "A02",
+      "original": {
+        "file": "knowledge/common-v3-b01.md",
+        "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+        "line": 16,
+        "fields": [
+          "敵を全滅させても得点役がいない",
+          "誰かが操作するまで待たず、自分が最短で関与可能なら操作する",
+          "味方が操作を引き継いだら前方へ"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "T",
+        "C"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "乗車・投入が必要なルール。全滅でも自動得点とは限らない。担当最適性は未確認。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-WIN-009",
+      "cluster": "A02",
+      "original": {
+        "file": "knowledge/common-v3-b01.md",
+        "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+        "line": 17,
+        "fields": [
+          "得点が進んでいるが防衛役が孤立",
+          "追加カウントと次の防衛崩壊を比較し、必要カウント到達後は退路を優先",
+          "KO可能なら継続"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "K",
+        "O"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "僅差のリード後に防衛した競技例。防衛役の孤立の観測や最適退路は記事から不明。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B04-WIN-002",
+      "cluster": "A02",
+      "original": {
+        "file": "knowledge/common-v3-b04.md",
+        "blob": "41285288ae05db152ff427338e7d7c5f0d3b1808",
+        "line": 81,
+        "fields": [
+          "小さな得点を得たが全員が敵陣深くにいる",
+          "敵が復帰した後の防衛に必要な地点までの帰還時間を計算し、得点の継続と退却を比較",
+          "KOまでの時間が帰還より短く守れるなら継続"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "K"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "ホコの逆転後に前進をやめ防衛した報告と部分整合。帰還時間は未測定。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B04-WIN-005",
+      "cluster": "A02",
+      "original": {
+        "file": "knowledge/common-v3-b04.md",
+        "blob": "41285288ae05db152ff427338e7d7c5f0d3b1808",
+        "line": 84,
+        "fields": [
+          "攻撃役を一人増やすと得点担当がいなくなる",
+          "追加攻撃で得られる利益を、得点が停止する損失と比較して役割を維持または交代",
+          "短時間にKOを防ぐ敵を倒せるなら一時離脱"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "T"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "無人で進行停止、関門と通常移動を区別。別担当の得点継続を確認。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B04-WIN-008",
+      "cluster": "A02",
+      "original": {
+        "file": "knowledge/common-v3-b04.md",
+        "blob": "41285288ae05db152ff427338e7d7c5f0d3b1808",
+        "line": 87,
+        "fields": [
+          "味方の役割が変わり自分が最も得点に関与しやすくなった",
+          "以前の前衛・後衛という分類を外し、現在の得点役と援護役の組み合わせを選び直す",
+          "味方が得点を引き継いだら元の役割も候補"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "T",
+        "C"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "得点に操作が必要な機構は確認。ブキ役割再割当の効果は未確認。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B05-TIME-003",
+      "cluster": "A02",
+      "original": {
+        "file": "knowledge/common-v3-b05.md",
+        "blob": "679d15486e467fefdbbb8df1632a5d61016955b9",
+        "line": 82,
+        "fields": [
+          "敵一人を安全に追えるがカウント更新の窓が短い",
+          "追撃が終わるまでに敵復帰が間に合うなら得点を優先候補にする",
+          "追撃対象が直接止められる位置にいるなら処理"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "K"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "僅差の得点窓を利用した事例。追撃可能性・敵復帰時間は記事にない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B05-TIME-008",
+      "cluster": "A02",
+      "original": {
+        "file": "knowledge/common-v3-b05.md",
+        "blob": "679d15486e467fefdbbb8df1632a5d61016955b9",
+        "line": 87,
+        "fields": [
+          "試合序盤に全インク・SPを使えば小さな得点を取れる",
+          "その得点の価値と直後の敵反撃に必要な防衛能力を比較し、得点を保持できるか判断",
+          "大きく展開が変わる一撃なら消費の価値を再評価"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "K"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "早期リードを後半に失う競技例あり。全資源消費が原因とは言えない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "G52",
+      "cluster": "A03",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 91,
+        "fields": [
+          "残り時間でリード、敵が離れている",
+          "無用な追撃を止め防衛位置確保",
+          "敵の逆転手段が発生"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "K"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "逆転直後のホコ防衛優先の競技報告。追撃停止の普遍性は否定。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-WIN-001",
+      "cluster": "A03",
+      "original": {
+        "file": "knowledge/common-v3-b01.md",
+        "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+        "line": 9,
+        "fields": [
+          "敵が自陣側の無関係な地点を塗る",
+          "オブジェクトの安全性と敵の帰還時間を比較し、脅威でなければ追わず得点側へ人数を寄せる",
+          "敵が重要経路を切るなら迎撃"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "O",
+        "K"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "勝敗は目的地点への作用による。遠方塗りが無害とは限らず後続SP・裏取りを評価。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-WIN-002",
+      "cluster": "A03",
+      "original": {
+        "file": "knowledge/common-v3-b01.md",
+        "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+        "line": 10,
+        "fields": [
+          "相手のカウント更新に必要な攻撃が限定される",
+          "その更新経路の最初の必須地点と最後の阻止地点を特定し、二段階の防衛を用意",
+          "別ルートまたはSPで突破されたら再設定"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "T"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "必須関門の存在を確認。二段階防衛は独自構成で他ルールの全経路を保証しない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-WIN-005",
+      "cluster": "A03",
+      "original": {
+        "file": "knowledge/common-v3-b01.md",
+        "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+        "line": 13,
+        "fields": [
+          "敵が自軍のリードを覆すには複数回の攻撃が必要",
+          "一度の攻撃を大きく通さない防衛配置を選択し、無関係なキル交換を避ける",
+          "一回の攻撃で逆転できる状況になったら重点防衛"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "C"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "開門と投入・延長の機構を確認。複数攻撃が必要かは盤面依存。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B04-WIN-001",
+      "cluster": "A03",
+      "original": {
+        "file": "knowledge/common-v3-b04.md",
+        "blob": "41285288ae05db152ff427338e7d7c5f0d3b1808",
+        "line": 80,
+        "fields": [
+          "カウントリード直後に敵SP準備が増えた",
+          "次の攻撃に全資源を使わず、リード維持に必要な地点と次の攻撃機会を比較",
+          "大幅な追加得点が短時間に可能なら攻撃継続"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "K"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "逆転後ホコを守った事例。敵SP準備量の具体的データなし。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B04-WIN-003",
+      "cluster": "A03",
+      "original": {
+        "file": "knowledge/common-v3-b04.md",
+        "blob": "41285288ae05db152ff427338e7d7c5f0d3b1808",
+        "line": 82,
+        "fields": [
+          "敵が自軍の抑えを一部分だけ突破",
+          "突破地点だけでなく敵がそこから得点するまでの次の必須地点を選んで防ぐ",
+          "突破した敵を安全に即座処理できるなら迎撃"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "T"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "ヤグラの必須経路・関門から次の阻止点を設計可能。突破後の移動時間は不明。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B05-TIME-001",
+      "cluster": "A03",
+      "original": {
+        "file": "knowledge/common-v3-b05.md",
+        "blob": "679d15486e467fefdbbb8df1632a5d61016955b9",
+        "line": 80,
+        "fields": [
+          "リード中で敵の最後の攻撃経路が二つある",
+          "より短時間で逆転できる経路を優先監視し、もう一方を味方が止められる位置を選ぶ",
+          "敵の配置・対象移動で最短経路を更新"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "O"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "逆転期限の存在は確認。二経路の速度・味方のカバー能力は未測定。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D016",
+      "cluster": "A06",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 467,
+        "fields": [
+          "復活前後にマップを見る",
+          "味方の位置、塗り境界、敵インクの伸び、ビーコン位置、敵の進行方向を読む",
+          "ジャンプ選択直前"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "M",
+        "B"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "マップの味方・塗り・ビーコン情報を確認。塗り変化から敵の移動を一意に決めない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "G54",
+      "cluster": "A07",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 93,
+        "fields": [
+          "ジャンプ先が敵射線・敵インク・交戦中",
+          "徒歩か安全な別ジャンプ先",
+          "着地先安全確認"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "J"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "敵から見える着地表示により着地狩り可能。ステジャンや近距離例外あり。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "G55",
+      "cluster": "A07",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 94,
+        "fields": [
+          "復帰時、味方の位置が安全で徒歩より有効",
+          "ジャンプを選択",
+          "危険なら徒歩、選択前に再確認"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "J"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "徒歩と異なる復帰機構、ギア補正を確認。安全なら必ず飛ぶという根拠ではない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D017",
+      "cluster": "A07",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 468,
+        "fields": [
+          "味方が交戦中",
+          "ジャンプ到着時に敵が着地点を撃てるなら候補外。味方より後ろの安全な候補へ",
+          "戦闘結果"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "J"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "着地への集中攻撃可能性を支持。着地時点の敵射線で判定する。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D018",
+      "cluster": "A07",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 469,
+        "fields": [
+          "味方が敵から逃げている",
+          "その味方への着地で逃げ道が塞がる可能性を見込み徒歩・他候補",
+          "逃走終了"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "J"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "飛び先通知から味方が安全確保できる場合がある。逃走経路を塞ぐこと自体は未実証。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D020",
+      "cluster": "A07",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 471,
+        "fields": [
+          "味方が安全な高台・遮蔽にいる",
+          "敵の長射程・曲射・侵入経路を確認し、着地後に役割を果たせるならジャンプ",
+          "選択前の変化"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "J"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "高台でも着地マーカーが見える場合がある。曲射・侵入可否は個別検証。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D021",
+      "cluster": "A07",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 472,
+        "fields": [
+          "ビーコンが前線の横にある",
+          "マップの敵表示（探知範囲内）と地形を確認。表示なしを絶対安全とはしない",
+          "敵位置更新"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "B"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "ビーコン周囲の敵検知。非表示は範囲外の敵がいない証拠ではない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D022",
+      "cluster": "A07",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 473,
+        "fields": [
+          "遠い味方へのジャンプと徒歩が競合",
+          "準備＋飛行＋着地後移動を比較。徒歩で必要な塗りやSPを得られる価値も考慮",
+          "新たな着地点"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "J"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "準備・飛行はギア依存、距離で変わるステジャンあり。実効到達と塗り価値は別。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D023",
+      "cluster": "A07",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 474,
+        "fields": [
+          "味方が前進中でジャンプ先が敵陣近い",
+          "着地点を将来の安全と誤認せず、飛行中に敵が到達する範囲を評価",
+          "選択前再確認"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "J"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "通知とジャンプ開始は異なる。味方の現在位置から着地時の安全を保証しない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-RET-001",
+      "cluster": "A07",
+      "original": {
+        "file": "knowledge/common-v3-b01.md",
+        "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+        "line": 54,
+        "fields": [
+          "復帰先Aは近いが敵に見える、Bは遠いが遮蔽内",
+          "着地時刻での敵到達と着地後の武器準備時間を加えて比較し、Bを優先する場合を考える",
+          "緊急阻止がAでしか間に合わないなら例外"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "J"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "着地狩りと準備時間の機構を確認。A/B比較の具体時刻は独自モデル。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-RET-002",
+      "cluster": "A07",
+      "original": {
+        "file": "knowledge/common-v3-b01.md",
+        "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+        "line": 55,
+        "fields": [
+          "自軍が抑えていて味方が敵陣へ移動中",
+          "着地位置は味方の現在の意図と独立に狙われ得るため、移動先の危険も含めて評価",
+          "着地先が不安定なら後方ビーコン"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "J"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "通知時の移動と開始後の着地マーカーを区別。移動中の味方の安全だけで選ばない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-RET-003",
+      "cluster": "A07",
+      "original": {
+        "file": "knowledge/common-v3-b01.md",
+        "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+        "line": 56,
+        "fields": [
+          "後衛に飛べるが後衛が敵に押されている",
+          "味方の現在地の安全より敵の侵入速度を優先し、徒歩から横援護に回る",
+          "敵が排除されたらジャンプ再候補"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "J"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "着地点に敵が到達すれば危険。徒歩横援護が勝つ条件は未測定。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-RET-004",
+      "cluster": "A07",
+      "original": {
+        "file": "knowledge/common-v3-b01.md",
+        "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+        "line": 57,
+        "fields": [
+          "ビーコンの周囲に敵表示がない",
+          "表示範囲外の敵が飛行時間中に来られる入口も確認",
+          "敵の進入が否定できないなら徒歩"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "B"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "有限な索敵範囲と外部からの接近。徒歩が常に有利ではない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-RET-006",
+      "cluster": "A07",
+      "original": {
+        "file": "knowledge/common-v3-b01.md",
+        "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+        "line": 59,
+        "fields": [
+          "徒歩復帰で自陣の塗りを取り戻せる",
+          "必要SP・復帰後の退路・侵入敵の発見という利益を、ジャンプで節約する時間と比較",
+          "即時阻止が必要なら最短有効経路"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "J"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "ジャンプの時間短縮があり得る。徒歩塗り/SP/退路の価値は独自比較。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-RET-008",
+      "cluster": "A07",
+      "original": {
+        "file": "knowledge/common-v3-b01.md",
+        "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+        "line": 61,
+        "fields": [
+          "自分は着地後メインの準備が遅い",
+          "射撃を直ちに必要とする地点を避け、準備してから撃てる一段後方へ",
+          "着地直後に安全確保できる味方援護があれば候補"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "J"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "メインは着地前から使用可能な場合あり。着地後に必ず全前隙が加算される仮定は除外。EX/SC別実測必要。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B03-REC-003",
+      "cluster": "A07",
+      "original": {
+        "file": "knowledge/common-v3-b03.md",
+        "blob": "4ca37ffb3a7cd77bc9deee3ef7b8b7435ea8b414",
+        "line": 76,
+        "fields": [
+          "味方のジャンプ候補が交戦を終えた直後",
+          "キル表示だけでなく残りの敵の援護・攻撃終了後の味方位置を見て着地を判定",
+          "別敵が近いなら保留"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "J"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "着地表示への別敵の攻撃があり得る。キル表示から安全は導けない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B03-REC-004",
+      "cluster": "A07",
+      "original": {
+        "file": "knowledge/common-v3-b03.md",
+        "blob": "4ca37ffb3a7cd77bc9deee3ef7b8b7435ea8b414",
+        "line": 77,
+        "fields": [
+          "ジャンプ候補が二つあり同じ距離に見える",
+          "ジャンプ先から実際の担当地点へ移動する時間と敵の干渉を足し、復帰直後の役割がすぐ果たせる方を選ぶ",
+          "担当地点が移動したら再比較"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "J"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "飛行時間が等しい場合でも着地後移動と危険が異なる。距離依存ギアも考慮。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B03-REC-006",
+      "cluster": "A07",
+      "original": {
+        "file": "knowledge/common-v3-b03.md",
+        "blob": "4ca37ffb3a7cd77bc9deee3ef7b8b7435ea8b414",
+        "line": 79,
+        "fields": [
+          "味方が復帰支点を複数残している",
+          "最も前の位置だけでなく着地後に複数の攻撃方向を選べる地点を候補にする",
+          "そこから得点期限に間に合わないなら前方候補"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "J"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "複数の生存味方・ビーコンなどから選択可能。射撃方向数は独自評価。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D019",
+      "cluster": "A08",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 470,
+        "fields": [
+          "味方が潜伏中",
+          "着地マーカーが潜伏を暴露し得るため原則避ける",
+          "味方が攻撃開始・安全確認"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "J"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "マーカーにより味方潜伏位置を推測され得る。ステジャンで遠方から見えない場合を除外しない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D027",
+      "cluster": "A08",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 478,
+        "fields": [
+          "着地後に敵接近",
+          "ルール緊急性を除き最初の攻撃より遮蔽へ。キャンプも傘展開前の隙を考慮",
+          "射線切断"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "J"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "着地後に移動可能、着地前メインも可能。即遮蔽を固定せず先制効果と比較。キャンプ自操作は休止。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D029",
+      "cluster": "A08",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 480,
+        "fields": [
+          "負け寸前で徒歩は間に合わない",
+          "危険でも着地後に阻止できるジャンプが唯一の候補なら選ぶ。間に合わないなら選ばない",
+          "着地・得失点"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "J",
+        "O"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "着地後阻止の期限・延長勝敗条件を両方確認。危険ジャンプが唯一の候補という判断は盤面依存。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-RET-005",
+      "cluster": "A08",
+      "original": {
+        "file": "knowledge/common-v3-b01.md",
+        "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+        "line": 58,
+        "fields": [
+          "味方潜伏位置の近くに着地可能",
+          "着地表示による情報漏洩を考慮し、味方の奇襲と重ならない後方を選ぶ",
+          "味方が既に露見している場合は再評価"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "J"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "着地表示の情報漏洩を支持。味方が露見済みでも別の敵に情報が伝わる可能性あり。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "G42",
+      "cluster": "A09",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 81,
+        "fields": [
+          "自分だけ生存、逃走可能",
+          "安全地点へ移動。安全な帰還ジャンプも比較",
+          "復帰味方と合流"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "J"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "自陣へジャンプ可能だが準備中に被弾可能。徒歩と比較。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D028",
+      "cluster": "A09",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 479,
+        "fields": [
+          "自分が孤立し退路がないが射線を切れる",
+          "帰還ジャンプの準備時間が敵到達より短いか比較。無理なら徒歩・迎撃",
+          "敵接近"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "J"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "準備中は動けないため敵到達時刻との比較を支持。ホコ保持・一部SP中はジャンプ不能。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "D030",
+      "cluster": "A09",
+      "original": {
+        "file": "archive/handbook-v2.md",
+        "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+        "line": 481,
+        "fields": [
+          "自分が味方の安全なジャンプ先になれる",
+          "意味のある射線を保てる遮蔽を維持し、敵を近づけない",
+          "敵SP・味方着地"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "J"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "飛び先の味方に通知、着地防衛が可能。通知だけではジャンプ開始の証拠にならない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-RET-007",
+      "cluster": "A09",
+      "original": {
+        "file": "knowledge/common-v3-b01.md",
+        "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+        "line": 60,
+        "fields": [
+          "後退ジャンプの準備ができる遮蔽にいる",
+          "徒歩で逃げると次の敵射線を通る場合は、安全な着地点へのジャンプを候補にする",
+          "敵が準備完了前に来るなら即移動"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "J"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "遮蔽内の帰還ジャンプ候補。準備完了前の攻撃・使用制約を考慮。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-RET-009",
+      "cluster": "A09",
+      "original": {
+        "file": "knowledge/common-v3-b01.md",
+        "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+        "line": 62,
+        "fields": [
+          "復帰した味方を自分に飛ばせる",
+          "着地マーカー周辺と敵の曲射範囲を見て、可能なら近くの敵を遠ざける",
+          "自分まで危険なら固執しない"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "J"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "味方の着地を防衛する行動に対応。通知とマーカーを区別。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B03-REC-010",
+      "cluster": "A09",
+      "original": {
+        "file": "knowledge/common-v3-b03.md",
+        "blob": "4ca37ffb3a7cd77bc9deee3ef7b8b7435ea8b414",
+        "line": 83,
+        "fields": [
+          "自分の撤退ジャンプ先が同時に味方の復帰先",
+          "敵の攻撃がそこへ集中する可能性を評価し、同じ地点に固まる場合の代替地点を残す",
+          "ジャンプ前に危険が確定したら別の離脱方法"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "B",
+        "J"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "複数ジャンプの巻き添え危険に部分対応。別地点の有効性は個別検証。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B03-REC-001",
+      "cluster": "A10",
+      "original": {
+        "file": "knowledge/common-v3-b03.md",
+        "blob": "4ca37ffb3a7cd77bc9deee3ef7b8b7435ea8b414",
+        "line": 74,
+        "fields": [
+          "敵ビーコンが自軍後方にあるが敵の現在位置は遠い",
+          "復活待ち敵がいるかとビーコン付近の得点・退路への影響で処理期限を設定",
+          "敵が着地する兆候なら迎撃を優先"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "B"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "敵ビーコンは破壊対象・復帰地点。敵の復活待ちから使用は断定できない。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B03-REC-002",
+      "cluster": "A10",
+      "original": {
+        "file": "knowledge/common-v3-b03.md",
+        "blob": "4ca37ffb3a7cd77bc9deee3ef7b8b7435ea8b414",
+        "line": 75,
+        "fields": [
+          "敵ビーコンの破壊には長い遠回りが必要",
+          "ビーコンの監視と直接破壊の時間を比較し、誰かが破壊できる位置から戦う",
+          "敵がそこを復帰支点に使い始めたら優先度上昇"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "B"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "破壊と監視を比較する根拠となる復帰機能。処理期限と最適時間は独自。",
+      "empirical": "NOT_VERIFIED"
+    },
+    {
+      "id": "V3-B03-REC-008",
+      "cluster": "A10",
+      "original": {
+        "file": "knowledge/common-v3-b03.md",
+        "blob": "4ca37ffb3a7cd77bc9deee3ef7b8b7435ea8b414",
+        "line": 81,
+        "fields": [
+          "敵のジャンプ着地点を確認したが射線が遠い",
+          "着地狩りのために危険な移動をせず、着地した敵が次に通る入口を攻撃する",
+          "安全に直接処理可能になれば切替"
+        ],
+        "noExplicitEnd": false
+      },
+      "sourceIds": [
+        "J"
+      ],
+      "relation": "PARTIAL_INDIVIDUAL_TEXT_ALIGNMENT",
+      "note": "敵着地表示を利用して狙える機構。入口攻撃の方が良いかは地形条件依存。",
+      "empirical": "NOT_VERIFIED"
+    }
+  ]
+}
