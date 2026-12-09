@@ -1,0 +1,1182 @@
+{
+  "scope": "synthetic calculations from public v12.0.0 parameters; no game measurements; flight interpolation approximate and angle scan incomplete; high angle solutions may be outside actual aiming range or blocked by floor/ceilings",
+  "parameterSources": {
+    "EX": "https://github.com/Leanny/splat3/blob/master/data/parameter/1200/weapon/WeaponSlosherWashtub.game__GameParameterTable.json",
+    "SC": "https://github.com/Leanny/splat3/blob/master/data/parameter/1200/weapon/WeaponSlosherLauncher.game__GameParameterTable.json",
+    "EXBlob": "9e0a13878a701926cd12019af6c3a1c2e04c3d76",
+    "SCBlob": "865e4b7824b72c66275348cf9a9af43f912cd2f9"
+  },
+  "tests": [
+    "EX straight distance",
+    "SC straight distance",
+    "EX gravity after straight",
+    "SC gravity after straight",
+    "interpolated x",
+    "vertical high wall rejects",
+    "low wall allows",
+    "root residual",
+    "EX 2 shot release",
+    "SC 2 shot release",
+    "EX 3 shot release",
+    "SC 3 shot release",
+    "deadline no shot",
+    "deadline exact",
+    "deadline one frame before",
+    "margin changes"
+  ],
+  "cases": [
+    {
+      "w": "EX",
+      "x": 7.5,
+      "y": -3,
+      "solutions": [
+        {
+          "angle": -21.80140948635182,
+          "flightFrames": 4.0388736053508785,
+          "inputFrames": 20.03887360535088,
+          "residual": -4.440892098500626e-16,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 7.5,
+      "y": -1.5,
+      "solutions": [
+        {
+          "angle": -11.309932474020211,
+          "flightFrames": 3.8242646351945884,
+          "inputFrames": 19.824264635194588,
+          "residual": 4.440892098500626e-16,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 7.5,
+      "y": 0,
+      "solutions": [
+        {
+          "angle": 0,
+          "flightFrames": 3.75,
+          "inputFrames": 19.75,
+          "residual": 0,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 7.5,
+      "y": 1.5,
+      "solutions": [
+        {
+          "angle": 11.309932474020211,
+          "flightFrames": 3.8242646351945884,
+          "inputFrames": 19.824264635194588,
+          "residual": -4.440892098500626e-16,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 7.5,
+      "y": 3,
+      "solutions": [
+        {
+          "angle": 21.80140948635181,
+          "flightFrames": 4.0388736053508785,
+          "inputFrames": 20.03887360535088,
+          "residual": 0,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 10,
+      "y": -3,
+      "solutions": [
+        {
+          "angle": -16.69924423399363,
+          "flightFrames": 5.220153254455276,
+          "inputFrames": 21.220153254455276,
+          "residual": -1.7763568394002505e-15,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 10,
+      "y": -1.5,
+      "solutions": [
+        {
+          "angle": -8.53076560994813,
+          "flightFrames": 5.055937104039172,
+          "inputFrames": 21.055937104039174,
+          "residual": 2.220446049250313e-16,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 10,
+      "y": 0,
+      "solutions": [
+        {
+          "angle": 0,
+          "flightFrames": 5,
+          "inputFrames": 21,
+          "residual": 0,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 10,
+      "y": 1.5,
+      "solutions": [
+        {
+          "angle": 8.53076560994813,
+          "flightFrames": 5.055937104039172,
+          "inputFrames": 21.055937104039174,
+          "residual": -2.220446049250313e-16,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 10,
+      "y": 3,
+      "solutions": [
+        {
+          "angle": 16.69924423399362,
+          "flightFrames": 5.2201532544552744,
+          "inputFrames": 21.220153254455276,
+          "residual": 0,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 12.5,
+      "y": -3,
+      "solutions": [
+        {
+          "angle": -13.495733280795815,
+          "flightFrames": 6.427480066091221,
+          "inputFrames": 22.42748006609122,
+          "residual": -4.440892098500626e-16,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 12.5,
+      "y": -1.5,
+      "solutions": [
+        {
+          "angle": -6.842773412630944,
+          "flightFrames": 6.294839156007087,
+          "inputFrames": 22.294839156007086,
+          "residual": -8.881784197001252e-16,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 12.5,
+      "y": 0,
+      "solutions": [
+        {
+          "angle": 0,
+          "flightFrames": 6.25,
+          "inputFrames": 22.25,
+          "residual": 0,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 12.5,
+      "y": 1.5,
+      "solutions": [
+        {
+          "angle": 6.842773412630937,
+          "flightFrames": 6.294839156007085,
+          "inputFrames": 22.294839156007086,
+          "residual": -8.881784197001252e-16,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 12.5,
+      "y": 3,
+      "solutions": [
+        {
+          "angle": 13.495733280795815,
+          "flightFrames": 6.427480066091221,
+          "inputFrames": 22.42748006609122,
+          "residual": 4.440892098500626e-16,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 15,
+      "y": -3,
+      "solutions": [
+        {
+          "angle": -11.309932474020211,
+          "flightFrames": 7.648529270389178,
+          "inputFrames": 23.648529270389176,
+          "residual": 8.881784197001252e-16,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 15,
+      "y": -1.5,
+      "solutions": [
+        {
+          "angle": -5.7105931374996395,
+          "flightFrames": 7.5374067158406675,
+          "inputFrames": 23.537406715840667,
+          "residual": 6.661338147750939e-16,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 15,
+      "y": 0,
+      "solutions": [
+        {
+          "angle": 0,
+          "flightFrames": 7.5,
+          "inputFrames": 23.5,
+          "residual": 0,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 15,
+      "y": 1.5,
+      "solutions": [
+        {
+          "angle": 5.7105931374996395,
+          "flightFrames": 7.5374067158406675,
+          "inputFrames": 23.537406715840667,
+          "residual": -6.661338147750939e-16,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 15,
+      "y": 3,
+      "solutions": [
+        {
+          "angle": 11.309932474020211,
+          "flightFrames": 7.648529270389178,
+          "inputFrames": 23.648529270389176,
+          "residual": -8.881784197001252e-16,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 17.5,
+      "y": -3,
+      "solutions": [
+        {
+          "angle": -9.569653648870759,
+          "flightFrames": 8.99259244782219,
+          "inputFrames": 24.99259244782219,
+          "residual": -4.440892098500626e-16,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 17.5,
+      "y": -1.5,
+      "solutions": [
+        {
+          "angle": -4.754979839308799,
+          "flightFrames": 8.886612347921425,
+          "inputFrames": 24.886612347921425,
+          "residual": 2.220446049250313e-16,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 17.5,
+      "y": 0,
+      "solutions": [
+        {
+          "angle": 0.1395234939769061,
+          "flightFrames": 8.852302208521824,
+          "inputFrames": 24.852302208521824,
+          "residual": -9.853229343548264e-16,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 17.5,
+      "y": 1.5,
+      "solutions": [
+        {
+          "angle": 5.043843530946223,
+          "flightFrames": 8.89092524819006,
+          "inputFrames": 24.890925248190058,
+          "residual": -1.1102230246251565e-15,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 17.5,
+      "y": 3,
+      "solutions": [
+        {
+          "angle": 9.887271294321462,
+          "flightFrames": 9.00247768897367,
+          "inputFrames": 25.00247768897367,
+          "residual": -8.881784197001252e-16,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 20,
+      "y": -3,
+      "solutions": [
+        {
+          "angle": -7.885585175093215,
+          "flightFrames": 10.647220403442258,
+          "inputFrames": 26.647220403442258,
+          "residual": -8.881784197001252e-16,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 20,
+      "y": -1.5,
+      "solutions": [
+        {
+          "angle": -3.67528519812355,
+          "flightFrames": 10.53737903734566,
+          "inputFrames": 26.53737903734566,
+          "residual": -2.220446049250313e-16,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 20,
+      "y": 0,
+      "solutions": [
+        {
+          "angle": 0.605639943690047,
+          "flightFrames": 10.507957324680024,
+          "inputFrames": 26.507957324680024,
+          "residual": 9.020562075079397e-17,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 20,
+      "y": 1.5,
+      "solutions": [
+        {
+          "angle": 4.911030039113253,
+          "flightFrames": 10.561207108222805,
+          "inputFrames": 26.561207108222803,
+          "residual": -6.661338147750939e-16,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 20,
+      "y": 3,
+      "solutions": [
+        {
+          "angle": 9.192608191087022,
+          "flightFrames": 10.698050811595888,
+          "inputFrames": 26.698050811595888,
+          "residual": 1.3322676295501878e-15,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "SC",
+      "x": 7.5,
+      "y": -3,
+      "solutions": [
+        {
+          "angle": -21.578655373007134,
+          "flightFrames": 5.562857468123991,
+          "inputFrames": 17.56285746812399,
+          "residual": 0,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "SC",
+      "x": 7.5,
+      "y": -1.5,
+      "solutions": [
+        {
+          "angle": -11.211133465122867,
+          "flightFrames": 5.22409077949883,
+          "inputFrames": 17.22409077949883,
+          "residual": 0,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "SC",
+      "x": 7.5,
+      "y": 0,
+      "solutions": [
+        {
+          "angle": 0.048692137824577486,
+          "flightFrames": 5.106229791183158,
+          "inputFrames": 17.106229791183157,
+          "residual": -4.145989107584569e-16,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "SC",
+      "x": 7.5,
+      "y": 1.5,
+      "solutions": [
+        {
+          "angle": 11.410557861026707,
+          "flightFrames": 5.228392218190567,
+          "inputFrames": 17.228392218190567,
+          "residual": 0,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "SC",
+      "x": 7.5,
+      "y": 3,
+      "solutions": [
+        {
+          "angle": 22.03160239926076,
+          "flightFrames": 5.583496362648491,
+          "inputFrames": 17.58349636264849,
+          "residual": 8.881784197001252e-16,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "SC",
+      "x": 10,
+      "y": -3,
+      "solutions": [
+        {
+          "angle": -15.13575630653435,
+          "flightFrames": 7.816420497230474,
+          "inputFrames": 19.816420497230474,
+          "residual": -4.440892098500626e-16,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "SC",
+      "x": 10,
+      "y": -1.5,
+      "solutions": [
+        {
+          "angle": -7.1478449987421335,
+          "flightFrames": 7.49466525060979,
+          "inputFrames": 19.494665250609792,
+          "residual": 0,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "SC",
+      "x": 10,
+      "y": 0,
+      "solutions": [
+        {
+          "angle": 1.3332077923223018,
+          "flightFrames": 7.408094101238469,
+          "inputFrames": 19.40809410123847,
+          "residual": -4.85722573273506e-17,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 48.491724645016376,
+          "flightFrames": 40.371363766480435,
+          "inputFrames": 52.371363766480435,
+          "residual": 5.898059818321144e-14,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "SC",
+      "x": 10,
+      "y": 1.5,
+      "solutions": [
+        {
+          "angle": 9.976861461660992,
+          "flightFrames": 7.580780606444124,
+          "inputFrames": 19.580780606444122,
+          "residual": 4.440892098500626e-16,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 48.43511698997919,
+          "flightFrames": 36.30003160554585,
+          "inputFrames": 48.30003160554585,
+          "residual": -1.5654144647214707e-13,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "SC",
+      "x": 10,
+      "y": 3,
+      "solutions": [
+        {
+          "angle": 18.4082618136659,
+          "flightFrames": 8.026674946433001,
+          "inputFrames": 20.026674946433,
+          "residual": -4.440892098500626e-16,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 48.316589017697424,
+          "flightFrames": 32.151218470774076,
+          "inputFrames": 44.151218470774076,
+          "residual": -3.197442310920451e-13,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "SC",
+      "x": 12.5,
+      "y": -3,
+      "solutions": [
+        {
+          "angle": -8.525496768318359,
+          "flightFrames": 11.57996020564919,
+          "inputFrames": 23.57996020564919,
+          "residual": 4.440892098500626e-16,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "SC",
+      "x": 12.5,
+      "y": -1.5,
+      "solutions": [
+        {
+          "angle": -2.078783280800689,
+          "flightFrames": 11.277719709043291,
+          "inputFrames": 23.27771970904329,
+          "residual": 4.440892098500626e-16,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 33.9820150897624,
+          "flightFrames": 36.69743499155069,
+          "inputFrames": 48.69743499155069,
+          "residual": 1.192379528447418e-13,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "SC",
+      "x": 12.5,
+      "y": 0,
+      "solutions": [
+        {
+          "angle": 4.888098199578959,
+          "flightFrames": 11.363713428381626,
+          "inputFrames": 23.363713428381626,
+          "residual": 4.579669976578771e-16,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 33.79404633652267,
+          "flightFrames": 32.51622902197124,
+          "inputFrames": 44.51622902197124,
+          "residual": -1.2176371022576404e-13,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "SC",
+      "x": 12.5,
+      "y": 1.5,
+      "solutions": [
+        {
+          "angle": 12.271582441030152,
+          "flightFrames": 11.930914477020028,
+          "inputFrames": 23.93091447702003,
+          "residual": -2.220446049250313e-16,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 33.370062375657085,
+          "flightFrames": 28.110802077135396,
+          "inputFrames": 40.110802077135396,
+          "residual": -1.1102230246251565e-15,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "SC",
+      "x": 12.5,
+      "y": 3,
+      "solutions": [
+        {
+          "angle": 20.488386335154463,
+          "flightFrames": 13.509954258666466,
+          "inputFrames": 25.50995425866647,
+          "residual": 0,
+          "clearances": [],
+          "clearanceModel": true
+        },
+        {
+          "angle": 32.18899520289618,
+          "flightFrames": 23.004745477113072,
+          "inputFrames": 35.004745477113076,
+          "residual": -2.220446049250313e-14,
+          "clearances": [],
+          "clearanceModel": true
+        }
+      ]
+    },
+    {
+      "w": "SC",
+      "x": 15,
+      "y": -3,
+      "solutions": []
+    },
+    {
+      "w": "SC",
+      "x": 15,
+      "y": -1.5,
+      "solutions": []
+    },
+    {
+      "w": "SC",
+      "x": 15,
+      "y": 0,
+      "solutions": []
+    },
+    {
+      "w": "SC",
+      "x": 15,
+      "y": 1.5,
+      "solutions": []
+    },
+    {
+      "w": "SC",
+      "x": 15,
+      "y": 3,
+      "solutions": []
+    },
+    {
+      "w": "SC",
+      "x": 17.5,
+      "y": -3,
+      "solutions": []
+    },
+    {
+      "w": "SC",
+      "x": 17.5,
+      "y": -1.5,
+      "solutions": []
+    },
+    {
+      "w": "SC",
+      "x": 17.5,
+      "y": 0,
+      "solutions": []
+    },
+    {
+      "w": "SC",
+      "x": 17.5,
+      "y": 1.5,
+      "solutions": []
+    },
+    {
+      "w": "SC",
+      "x": 17.5,
+      "y": 3,
+      "solutions": []
+    },
+    {
+      "w": "SC",
+      "x": 20,
+      "y": -3,
+      "solutions": []
+    },
+    {
+      "w": "SC",
+      "x": 20,
+      "y": -1.5,
+      "solutions": []
+    },
+    {
+      "w": "SC",
+      "x": 20,
+      "y": 0,
+      "solutions": []
+    },
+    {
+      "w": "SC",
+      "x": 20,
+      "y": 1.5,
+      "solutions": []
+    },
+    {
+      "w": "SC",
+      "x": 20,
+      "y": 3,
+      "solutions": []
+    }
+  ],
+  "wallCases": [
+    {
+      "w": "EX",
+      "x": 10,
+      "y": -1.5,
+      "wall": {
+        "start": 4,
+        "end": 5.5,
+        "top": 0
+      },
+      "solutions": [
+        {
+          "angle": -8.53076560994813,
+          "flightFrames": 5.055937104039172,
+          "inputFrames": 21.055937104039174,
+          "residual": 2.220446049250313e-16,
+          "clearances": [
+            -1.0749999999999997
+          ],
+          "clearanceModel": false
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 10,
+      "y": -1.5,
+      "wall": {
+        "start": 4,
+        "end": 5.5,
+        "top": 1.5
+      },
+      "solutions": [
+        {
+          "angle": -8.53076560994813,
+          "flightFrames": 5.055937104039172,
+          "inputFrames": 21.055937104039174,
+          "residual": 2.220446049250313e-16,
+          "clearances": [
+            -2.5749999999999997
+          ],
+          "clearanceModel": false
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 10,
+      "y": -1.5,
+      "wall": {
+        "start": 4,
+        "end": 5.5,
+        "top": 3
+      },
+      "solutions": [
+        {
+          "angle": -8.53076560994813,
+          "flightFrames": 5.055937104039172,
+          "inputFrames": 21.055937104039174,
+          "residual": 2.220446049250313e-16,
+          "clearances": [
+            -4.074999999999999
+          ],
+          "clearanceModel": false
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 15,
+      "y": -1.5,
+      "wall": {
+        "start": 6,
+        "end": 8.25,
+        "top": 0
+      },
+      "solutions": [
+        {
+          "angle": -5.7105931374996395,
+          "flightFrames": 7.5374067158406675,
+          "inputFrames": 23.537406715840667,
+          "residual": 6.661338147750939e-16,
+          "clearances": [
+            -1.0749999999999997
+          ],
+          "clearanceModel": false
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 15,
+      "y": -1.5,
+      "wall": {
+        "start": 6,
+        "end": 8.25,
+        "top": 1.5
+      },
+      "solutions": [
+        {
+          "angle": -5.7105931374996395,
+          "flightFrames": 7.5374067158406675,
+          "inputFrames": 23.537406715840667,
+          "residual": 6.661338147750939e-16,
+          "clearances": [
+            -2.5749999999999997
+          ],
+          "clearanceModel": false
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 15,
+      "y": -1.5,
+      "wall": {
+        "start": 6,
+        "end": 8.25,
+        "top": 3
+      },
+      "solutions": [
+        {
+          "angle": -5.7105931374996395,
+          "flightFrames": 7.5374067158406675,
+          "inputFrames": 23.537406715840667,
+          "residual": 6.661338147750939e-16,
+          "clearances": [
+            -4.074999999999999
+          ],
+          "clearanceModel": false
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 20,
+      "y": -1.5,
+      "wall": {
+        "start": 8,
+        "end": 11,
+        "top": 0
+      },
+      "solutions": [
+        {
+          "angle": -3.67528519812355,
+          "flightFrames": 10.53737903734566,
+          "inputFrames": 26.53737903734566,
+          "residual": -2.220446049250313e-16,
+          "clearances": [
+            -0.9565734797899161
+          ],
+          "clearanceModel": false
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 20,
+      "y": -1.5,
+      "wall": {
+        "start": 8,
+        "end": 11,
+        "top": 1.5
+      },
+      "solutions": [
+        {
+          "angle": -3.67528519812355,
+          "flightFrames": 10.53737903734566,
+          "inputFrames": 26.53737903734566,
+          "residual": -2.220446049250313e-16,
+          "clearances": [
+            -2.456573479789916
+          ],
+          "clearanceModel": false
+        }
+      ]
+    },
+    {
+      "w": "EX",
+      "x": 20,
+      "y": -1.5,
+      "wall": {
+        "start": 8,
+        "end": 11,
+        "top": 3
+      },
+      "solutions": [
+        {
+          "angle": -3.67528519812355,
+          "flightFrames": 10.53737903734566,
+          "inputFrames": 26.53737903734566,
+          "residual": -2.220446049250313e-16,
+          "clearances": [
+            -3.956573479789916
+          ],
+          "clearanceModel": false
+        }
+      ]
+    },
+    {
+      "w": "SC",
+      "x": 10,
+      "y": -1.5,
+      "wall": {
+        "start": 4,
+        "end": 5.5,
+        "top": 0
+      },
+      "solutions": [
+        {
+          "angle": -7.1478449987421335,
+          "flightFrames": 7.49466525060979,
+          "inputFrames": 19.494665250609792,
+          "residual": 0,
+          "clearances": [
+            -0.7897257445555746
+          ],
+          "clearanceModel": false
+        }
+      ]
+    },
+    {
+      "w": "SC",
+      "x": 10,
+      "y": -1.5,
+      "wall": {
+        "start": 4,
+        "end": 5.5,
+        "top": 1.5
+      },
+      "solutions": [
+        {
+          "angle": -7.1478449987421335,
+          "flightFrames": 7.49466525060979,
+          "inputFrames": 19.494665250609792,
+          "residual": 0,
+          "clearances": [
+            -2.2897257445555748
+          ],
+          "clearanceModel": false
+        }
+      ]
+    },
+    {
+      "w": "SC",
+      "x": 10,
+      "y": -1.5,
+      "wall": {
+        "start": 4,
+        "end": 5.5,
+        "top": 3
+      },
+      "solutions": [
+        {
+          "angle": -7.1478449987421335,
+          "flightFrames": 7.49466525060979,
+          "inputFrames": 19.494665250609792,
+          "residual": 0,
+          "clearances": [
+            -3.7897257445555748
+          ],
+          "clearanceModel": false
+        }
+      ]
+    },
+    {
+      "w": "SC",
+      "x": 15,
+      "y": -1.5,
+      "wall": {
+        "start": 6,
+        "end": 8.25,
+        "top": 0
+      },
+      "solutions": []
+    },
+    {
+      "w": "SC",
+      "x": 15,
+      "y": -1.5,
+      "wall": {
+        "start": 6,
+        "end": 8.25,
+        "top": 1.5
+      },
+      "solutions": []
+    },
+    {
+      "w": "SC",
+      "x": 15,
+      "y": -1.5,
+      "wall": {
+        "start": 6,
+        "end": 8.25,
+        "top": 3
+      },
+      "solutions": []
+    },
+    {
+      "w": "SC",
+      "x": 20,
+      "y": -1.5,
+      "wall": {
+        "start": 8,
+        "end": 11,
+        "top": 0
+      },
+      "solutions": []
+    },
+    {
+      "w": "SC",
+      "x": 20,
+      "y": -1.5,
+      "wall": {
+        "start": 8,
+        "end": 11,
+        "top": 1.5
+      },
+      "solutions": []
+    },
+    {
+      "w": "SC",
+      "x": 20,
+      "y": -1.5,
+      "wall": {
+        "start": 8,
+        "end": 11,
+        "top": 3
+      },
+      "solutions": []
+    }
+  ]
+}
