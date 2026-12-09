@@ -3,9 +3,15 @@
 勝つための行動選択を体系化する研究。XP5000を目標とするが保証しない。
 
 ## 使用ブキ（現行）
-エクスプロッシャー無印（暫定）・スクリュースロッシャーネオの2ブキ。キャンピングシェルターは敵/味方対策のみ。[詳細と履歴の扱い](knowledge/weapon-scope.md)。
+エクスプロッシャー無印のみ（v37から一旦集中）。スクネオの自操作研究は休止、既存資料は履歴保持。キャンピングシェルターは敵/味方対策のみ。[詳細と履歴の扱い](knowledge/weapon-scope.md)。
 
-## 部分観測・索敵・奇襲対策 v36（最新補遺）
+## EX専用・野良Xマッチの役割変更 v37（最新補遺）
+- [研究報告・24局面](research/ex-solo-queue-v37.md)・[援護条件](research/ex-ally-damage-v37.json)・[局面カード](research/ex-role-cases-v37.json)・[再現コード](tools/ex_solo_queue_v37.js)
+- **[EX専用実戦教科書 v37](knowledge/ex-handbook-v37.md)**（現行の参照入口）
+
+EXの単独撃破と味方命中時を1620条件で比較。味方依存と独立利益、人数差、4ルールの役割変更を整理。実機・映像検証ではない。
+
+## 部分観測・索敵・奇襲対策 v36（履歴）
 - [研究報告](research/partial-observation-v36.md)・[幾何集計](research/partial-observation-geometry-v36.json)・[センサー条件](research/sensor-decision-v36.json)・[再現コード](tools/partial_observation_v36.js)
 
 20カード、未知敵1〜3人の242912仮定条件。退避経路全体で敵の拡大攻撃円を比較。センサー予算・情報時間1080条件。実機・映像検証ではない。

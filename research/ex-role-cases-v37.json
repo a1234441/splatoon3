@@ -1,0 +1,221 @@
+{
+  "scope": "EX only design cases",
+  "rows": [
+    {
+      "id": "EX37-01",
+      "rule": "Z",
+      "observation": "味方3人が敵を追う、エリア未確保",
+      "preferred": "自分が直接塗る",
+      "alternative": "敵追撃",
+      "reason": "未確保で得点役不在",
+      "evidence": "DESIGN_CASE_NOT_MATCH_TESTED"
+    },
+    {
+      "id": "EX37-02",
+      "rule": "Z",
+      "observation": "味方が塗っているが敵後衛が妨害",
+      "preferred": "後衛の足元・射線へ曲射",
+      "alternative": "同じ床を塗る",
+      "reason": "味方の塗りを止める制約",
+      "evidence": "DESIGN_CASE_NOT_MATCH_TESTED"
+    },
+    {
+      "id": "EX37-03",
+      "rule": "Z",
+      "observation": "味方塗り役に短射程が接近",
+      "preferred": "接近入口を攻撃・退路塗り",
+      "alternative": "遠方後衛へ連射",
+      "reason": "先に来る近接妨害",
+      "evidence": "DESIGN_CASE_NOT_MATCH_TESTED"
+    },
+    {
+      "id": "EX37-04",
+      "rule": "Z",
+      "observation": "味方が全滅、即敗北期限に直接塗りが間に合う",
+      "preferred": "期限内の直接中立化候補",
+      "alternative": "復帰待ち",
+      "reason": "待つと敗北、実際の停止条件確認",
+      "evidence": "DESIGN_CASE_NOT_MATCH_TESTED"
+    },
+    {
+      "id": "EX37-05",
+      "rule": "Z",
+      "observation": "味方が全滅、直接停止は間に合わない",
+      "preferred": "次の防衛・復帰地点へ退避",
+      "alternative": "無効な突入",
+      "reason": "通常逆転余地がある場合のみ",
+      "evidence": "DESIGN_CASE_NOT_MATCH_TESTED"
+    },
+    {
+      "id": "EX37-06",
+      "rule": "Z",
+      "observation": "人数有利だが敵が側面から塗れる",
+      "preferred": "必要床確保後に侵入口監視",
+      "alternative": "全員で深追い",
+      "reason": "有利時間を保持に変換",
+      "evidence": "DESIGN_CASE_NOT_MATCH_TESTED"
+    },
+    {
+      "id": "EX37-07",
+      "rule": "Y",
+      "observation": "味方3人が前に出てヤグラ無人",
+      "preferred": "乗車候補",
+      "alternative": "同じ敵を追う",
+      "reason": "安全な乗車、目的役不在",
+      "evidence": "DESIGN_CASE_NOT_MATCH_TESTED"
+    },
+    {
+      "id": "EX37-08",
+      "rule": "Y",
+      "observation": "味方乗車中、敵が次関門を守る",
+      "preferred": "関門防衛役の足元・遮蔽出口",
+      "alternative": "無意味な同乗",
+      "reason": "通常区間の進行に必要な妨害解除",
+      "evidence": "DESIGN_CASE_NOT_MATCH_TESTED"
+    },
+    {
+      "id": "EX37-09",
+      "rule": "Y",
+      "observation": "関門中、近接脅威処理済み、同乗で突破が早い",
+      "preferred": "安全な同乗候補",
+      "alternative": "無条件に前へ出る",
+      "reason": "関門短縮と別射線を比較",
+      "evidence": "DESIGN_CASE_NOT_MATCH_TESTED"
+    },
+    {
+      "id": "EX37-10",
+      "rule": "Y",
+      "observation": "味方乗員が倒れそう、敵弾が既発射",
+      "preferred": "次の停止・再乗車を準備",
+      "alternative": "敵本体を撃てば既発射弾が消えると仮定",
+      "reason": "救援の期限と弾の存続",
+      "evidence": "DESIGN_CASE_NOT_MATCH_TESTED"
+    },
+    {
+      "id": "EX37-11",
+      "rule": "Y",
+      "observation": "人数不利、敵乗員に期限内曲射が届く",
+      "preferred": "乗員の直接阻止候補",
+      "alternative": "護衛を全員処理",
+      "reason": "得点期限を優先",
+      "evidence": "DESIGN_CASE_NOT_MATCH_TESTED"
+    },
+    {
+      "id": "EX37-12",
+      "rule": "Y",
+      "observation": "味方の長射程が乗員を処理済み、側面が空く",
+      "preferred": "側面入口・次乗員へ作用",
+      "alternative": "倒れた敵へ追撃",
+      "reason": "既発射弾・撃破確認",
+      "evidence": "DESIGN_CASE_NOT_MATCH_TESTED"
+    },
+    {
+      "id": "EX37-13",
+      "rule": "H",
+      "observation": "味方全員が護衛、ホコ未取得",
+      "preferred": "安全な取得・進行候補",
+      "alternative": "護衛へさらに合流",
+      "reason": "持ち手不在",
+      "evidence": "DESIGN_CASE_NOT_MATCH_TESTED"
+    },
+    {
+      "id": "EX37-14",
+      "rule": "H",
+      "observation": "味方がホコを持つ、前方の足場不足",
+      "preferred": "進路の床・敵接近先へ攻撃",
+      "alternative": "持ち手と同じ位置に重なる",
+      "reason": "前方への有効作用",
+      "evidence": "DESIGN_CASE_NOT_MATCH_TESTED"
+    },
+    {
+      "id": "EX37-15",
+      "rule": "H",
+      "observation": "持ち手が進めず敵長射程が妨害",
+      "preferred": "別角度曲射・雨で進路を作る",
+      "alternative": "後方で無意味な塗り",
+      "reason": "味方利用時間と射線",
+      "evidence": "DESIGN_CASE_NOT_MATCH_TESTED"
+    },
+    {
+      "id": "EX37-16",
+      "rule": "H",
+      "observation": "味方持ち手がデス、敵が拾える",
+      "preferred": "ホコ再取得妨害・バリア位置",
+      "alternative": "旧進路へ援護継続",
+      "reason": "状態変化で役割終了",
+      "evidence": "DESIGN_CASE_NOT_MATCH_TESTED"
+    },
+    {
+      "id": "EX37-17",
+      "rule": "H",
+      "observation": "敵持ち手が逆転目前、護衛処理は間に合わない",
+      "preferred": "持ち手へ直接作用",
+      "alternative": "護衛を先に倒す",
+      "reason": "最早得点を止める",
+      "evidence": "DESIGN_CASE_NOT_MATCH_TESTED"
+    },
+    {
+      "id": "EX37-18",
+      "rule": "H",
+      "observation": "人数有利、持ち手がまだ遠い",
+      "preferred": "必要な進路と再合流支点を確保",
+      "alternative": "敵陣深くまで孤立して追う",
+      "reason": "利用窓まで生存",
+      "evidence": "DESIGN_CASE_NOT_MATCH_TESTED"
+    },
+    {
+      "id": "EX37-19",
+      "rule": "C",
+      "observation": "味方がゴール前にいるがガチアサリ不在",
+      "preferred": "資源回収・受渡し候補",
+      "alternative": "ゴール前だけ牽制",
+      "reason": "得点資源不足",
+      "evidence": "DESIGN_CASE_NOT_MATCH_TESTED"
+    },
+    {
+      "id": "EX37-20",
+      "rule": "C",
+      "observation": "味方保持者が接近、ゴール防衛役がいる",
+      "preferred": "防衛役・投げ位置の床へ曲射",
+      "alternative": "遠い敵を追う",
+      "reason": "投入窓を作る",
+      "evidence": "DESIGN_CASE_NOT_MATCH_TESTED"
+    },
+    {
+      "id": "EX37-21",
+      "rule": "C",
+      "observation": "味方全員が保持者付近、側面敵が接近",
+      "preferred": "側面入口へ作用",
+      "alternative": "全員と同じ照準",
+      "reason": "別敵の妨害を止める",
+      "evidence": "DESIGN_CASE_NOT_MATCH_TESTED"
+    },
+    {
+      "id": "EX37-22",
+      "rule": "C",
+      "observation": "開門中、追加アサリを安全に投げられる",
+      "preferred": "直接投入候補",
+      "alternative": "得点と無関係な敵を追う",
+      "reason": "開門期限内の直接利益",
+      "evidence": "DESIGN_CASE_NOT_MATCH_TESTED"
+    },
+    {
+      "id": "EX37-23",
+      "rule": "C",
+      "observation": "敵保持者がゴール目前、別敵を撃っても間に合わない",
+      "preferred": "保持者・投げ位置の直接阻止候補",
+      "alternative": "別敵を先に追う",
+      "reason": "投げ済みなら別処理",
+      "evidence": "DESIGN_CASE_NOT_MATCH_TESTED"
+    },
+    {
+      "id": "EX37-24",
+      "rule": "C",
+      "observation": "味方が全滅、開門防衛と復帰が必要",
+      "preferred": "投入口・次防衛線から短い作用",
+      "alternative": "ゴール前へ単独突入",
+      "reason": "即敗北期限と復帰を比較",
+      "evidence": "DESIGN_CASE_NOT_MATCH_TESTED"
+    }
+  ]
+}
