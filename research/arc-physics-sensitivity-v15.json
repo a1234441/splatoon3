@@ -1,0 +1,5363 @@
+{
+ "scope": "Alternative interpretations, not actual game-physics identification: V9 base; one first brake frame uses BrakeAirResist .10 and BrakeGravity .04 instead of free values; EX ground speed replaces EX MoveParam SpawnSpeed 2 with Unit SpawnSpeedGround 1.4105; both changes. SC speed unchanged. Unresolved additive vertical velocity, offsets, lifetime, state transitions, secondary projectile, actual yaw/pitch. All 4 variants are hypotheses. Nine height combinations, 16 directions/weapon. No probabilities.",
+ "sourceRefs": [
+  "https://github.com/Leanny/splat3/blob/main/data/parameter/1200/weapon/WeaponSlosherWashtub.game__GameParameterTable.json",
+  "https://github.com/Leanny/splat3/blob/main/data/parameter/1200/weapon/WeaponSlosherLauncher.game__GameParameterTable.json"
+ ],
+ "rows": [
+  {
+   "id": "M05-C",
+   "sourceBlob": "450473ede69964b67ece3b683e67cf304aa4c2d1",
+   "pairs": [
+    {
+     "from": 4,
+     "to": 0,
+     "w": "SC",
+     "checks": [
+      {
+       "h": 0.75,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 12.488,
+         "angle": -13.909,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 12.488,
+         "angle": -13.909,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 12.251,
+         "angle": -12.259,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 11.498,
+         "angle": -13.502,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 12.251,
+         "angle": -12.259,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 11.498,
+         "angle": -13.502,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": 11.978,
+         "angle": -9.971,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": 11.252,
+         "angle": -11.177,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": 11.978,
+         "angle": -9.971,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": 11.252,
+         "angle": -11.177,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 12.75,
+         "angle": -15.507,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 11.94,
+         "angle": -16.826,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 12.75,
+         "angle": -15.507,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 11.94,
+         "angle": -16.826,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": 12.488,
+         "angle": -13.909,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": 11.709,
+         "angle": -15.188,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": 12.488,
+         "angle": -13.909,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": 11.709,
+         "angle": -15.188,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": 12.177,
+         "angle": -11.698,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": 11.433,
+         "angle": -12.928,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": 12.177,
+         "angle": -11.698,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": 11.433,
+         "angle": -12.928,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": 13.151,
+         "angle": -17.529,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": 12.318,
+         "angle": -18.87,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": 13.151,
+         "angle": -17.529,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": 12.318,
+         "angle": -18.87,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": 12.842,
+         "angle": -16.028,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": 12.024,
+         "angle": -17.356,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": 12.842,
+         "angle": -16.028,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": 12.024,
+         "angle": -17.356,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": 12.488,
+         "angle": -13.909,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": 11.709,
+         "angle": -15.188,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": 12.488,
+         "angle": -13.909,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": 11.709,
+         "angle": -15.188,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        }
+       ]
+      }
+     ],
+     "counts": [
+      {
+       "model": "V9",
+       "qualified": 3
+      },
+      {
+       "model": "ONE_BRAKE_FRAME",
+       "qualified": 2
+      },
+      {
+       "model": "EX_GROUND_SPEED",
+       "qualified": 3
+      },
+      {
+       "model": "BOTH",
+       "qualified": 2
+      }
+     ],
+     "allVariants": 2
+    },
+    {
+     "from": 12,
+     "to": 8,
+     "w": "SC",
+     "checks": [
+      {
+       "h": 0.75,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 12.488,
+         "angle": -13.909,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 12.488,
+         "angle": -13.909,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 12.251,
+         "angle": -12.259,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 11.498,
+         "angle": -13.502,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 12.251,
+         "angle": -12.259,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 11.498,
+         "angle": -13.502,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": 11.978,
+         "angle": -9.971,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": 11.252,
+         "angle": -11.177,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": 11.978,
+         "angle": -9.971,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": 11.252,
+         "angle": -11.177,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 12.75,
+         "angle": -15.507,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 11.94,
+         "angle": -16.826,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 12.75,
+         "angle": -15.507,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 11.94,
+         "angle": -16.826,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": 12.488,
+         "angle": -13.909,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": 11.709,
+         "angle": -15.188,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": 12.488,
+         "angle": -13.909,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": 11.709,
+         "angle": -15.188,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": 12.177,
+         "angle": -11.698,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": 11.433,
+         "angle": -12.928,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": 12.177,
+         "angle": -11.698,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": 11.433,
+         "angle": -12.928,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": 13.151,
+         "angle": -17.529,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": 12.318,
+         "angle": -18.87,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": 13.151,
+         "angle": -17.529,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": 12.318,
+         "angle": -18.87,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": 12.842,
+         "angle": -16.028,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": 12.024,
+         "angle": -17.356,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": 12.842,
+         "angle": -16.028,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": 12.024,
+         "angle": -17.356,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": 12.488,
+         "angle": -13.909,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": 11.709,
+         "angle": -15.188,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": 12.488,
+         "angle": -13.909,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": 11.709,
+         "angle": -15.188,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        }
+       ]
+      }
+     ],
+     "counts": [
+      {
+       "model": "V9",
+       "qualified": 3
+      },
+      {
+       "model": "ONE_BRAKE_FRAME",
+       "qualified": 2
+      },
+      {
+       "model": "EX_GROUND_SPEED",
+       "qualified": 3
+      },
+      {
+       "model": "BOTH",
+       "qualified": 2
+      }
+     ],
+     "allVariants": 2
+    }
+   ]
+  },
+  {
+   "id": "M10-C",
+   "sourceBlob": "9237803e18ff02502bb657a489ae091fddfdab96",
+   "pairs": [
+    {
+     "from": 2,
+     "to": 7,
+     "w": "EX",
+     "checks": [
+      {
+       "h": 0.75,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 20.615,
+         "angle": -6.498,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 20.01,
+         "angle": -7.051,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 21.108,
+         "angle": -9.216,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 20.937,
+         "angle": -8.422,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 20.346,
+         "angle": -8.961,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 20.744,
+         "angle": -7.331,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 20.145,
+         "angle": -7.878,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 21.367,
+         "angle": -10.247,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 20.751,
+         "angle": -10.806,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 21.171,
+         "angle": -9.476,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 20.569,
+         "angle": -10.023,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 20.937,
+         "angle": -8.422,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 20.346,
+         "angle": -8.961,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      }
+     ],
+     "counts": [
+      {
+       "model": "V9",
+       "qualified": 7
+      },
+      {
+       "model": "ONE_BRAKE_FRAME",
+       "qualified": 6
+      },
+      {
+       "model": "EX_GROUND_SPEED",
+       "qualified": 0
+      },
+      {
+       "model": "BOTH",
+       "qualified": 0
+      }
+     ],
+     "allVariants": 0
+    },
+    {
+     "from": 10,
+     "to": 15,
+     "w": "EX",
+     "checks": [
+      {
+       "h": 0.75,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 20.615,
+         "angle": -6.498,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 20.01,
+         "angle": -7.051,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 21.108,
+         "angle": -9.216,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 20.937,
+         "angle": -8.422,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 20.346,
+         "angle": -8.961,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 20.744,
+         "angle": -7.331,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 20.145,
+         "angle": -7.878,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 21.367,
+         "angle": -10.247,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 20.751,
+         "angle": -10.806,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 21.171,
+         "angle": -9.476,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 20.569,
+         "angle": -10.023,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 20.937,
+         "angle": -8.422,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 20.346,
+         "angle": -8.961,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      }
+     ],
+     "counts": [
+      {
+       "model": "V9",
+       "qualified": 7
+      },
+      {
+       "model": "ONE_BRAKE_FRAME",
+       "qualified": 6
+      },
+      {
+       "model": "EX_GROUND_SPEED",
+       "qualified": 0
+      },
+      {
+       "model": "BOTH",
+       "qualified": 0
+      }
+     ],
+     "allVariants": 0
+    }
+   ]
+  },
+  {
+   "id": "M24-C",
+   "sourceBlob": "f4f113b5408d074e0d4da8b774b8b82321921529",
+   "pairs": [
+    {
+     "from": 9,
+     "to": 19,
+     "w": "SC",
+     "checks": [
+      {
+       "h": 0.75,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 35.96,
+         "angle": 39.816,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 38.591,
+         "angle": 42.235,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 35.96,
+         "angle": 39.816,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 38.591,
+         "angle": 42.235,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 34.718,
+         "angle": 39.777,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 37.365,
+         "angle": 42.212,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 34.718,
+         "angle": 39.777,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 37.365,
+         "angle": 42.212,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 33.047,
+         "angle": 39.71,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 35.719,
+         "angle": 42.172,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 33.047,
+         "angle": 39.71,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 35.719,
+         "angle": 42.172,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 37.192,
+         "angle": 39.847,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 39.812,
+         "angle": 42.253,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 37.192,
+         "angle": 39.847,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 39.812,
+         "angle": 42.253,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 35.96,
+         "angle": 39.816,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 38.591,
+         "angle": 42.235,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 35.96,
+         "angle": 39.816,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 38.591,
+         "angle": 42.235,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 34.302,
+         "angle": 39.762,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 36.955,
+         "angle": 42.203,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 34.302,
+         "angle": 39.762,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 36.955,
+         "angle": 42.203,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 38.826,
+         "angle": 39.879,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 41.434,
+         "angle": 42.272,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 38.826,
+         "angle": 39.879,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 41.434,
+         "angle": 42.272,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 37.601,
+         "angle": 39.856,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 40.218,
+         "angle": 42.259,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 37.601,
+         "angle": 39.856,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 40.218,
+         "angle": 42.259,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 35.96,
+         "angle": 39.816,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 38.591,
+         "angle": 42.235,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 35.96,
+         "angle": 39.816,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 38.591,
+         "angle": 42.235,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      }
+     ],
+     "counts": [
+      {
+       "model": "V9",
+       "qualified": 9
+      },
+      {
+       "model": "ONE_BRAKE_FRAME",
+       "qualified": 9
+      },
+      {
+       "model": "EX_GROUND_SPEED",
+       "qualified": 9
+      },
+      {
+       "model": "BOTH",
+       "qualified": 9
+      }
+     ],
+     "allVariants": 9
+    },
+    {
+     "from": 19,
+     "to": 9,
+     "w": "SC",
+     "checks": [
+      {
+       "h": 0.75,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 35.96,
+         "angle": 39.816,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 38.591,
+         "angle": 42.235,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 35.96,
+         "angle": 39.816,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 38.591,
+         "angle": 42.235,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 34.718,
+         "angle": 39.777,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 37.365,
+         "angle": 42.212,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 34.718,
+         "angle": 39.777,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 37.365,
+         "angle": 42.212,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 33.047,
+         "angle": 39.71,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 35.719,
+         "angle": 42.172,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 33.047,
+         "angle": 39.71,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 35.719,
+         "angle": 42.172,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 37.192,
+         "angle": 39.847,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 39.812,
+         "angle": 42.253,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 37.192,
+         "angle": 39.847,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 39.812,
+         "angle": 42.253,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 35.96,
+         "angle": 39.816,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 38.591,
+         "angle": 42.235,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 35.96,
+         "angle": 39.816,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 38.591,
+         "angle": 42.235,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 34.302,
+         "angle": 39.762,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 36.955,
+         "angle": 42.203,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 34.302,
+         "angle": 39.762,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 36.955,
+         "angle": 42.203,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 38.826,
+         "angle": 39.879,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 41.434,
+         "angle": 42.272,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 38.826,
+         "angle": 39.879,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 41.434,
+         "angle": 42.272,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 37.601,
+         "angle": 39.856,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 40.218,
+         "angle": 42.259,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 37.601,
+         "angle": 39.856,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 40.218,
+         "angle": 42.259,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 35.96,
+         "angle": 39.816,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 38.591,
+         "angle": 42.235,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 35.96,
+         "angle": 39.816,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 38.591,
+         "angle": 42.235,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      }
+     ],
+     "counts": [
+      {
+       "model": "V9",
+       "qualified": 9
+      },
+      {
+       "model": "ONE_BRAKE_FRAME",
+       "qualified": 9
+      },
+      {
+       "model": "EX_GROUND_SPEED",
+       "qualified": 9
+      },
+      {
+       "model": "BOTH",
+       "qualified": 9
+      }
+     ],
+     "allVariants": 9
+    }
+   ]
+  },
+  {
+   "id": "M14-C",
+   "sourceBlob": "5dd6c496b7ec11008a2bda3d8c71d3f91a0facfe",
+   "pairs": [
+    {
+     "from": 4,
+     "to": 0,
+     "w": "SC",
+     "checks": [
+      {
+       "h": 0.75,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 28.284,
+         "angle": 20.719,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 32.832,
+         "angle": 26.099,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 28.284,
+         "angle": 20.719,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 32.832,
+         "angle": 26.099,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 26.741,
+         "angle": 20.296,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 31.519,
+         "angle": 25.972,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 26.741,
+         "angle": 20.296,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 31.519,
+         "angle": 25.972,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 24.376,
+         "angle": 19.339,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 29.714,
+         "angle": 25.743,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 24.376,
+         "angle": 19.339,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 29.714,
+         "angle": 25.743,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 29.727,
+         "angle": 21.018,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 34.12,
+         "angle": 26.197,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 29.727,
+         "angle": 21.018,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 34.12,
+         "angle": 26.197,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 28.284,
+         "angle": 20.719,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 32.832,
+         "angle": 26.099,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 28.284,
+         "angle": 20.719,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 32.832,
+         "angle": 26.099,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 26.195,
+         "angle": 20.114,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 31.076,
+         "angle": 25.925,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 26.195,
+         "angle": 20.114,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 31.076,
+         "angle": 25.925,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 31.556,
+         "angle": 21.297,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 35.809,
+         "angle": 26.295,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 31.556,
+         "angle": 21.297,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 35.809,
+         "angle": 26.295,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 30.193,
+         "angle": 21.099,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 34.544,
+         "angle": 26.223,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 30.193,
+         "angle": 21.099,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 34.544,
+         "angle": 26.223,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 16.42,
+         "angle": 4.425,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 32.832,
+         "angle": 26.099,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 16.42,
+         "angle": 4.425,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 32.832,
+         "angle": 26.099,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      }
+     ],
+     "counts": [
+      {
+       "model": "V9",
+       "qualified": 9
+      },
+      {
+       "model": "ONE_BRAKE_FRAME",
+       "qualified": 9
+      },
+      {
+       "model": "EX_GROUND_SPEED",
+       "qualified": 9
+      },
+      {
+       "model": "BOTH",
+       "qualified": 9
+      }
+     ],
+     "allVariants": 9
+    },
+    {
+     "from": 0,
+     "to": 9,
+     "w": "EX",
+     "checks": [
+      {
+       "h": 0.75,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": 40.904,
+         "angle": 29.948,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": 42.916,
+         "angle": 31.149,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 39.613,
+         "angle": 29.818,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 41.683,
+         "angle": 31.057,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 37.819,
+         "angle": 29.599,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 39.993,
+         "angle": 30.907,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": 42.155,
+         "angle": 30.053,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": 44.123,
+         "angle": 31.225,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 40.904,
+         "angle": 29.948,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 42.916,
+         "angle": 31.149,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 39.175,
+         "angle": 29.77,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 41.266,
+         "angle": 31.023,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 43.779,
+         "angle": 30.166,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 42.564,
+         "angle": 30.083,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 44.52,
+         "angle": 31.247,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 40.904,
+         "angle": 29.948,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 42.916,
+         "angle": 31.149,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      }
+     ],
+     "counts": [
+      {
+       "model": "V9",
+       "qualified": 7
+      },
+      {
+       "model": "ONE_BRAKE_FRAME",
+       "qualified": 6
+      },
+      {
+       "model": "EX_GROUND_SPEED",
+       "qualified": 0
+      },
+      {
+       "model": "BOTH",
+       "qualified": 0
+      }
+     ],
+     "allVariants": 0
+    },
+    {
+     "from": 8,
+     "to": 1,
+     "w": "EX",
+     "checks": [
+      {
+       "h": 0.75,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": 40.904,
+         "angle": 29.948,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": 42.916,
+         "angle": 31.149,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 39.613,
+         "angle": 29.818,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 41.683,
+         "angle": 31.057,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 37.819,
+         "angle": 29.599,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 39.993,
+         "angle": 30.907,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": 42.155,
+         "angle": 30.053,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": 44.123,
+         "angle": 31.225,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 40.904,
+         "angle": 29.948,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 42.916,
+         "angle": 31.149,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 39.175,
+         "angle": 29.77,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 41.266,
+         "angle": 31.023,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 43.779,
+         "angle": 30.166,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 42.564,
+         "angle": 30.083,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 44.52,
+         "angle": 31.247,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 40.904,
+         "angle": 29.948,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 42.916,
+         "angle": 31.149,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      }
+     ],
+     "counts": [
+      {
+       "model": "V9",
+       "qualified": 7
+      },
+      {
+       "model": "ONE_BRAKE_FRAME",
+       "qualified": 6
+      },
+      {
+       "model": "EX_GROUND_SPEED",
+       "qualified": 0
+      },
+      {
+       "model": "BOTH",
+       "qualified": 0
+      }
+     ],
+     "allVariants": 0
+    },
+    {
+     "from": 12,
+     "to": 8,
+     "w": "SC",
+     "checks": [
+      {
+       "h": 0.75,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 28.284,
+         "angle": 20.719,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 32.832,
+         "angle": 26.099,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 28.284,
+         "angle": 20.719,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 32.832,
+         "angle": 26.099,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 26.741,
+         "angle": 20.296,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 31.519,
+         "angle": 25.972,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 26.741,
+         "angle": 20.296,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 31.519,
+         "angle": 25.972,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 24.376,
+         "angle": 19.339,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 29.714,
+         "angle": 25.743,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 24.376,
+         "angle": 19.339,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 29.714,
+         "angle": 25.743,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 29.727,
+         "angle": 21.018,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 34.12,
+         "angle": 26.197,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 29.727,
+         "angle": 21.018,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 34.12,
+         "angle": 26.197,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 28.284,
+         "angle": 20.719,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 32.832,
+         "angle": 26.099,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 28.284,
+         "angle": 20.719,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 32.832,
+         "angle": 26.099,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 26.195,
+         "angle": 20.114,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 31.076,
+         "angle": 25.925,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 26.195,
+         "angle": 20.114,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 31.076,
+         "angle": 25.925,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 31.556,
+         "angle": 21.297,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 35.809,
+         "angle": 26.295,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 31.556,
+         "angle": 21.297,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 35.809,
+         "angle": 26.295,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 30.193,
+         "angle": 21.099,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 34.544,
+         "angle": 26.223,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 30.193,
+         "angle": 21.099,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 34.544,
+         "angle": 26.223,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 16.42,
+         "angle": 4.425,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 32.832,
+         "angle": 26.099,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 16.42,
+         "angle": 4.425,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 32.832,
+         "angle": 26.099,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      }
+     ],
+     "counts": [
+      {
+       "model": "V9",
+       "qualified": 9
+      },
+      {
+       "model": "ONE_BRAKE_FRAME",
+       "qualified": 9
+      },
+      {
+       "model": "EX_GROUND_SPEED",
+       "qualified": 9
+      },
+      {
+       "model": "BOTH",
+       "qualified": 9
+      }
+     ],
+     "allVariants": 9
+    }
+   ]
+  },
+  {
+   "id": "M23-C",
+   "sourceBlob": "4d7b67e3bdeb60e8d62c962acbff069f1a94a96a",
+   "pairs": [
+    {
+     "from": 17,
+     "to": 3,
+     "w": "EX",
+     "checks": [
+      {
+       "h": 0.75,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 17.458,
+         "angle": -0.329,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 17.051,
+         "angle": -0.72,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 17.47,
+         "angle": -1.302,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 17.067,
+         "angle": -1.69,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 17.505,
+         "angle": -2.585,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 17.109,
+         "angle": -2.969,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      }
+     ],
+     "counts": [
+      {
+       "model": "V9",
+       "qualified": 3
+      },
+      {
+       "model": "ONE_BRAKE_FRAME",
+       "qualified": 3
+      },
+      {
+       "model": "EX_GROUND_SPEED",
+       "qualified": 0
+      },
+      {
+       "model": "BOTH",
+       "qualified": 0
+      }
+     ],
+     "allVariants": 0
+    },
+    {
+     "from": 5,
+     "to": 15,
+     "w": "EX",
+     "checks": [
+      {
+       "h": 0.75,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 17.458,
+         "angle": -0.329,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 17.051,
+         "angle": -0.72,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 17.47,
+         "angle": -1.302,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 17.067,
+         "angle": -1.69,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 17.505,
+         "angle": -2.585,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 17.109,
+         "angle": -2.969,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        }
+       ]
+      }
+     ],
+     "counts": [
+      {
+       "model": "V9",
+       "qualified": 3
+      },
+      {
+       "model": "ONE_BRAKE_FRAME",
+       "qualified": 3
+      },
+      {
+       "model": "EX_GROUND_SPEED",
+       "qualified": 0
+      },
+      {
+       "model": "BOTH",
+       "qualified": 0
+      }
+     ],
+     "allVariants": 0
+    }
+   ]
+  },
+  {
+   "id": "M20-C",
+   "sourceBlob": "911cf85fe41a76950de70d01b9ed4749dbbc0d0d",
+   "pairs": [
+    {
+     "from": 4,
+     "to": 11,
+     "w": "SC",
+     "checks": [
+      {
+       "h": 0.75,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_ROOT_CLEAR_OF_EXPANDED_BOXES"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 28.699,
+         "angle": 26.088,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_ROOT_CLEAR_OF_EXPANDED_BOXES"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 28.699,
+         "angle": 26.088,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 27.237,
+         "angle": 25.795,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 27.237,
+         "angle": 25.795,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 25.108,
+         "angle": 25.195,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 25.108,
+         "angle": 25.195,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 25.091,
+         "angle": 20.362,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 30.094,
+         "angle": 26.306,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 25.091,
+         "angle": 20.362,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 30.094,
+         "angle": 26.306,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 23.033,
+         "angle": 19.285,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 28.699,
+         "angle": 26.088,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 23.033,
+         "angle": 19.285,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 28.699,
+         "angle": 26.088,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 26.728,
+         "angle": 25.671,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 26.728,
+         "angle": 25.671,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 27.301,
+         "angle": 21.116,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 31.88,
+         "angle": 26.513,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 27.301,
+         "angle": 21.116,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 31.88,
+         "angle": 26.513,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 25.674,
+         "angle": 20.59,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 30.545,
+         "angle": 26.363,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 25.674,
+         "angle": 20.59,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 30.545,
+         "angle": 26.363,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 23.033,
+         "angle": 19.285,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 28.699,
+         "angle": 26.088,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 23.033,
+         "angle": 19.285,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 28.699,
+         "angle": 26.088,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      }
+     ],
+     "counts": [
+      {
+       "model": "V9",
+       "qualified": 5
+      },
+      {
+       "model": "ONE_BRAKE_FRAME",
+       "qualified": 9
+      },
+      {
+       "model": "EX_GROUND_SPEED",
+       "qualified": 5
+      },
+      {
+       "model": "BOTH",
+       "qualified": 9
+      }
+     ],
+     "allVariants": 5
+    },
+    {
+     "from": 11,
+     "to": 4,
+     "w": "SC",
+     "checks": [
+      {
+       "h": 0.75,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_ROOT_CLEAR_OF_EXPANDED_BOXES"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 28.699,
+         "angle": 26.088,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_ROOT_CLEAR_OF_EXPANDED_BOXES"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 28.699,
+         "angle": 26.088,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 27.237,
+         "angle": 25.795,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 27.237,
+         "angle": 25.795,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 25.108,
+         "angle": 25.195,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 25.108,
+         "angle": 25.195,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 25.091,
+         "angle": 20.362,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 30.094,
+         "angle": 26.306,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 25.091,
+         "angle": 20.362,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 30.094,
+         "angle": 26.306,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 23.033,
+         "angle": 19.285,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 28.699,
+         "angle": 26.088,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 23.033,
+         "angle": 19.285,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 28.699,
+         "angle": 26.088,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 26.728,
+         "angle": 25.671,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": null,
+         "angle": null,
+         "status": "NO_CENTER_ROOT_IN_MODEL"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 26.728,
+         "angle": 25.671,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 27.301,
+         "angle": 21.116,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 31.88,
+         "angle": 26.513,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 27.301,
+         "angle": 21.116,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 31.88,
+         "angle": 26.513,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 25.674,
+         "angle": 20.59,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 30.545,
+         "angle": 26.363,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 25.674,
+         "angle": 20.59,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 30.545,
+         "angle": 26.363,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 23.033,
+         "angle": 19.285,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 28.699,
+         "angle": 26.088,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 23.033,
+         "angle": 19.285,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 28.699,
+         "angle": 26.088,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      }
+     ],
+     "counts": [
+      {
+       "model": "V9",
+       "qualified": 5
+      },
+      {
+       "model": "ONE_BRAKE_FRAME",
+       "qualified": 9
+      },
+      {
+       "model": "EX_GROUND_SPEED",
+       "qualified": 5
+      },
+      {
+       "model": "BOTH",
+       "qualified": 9
+      }
+     ],
+     "allVariants": 5
+    }
+   ]
+  },
+  {
+   "id": "M11-C",
+   "sourceBlob": "1a9b50a8fbf34d264d5fc1ae4446e99ca1cc1759",
+   "pairs": [
+    {
+     "from": 3,
+     "to": 10,
+     "w": "SC",
+     "checks": [
+      {
+       "h": 0.75,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 34.485,
+         "angle": 37.173,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 37.261,
+         "angle": 39.839,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 34.485,
+         "angle": 37.173,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 37.261,
+         "angle": 39.839,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 33.228,
+         "angle": 37.117,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 36.027,
+         "angle": 39.808,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 33.228,
+         "angle": 37.117,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 36.027,
+         "angle": 39.808,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 31.528,
+         "angle": 37.019,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 34.366,
+         "angle": 39.752,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 31.528,
+         "angle": 37.019,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 34.366,
+         "angle": 39.752,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 35.73,
+         "angle": 37.218,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 38.489,
+         "angle": 39.864,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 35.73,
+         "angle": 37.218,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 38.489,
+         "angle": 39.864,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 34.485,
+         "angle": 37.173,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 37.261,
+         "angle": 39.839,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 34.485,
+         "angle": 37.173,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 37.261,
+         "angle": 39.839,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 10.416,
+         "angle": 6.799,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 9.803,
+         "angle": 5.786,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 10.416,
+         "angle": 6.799,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 9.803,
+         "angle": 5.786,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 37.376,
+         "angle": 37.263,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 40.118,
+         "angle": 39.891,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 37.376,
+         "angle": 37.263,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 40.118,
+         "angle": 39.891,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 10.255,
+         "angle": 0.914,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 9.71,
+         "angle": -0.016,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 10.255,
+         "angle": 0.914,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 9.71,
+         "angle": -0.016,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": 10.303,
+         "angle": 3.83,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": 9.733,
+         "angle": 2.869,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": 10.303,
+         "angle": 3.83,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": 9.733,
+         "angle": 2.869,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        }
+       ]
+      }
+     ],
+     "counts": [
+      {
+       "model": "V9",
+       "qualified": 8
+      },
+      {
+       "model": "ONE_BRAKE_FRAME",
+       "qualified": 8
+      },
+      {
+       "model": "EX_GROUND_SPEED",
+       "qualified": 8
+      },
+      {
+       "model": "BOTH",
+       "qualified": 8
+      }
+     ],
+     "allVariants": 8
+    },
+    {
+     "from": 10,
+     "to": 3,
+     "w": "SC",
+     "checks": [
+      {
+       "h": 0.75,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 34.485,
+         "angle": 37.173,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 37.261,
+         "angle": 39.839,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 34.485,
+         "angle": 37.173,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 37.261,
+         "angle": 39.839,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 33.228,
+         "angle": 37.117,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 36.027,
+         "angle": 39.808,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 33.228,
+         "angle": 37.117,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 36.027,
+         "angle": 39.808,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 0.75,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 31.528,
+         "angle": 37.019,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 34.366,
+         "angle": 39.752,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 31.528,
+         "angle": 37.019,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 34.366,
+         "angle": 39.752,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 35.73,
+         "angle": 37.218,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 38.489,
+         "angle": 39.864,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 35.73,
+         "angle": 37.218,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 38.489,
+         "angle": 39.864,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 34.485,
+         "angle": 37.173,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 37.261,
+         "angle": 39.839,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 34.485,
+         "angle": 37.173,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 37.261,
+         "angle": 39.839,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.2,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 10.416,
+         "angle": 6.799,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 9.803,
+         "angle": 5.786,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 10.416,
+         "angle": 6.799,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 9.803,
+         "angle": 5.786,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 0.75,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 37.376,
+         "angle": 37.263,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 40.118,
+         "angle": 39.891,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 37.376,
+         "angle": 37.263,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 40.118,
+         "angle": 39.891,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.2,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": true,
+         "flight": 10.255,
+         "angle": 0.914,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": true,
+         "flight": 9.71,
+         "angle": -0.016,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": true,
+         "flight": 10.255,
+         "angle": 0.914,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        },
+        {
+         "model": "BOTH",
+         "qualified": true,
+         "flight": 9.71,
+         "angle": -0.016,
+         "status": "STRAIGHT_BLOCKED_CURVE_BOX_CLEAR"
+        }
+       ]
+      },
+      {
+       "h": 1.8,
+       "t": 1.8,
+       "models": [
+        {
+         "model": "V9",
+         "qualified": false,
+         "flight": 10.303,
+         "angle": 3.83,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "ONE_BRAKE_FRAME",
+         "qualified": false,
+         "flight": 9.733,
+         "angle": 2.869,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "EX_GROUND_SPEED",
+         "qualified": false,
+         "flight": 10.303,
+         "angle": 3.83,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        },
+        {
+         "model": "BOTH",
+         "qualified": false,
+         "flight": 9.733,
+         "angle": 2.869,
+         "status": "CURVE_BOX_CLEAR_STRAIGHT_NOT_BLOCKED"
+        }
+       ]
+      }
+     ],
+     "counts": [
+      {
+       "model": "V9",
+       "qualified": 8
+      },
+      {
+       "model": "ONE_BRAKE_FRAME",
+       "qualified": 8
+      },
+      {
+       "model": "EX_GROUND_SPEED",
+       "qualified": 8
+      },
+      {
+       "model": "BOTH",
+       "qualified": 8
+      }
+     ],
+     "allVariants": 8
+    }
+   ]
+  }
+ ]
+}
