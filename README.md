@@ -5,7 +5,13 @@
 ## 使用ブキ（現行）
 エクスプロッシャー無印（暫定）・スクリュースロッシャーネオの2ブキ。キャンピングシェルターは敵/味方対策のみ。[詳細と履歴の扱い](knowledge/weapon-scope.md)。
 
-## 外部根拠・検証優先順位 v19（最新補遺）
+## 外部根拠の全ID索引・上位者対談 v20（最新補遺）
+- [本文照合と実戦判断の差分](research/evidence-review-v20.md)
+- [735規則・65クラスタの根拠索引](research/rule-evidence-index-v20.json)
+
+全735 IDの候補索引、公開7本文・30個別部分照合（v19と合算40 ID）、個別残670、自操作休止25。E3=0、実測0のまま。
+
+## 外部根拠・検証優先順位 v19
 - [根拠照合・20曲射候補の再選別・検証手順](research/field-evidence-triage-v19.md)
 - [全100地形・1200検証IDの作業束](research/field-triage-v19.json)
 
