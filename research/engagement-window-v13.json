@@ -1,0 +1,2466 @@
+{
+  "scope": "24 constructed tests; 90 hypothetical hit sequences. Assumed constant stationary self, bounded ordinary locomotion speed 2.4 DU/F = .24 internal m/F; no special/slides/jumps, no moving self before last shot. Distance to any threatening position, not enemy center. Real-world hit feasibility, terrain, route threat deadlines and recovery must be supplied, not inferred.",
+  "sources": [
+    "knowledge/weapons/performance-v1.md",
+    "https://splatoon-tool.topiblo.com/ability/",
+    "https://wikiwiki.jp/splatoon3mix/システム詳細仕様"
+  ],
+  "fixtures": [
+    {
+      "name": "EX-all-conditions",
+      "input": {
+        "weapon": "EX",
+        "shots": 2,
+        "flight": [
+          10,
+          15
+        ],
+        "targetHp": [
+          100,
+          100
+        ],
+        "damagePerHit": [
+          55,
+          90
+        ],
+        "ink": [
+          100,
+          100
+        ],
+        "reserve": [
+          15,
+          15
+        ],
+        "ordinaryOnly": true,
+        "enemyToThreatSet": [
+          25,
+          26
+        ],
+        "enemySpeedMax": 0.24,
+        "exitDelayAfterLastLaunch": [
+          25,
+          35
+        ],
+        "exitTravelTime": [
+          20,
+          30
+        ],
+        "routeThreatDeadline": [
+          180,
+          190
+        ],
+        "routeCoverageComplete": true,
+        "hitFeasibilityCertified": true
+      },
+      "expect": "CONDITIONALLY_FEASIBLE",
+      "actual": {
+        "endLaunch": 71,
+        "hit": [
+          81,
+          86
+        ],
+        "inkNeed": [
+          38.4,
+          38.4
+        ],
+        "ink": "ENOUGH",
+        "damage": "SUFFICIENT_IF_ALL_HIT",
+        "earliestThreatLowerBound": 104.16666666666667,
+        "finish": "BEFORE_EARLIEST_MODELED_THREAT",
+        "exit": [
+          116,
+          136
+        ],
+        "escape": "BEFORE_ALL_MODELED_ROUTE_THREATS",
+        "status": "CONDITIONALLY_FEASIBLE"
+      }
+    },
+    {
+      "name": "EX-unknown-hit",
+      "input": {
+        "weapon": "EX",
+        "shots": 2,
+        "flight": [
+          10,
+          15
+        ],
+        "targetHp": [
+          100,
+          100
+        ],
+        "damagePerHit": [
+          55,
+          90
+        ],
+        "ink": [
+          100,
+          100
+        ],
+        "reserve": [
+          15,
+          15
+        ],
+        "ordinaryOnly": true,
+        "enemyToThreatSet": [
+          25,
+          26
+        ],
+        "enemySpeedMax": 0.24,
+        "exitDelayAfterLastLaunch": [
+          25,
+          35
+        ],
+        "exitTravelTime": [
+          20,
+          30
+        ],
+        "routeThreatDeadline": [
+          180,
+          190
+        ],
+        "routeCoverageComplete": true,
+        "hitFeasibilityCertified": false
+      },
+      "expect": "UNKNOWN_OR_CHANGE_SEQUENCE",
+      "actual": {
+        "endLaunch": 71,
+        "hit": [
+          81,
+          86
+        ],
+        "inkNeed": [
+          38.4,
+          38.4
+        ],
+        "ink": "ENOUGH",
+        "damage": "SUFFICIENT_IF_ALL_HIT",
+        "earliestThreatLowerBound": 104.16666666666667,
+        "finish": "BEFORE_EARLIEST_MODELED_THREAT",
+        "exit": [
+          116,
+          136
+        ],
+        "escape": "BEFORE_ALL_MODELED_ROUTE_THREATS",
+        "status": "UNKNOWN_OR_CHANGE_SEQUENCE"
+      }
+    },
+    {
+      "name": "EX-short-approach",
+      "input": {
+        "weapon": "EX",
+        "shots": 2,
+        "flight": [
+          10,
+          15
+        ],
+        "targetHp": [
+          100,
+          100
+        ],
+        "damagePerHit": [
+          55,
+          90
+        ],
+        "ink": [
+          100,
+          100
+        ],
+        "reserve": [
+          15,
+          15
+        ],
+        "ordinaryOnly": true,
+        "enemyToThreatSet": [
+          2,
+          3
+        ],
+        "enemySpeedMax": 0.24,
+        "exitDelayAfterLastLaunch": [
+          25,
+          35
+        ],
+        "exitTravelTime": [
+          20,
+          30
+        ],
+        "routeThreatDeadline": [
+          180,
+          190
+        ],
+        "routeCoverageComplete": true,
+        "hitFeasibilityCertified": true
+      },
+      "expect": "UNKNOWN_OR_CHANGE_SEQUENCE",
+      "actual": {
+        "endLaunch": 71,
+        "hit": [
+          81,
+          86
+        ],
+        "inkNeed": [
+          38.4,
+          38.4
+        ],
+        "ink": "ENOUGH",
+        "damage": "SUFFICIENT_IF_ALL_HIT",
+        "earliestThreatLowerBound": 8.333333333333334,
+        "finish": "NOT_CERTIFIED",
+        "exit": [
+          116,
+          136
+        ],
+        "escape": "BEFORE_ALL_MODELED_ROUTE_THREATS",
+        "status": "UNKNOWN_OR_CHANGE_SEQUENCE"
+      }
+    },
+    {
+      "name": "EX-already-threatens",
+      "input": {
+        "weapon": "EX",
+        "shots": 2,
+        "flight": [
+          10,
+          15
+        ],
+        "targetHp": [
+          100,
+          100
+        ],
+        "damagePerHit": [
+          55,
+          90
+        ],
+        "ink": [
+          100,
+          100
+        ],
+        "reserve": [
+          15,
+          15
+        ],
+        "ordinaryOnly": true,
+        "enemyToThreatSet": [
+          0,
+          0
+        ],
+        "enemySpeedMax": 0.24,
+        "exitDelayAfterLastLaunch": [
+          25,
+          35
+        ],
+        "exitTravelTime": [
+          20,
+          30
+        ],
+        "routeThreatDeadline": [
+          180,
+          190
+        ],
+        "routeCoverageComplete": true,
+        "hitFeasibilityCertified": true
+      },
+      "expect": "UNKNOWN_OR_CHANGE_SEQUENCE",
+      "actual": {
+        "endLaunch": 71,
+        "hit": [
+          81,
+          86
+        ],
+        "inkNeed": [
+          38.4,
+          38.4
+        ],
+        "ink": "ENOUGH",
+        "damage": "SUFFICIENT_IF_ALL_HIT",
+        "earliestThreatLowerBound": 0,
+        "finish": "NOT_CERTIFIED",
+        "exit": [
+          116,
+          136
+        ],
+        "escape": "BEFORE_ALL_MODELED_ROUTE_THREATS",
+        "status": "UNKNOWN_OR_CHANGE_SEQUENCE"
+      }
+    },
+    {
+      "name": "EX-nonordinary-movement",
+      "input": {
+        "weapon": "EX",
+        "shots": 2,
+        "flight": [
+          10,
+          15
+        ],
+        "targetHp": [
+          100,
+          100
+        ],
+        "damagePerHit": [
+          55,
+          90
+        ],
+        "ink": [
+          100,
+          100
+        ],
+        "reserve": [
+          15,
+          15
+        ],
+        "ordinaryOnly": false,
+        "enemyToThreatSet": [
+          25,
+          26
+        ],
+        "enemySpeedMax": 0.24,
+        "exitDelayAfterLastLaunch": [
+          25,
+          35
+        ],
+        "exitTravelTime": [
+          20,
+          30
+        ],
+        "routeThreatDeadline": [
+          180,
+          190
+        ],
+        "routeCoverageComplete": true,
+        "hitFeasibilityCertified": true
+      },
+      "expect": "UNKNOWN_OR_CHANGE_SEQUENCE",
+      "actual": {
+        "endLaunch": 71,
+        "hit": [
+          81,
+          86
+        ],
+        "inkNeed": [
+          38.4,
+          38.4
+        ],
+        "ink": "ENOUGH",
+        "damage": "SUFFICIENT_IF_ALL_HIT",
+        "earliestThreatLowerBound": null,
+        "finish": "UNKNOWN",
+        "exit": [
+          116,
+          136
+        ],
+        "escape": "BEFORE_ALL_MODELED_ROUTE_THREATS",
+        "status": "UNKNOWN_OR_CHANGE_SEQUENCE"
+      }
+    },
+    {
+      "name": "EX-no-route-coverage",
+      "input": {
+        "weapon": "EX",
+        "shots": 2,
+        "flight": [
+          10,
+          15
+        ],
+        "targetHp": [
+          100,
+          100
+        ],
+        "damagePerHit": [
+          55,
+          90
+        ],
+        "ink": [
+          100,
+          100
+        ],
+        "reserve": [
+          15,
+          15
+        ],
+        "ordinaryOnly": true,
+        "enemyToThreatSet": [
+          25,
+          26
+        ],
+        "enemySpeedMax": 0.24,
+        "exitDelayAfterLastLaunch": [
+          25,
+          35
+        ],
+        "exitTravelTime": [
+          20,
+          30
+        ],
+        "routeThreatDeadline": [
+          180,
+          190
+        ],
+        "routeCoverageComplete": false,
+        "hitFeasibilityCertified": true
+      },
+      "expect": "UNKNOWN_OR_CHANGE_SEQUENCE",
+      "actual": {
+        "endLaunch": 71,
+        "hit": [
+          81,
+          86
+        ],
+        "inkNeed": [
+          38.4,
+          38.4
+        ],
+        "ink": "ENOUGH",
+        "damage": "SUFFICIENT_IF_ALL_HIT",
+        "earliestThreatLowerBound": 104.16666666666667,
+        "finish": "BEFORE_EARLIEST_MODELED_THREAT",
+        "exit": [
+          116,
+          136
+        ],
+        "escape": "UNKNOWN",
+        "status": "UNKNOWN_OR_CHANGE_SEQUENCE"
+      }
+    },
+    {
+      "name": "EX-too-late-retreat",
+      "input": {
+        "weapon": "EX",
+        "shots": 2,
+        "flight": [
+          10,
+          15
+        ],
+        "targetHp": [
+          100,
+          100
+        ],
+        "damagePerHit": [
+          55,
+          90
+        ],
+        "ink": [
+          100,
+          100
+        ],
+        "reserve": [
+          15,
+          15
+        ],
+        "ordinaryOnly": true,
+        "enemyToThreatSet": [
+          25,
+          26
+        ],
+        "enemySpeedMax": 0.24,
+        "exitDelayAfterLastLaunch": [
+          25,
+          35
+        ],
+        "exitTravelTime": [
+          20,
+          30
+        ],
+        "routeThreatDeadline": [
+          60,
+          65
+        ],
+        "routeCoverageComplete": true,
+        "hitFeasibilityCertified": true
+      },
+      "expect": "UNKNOWN_OR_CHANGE_SEQUENCE",
+      "actual": {
+        "endLaunch": 71,
+        "hit": [
+          81,
+          86
+        ],
+        "inkNeed": [
+          38.4,
+          38.4
+        ],
+        "ink": "ENOUGH",
+        "damage": "SUFFICIENT_IF_ALL_HIT",
+        "earliestThreatLowerBound": 104.16666666666667,
+        "finish": "BEFORE_EARLIEST_MODELED_THREAT",
+        "exit": [
+          116,
+          136
+        ],
+        "escape": "NOT_CERTIFIED",
+        "status": "UNKNOWN_OR_CHANGE_SEQUENCE"
+      }
+    },
+    {
+      "name": "EX-ink-short",
+      "input": {
+        "weapon": "EX",
+        "shots": 2,
+        "flight": [
+          10,
+          15
+        ],
+        "targetHp": [
+          100,
+          100
+        ],
+        "damagePerHit": [
+          55,
+          90
+        ],
+        "ink": [
+          10,
+          10
+        ],
+        "reserve": [
+          15,
+          15
+        ],
+        "ordinaryOnly": true,
+        "enemyToThreatSet": [
+          25,
+          26
+        ],
+        "enemySpeedMax": 0.24,
+        "exitDelayAfterLastLaunch": [
+          25,
+          35
+        ],
+        "exitTravelTime": [
+          20,
+          30
+        ],
+        "routeThreatDeadline": [
+          180,
+          190
+        ],
+        "routeCoverageComplete": true,
+        "hitFeasibilityCertified": true
+      },
+      "expect": "REJECT_THIS_SEQUENCE",
+      "actual": {
+        "endLaunch": 71,
+        "hit": [
+          81,
+          86
+        ],
+        "inkNeed": [
+          38.4,
+          38.4
+        ],
+        "ink": "INSUFFICIENT",
+        "damage": "SUFFICIENT_IF_ALL_HIT",
+        "earliestThreatLowerBound": 104.16666666666667,
+        "finish": "BEFORE_EARLIEST_MODELED_THREAT",
+        "exit": [
+          116,
+          136
+        ],
+        "escape": "BEFORE_ALL_MODELED_ROUTE_THREATS",
+        "status": "REJECT_THIS_SEQUENCE"
+      }
+    },
+    {
+      "name": "EX-damage-short",
+      "input": {
+        "weapon": "EX",
+        "shots": 2,
+        "flight": [
+          10,
+          15
+        ],
+        "targetHp": [
+          100,
+          100
+        ],
+        "damagePerHit": [
+          35,
+          38
+        ],
+        "ink": [
+          100,
+          100
+        ],
+        "reserve": [
+          15,
+          15
+        ],
+        "ordinaryOnly": true,
+        "enemyToThreatSet": [
+          25,
+          26
+        ],
+        "enemySpeedMax": 0.24,
+        "exitDelayAfterLastLaunch": [
+          25,
+          35
+        ],
+        "exitTravelTime": [
+          20,
+          30
+        ],
+        "routeThreatDeadline": [
+          180,
+          190
+        ],
+        "routeCoverageComplete": true,
+        "hitFeasibilityCertified": true
+      },
+      "expect": "REJECT_THIS_SEQUENCE",
+      "actual": {
+        "endLaunch": 71,
+        "hit": [
+          81,
+          86
+        ],
+        "inkNeed": [
+          38.4,
+          38.4
+        ],
+        "ink": "ENOUGH",
+        "damage": "INSUFFICIENT",
+        "earliestThreatLowerBound": 104.16666666666667,
+        "finish": "BEFORE_EARLIEST_MODELED_THREAT",
+        "exit": [
+          116,
+          136
+        ],
+        "escape": "BEFORE_ALL_MODELED_ROUTE_THREATS",
+        "status": "REJECT_THIS_SEQUENCE"
+      }
+    },
+    {
+      "name": "EX-unknown-recovery",
+      "input": {
+        "weapon": "EX",
+        "shots": 2,
+        "flight": [
+          10,
+          15
+        ],
+        "targetHp": [
+          100,
+          100
+        ],
+        "damagePerHit": [
+          55,
+          90
+        ],
+        "ink": [
+          100,
+          100
+        ],
+        "reserve": [
+          15,
+          15
+        ],
+        "ordinaryOnly": true,
+        "enemyToThreatSet": [
+          25,
+          26
+        ],
+        "enemySpeedMax": 0.24,
+        "exitDelayAfterLastLaunch": null,
+        "exitTravelTime": [
+          20,
+          30
+        ],
+        "routeThreatDeadline": [
+          180,
+          190
+        ],
+        "routeCoverageComplete": true,
+        "hitFeasibilityCertified": true
+      },
+      "expect": "UNKNOWN_OR_CHANGE_SEQUENCE",
+      "actual": {
+        "endLaunch": 71,
+        "hit": [
+          81,
+          86
+        ],
+        "inkNeed": [
+          38.4,
+          38.4
+        ],
+        "ink": "ENOUGH",
+        "damage": "SUFFICIENT_IF_ALL_HIT",
+        "earliestThreatLowerBound": 104.16666666666667,
+        "finish": "BEFORE_EARLIEST_MODELED_THREAT",
+        "exit": null,
+        "escape": "UNKNOWN",
+        "status": "UNKNOWN_OR_CHANGE_SEQUENCE"
+      }
+    },
+    {
+      "name": "EX-uncertain-hp",
+      "input": {
+        "weapon": "EX",
+        "shots": 2,
+        "flight": [
+          10,
+          15
+        ],
+        "targetHp": [
+          80,
+          100
+        ],
+        "damagePerHit": [
+          38,
+          52
+        ],
+        "ink": [
+          100,
+          100
+        ],
+        "reserve": [
+          15,
+          15
+        ],
+        "ordinaryOnly": true,
+        "enemyToThreatSet": [
+          25,
+          26
+        ],
+        "enemySpeedMax": 0.24,
+        "exitDelayAfterLastLaunch": [
+          25,
+          35
+        ],
+        "exitTravelTime": [
+          20,
+          30
+        ],
+        "routeThreatDeadline": [
+          180,
+          190
+        ],
+        "routeCoverageComplete": true,
+        "hitFeasibilityCertified": true
+      },
+      "expect": "UNKNOWN_OR_CHANGE_SEQUENCE",
+      "actual": {
+        "endLaunch": 71,
+        "hit": [
+          81,
+          86
+        ],
+        "inkNeed": [
+          38.4,
+          38.4
+        ],
+        "ink": "ENOUGH",
+        "damage": "UNKNOWN",
+        "earliestThreatLowerBound": 104.16666666666667,
+        "finish": "BEFORE_EARLIEST_MODELED_THREAT",
+        "exit": [
+          116,
+          136
+        ],
+        "escape": "BEFORE_ALL_MODELED_ROUTE_THREATS",
+        "status": "UNKNOWN_OR_CHANGE_SEQUENCE"
+      }
+    },
+    {
+      "name": "EX-strict-tie",
+      "input": {
+        "weapon": "EX",
+        "shots": 2,
+        "flight": [
+          10,
+          15
+        ],
+        "targetHp": [
+          100,
+          100
+        ],
+        "damagePerHit": [
+          55,
+          90
+        ],
+        "ink": [
+          100,
+          100
+        ],
+        "reserve": [
+          15,
+          15
+        ],
+        "ordinaryOnly": true,
+        "enemyToThreatSet": [
+          20.64,
+          30
+        ],
+        "enemySpeedMax": 0.24,
+        "exitDelayAfterLastLaunch": [
+          25,
+          35
+        ],
+        "exitTravelTime": [
+          20,
+          30
+        ],
+        "routeThreatDeadline": [
+          180,
+          190
+        ],
+        "routeCoverageComplete": true,
+        "hitFeasibilityCertified": true
+      },
+      "expect": "UNKNOWN_OR_CHANGE_SEQUENCE",
+      "actual": {
+        "endLaunch": 71,
+        "hit": [
+          81,
+          86
+        ],
+        "inkNeed": [
+          38.4,
+          38.4
+        ],
+        "ink": "ENOUGH",
+        "damage": "SUFFICIENT_IF_ALL_HIT",
+        "earliestThreatLowerBound": 86,
+        "finish": "NOT_CERTIFIED",
+        "exit": [
+          116,
+          136
+        ],
+        "escape": "BEFORE_ALL_MODELED_ROUTE_THREATS",
+        "status": "UNKNOWN_OR_CHANGE_SEQUENCE"
+      }
+    },
+    {
+      "name": "SC-all-conditions",
+      "input": {
+        "weapon": "SC",
+        "shots": 2,
+        "flight": [
+          10,
+          15
+        ],
+        "targetHp": [
+          100,
+          100
+        ],
+        "damagePerHit": [
+          55,
+          90
+        ],
+        "ink": [
+          100,
+          100
+        ],
+        "reserve": [
+          15,
+          15
+        ],
+        "ordinaryOnly": true,
+        "enemyToThreatSet": [
+          25,
+          26
+        ],
+        "enemySpeedMax": 0.24,
+        "exitDelayAfterLastLaunch": [
+          25,
+          35
+        ],
+        "exitTravelTime": [
+          20,
+          30
+        ],
+        "routeThreatDeadline": [
+          180,
+          190
+        ],
+        "routeCoverageComplete": true,
+        "hitFeasibilityCertified": true
+      },
+      "expect": "CONDITIONALLY_FEASIBLE",
+      "actual": {
+        "endLaunch": 50,
+        "hit": [
+          60,
+          65
+        ],
+        "inkNeed": [
+          32.2,
+          32.2
+        ],
+        "ink": "ENOUGH",
+        "damage": "SUFFICIENT_IF_ALL_HIT",
+        "earliestThreatLowerBound": 104.16666666666667,
+        "finish": "BEFORE_EARLIEST_MODELED_THREAT",
+        "exit": [
+          95,
+          115
+        ],
+        "escape": "BEFORE_ALL_MODELED_ROUTE_THREATS",
+        "status": "CONDITIONALLY_FEASIBLE"
+      }
+    },
+    {
+      "name": "SC-unknown-hit",
+      "input": {
+        "weapon": "SC",
+        "shots": 2,
+        "flight": [
+          10,
+          15
+        ],
+        "targetHp": [
+          100,
+          100
+        ],
+        "damagePerHit": [
+          55,
+          90
+        ],
+        "ink": [
+          100,
+          100
+        ],
+        "reserve": [
+          15,
+          15
+        ],
+        "ordinaryOnly": true,
+        "enemyToThreatSet": [
+          25,
+          26
+        ],
+        "enemySpeedMax": 0.24,
+        "exitDelayAfterLastLaunch": [
+          25,
+          35
+        ],
+        "exitTravelTime": [
+          20,
+          30
+        ],
+        "routeThreatDeadline": [
+          180,
+          190
+        ],
+        "routeCoverageComplete": true,
+        "hitFeasibilityCertified": false
+      },
+      "expect": "UNKNOWN_OR_CHANGE_SEQUENCE",
+      "actual": {
+        "endLaunch": 50,
+        "hit": [
+          60,
+          65
+        ],
+        "inkNeed": [
+          32.2,
+          32.2
+        ],
+        "ink": "ENOUGH",
+        "damage": "SUFFICIENT_IF_ALL_HIT",
+        "earliestThreatLowerBound": 104.16666666666667,
+        "finish": "BEFORE_EARLIEST_MODELED_THREAT",
+        "exit": [
+          95,
+          115
+        ],
+        "escape": "BEFORE_ALL_MODELED_ROUTE_THREATS",
+        "status": "UNKNOWN_OR_CHANGE_SEQUENCE"
+      }
+    },
+    {
+      "name": "SC-short-approach",
+      "input": {
+        "weapon": "SC",
+        "shots": 2,
+        "flight": [
+          10,
+          15
+        ],
+        "targetHp": [
+          100,
+          100
+        ],
+        "damagePerHit": [
+          55,
+          90
+        ],
+        "ink": [
+          100,
+          100
+        ],
+        "reserve": [
+          15,
+          15
+        ],
+        "ordinaryOnly": true,
+        "enemyToThreatSet": [
+          2,
+          3
+        ],
+        "enemySpeedMax": 0.24,
+        "exitDelayAfterLastLaunch": [
+          25,
+          35
+        ],
+        "exitTravelTime": [
+          20,
+          30
+        ],
+        "routeThreatDeadline": [
+          180,
+          190
+        ],
+        "routeCoverageComplete": true,
+        "hitFeasibilityCertified": true
+      },
+      "expect": "UNKNOWN_OR_CHANGE_SEQUENCE",
+      "actual": {
+        "endLaunch": 50,
+        "hit": [
+          60,
+          65
+        ],
+        "inkNeed": [
+          32.2,
+          32.2
+        ],
+        "ink": "ENOUGH",
+        "damage": "SUFFICIENT_IF_ALL_HIT",
+        "earliestThreatLowerBound": 8.333333333333334,
+        "finish": "NOT_CERTIFIED",
+        "exit": [
+          95,
+          115
+        ],
+        "escape": "BEFORE_ALL_MODELED_ROUTE_THREATS",
+        "status": "UNKNOWN_OR_CHANGE_SEQUENCE"
+      }
+    },
+    {
+      "name": "SC-already-threatens",
+      "input": {
+        "weapon": "SC",
+        "shots": 2,
+        "flight": [
+          10,
+          15
+        ],
+        "targetHp": [
+          100,
+          100
+        ],
+        "damagePerHit": [
+          55,
+          90
+        ],
+        "ink": [
+          100,
+          100
+        ],
+        "reserve": [
+          15,
+          15
+        ],
+        "ordinaryOnly": true,
+        "enemyToThreatSet": [
+          0,
+          0
+        ],
+        "enemySpeedMax": 0.24,
+        "exitDelayAfterLastLaunch": [
+          25,
+          35
+        ],
+        "exitTravelTime": [
+          20,
+          30
+        ],
+        "routeThreatDeadline": [
+          180,
+          190
+        ],
+        "routeCoverageComplete": true,
+        "hitFeasibilityCertified": true
+      },
+      "expect": "UNKNOWN_OR_CHANGE_SEQUENCE",
+      "actual": {
+        "endLaunch": 50,
+        "hit": [
+          60,
+          65
+        ],
+        "inkNeed": [
+          32.2,
+          32.2
+        ],
+        "ink": "ENOUGH",
+        "damage": "SUFFICIENT_IF_ALL_HIT",
+        "earliestThreatLowerBound": 0,
+        "finish": "NOT_CERTIFIED",
+        "exit": [
+          95,
+          115
+        ],
+        "escape": "BEFORE_ALL_MODELED_ROUTE_THREATS",
+        "status": "UNKNOWN_OR_CHANGE_SEQUENCE"
+      }
+    },
+    {
+      "name": "SC-nonordinary-movement",
+      "input": {
+        "weapon": "SC",
+        "shots": 2,
+        "flight": [
+          10,
+          15
+        ],
+        "targetHp": [
+          100,
+          100
+        ],
+        "damagePerHit": [
+          55,
+          90
+        ],
+        "ink": [
+          100,
+          100
+        ],
+        "reserve": [
+          15,
+          15
+        ],
+        "ordinaryOnly": false,
+        "enemyToThreatSet": [
+          25,
+          26
+        ],
+        "enemySpeedMax": 0.24,
+        "exitDelayAfterLastLaunch": [
+          25,
+          35
+        ],
+        "exitTravelTime": [
+          20,
+          30
+        ],
+        "routeThreatDeadline": [
+          180,
+          190
+        ],
+        "routeCoverageComplete": true,
+        "hitFeasibilityCertified": true
+      },
+      "expect": "UNKNOWN_OR_CHANGE_SEQUENCE",
+      "actual": {
+        "endLaunch": 50,
+        "hit": [
+          60,
+          65
+        ],
+        "inkNeed": [
+          32.2,
+          32.2
+        ],
+        "ink": "ENOUGH",
+        "damage": "SUFFICIENT_IF_ALL_HIT",
+        "earliestThreatLowerBound": null,
+        "finish": "UNKNOWN",
+        "exit": [
+          95,
+          115
+        ],
+        "escape": "BEFORE_ALL_MODELED_ROUTE_THREATS",
+        "status": "UNKNOWN_OR_CHANGE_SEQUENCE"
+      }
+    },
+    {
+      "name": "SC-no-route-coverage",
+      "input": {
+        "weapon": "SC",
+        "shots": 2,
+        "flight": [
+          10,
+          15
+        ],
+        "targetHp": [
+          100,
+          100
+        ],
+        "damagePerHit": [
+          55,
+          90
+        ],
+        "ink": [
+          100,
+          100
+        ],
+        "reserve": [
+          15,
+          15
+        ],
+        "ordinaryOnly": true,
+        "enemyToThreatSet": [
+          25,
+          26
+        ],
+        "enemySpeedMax": 0.24,
+        "exitDelayAfterLastLaunch": [
+          25,
+          35
+        ],
+        "exitTravelTime": [
+          20,
+          30
+        ],
+        "routeThreatDeadline": [
+          180,
+          190
+        ],
+        "routeCoverageComplete": false,
+        "hitFeasibilityCertified": true
+      },
+      "expect": "UNKNOWN_OR_CHANGE_SEQUENCE",
+      "actual": {
+        "endLaunch": 50,
+        "hit": [
+          60,
+          65
+        ],
+        "inkNeed": [
+          32.2,
+          32.2
+        ],
+        "ink": "ENOUGH",
+        "damage": "SUFFICIENT_IF_ALL_HIT",
+        "earliestThreatLowerBound": 104.16666666666667,
+        "finish": "BEFORE_EARLIEST_MODELED_THREAT",
+        "exit": [
+          95,
+          115
+        ],
+        "escape": "UNKNOWN",
+        "status": "UNKNOWN_OR_CHANGE_SEQUENCE"
+      }
+    },
+    {
+      "name": "SC-too-late-retreat",
+      "input": {
+        "weapon": "SC",
+        "shots": 2,
+        "flight": [
+          10,
+          15
+        ],
+        "targetHp": [
+          100,
+          100
+        ],
+        "damagePerHit": [
+          55,
+          90
+        ],
+        "ink": [
+          100,
+          100
+        ],
+        "reserve": [
+          15,
+          15
+        ],
+        "ordinaryOnly": true,
+        "enemyToThreatSet": [
+          25,
+          26
+        ],
+        "enemySpeedMax": 0.24,
+        "exitDelayAfterLastLaunch": [
+          25,
+          35
+        ],
+        "exitTravelTime": [
+          20,
+          30
+        ],
+        "routeThreatDeadline": [
+          60,
+          65
+        ],
+        "routeCoverageComplete": true,
+        "hitFeasibilityCertified": true
+      },
+      "expect": "UNKNOWN_OR_CHANGE_SEQUENCE",
+      "actual": {
+        "endLaunch": 50,
+        "hit": [
+          60,
+          65
+        ],
+        "inkNeed": [
+          32.2,
+          32.2
+        ],
+        "ink": "ENOUGH",
+        "damage": "SUFFICIENT_IF_ALL_HIT",
+        "earliestThreatLowerBound": 104.16666666666667,
+        "finish": "BEFORE_EARLIEST_MODELED_THREAT",
+        "exit": [
+          95,
+          115
+        ],
+        "escape": "NOT_CERTIFIED",
+        "status": "UNKNOWN_OR_CHANGE_SEQUENCE"
+      }
+    },
+    {
+      "name": "SC-ink-short",
+      "input": {
+        "weapon": "SC",
+        "shots": 2,
+        "flight": [
+          10,
+          15
+        ],
+        "targetHp": [
+          100,
+          100
+        ],
+        "damagePerHit": [
+          55,
+          90
+        ],
+        "ink": [
+          10,
+          10
+        ],
+        "reserve": [
+          15,
+          15
+        ],
+        "ordinaryOnly": true,
+        "enemyToThreatSet": [
+          25,
+          26
+        ],
+        "enemySpeedMax": 0.24,
+        "exitDelayAfterLastLaunch": [
+          25,
+          35
+        ],
+        "exitTravelTime": [
+          20,
+          30
+        ],
+        "routeThreatDeadline": [
+          180,
+          190
+        ],
+        "routeCoverageComplete": true,
+        "hitFeasibilityCertified": true
+      },
+      "expect": "REJECT_THIS_SEQUENCE",
+      "actual": {
+        "endLaunch": 50,
+        "hit": [
+          60,
+          65
+        ],
+        "inkNeed": [
+          32.2,
+          32.2
+        ],
+        "ink": "INSUFFICIENT",
+        "damage": "SUFFICIENT_IF_ALL_HIT",
+        "earliestThreatLowerBound": 104.16666666666667,
+        "finish": "BEFORE_EARLIEST_MODELED_THREAT",
+        "exit": [
+          95,
+          115
+        ],
+        "escape": "BEFORE_ALL_MODELED_ROUTE_THREATS",
+        "status": "REJECT_THIS_SEQUENCE"
+      }
+    },
+    {
+      "name": "SC-damage-short",
+      "input": {
+        "weapon": "SC",
+        "shots": 2,
+        "flight": [
+          10,
+          15
+        ],
+        "targetHp": [
+          100,
+          100
+        ],
+        "damagePerHit": [
+          35,
+          38
+        ],
+        "ink": [
+          100,
+          100
+        ],
+        "reserve": [
+          15,
+          15
+        ],
+        "ordinaryOnly": true,
+        "enemyToThreatSet": [
+          25,
+          26
+        ],
+        "enemySpeedMax": 0.24,
+        "exitDelayAfterLastLaunch": [
+          25,
+          35
+        ],
+        "exitTravelTime": [
+          20,
+          30
+        ],
+        "routeThreatDeadline": [
+          180,
+          190
+        ],
+        "routeCoverageComplete": true,
+        "hitFeasibilityCertified": true
+      },
+      "expect": "REJECT_THIS_SEQUENCE",
+      "actual": {
+        "endLaunch": 50,
+        "hit": [
+          60,
+          65
+        ],
+        "inkNeed": [
+          32.2,
+          32.2
+        ],
+        "ink": "ENOUGH",
+        "damage": "INSUFFICIENT",
+        "earliestThreatLowerBound": 104.16666666666667,
+        "finish": "BEFORE_EARLIEST_MODELED_THREAT",
+        "exit": [
+          95,
+          115
+        ],
+        "escape": "BEFORE_ALL_MODELED_ROUTE_THREATS",
+        "status": "REJECT_THIS_SEQUENCE"
+      }
+    },
+    {
+      "name": "SC-unknown-recovery",
+      "input": {
+        "weapon": "SC",
+        "shots": 2,
+        "flight": [
+          10,
+          15
+        ],
+        "targetHp": [
+          100,
+          100
+        ],
+        "damagePerHit": [
+          55,
+          90
+        ],
+        "ink": [
+          100,
+          100
+        ],
+        "reserve": [
+          15,
+          15
+        ],
+        "ordinaryOnly": true,
+        "enemyToThreatSet": [
+          25,
+          26
+        ],
+        "enemySpeedMax": 0.24,
+        "exitDelayAfterLastLaunch": null,
+        "exitTravelTime": [
+          20,
+          30
+        ],
+        "routeThreatDeadline": [
+          180,
+          190
+        ],
+        "routeCoverageComplete": true,
+        "hitFeasibilityCertified": true
+      },
+      "expect": "UNKNOWN_OR_CHANGE_SEQUENCE",
+      "actual": {
+        "endLaunch": 50,
+        "hit": [
+          60,
+          65
+        ],
+        "inkNeed": [
+          32.2,
+          32.2
+        ],
+        "ink": "ENOUGH",
+        "damage": "SUFFICIENT_IF_ALL_HIT",
+        "earliestThreatLowerBound": 104.16666666666667,
+        "finish": "BEFORE_EARLIEST_MODELED_THREAT",
+        "exit": null,
+        "escape": "UNKNOWN",
+        "status": "UNKNOWN_OR_CHANGE_SEQUENCE"
+      }
+    },
+    {
+      "name": "SC-uncertain-hp",
+      "input": {
+        "weapon": "SC",
+        "shots": 2,
+        "flight": [
+          10,
+          15
+        ],
+        "targetHp": [
+          80,
+          100
+        ],
+        "damagePerHit": [
+          38,
+          52
+        ],
+        "ink": [
+          100,
+          100
+        ],
+        "reserve": [
+          15,
+          15
+        ],
+        "ordinaryOnly": true,
+        "enemyToThreatSet": [
+          25,
+          26
+        ],
+        "enemySpeedMax": 0.24,
+        "exitDelayAfterLastLaunch": [
+          25,
+          35
+        ],
+        "exitTravelTime": [
+          20,
+          30
+        ],
+        "routeThreatDeadline": [
+          180,
+          190
+        ],
+        "routeCoverageComplete": true,
+        "hitFeasibilityCertified": true
+      },
+      "expect": "UNKNOWN_OR_CHANGE_SEQUENCE",
+      "actual": {
+        "endLaunch": 50,
+        "hit": [
+          60,
+          65
+        ],
+        "inkNeed": [
+          32.2,
+          32.2
+        ],
+        "ink": "ENOUGH",
+        "damage": "UNKNOWN",
+        "earliestThreatLowerBound": 104.16666666666667,
+        "finish": "BEFORE_EARLIEST_MODELED_THREAT",
+        "exit": [
+          95,
+          115
+        ],
+        "escape": "BEFORE_ALL_MODELED_ROUTE_THREATS",
+        "status": "UNKNOWN_OR_CHANGE_SEQUENCE"
+      }
+    },
+    {
+      "name": "SC-strict-tie",
+      "input": {
+        "weapon": "SC",
+        "shots": 2,
+        "flight": [
+          10,
+          15
+        ],
+        "targetHp": [
+          100,
+          100
+        ],
+        "damagePerHit": [
+          55,
+          90
+        ],
+        "ink": [
+          100,
+          100
+        ],
+        "reserve": [
+          15,
+          15
+        ],
+        "ordinaryOnly": true,
+        "enemyToThreatSet": [
+          15.6,
+          30
+        ],
+        "enemySpeedMax": 0.24,
+        "exitDelayAfterLastLaunch": [
+          25,
+          35
+        ],
+        "exitTravelTime": [
+          20,
+          30
+        ],
+        "routeThreatDeadline": [
+          180,
+          190
+        ],
+        "routeCoverageComplete": true,
+        "hitFeasibilityCertified": true
+      },
+      "expect": "UNKNOWN_OR_CHANGE_SEQUENCE",
+      "actual": {
+        "endLaunch": 50,
+        "hit": [
+          60,
+          65
+        ],
+        "inkNeed": [
+          32.2,
+          32.2
+        ],
+        "ink": "ENOUGH",
+        "damage": "SUFFICIENT_IF_ALL_HIT",
+        "earliestThreatLowerBound": 65,
+        "finish": "NOT_CERTIFIED",
+        "exit": [
+          95,
+          115
+        ],
+        "escape": "BEFORE_ALL_MODELED_ROUTE_THREATS",
+        "status": "UNKNOWN_OR_CHANGE_SEQUENCE"
+      }
+    }
+  ],
+  "grids": [
+    {
+      "weapon": "EX",
+      "hp": 10,
+      "damagePerHit": 35,
+      "assumedFlightF": 5,
+      "shots": 1,
+      "impactF": 21,
+      "requiredGapM_strictlyGreaterThan": 5.04
+    },
+    {
+      "weapon": "EX",
+      "hp": 10,
+      "damagePerHit": 35,
+      "assumedFlightF": 15,
+      "shots": 1,
+      "impactF": 31,
+      "requiredGapM_strictlyGreaterThan": 7.44
+    },
+    {
+      "weapon": "EX",
+      "hp": 10,
+      "damagePerHit": 35,
+      "assumedFlightF": 30,
+      "shots": 1,
+      "impactF": 46,
+      "requiredGapM_strictlyGreaterThan": 11.04
+    },
+    {
+      "weapon": "EX",
+      "hp": 35,
+      "damagePerHit": 35,
+      "assumedFlightF": 5,
+      "shots": 1,
+      "impactF": 21,
+      "requiredGapM_strictlyGreaterThan": 5.04
+    },
+    {
+      "weapon": "EX",
+      "hp": 35,
+      "damagePerHit": 35,
+      "assumedFlightF": 15,
+      "shots": 1,
+      "impactF": 31,
+      "requiredGapM_strictlyGreaterThan": 7.44
+    },
+    {
+      "weapon": "EX",
+      "hp": 35,
+      "damagePerHit": 35,
+      "assumedFlightF": 30,
+      "shots": 1,
+      "impactF": 46,
+      "requiredGapM_strictlyGreaterThan": 11.04
+    },
+    {
+      "weapon": "EX",
+      "hp": 50,
+      "damagePerHit": 35,
+      "assumedFlightF": 5,
+      "shots": 2,
+      "impactF": 76,
+      "requiredGapM_strictlyGreaterThan": 18.24
+    },
+    {
+      "weapon": "EX",
+      "hp": 50,
+      "damagePerHit": 35,
+      "assumedFlightF": 15,
+      "shots": 2,
+      "impactF": 86,
+      "requiredGapM_strictlyGreaterThan": 20.64
+    },
+    {
+      "weapon": "EX",
+      "hp": 50,
+      "damagePerHit": 35,
+      "assumedFlightF": 30,
+      "shots": 2,
+      "impactF": 101,
+      "requiredGapM_strictlyGreaterThan": 24.24
+    },
+    {
+      "weapon": "EX",
+      "hp": 75,
+      "damagePerHit": 35,
+      "assumedFlightF": 5,
+      "shots": 3,
+      "impactF": 131,
+      "requiredGapM_strictlyGreaterThan": 31.44
+    },
+    {
+      "weapon": "EX",
+      "hp": 75,
+      "damagePerHit": 35,
+      "assumedFlightF": 15,
+      "shots": 3,
+      "impactF": 141,
+      "requiredGapM_strictlyGreaterThan": 33.84
+    },
+    {
+      "weapon": "EX",
+      "hp": 75,
+      "damagePerHit": 35,
+      "assumedFlightF": 30,
+      "shots": 3,
+      "impactF": 156,
+      "requiredGapM_strictlyGreaterThan": 37.44
+    },
+    {
+      "weapon": "EX",
+      "hp": 100,
+      "damagePerHit": 35,
+      "assumedFlightF": 5,
+      "shots": 3,
+      "impactF": 131,
+      "requiredGapM_strictlyGreaterThan": 31.44
+    },
+    {
+      "weapon": "EX",
+      "hp": 100,
+      "damagePerHit": 35,
+      "assumedFlightF": 15,
+      "shots": 3,
+      "impactF": 141,
+      "requiredGapM_strictlyGreaterThan": 33.84
+    },
+    {
+      "weapon": "EX",
+      "hp": 100,
+      "damagePerHit": 35,
+      "assumedFlightF": 30,
+      "shots": 3,
+      "impactF": 156,
+      "requiredGapM_strictlyGreaterThan": 37.44
+    },
+    {
+      "weapon": "EX",
+      "hp": 10,
+      "damagePerHit": 55,
+      "assumedFlightF": 5,
+      "shots": 1,
+      "impactF": 21,
+      "requiredGapM_strictlyGreaterThan": 5.04
+    },
+    {
+      "weapon": "EX",
+      "hp": 10,
+      "damagePerHit": 55,
+      "assumedFlightF": 15,
+      "shots": 1,
+      "impactF": 31,
+      "requiredGapM_strictlyGreaterThan": 7.44
+    },
+    {
+      "weapon": "EX",
+      "hp": 10,
+      "damagePerHit": 55,
+      "assumedFlightF": 30,
+      "shots": 1,
+      "impactF": 46,
+      "requiredGapM_strictlyGreaterThan": 11.04
+    },
+    {
+      "weapon": "EX",
+      "hp": 35,
+      "damagePerHit": 55,
+      "assumedFlightF": 5,
+      "shots": 1,
+      "impactF": 21,
+      "requiredGapM_strictlyGreaterThan": 5.04
+    },
+    {
+      "weapon": "EX",
+      "hp": 35,
+      "damagePerHit": 55,
+      "assumedFlightF": 15,
+      "shots": 1,
+      "impactF": 31,
+      "requiredGapM_strictlyGreaterThan": 7.44
+    },
+    {
+      "weapon": "EX",
+      "hp": 35,
+      "damagePerHit": 55,
+      "assumedFlightF": 30,
+      "shots": 1,
+      "impactF": 46,
+      "requiredGapM_strictlyGreaterThan": 11.04
+    },
+    {
+      "weapon": "EX",
+      "hp": 50,
+      "damagePerHit": 55,
+      "assumedFlightF": 5,
+      "shots": 1,
+      "impactF": 21,
+      "requiredGapM_strictlyGreaterThan": 5.04
+    },
+    {
+      "weapon": "EX",
+      "hp": 50,
+      "damagePerHit": 55,
+      "assumedFlightF": 15,
+      "shots": 1,
+      "impactF": 31,
+      "requiredGapM_strictlyGreaterThan": 7.44
+    },
+    {
+      "weapon": "EX",
+      "hp": 50,
+      "damagePerHit": 55,
+      "assumedFlightF": 30,
+      "shots": 1,
+      "impactF": 46,
+      "requiredGapM_strictlyGreaterThan": 11.04
+    },
+    {
+      "weapon": "EX",
+      "hp": 75,
+      "damagePerHit": 55,
+      "assumedFlightF": 5,
+      "shots": 2,
+      "impactF": 76,
+      "requiredGapM_strictlyGreaterThan": 18.24
+    },
+    {
+      "weapon": "EX",
+      "hp": 75,
+      "damagePerHit": 55,
+      "assumedFlightF": 15,
+      "shots": 2,
+      "impactF": 86,
+      "requiredGapM_strictlyGreaterThan": 20.64
+    },
+    {
+      "weapon": "EX",
+      "hp": 75,
+      "damagePerHit": 55,
+      "assumedFlightF": 30,
+      "shots": 2,
+      "impactF": 101,
+      "requiredGapM_strictlyGreaterThan": 24.24
+    },
+    {
+      "weapon": "EX",
+      "hp": 100,
+      "damagePerHit": 55,
+      "assumedFlightF": 5,
+      "shots": 2,
+      "impactF": 76,
+      "requiredGapM_strictlyGreaterThan": 18.24
+    },
+    {
+      "weapon": "EX",
+      "hp": 100,
+      "damagePerHit": 55,
+      "assumedFlightF": 15,
+      "shots": 2,
+      "impactF": 86,
+      "requiredGapM_strictlyGreaterThan": 20.64
+    },
+    {
+      "weapon": "EX",
+      "hp": 100,
+      "damagePerHit": 55,
+      "assumedFlightF": 30,
+      "shots": 2,
+      "impactF": 101,
+      "requiredGapM_strictlyGreaterThan": 24.24
+    },
+    {
+      "weapon": "EX",
+      "hp": 10,
+      "damagePerHit": 90,
+      "assumedFlightF": 5,
+      "shots": 1,
+      "impactF": 21,
+      "requiredGapM_strictlyGreaterThan": 5.04
+    },
+    {
+      "weapon": "EX",
+      "hp": 10,
+      "damagePerHit": 90,
+      "assumedFlightF": 15,
+      "shots": 1,
+      "impactF": 31,
+      "requiredGapM_strictlyGreaterThan": 7.44
+    },
+    {
+      "weapon": "EX",
+      "hp": 10,
+      "damagePerHit": 90,
+      "assumedFlightF": 30,
+      "shots": 1,
+      "impactF": 46,
+      "requiredGapM_strictlyGreaterThan": 11.04
+    },
+    {
+      "weapon": "EX",
+      "hp": 35,
+      "damagePerHit": 90,
+      "assumedFlightF": 5,
+      "shots": 1,
+      "impactF": 21,
+      "requiredGapM_strictlyGreaterThan": 5.04
+    },
+    {
+      "weapon": "EX",
+      "hp": 35,
+      "damagePerHit": 90,
+      "assumedFlightF": 15,
+      "shots": 1,
+      "impactF": 31,
+      "requiredGapM_strictlyGreaterThan": 7.44
+    },
+    {
+      "weapon": "EX",
+      "hp": 35,
+      "damagePerHit": 90,
+      "assumedFlightF": 30,
+      "shots": 1,
+      "impactF": 46,
+      "requiredGapM_strictlyGreaterThan": 11.04
+    },
+    {
+      "weapon": "EX",
+      "hp": 50,
+      "damagePerHit": 90,
+      "assumedFlightF": 5,
+      "shots": 1,
+      "impactF": 21,
+      "requiredGapM_strictlyGreaterThan": 5.04
+    },
+    {
+      "weapon": "EX",
+      "hp": 50,
+      "damagePerHit": 90,
+      "assumedFlightF": 15,
+      "shots": 1,
+      "impactF": 31,
+      "requiredGapM_strictlyGreaterThan": 7.44
+    },
+    {
+      "weapon": "EX",
+      "hp": 50,
+      "damagePerHit": 90,
+      "assumedFlightF": 30,
+      "shots": 1,
+      "impactF": 46,
+      "requiredGapM_strictlyGreaterThan": 11.04
+    },
+    {
+      "weapon": "EX",
+      "hp": 75,
+      "damagePerHit": 90,
+      "assumedFlightF": 5,
+      "shots": 1,
+      "impactF": 21,
+      "requiredGapM_strictlyGreaterThan": 5.04
+    },
+    {
+      "weapon": "EX",
+      "hp": 75,
+      "damagePerHit": 90,
+      "assumedFlightF": 15,
+      "shots": 1,
+      "impactF": 31,
+      "requiredGapM_strictlyGreaterThan": 7.44
+    },
+    {
+      "weapon": "EX",
+      "hp": 75,
+      "damagePerHit": 90,
+      "assumedFlightF": 30,
+      "shots": 1,
+      "impactF": 46,
+      "requiredGapM_strictlyGreaterThan": 11.04
+    },
+    {
+      "weapon": "EX",
+      "hp": 100,
+      "damagePerHit": 90,
+      "assumedFlightF": 5,
+      "shots": 2,
+      "impactF": 76,
+      "requiredGapM_strictlyGreaterThan": 18.24
+    },
+    {
+      "weapon": "EX",
+      "hp": 100,
+      "damagePerHit": 90,
+      "assumedFlightF": 15,
+      "shots": 2,
+      "impactF": 86,
+      "requiredGapM_strictlyGreaterThan": 20.64
+    },
+    {
+      "weapon": "EX",
+      "hp": 100,
+      "damagePerHit": 90,
+      "assumedFlightF": 30,
+      "shots": 2,
+      "impactF": 101,
+      "requiredGapM_strictlyGreaterThan": 24.24
+    },
+    {
+      "weapon": "SC",
+      "hp": 10,
+      "damagePerHit": 38,
+      "assumedFlightF": 5,
+      "shots": 1,
+      "impactF": 17,
+      "requiredGapM_strictlyGreaterThan": 4.08
+    },
+    {
+      "weapon": "SC",
+      "hp": 10,
+      "damagePerHit": 38,
+      "assumedFlightF": 15,
+      "shots": 1,
+      "impactF": 27,
+      "requiredGapM_strictlyGreaterThan": 6.48
+    },
+    {
+      "weapon": "SC",
+      "hp": 10,
+      "damagePerHit": 38,
+      "assumedFlightF": 30,
+      "shots": 1,
+      "impactF": 42,
+      "requiredGapM_strictlyGreaterThan": 10.08
+    },
+    {
+      "weapon": "SC",
+      "hp": 35,
+      "damagePerHit": 38,
+      "assumedFlightF": 5,
+      "shots": 1,
+      "impactF": 17,
+      "requiredGapM_strictlyGreaterThan": 4.08
+    },
+    {
+      "weapon": "SC",
+      "hp": 35,
+      "damagePerHit": 38,
+      "assumedFlightF": 15,
+      "shots": 1,
+      "impactF": 27,
+      "requiredGapM_strictlyGreaterThan": 6.48
+    },
+    {
+      "weapon": "SC",
+      "hp": 35,
+      "damagePerHit": 38,
+      "assumedFlightF": 30,
+      "shots": 1,
+      "impactF": 42,
+      "requiredGapM_strictlyGreaterThan": 10.08
+    },
+    {
+      "weapon": "SC",
+      "hp": 50,
+      "damagePerHit": 38,
+      "assumedFlightF": 5,
+      "shots": 2,
+      "impactF": 55,
+      "requiredGapM_strictlyGreaterThan": 13.2
+    },
+    {
+      "weapon": "SC",
+      "hp": 50,
+      "damagePerHit": 38,
+      "assumedFlightF": 15,
+      "shots": 2,
+      "impactF": 65,
+      "requiredGapM_strictlyGreaterThan": 15.6
+    },
+    {
+      "weapon": "SC",
+      "hp": 50,
+      "damagePerHit": 38,
+      "assumedFlightF": 30,
+      "shots": 2,
+      "impactF": 80,
+      "requiredGapM_strictlyGreaterThan": 19.2
+    },
+    {
+      "weapon": "SC",
+      "hp": 75,
+      "damagePerHit": 38,
+      "assumedFlightF": 5,
+      "shots": 2,
+      "impactF": 55,
+      "requiredGapM_strictlyGreaterThan": 13.2
+    },
+    {
+      "weapon": "SC",
+      "hp": 75,
+      "damagePerHit": 38,
+      "assumedFlightF": 15,
+      "shots": 2,
+      "impactF": 65,
+      "requiredGapM_strictlyGreaterThan": 15.6
+    },
+    {
+      "weapon": "SC",
+      "hp": 75,
+      "damagePerHit": 38,
+      "assumedFlightF": 30,
+      "shots": 2,
+      "impactF": 80,
+      "requiredGapM_strictlyGreaterThan": 19.2
+    },
+    {
+      "weapon": "SC",
+      "hp": 100,
+      "damagePerHit": 38,
+      "assumedFlightF": 5,
+      "shots": 3,
+      "impactF": 93,
+      "requiredGapM_strictlyGreaterThan": 22.32
+    },
+    {
+      "weapon": "SC",
+      "hp": 100,
+      "damagePerHit": 38,
+      "assumedFlightF": 15,
+      "shots": 3,
+      "impactF": 103,
+      "requiredGapM_strictlyGreaterThan": 24.72
+    },
+    {
+      "weapon": "SC",
+      "hp": 100,
+      "damagePerHit": 38,
+      "assumedFlightF": 30,
+      "shots": 3,
+      "impactF": 118,
+      "requiredGapM_strictlyGreaterThan": 28.32
+    },
+    {
+      "weapon": "SC",
+      "hp": 10,
+      "damagePerHit": 52,
+      "assumedFlightF": 5,
+      "shots": 1,
+      "impactF": 17,
+      "requiredGapM_strictlyGreaterThan": 4.08
+    },
+    {
+      "weapon": "SC",
+      "hp": 10,
+      "damagePerHit": 52,
+      "assumedFlightF": 15,
+      "shots": 1,
+      "impactF": 27,
+      "requiredGapM_strictlyGreaterThan": 6.48
+    },
+    {
+      "weapon": "SC",
+      "hp": 10,
+      "damagePerHit": 52,
+      "assumedFlightF": 30,
+      "shots": 1,
+      "impactF": 42,
+      "requiredGapM_strictlyGreaterThan": 10.08
+    },
+    {
+      "weapon": "SC",
+      "hp": 35,
+      "damagePerHit": 52,
+      "assumedFlightF": 5,
+      "shots": 1,
+      "impactF": 17,
+      "requiredGapM_strictlyGreaterThan": 4.08
+    },
+    {
+      "weapon": "SC",
+      "hp": 35,
+      "damagePerHit": 52,
+      "assumedFlightF": 15,
+      "shots": 1,
+      "impactF": 27,
+      "requiredGapM_strictlyGreaterThan": 6.48
+    },
+    {
+      "weapon": "SC",
+      "hp": 35,
+      "damagePerHit": 52,
+      "assumedFlightF": 30,
+      "shots": 1,
+      "impactF": 42,
+      "requiredGapM_strictlyGreaterThan": 10.08
+    },
+    {
+      "weapon": "SC",
+      "hp": 50,
+      "damagePerHit": 52,
+      "assumedFlightF": 5,
+      "shots": 1,
+      "impactF": 17,
+      "requiredGapM_strictlyGreaterThan": 4.08
+    },
+    {
+      "weapon": "SC",
+      "hp": 50,
+      "damagePerHit": 52,
+      "assumedFlightF": 15,
+      "shots": 1,
+      "impactF": 27,
+      "requiredGapM_strictlyGreaterThan": 6.48
+    },
+    {
+      "weapon": "SC",
+      "hp": 50,
+      "damagePerHit": 52,
+      "assumedFlightF": 30,
+      "shots": 1,
+      "impactF": 42,
+      "requiredGapM_strictlyGreaterThan": 10.08
+    },
+    {
+      "weapon": "SC",
+      "hp": 75,
+      "damagePerHit": 52,
+      "assumedFlightF": 5,
+      "shots": 2,
+      "impactF": 55,
+      "requiredGapM_strictlyGreaterThan": 13.2
+    },
+    {
+      "weapon": "SC",
+      "hp": 75,
+      "damagePerHit": 52,
+      "assumedFlightF": 15,
+      "shots": 2,
+      "impactF": 65,
+      "requiredGapM_strictlyGreaterThan": 15.6
+    },
+    {
+      "weapon": "SC",
+      "hp": 75,
+      "damagePerHit": 52,
+      "assumedFlightF": 30,
+      "shots": 2,
+      "impactF": 80,
+      "requiredGapM_strictlyGreaterThan": 19.2
+    },
+    {
+      "weapon": "SC",
+      "hp": 100,
+      "damagePerHit": 52,
+      "assumedFlightF": 5,
+      "shots": 2,
+      "impactF": 55,
+      "requiredGapM_strictlyGreaterThan": 13.2
+    },
+    {
+      "weapon": "SC",
+      "hp": 100,
+      "damagePerHit": 52,
+      "assumedFlightF": 15,
+      "shots": 2,
+      "impactF": 65,
+      "requiredGapM_strictlyGreaterThan": 15.6
+    },
+    {
+      "weapon": "SC",
+      "hp": 100,
+      "damagePerHit": 52,
+      "assumedFlightF": 30,
+      "shots": 2,
+      "impactF": 80,
+      "requiredGapM_strictlyGreaterThan": 19.2
+    },
+    {
+      "weapon": "SC",
+      "hp": 10,
+      "damagePerHit": 76,
+      "assumedFlightF": 5,
+      "shots": 1,
+      "impactF": 17,
+      "requiredGapM_strictlyGreaterThan": 4.08
+    },
+    {
+      "weapon": "SC",
+      "hp": 10,
+      "damagePerHit": 76,
+      "assumedFlightF": 15,
+      "shots": 1,
+      "impactF": 27,
+      "requiredGapM_strictlyGreaterThan": 6.48
+    },
+    {
+      "weapon": "SC",
+      "hp": 10,
+      "damagePerHit": 76,
+      "assumedFlightF": 30,
+      "shots": 1,
+      "impactF": 42,
+      "requiredGapM_strictlyGreaterThan": 10.08
+    },
+    {
+      "weapon": "SC",
+      "hp": 35,
+      "damagePerHit": 76,
+      "assumedFlightF": 5,
+      "shots": 1,
+      "impactF": 17,
+      "requiredGapM_strictlyGreaterThan": 4.08
+    },
+    {
+      "weapon": "SC",
+      "hp": 35,
+      "damagePerHit": 76,
+      "assumedFlightF": 15,
+      "shots": 1,
+      "impactF": 27,
+      "requiredGapM_strictlyGreaterThan": 6.48
+    },
+    {
+      "weapon": "SC",
+      "hp": 35,
+      "damagePerHit": 76,
+      "assumedFlightF": 30,
+      "shots": 1,
+      "impactF": 42,
+      "requiredGapM_strictlyGreaterThan": 10.08
+    },
+    {
+      "weapon": "SC",
+      "hp": 50,
+      "damagePerHit": 76,
+      "assumedFlightF": 5,
+      "shots": 1,
+      "impactF": 17,
+      "requiredGapM_strictlyGreaterThan": 4.08
+    },
+    {
+      "weapon": "SC",
+      "hp": 50,
+      "damagePerHit": 76,
+      "assumedFlightF": 15,
+      "shots": 1,
+      "impactF": 27,
+      "requiredGapM_strictlyGreaterThan": 6.48
+    },
+    {
+      "weapon": "SC",
+      "hp": 50,
+      "damagePerHit": 76,
+      "assumedFlightF": 30,
+      "shots": 1,
+      "impactF": 42,
+      "requiredGapM_strictlyGreaterThan": 10.08
+    },
+    {
+      "weapon": "SC",
+      "hp": 75,
+      "damagePerHit": 76,
+      "assumedFlightF": 5,
+      "shots": 1,
+      "impactF": 17,
+      "requiredGapM_strictlyGreaterThan": 4.08
+    },
+    {
+      "weapon": "SC",
+      "hp": 75,
+      "damagePerHit": 76,
+      "assumedFlightF": 15,
+      "shots": 1,
+      "impactF": 27,
+      "requiredGapM_strictlyGreaterThan": 6.48
+    },
+    {
+      "weapon": "SC",
+      "hp": 75,
+      "damagePerHit": 76,
+      "assumedFlightF": 30,
+      "shots": 1,
+      "impactF": 42,
+      "requiredGapM_strictlyGreaterThan": 10.08
+    },
+    {
+      "weapon": "SC",
+      "hp": 100,
+      "damagePerHit": 76,
+      "assumedFlightF": 5,
+      "shots": 2,
+      "impactF": 55,
+      "requiredGapM_strictlyGreaterThan": 13.2
+    },
+    {
+      "weapon": "SC",
+      "hp": 100,
+      "damagePerHit": 76,
+      "assumedFlightF": 15,
+      "shots": 2,
+      "impactF": 65,
+      "requiredGapM_strictlyGreaterThan": 15.6
+    },
+    {
+      "weapon": "SC",
+      "hp": 100,
+      "damagePerHit": 76,
+      "assumedFlightF": 30,
+      "shots": 2,
+      "impactF": 80,
+      "requiredGapM_strictlyGreaterThan": 19.2
+    }
+  ]
+}
