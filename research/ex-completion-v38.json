@@ -1,0 +1,55 @@
+{
+  "version": 38,
+  "scope": "EX only; gear build optimization excluded",
+  "items": [
+    {
+      "id": 1,
+      "state": "DESIGN_UPDATED",
+      "blocker": "actual throw/trajectory and gameplay effects"
+    },
+    {
+      "id": 2,
+      "state": "DESIGN_UPDATED",
+      "blocker": "aim, collision, hit, movement measurements"
+    },
+    {
+      "id": 3,
+      "state": "DESIGN_UPDATED",
+      "blocker": "actual throws, detection and decision outcomes"
+    },
+    {
+      "id": 5,
+      "state": "100_LAYOUT_REFERENCE_JOIN",
+      "blocker": "anchor identity, standability, real attack/route"
+    },
+    {
+      "id": 6,
+      "state": "DESIGN_UPDATED",
+      "blocker": "observed enemy responses and counterexamples"
+    },
+    {
+      "id": 7,
+      "state": "PUBLIC_TEXT_AND_METADATA_ONLY",
+      "blocker": "actual video frames and rank/patch verification"
+    },
+    {
+      "id": 8,
+      "state": "0_OF_1200_PHYSICAL",
+      "blocker": "gameplay or equivalent verified geometry"
+    },
+    {
+      "id": 9,
+      "state": "CONDITIONAL_HANDBOOK",
+      "blocker": "empirical findings, semantic equivalence"
+    }
+  ],
+  "excluded": [
+    4
+  ],
+  "verified": {
+    "attack": 0,
+    "routes": 0,
+    "objectives": 0,
+    "E3": 0
+  }
+}
