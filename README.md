@@ -5,7 +5,13 @@
 ## 使用ブキ（現行）
 エクスプロッシャー無印（暫定）・スクリュースロッシャーネオの2ブキ。キャンピングシェルターは敵/味方対策のみ。[詳細と履歴の扱い](knowledge/weapon-scope.md)。
 
-## 地形・目的地点の公開データ分析 v31–v32（最新補遺）
+## 敵位置・射撃離脱・ギア・SPの条件比較 v33（最新補遺）
+- [v33研究報告](research/action-position-progress-v33.md)
+- [射撃離脱時間・ギア・SP台帳](research/action-window-gear-v33.json)・[敵位置別候補](research/position-choice-v33.json)・[再現コード](tools/action_window_gear_v33.js)
+
+20曲射候補・60離脱候補で5400発数別時間条件、敵位置954シナリオ・3816候補評価、ギア272配分・3264予算比較、SP80条件。現行ブキの公開性能表に基づく仮定計算であり、実測ではない。元の1200検証・E3は0のまま。敵位置・立位・衝突・時間の仮定を明記。
+
+## 地形・目的地点の公開データ分析 v31–v32（履歴）
 - [v32 地形・関門時間の分析結果](research/landmark-progress-v32.md)・[関門時間・ホコ候補台帳](research/objective-timing-v32.json)
 - [エリア高さ感度 前半](research/zone-height-screen-v32-a.json)・[中間](research/zone-height-screen-v32-b.json)・[後半](research/zone-height-screen-v32-c.json)
 - [v31計算報告](research/landmark-progress-v31.md)・[100地形・1200旧ID索引](research/landmark-index-v31.json)
