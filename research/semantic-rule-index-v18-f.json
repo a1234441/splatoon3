@@ -1,0 +1,3421 @@
+{
+ "scope": "Individual traceability and prior audit/override carried forward, not independent efficacy review.",
+ "records": [
+  {
+   "id": "G38",
+   "module": "Q9",
+   "cluster": "F01",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 77,
+    "fields": [
+     "人数有利だが味方がオブジェクトを触れない",
+     "自分が触るか、先に障害を除く",
+     "担当が確定したら前方援護"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 11,
+    "note": "人数有利でも操作可能性はルール別。エリアは乗員・持ち手が不要。",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "Z01",
+   "module": "Q9",
+   "cluster": "F01",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 109,
+    "fields": [
+     "初動、味方の中央到達前",
+     "中央への移動路・遮蔽から敵接近路へ牽制",
+     "味方到達・敵接近"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 12,
+    "note": "初動の中央到達・敵の塗り射程と味方の実際の進路を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "Z02",
+   "module": "Q9",
+   "cluster": "F01",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 110,
+    "fields": [
+     "エリア未確保、敵の塗り担当が射程内",
+     "塗り担当を攻撃し味方と確保",
+     "敵が離脱したら塗る"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 13,
+    "note": "塗り担当への攻撃と直接中立化・確保の所要時間を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "Z03",
+   "module": "Q9",
+   "cluster": "F01",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 111,
+    "fields": [
+     "エリア未確保、敵が離れ安全に確保可能",
+     "エリアを塗る",
+     "確保・敵接近"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 14,
+    "note": "確保後に敵が直接塗りを届かせる地点を更新",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "Z04",
+   "module": "Q9",
+   "cluster": "F01",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 112,
+    "fields": [
+     "エリア確保済みで味方が前にいる",
+     "敵の塗り・進入位置に射程を届かせる",
+     "前衛デス・敵SP"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 15,
+    "note": "味方前衛が実際に敵塗り経路を制御するか、遠隔SPも考慮",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "Z05",
+   "module": "Q9",
+   "cluster": "F01",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 113,
+    "fields": [
+     "エリア確保済みだが誰も塗り返しを見ていない",
+     "エリアと侵入口の双方に干渉できる場所へ",
+     "担当確定"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 16,
+    "note": "監視だけでなく直接塗り返せる位置と敵射線を評価",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "Z06",
+   "module": "Q9",
+   "cluster": "F01",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 114,
+    "fields": [
+     "敵の塗り返しが始まったが安全に対処可",
+     "塗り担当攻撃または塗り維持",
+     "敵の攻撃が届く"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 17,
+    "note": "敵塗り担当の処理が間に合わなければ直接塗りで停止",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "Z07",
+   "module": "Q9",
+   "cluster": "F01",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 115,
+    "fields": [
+     "敵確保、即KOなし、前衛が手前にいる",
+     "手前の敵処理とSP準備",
+     "味方合流"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 18,
+    "note": "即KOなしでも安全な短時間中立化・直接確保が可能なら候補",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "Z08",
+   "module": "Q9",
+   "cluster": "F01",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 116,
+    "fields": [
+     "敵のカウントが危険、確保は困難でも中立化できる",
+     "安全に間に合う塗り・SPで一時停止",
+     "停止後に盤面回復"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 19,
+    "note": "安全を絶対条件にせず、即敗北ならリスクある中立化も比較。中立化と確保は別",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "Z09",
+   "module": "Q9",
+   "cluster": "F01",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 117,
+    "fields": [
+     "敵SPで塗りが失われるが敵位置は遠い",
+     "SP返しと再確保可能性を比較",
+     "敵接近・SP終了"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 20,
+    "note": "SP返しは一時停止・確保・保持の各利益を比較、残存効果も考慮",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "Z10",
+   "module": "Q9",
+   "cluster": "F01",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 118,
+    "fields": [
+     "延長で自軍が確保維持を要する",
+     "エリア塗り・敵塗り妨害最優先",
+     "勝敗確定"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 21,
+    "note": "延長条件は自軍がリード側か劣勢側か、エリア状態・本カウントで区別",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B02-RULE-001",
+   "module": "Q9",
+   "cluster": "F01",
+   "original": {
+    "file": "knowledge/common-v3-b02.md",
+    "blob": "611f5fd35f783a083cb204a5ff5a37b723576294",
+    "line": 66,
+    "fields": [
+     "エリアを塗れるがすぐに敵が塗り返せる",
+     "一時停止に必要か、保持できる盤面を作るべきかを期限で選択",
+     "リード更新直前は停止を優先"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 22,
+    "note": "一時中立化の停止と確保後の得点を区別。ペナルティを含め期限評価。",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B02-RULE-002",
+   "module": "Q9",
+   "cluster": "F01",
+   "original": {
+    "file": "knowledge/common-v3-b02.md",
+    "blob": "611f5fd35f783a083cb204a5ff5a37b723576294",
+    "line": 67,
+    "fields": [
+     "エリアを確保し敵の復帰が始まる",
+     "敵がエリアへ直接塗りを届かせる位置を基準に抑えを設定",
+     "側面・遠距離SPで触られれば配置変更"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 23,
+    "note": "抑え位置は直接塗り・曲射・遠隔SPの届く地点を基準に選ぶ。",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "T01",
+   "module": "Q9",
+   "cluster": "F02",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 119,
+    "fields": [
+     "中立で敵の射線が通る",
+     "先にヤグラと周辺の敵を攻撃",
+     "安全に乗れる"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 31,
+    "note": "敵と周辺射線を制御するが、短い確保によるSP・得点価値も比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "T02",
+   "module": "Q9",
+   "cluster": "F02",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 120,
+    "fields": [
+     "味方に乗り手がなくヤグラを進められる",
+     "自分が乗る（前方制圧の価値と比較）",
+     "別の味方が担当・危険"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 32,
+    "note": "乗り手がいなければ必要得点・他の味方の能力・護衛価値を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "T03",
+   "module": "Q9",
+   "cluster": "F02",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 121,
+    "fields": [
+     "味方が乗り、次の経路に敵高台",
+     "高台へ曲射・SP、前方を制圧",
+     "ヤグラ進行・敵移動"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 33,
+    "note": "高台への攻撃が実際に次区間の乗員保護になるか",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "T04",
+   "module": "Q9",
+   "cluster": "F02",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 122,
+    "fields": [
+     "関門で停止中、乗り手が生存",
+     "関門の敵射線・侵入経路を妨害",
+     "突破・乗り手デス"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 34,
+    "note": "関門の残量と乗員数、前方制圧の必要性を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "T05",
+   "module": "Q9",
+   "cluster": "F02",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 123,
+    "fields": [
+     "敵ヤグラが接近、護衛が手前にいる",
+     "間に合うなら手前護衛排除、遅いなら乗り手優先",
+     "ヤグラ停止"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 35,
+    "note": "護衛処理が停止期限を越える場合は乗員へ直接干渉",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "T06",
+   "module": "Q9",
+   "cluster": "F02",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 124,
+    "fields": [
+     "敵ヤグラの乗り手だけ狙える",
+     "遮蔽から乗り手を攻撃",
+     "降車・停止"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 36,
+    "note": "乗員を退かせても確保状態は直ちに中立にならない。相乗りも停止候補",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "T07",
+   "module": "Q9",
+   "cluster": "F02",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 125,
+    "fields": [
+     "敵ヤグラ停止、護衛が残る",
+     "護衛を処理し奪還",
+     "安全な乗車"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 37,
+    "note": "護衛を全員排除することを必須にせず確保と帰還・再攻撃を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "T08",
+   "module": "Q9",
+   "cluster": "F02",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 126,
+    "fields": [
+     "味方ヤグラが自分の射程外へ進む",
+     "次の遮蔽・高台へ先回り",
+     "新しい交戦位置確保"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 38,
+    "note": "移動中の敵射線と次区間に先着する時間を評価",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "T09",
+   "module": "Q9",
+   "cluster": "F02",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 127,
+    "fields": [
+     "乗車中に敵SP直撃の危険",
+     "降車・遮蔽・SPを比較。ただし即勝利なら継続も候補",
+     "危険終了"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 39,
+    "note": "降車後の確保状態、SPによる乗車判定、即時逆転を確認",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "T10",
+   "module": "Q9",
+   "cluster": "F02",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 128,
+    "fields": [
+     "延長、敵ヤグラを止めると勝利条件が成立",
+     "停止を優先しルール仕様に沿って確保・維持",
+     "勝敗確定"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 40,
+    "note": "延長終了は相手の進行停止だけでなく確保・中立化の成立を確認",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B02-RULE-003",
+   "module": "Q9",
+   "cluster": "F02",
+   "original": {
+    "file": "knowledge/common-v3-b02.md",
+    "blob": "611f5fd35f783a083cb204a5ff5a37b723576294",
+    "line": 68,
+    "fields": [
+     "ヤグラの次の関門に味方が先着",
+     "乗る人数を増やす利益と前方の敵を抑える利益を比較",
+     "敵の攻撃が重なれば降りる"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 41,
+    "note": "関門では複数乗車に時間短縮の利益。通常区間は速度増加なし。範囲攻撃と前線不足も比較。",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B02-RULE-004",
+   "module": "Q9",
+   "cluster": "F02",
+   "original": {
+    "file": "knowledge/common-v3-b02.md",
+    "blob": "611f5fd35f783a083cb204a5ff5a37b723576294",
+    "line": 69,
+    "fields": [
+     "ヤグラに乗っている味方が攻撃される",
+     "乗員を倒す敵の射線とヤグラ前の侵入経路を見て護衛対象を選択",
+     "乗員死亡で乗り直すか停止を優先"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 42,
+    "note": "乗員デス後は降車による停止と敵確保・中立化の違いを確認。味方が乗り直す時刻を比較。",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "H01",
+   "module": "Q9",
+   "cluster": "F03",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 129,
+    "fields": [
+     "初動、割り勝てる編成・位置",
+     "安全距離からバリアへ射撃",
+     "敵優勢・バリア爆発危険"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 50,
+    "note": "編成の理論火力だけでなく実際に割りへ参加できる人数・敵の蓄積・離脱経路を確認",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "H02",
+   "module": "Q9",
+   "cluster": "F03",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 130,
+    "fields": [
+     "割り負けそう、逃げ道がある",
+     "爆発範囲外へ退避し敵の取得を迎撃",
+     "爆発終了"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 51,
+    "note": "割り負け時は爆発範囲から離れる時間と敵取得後の阻止地点を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "H03",
+   "module": "Q9",
+   "cluster": "F03",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 131,
+    "fields": [
+     "自軍が割り、進路安全、持ち手なし",
+     "ホコを持つか、味方の取得を即確認",
+     "持ち手確定"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 52,
+    "note": "割った後も爆発範囲・敵生存・必要持ち手を確認して確保",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "H04",
+   "module": "Q9",
+   "cluster": "F03",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 132,
+    "fields": [
+     "味方ホコ持ち、進路に敵がいる",
+     "先行して足場・敵射線・高台を処理",
+     "ホコが進路変更"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 53,
+    "note": "ホコ持ちの前方だけでなく側面・背後、関門の経路を評価",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "H05",
+   "module": "Q9",
+   "cluster": "F03",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 133,
+    "fields": [
+     "味方ホコ持ち、進路に敵なし",
+     "最短で安全な経路を開き、横から護衛",
+     "敵復帰・関門到達"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 54,
+    "note": "ゴール距離最短ではなく必要カウントと関門経由、敵干渉を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "H06",
+   "module": "Q9",
+   "cluster": "F03",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 134,
+    "fields": [
+     "味方ホコが孤立し自分が遠い",
+     "援護可能な位置へ移動",
+     "到達前にホコが落ちたら回収判断"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 55,
+    "note": "到達が間に合わないなら落下地点・敵取得経路を先に制御",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "H07",
+   "module": "Q9",
+   "cluster": "F03",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 135,
+    "fields": [
+     "敵ホコが進行、逆転まで猶予短い",
+     "ホコ持ちを止める最短射線へ",
+     "ホコ停止"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 56,
+    "note": "持ち手への最短有効攻撃を比較、直接命中に固執しない",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "H08",
+   "module": "Q9",
+   "cluster": "F03",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 136,
+    "fields": [
+     "敵ホコに護衛、猶予が十分",
+     "護衛を削るかホコと護衛を同時に攻撃",
+     "ホコが急進したら直接阻止"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 57,
+    "note": "護衛を削る時間でホコが進む損失を評価",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "H09",
+   "module": "Q9",
+   "cluster": "F03",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 137,
+    "fields": [
+     "敵ホコ落下、手前に敵残存",
+     "バリアを不用意に割らず敵と位置を確認",
+     "安全に割れる・敵が割り始める"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 58,
+    "note": "割らない案と割って敵を排除・取得する案を比較。敵に割られる危険も残す",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "H10",
+   "module": "Q9",
+   "cluster": "F03",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 138,
+    "fields": [
+     "リード終盤、ホコを持つと維持に有利な局面",
+     "タイマー・進行可能性・敵奪取リスクを見て時間管理",
+     "持ち続ける危険・逆転機会"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 59,
+    "note": "保持制限による自爆・敵のSP蓄積・落とした場合の延長条件を確認",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "H11",
+   "module": "Q9",
+   "cluster": "F03",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 139,
+    "fields": [
+     "ホコ持ちで進路に敵がいる",
+     "味方の援護を待つか安全なホコショットで牽制",
+     "進路開放・敵迫る"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 60,
+    "note": "ホコショットの準備・移動・残り保持時間を比較。待機が長引けば別案",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "H12",
+   "module": "Q9",
+   "cluster": "F03",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 140,
+    "fields": [
+     "関門・ゴール直前で一瞬の進行機会",
+     "進行で得られるカウントとデス後の危険を比較し進む",
+     "停止・到達"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 61,
+    "note": "関門到達とゴール到達を区別、デス後の敵取得・次の防衛を評価",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B02-RULE-005",
+   "module": "Q9",
+   "cluster": "F03",
+   "original": {
+    "file": "knowledge/common-v3-b02.md",
+    "blob": "611f5fd35f783a083cb204a5ff5a37b723576294",
+    "line": 70,
+    "fields": [
+     "ホコを持つ前に二経路が開く",
+     "ゴール距離ではなく次の必要カウントへの到達時間と敵の守備配置を比較",
+     "敵が経路を塞げば切替"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 62,
+    "note": "各経路の関門経由とカウントの実際の減り方を入力",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B02-RULE-006",
+   "module": "Q9",
+   "cluster": "F03",
+   "original": {
+    "file": "knowledge/common-v3-b02.md",
+    "blob": "611f5fd35f783a083cb204a5ff5a37b723576294",
+    "line": 71,
+    "fields": [
+     "ホコの大幅進行は難しいが僅差で逆転できる",
+     "逆転地点までの短い安全な経路を候補にし、KO目的と区別",
+     "進行後は防衛しやすい状況を考慮"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 63,
+    "note": "短い逆転地点でも敵の反撃・残り時間・延長条件を確認",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B02-RULE-007",
+   "module": "Q9",
+   "cluster": "F03",
+   "original": {
+    "file": "knowledge/common-v3-b02.md",
+    "blob": "611f5fd35f783a083cb204a5ff5a37b723576294",
+    "line": 72,
+    "fields": [
+     "ホコ進行先の敵が一人だけ見える",
+     "その敵だけでなく復帰者が合流する地点を先に監視",
+     "ホコ持ちが止まれば援護再配置"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 64,
+    "note": "見えている敵の直接妨害と復帰者の先着を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-B02-RULE-008",
+   "module": "Q9",
+   "cluster": "F03",
+   "original": {
+    "file": "knowledge/common-v3-b02.md",
+    "blob": "611f5fd35f783a083cb204a5ff5a37b723576294",
+    "line": 73,
+    "fields": [
+     "敵ホコの進行が止まっている",
+     "ホコの直接処理と周囲の護衛を分断する手段を比較し、必要な阻止地点を維持",
+     "敵が進み始めたら期限更新"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 65,
+    "note": "停止中でも持ち手が保持していれば急進可能。タイマー・直接排除と護衛分断を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "C01",
+   "module": "Q9",
+   "cluster": "F04",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 141,
+    "fields": [
+     "初動、中央戦闘前に近くにアサリ",
+     "移動経路上のアサリを回収、中央到達を遅らせすぎない",
+     "交戦開始"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 73,
+    "note": "経路上の回収価値と初回戦闘の遅れを比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "C02",
+   "module": "Q9",
+   "cluster": "F04",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 142,
+    "fields": [
+     "味方がガチアサリ作成可能、自分が補助できる",
+     "必要分を渡すか回収して自分が持つ",
+     "作成、敵接近"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 74,
+    "note": "渡すと完成する利益、ガチアサリによる位置露見、持ち手の安全を考慮",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "C03",
+   "module": "Q9",
+   "cluster": "F04",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 143,
+    "fields": [
+     "自軍ガチアサリあり、ゴール手前に敵",
+     "敵・高台・退路を処理",
+     "ゴールへの経路開放"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 75,
+    "note": "開門だけでなく後続の追加アサリと投入口への到達を確認",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "C04",
+   "module": "Q9",
+   "cluster": "F04",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 144,
+    "fields": [
+     "ガチアサリ持ち、ゴールへ安全に届く",
+     "投入",
+     "投入後は追加得点・防衛"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 76,
+    "note": "安全な投入でも終盤は敵への反撃資源付与と延長条件を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "C05",
+   "module": "Q9",
+   "cluster": "F04",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 145,
+    "fields": [
+     "味方がガチアサリ持ち、ゴール経路が開く",
+     "持ち手の前方・側面を守る",
+     "得点・持ち手デス"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 77,
+    "note": "持ち手の前方・側面とジャンプ先、追加投入者の経路を保護",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "C06",
+   "module": "Q9",
+   "cluster": "F04",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 146,
+    "fields": [
+     "敵ゴールが開いている、追加アサリを所持",
+     "安全に投入し得点を伸ばす",
+     "閉じる・敵接近"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 78,
+    "note": "追加得点とゴール閉鎖時間、終盤の反撃リスクを比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "C07",
+   "module": "Q9",
+   "cluster": "F04",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 147,
+    "fields": [
+     "敵ゴールが開いているが自分はアサリなし",
+     "近い回収か味方の投入経路防衛を比較",
+     "ゴール閉鎖"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 79,
+    "note": "回収で戻る時間が残り開門時間より短いか、味方護衛との比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "C08",
+   "module": "Q9",
+   "cluster": "F04",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 148,
+    "fields": [
+     "敵ガチアサリ持ちが接近",
+     "ゴールへの進行経路を塞ぎ、持ち手と護衛へ干渉",
+     "脅威消失"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 80,
+    "note": "持ち手だけでなく作成前の通常アサリ、別ルートやジャンプ投入を警戒",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "C09",
+   "module": "Q9",
+   "cluster": "F04",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 149,
+    "fields": [
+     "自軍ゴールが開き追加得点の危険",
+     "追加アサリ持ちと投入地点を優先して妨害",
+     "ゴール閉鎖・敵排除"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 81,
+    "note": "開門中は通常アサリ一個でも得点に作用。残る投入者と閉門期限を確認",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "C10",
+   "module": "Q9",
+   "cluster": "F04",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 150,
+    "fields": [
+     "リード終盤で敵がガチアサリを作れそう",
+     "敵の回収・進行経路を阻止、ゴール防衛",
+     "延長条件消失・試合終了"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 82,
+    "note": "敵がすでに持つ反撃用ガチアサリ・作成可能資源・開門中かを確認",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "C11",
+   "module": "Q9",
+   "cluster": "F04",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 151,
+    "fields": [
+     "延長、逆転には複数投入が必要",
+     "ガチアサリだけでなく追加分と味方の到達を確保",
+     "逆転・得点機会終了"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 83,
+    "note": "延長中はリード側の追加投入で終了する条件と、劣勢側の開門・追加投入期限を区別。バグ報告の細部は未検証",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "E01",
+   "module": "Q10",
+   "cluster": "F05",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 188,
+    "fields": [
+     "敵が届くが自分には届かない",
+     "メインで足元・逃げ先を攻撃",
+     "敵が接近可能な距離になる"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 91,
+    "note": "原文の主語が逆で曖昧。『自分の攻撃が敵に届き、敵の攻撃が自分に届かない』と修正。接近と別敵の射線を確認",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "E02",
+   "module": "Q10",
+   "cluster": "F05",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 189,
+    "fields": [
+     "敵が遮蔽物裏、着弾可能",
+     "曲射で裏を攻撃",
+     "敵が動く・別の敵接近"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 92,
+    "note": "壁越しの着弾可否・発射口・爆風到達を個別地形で確認",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "E03",
+   "module": "Q10",
+   "cluster": "F05",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 190,
+    "fields": [
+     "味方が撃ち合い、敵が足元を取られる",
+     "敵足元・退路に一発",
+     "味方離脱・自分が狙われる"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 93,
+    "note": "味方のキルを早める本体攻撃と足場・退路を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "E04",
+   "module": "Q10",
+   "cluster": "F05",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 191,
+    "fields": [
+     "敵が近づき次弾前に攻撃される",
+     "追加射撃せず後退・味方側へ",
+     "距離を取り直す"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 94,
+    "note": "次弾の着弾より敵の有効反撃が先なら退避。緊急停止は例外",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "E05",
+   "module": "Q10",
+   "cluster": "F05",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 192,
+    "fields": [
+     "敵位置不明でセンサーが有効、射撃・離脱分のインクあり",
+     "潜伏候補や入口にセンサー",
+     "敵を捕捉・危険接近"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 95,
+    "note": "センサーの非検出を不在としない。硬直・離脱インクを比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "E06",
+   "module": "Q10",
+   "cluster": "F05",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 193,
+    "fields": [
+     "敵位置既知でメインが届く",
+     "通常はセンサーより射撃を優先",
+     "敵が見失われる"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 96,
+    "note": "位置既知でも継続マークの利益がある場合はセンサー候補",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "E07",
+   "module": "Q10",
+   "cluster": "F05",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 194,
+    "fields": [
+     "エリア塗りと敵への攻撃が同一着弾で可能",
+     "両方にかかる位置を狙う",
+     "敵の進路変化"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 97,
+    "note": "敵ダメージとエリア塗りが重なる着弾点を選ぶが判定は独立",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "E08",
+   "module": "Q10",
+   "cluster": "F05",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 195,
+    "fields": [
+     "インクが少なく足元・退路確保が必要",
+     "安全な位置へ回復",
+     "攻撃と離脱が可能"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 98,
+    "note": "回復地点への到達と敵の再接近、必要残量を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "E09",
+   "module": "Q10",
+   "cluster": "F05",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 196,
+    "fields": [
+     "アメフラシで敵の維持位置や進入路を妨害でき、味方が利用可能",
+     "敵が居続けたい地点に雨が通る方向へ",
+     "発動後に前進・射撃へ"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 99,
+    "note": "雨の進行方向、敵の退避先、メインとの効果重なり、味方利用を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "E10",
+   "module": "Q10",
+   "cluster": "F05",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 197,
+    "fields": [
+     "味方が深く進み現在地から援護不能",
+     "射線を切れる一つ前の遮蔽へ",
+     "短射程の侵入・味方デス"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 100,
+    "note": "一段前への移動で援護が実際に届くか、途中の射線と帰路を確認",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "E11",
+   "module": "Q10",
+   "cluster": "F05",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 198,
+    "fields": [
+     "敵長射程が正面射線を支配",
+     "壁越し着弾・別角度・雨、正面に立たない",
+     "射線が外れる"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 101,
+    "note": "別角度への移動中も長射程・別敵の射線を確認。雨で必ず退くとは限らない",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "E12",
+   "module": "Q10",
+   "cluster": "F05",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 199,
+    "fields": [
+     "敵短射程が姿を消し接近可能",
+     "前進を止め接近経路確認、足元を確保",
+     "位置判明"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 102,
+    "note": "未確認短射程が次の動作に干渉可能か確認。全員確定まで待たない",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "E13",
+   "module": "Q10",
+   "cluster": "F05",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 200,
+    "fields": [
+     "敵が逃げて着弾が間に合わない",
+     "敵の進行先へ置き弾または別目標",
+     "敵方向変化"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 103,
+    "note": "逃げ先への着弾が間に合うか、別対象と追撃の利益を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "E14",
+   "module": "Q10",
+   "cluster": "F05",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 201,
+    "fields": [
+     "敵ホコ・ヤグラと護衛を同時に攻撃可能",
+     "重なる地点へ爆風",
+     "オブジェクト位置変化"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 104,
+    "note": "持ち手・乗員・護衛へのダメージ判定を区別。対象自体への攻撃と混同しない",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "E15",
+   "module": "Q10",
+   "cluster": "F05",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 202,
+    "fields": [
+     "安全だが長時間オブジェクトも敵も射程外",
+     "場所を変える",
+     "有効射程獲得"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 105,
+    "note": "現在の役割が侵入監視や復帰支点なら即移動が不要な場合あり",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D141",
+   "module": "Q10",
+   "cluster": "F05",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 645,
+    "fields": [
+     "エクスロ：味方が段差下の敵と交戦",
+     "安全な上・横から敵足元と出口へ着弾。敵の横からの接近を確認",
+     "敵が詰める"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 106,
+    "note": "段差下への着弾と横からの敵接近を比較。味方の攻撃先を更新",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D142",
+   "module": "Q10",
+   "cluster": "F05",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 646,
+    "fields": [
+     "エクスロ：敵が自分より長射程",
+     "直線射線を遮れる地点から着弾可能な地形へ移動。高台の先端に立ち続けない",
+     "敵が別射線へ"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 107,
+    "note": "射線を切る位置と実際に弾が届く着弾面を分ける",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D143",
+   "module": "Q10",
+   "cluster": "F05",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 647,
+    "fields": [
+     "エクスロ：短射程が自分の近くに到達可能",
+     "次の一振りより退路を優先。接近路の塗りと別敵の位置を確認",
+     "距離回復"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 108,
+    "note": "近接到達と次弾の効果、離脱時間を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D144",
+   "module": "Q10",
+   "cluster": "F05",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 648,
+    "fields": [
+     "エクスロ：敵にアメフラシが届く",
+     "味方が敵の逃げ先へ干渉できるよう進行方向を選ぶ",
+     "敵が別方向へ"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 109,
+    "note": "雨の方向と味方が利用する時間を確認。即時停止は単独候補",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D145",
+   "module": "Q10",
+   "cluster": "F05",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 649,
+    "fields": [
+     "エクスロ：抑えで敵が入口にまとまる",
+     "入口の床・逃げ先を交互に狙う。反対入口を味方が見ていないなら視点更新",
+     "敵の分散"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 110,
+    "note": "入口と逃げ先を固定交互に撃たず敵の実際の進路で選択",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D146",
+   "module": "Q10",
+   "cluster": "F05",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 650,
+    "fields": [
+     "エクスロ：現在地は安全だが味方が前進",
+     "次の後方遮蔽まで移動し曲射が届くようにする",
+     "味方後退"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 111,
+    "note": "前へ動くこと自体でなく次の援護到達を確認",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-WEAP-001",
+   "module": "Q10",
+   "cluster": "F05",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 144,
+    "fields": [
+     "エクスロで着弾した敵が壁裏へ移動",
+     "安全な硬直の隙にマップ表示を短く確認し次弾の着弾点を更新",
+     "近接敵が到達可能ならマップを開かない"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 112,
+    "note": "マップで被弾表示を確認できる条件と短時間の視界喪失を比較。常時追跡としない",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-WEAP-002",
+   "module": "Q10",
+   "cluster": "F05",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 145,
+    "fields": [
+     "エクスロで一発当てたが敵が遠方へ逃げる",
+     "次弾の到達までに敵が回復・遮蔽移動できるか見て、追撃と別の敵への足場攻撃を比較",
+     "味方が追撃可能なら援護"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 113,
+    "note": "敵の回復・着弾時間と味方援護、別対象の価値を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-WEAP-003",
+   "module": "Q10",
+   "cluster": "F05",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 146,
+    "fields": [
+     "エクスロで敵が足元へ向かって泳ぐ",
+     "敵本体への遠い着弾より進行先の塗りを奪い、自分は次弾を撃てる距離へ下がる",
+     "既に近いなら射撃より回避"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 114,
+    "note": "進行先塗りと敵本体への有効打、退避を比較。近接時は一律に射撃しない",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-WEAP-004",
+   "module": "Q10",
+   "cluster": "F05",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 147,
+    "fields": [
+     "エクスロで長射程を牽制中に短射程が不明",
+     "長射程への連射を止め、接近路を一発確認するかセンサーを選ぶ",
+     "短射程が他所で確認されたら再攻撃"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 115,
+    "note": "短射程の干渉可能性が低いなら長射程への攻撃継続も候補",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "S01",
+   "module": "Q10",
+   "cluster": "F06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 210,
+    "fields": [
+     "敵が壁裏にいて渦が届く",
+     "遮蔽を利用して曲射",
+     "敵が別角度から接近"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 123,
+    "note": "壁裏への渦の判定と敵の別出口を確認",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "S02",
+   "module": "Q10",
+   "cluster": "F06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 211,
+    "fields": [
+     "敵が短射程でこちらに接近",
+     "距離を保って攻撃、後退用足場確保",
+     "敵射程内に入る前に離脱"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 124,
+    "note": "敵の実効射程と近接までの時間で撃つか退くか選ぶ",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "S03",
+   "module": "Q10",
+   "cluster": "F06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 212,
+    "fields": [
+     "敵が長射程で正面を見ている",
+     "遮蔽物を経由して横へ、ウルショ候補",
+     "敵射線が切れる"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 125,
+    "note": "横移動途中の射線とウルショ発動中の安全を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "S04",
+   "module": "Q10",
+   "cluster": "F06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 213,
+    "fields": [
+     "敵が長射程で味方へ向いている",
+     "射程に入れる安全な遮蔽まで移動、曲射",
+     "敵が振り向く"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 126,
+    "note": "敵の向きが変わるまでに攻撃・退避できるか",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "S05",
+   "module": "Q10",
+   "cluster": "F06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 214,
+    "fields": [
+     "センサーで壁裏の敵を識別できる",
+     "センサー→曲射、味方にも情報供給",
+     "捕捉解除・インク不足"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 127,
+    "note": "センサー後のインク・着弾可能範囲・味方が利用するか確認",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "S06",
+   "module": "Q10",
+   "cluster": "F06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 215,
+    "fields": [
+     "敵がすでに見え射程内",
+     "センサーよりメインを比較",
+     "見失う"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 128,
+    "note": "位置既知でもマーク維持・味方共有に価値があればセンサー候補",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "S07",
+   "module": "Q10",
+   "cluster": "F06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 216,
+    "fields": [
+     "敵高台・長射程が味方を止めている",
+     "安全にウルショを発動し排除・移動強制",
+     "自分が狙われる・弾切れ"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 129,
+    "note": "ウルショで排除・退避を保証しない。発動位置、着弾、次弾、味方利用",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "S08",
+   "module": "Q10",
+   "cluster": "F06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 217,
+    "fields": [
+     "ウルショ使用後に敵が高台を離れた",
+     "次の味方の進行に合わせ位置変更",
+     "敵再配置"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 130,
+    "note": "退避した敵を追うか空き地点の占有・得点へ移るか比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "S09",
+   "module": "Q10",
+   "cluster": "F06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 218,
+    "fields": [
+     "同射程敵との正面戦闘で先制されている",
+     "壁に戻り別角度から再戦",
+     "条件が逆転"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 131,
+    "note": "同射程でも既に有利なダメージや援護がある場合は迎撃候補",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "S10",
+   "module": "Q10",
+   "cluster": "F06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 219,
+    "fields": [
+     "敵が接近、足元が敵インク",
+     "足元・退路優先、無理な追加弾を避ける",
+     "距離回復"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 132,
+    "note": "足元修復の前に敵が攻撃可能なら即退避または迎撃",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "S11",
+   "module": "Q10",
+   "cluster": "F06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 220,
+    "fields": [
+     "敵が弱っているが味方が攻撃中",
+     "逃げ先を曲射で塞ぎカバー",
+     "敵デス・逃走"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 133,
+    "note": "味方が追加弾を必要とするか。本体攻撃と出口制限を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "S12",
+   "module": "Q10",
+   "cluster": "F06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 221,
+    "fields": [
+     "塗り担当が不足しルール対象が危険",
+     "必要な箇所のみ塗る",
+     "担当合流・敵接近"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 134,
+    "note": "必要箇所の塗りとエリア全体の確保に必要な塗りを区別",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D147",
+   "module": "Q10",
+   "cluster": "F06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 651,
+    "fields": [
+     "スクネオ：短射程が直線で接近",
+     "敵の進行先を渦・直撃で攻撃しつつ後退可能距離を維持",
+     "敵が足場を確保"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 135,
+    "note": "接近先の直撃と渦、退路・硬直を比較。移動しながら撃てる条件を検証",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D148",
+   "module": "Q10",
+   "cluster": "F06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 652,
+    "fields": [
+     "スクネオ：敵が遮蔽に隠れ位置不明",
+     "安全な投擲位置からセンサー、マークした敵を曲射可能な角度へ",
+     "マーク消失"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 136,
+    "note": "投擲の位置と次の曲射角度、インク・近接脅威を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D149",
+   "module": "Q10",
+   "cluster": "F06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 653,
+    "fields": [
+     "スクネオ：長射程の敵が一方的に撃つ",
+     "遮蔽越しのメインが届く位置か、ウルショで脅かせる射線を探す",
+     "敵が向き直る"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 137,
+    "note": "長射程を退かせる目的とウルショの発動位置、別経路の費用を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": "一方的は前提条件であって武器名から決定しない。ウルショの発動隙・敵の反撃・別敵を確認。",
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D150",
+   "module": "Q10",
+   "cluster": "F06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 654,
+    "fields": [
+     "スクネオ：ウルショが使用可能",
+     "発動・射撃中の自分の露出と敵の移動先を確認し、味方の進行を止める敵を優先",
+     "敵が逃げる・反撃"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 138,
+    "note": "ウルショの対象は直接妨害者と味方が利用できる空きで選ぶ。残弾と再配置",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D151",
+   "module": "Q10",
+   "cluster": "F06",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 655,
+    "fields": [
+     "スクネオ：渦の削りが入った",
+     "味方が撃てるなら出口を狙う。確定数を安易に断定せず敵の回復を考慮",
+     "敵退避"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 139,
+    "note": "渦ダメージの確定数を敵回復・別ダメージ不明のまま断定しない",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-WEAP-005",
+   "module": "Q10",
+   "cluster": "F06",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 148,
+    "fields": [
+     "スクネオでセンサーが付いた敵が遮蔽裏",
+     "敵の移動方向と自分の曲射範囲を比較し、届かなければ味方に任せて別角度へ",
+     "近接される前に後退"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 140,
+    "note": "マーク対象の曲射到達を確認し、届かなければ別角度・味方援護・別対象を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-WEAP-006",
+   "module": "Q10",
+   "cluster": "F06",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 149,
+    "fields": [
+     "スクネオでウルショ使用前",
+     "発動地点で自分が近接敵から攻撃されないかと、敵の回避先を確認",
+     "安全な発動地点が無ければ移動"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 141,
+    "note": "ウルショ発動中の近接・別射線と回避先を評価。安全な地点がない緊急阻止は例外",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-WEAP-007",
+   "module": "Q10",
+   "cluster": "F06",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 150,
+    "fields": [
+     "スクネオで渦を当てられるが直撃は難しい",
+     "味方が追加ダメージを出せるなら曲射支援、単独で無理に次弾を狙わない",
+     "敵が距離を詰めるなら遮蔽"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 142,
+    "note": "渦の削りが有効なら単独継続も候補。味方の追加攻撃と次の反撃時刻を比較",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "CONDITIONAL",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "B01",
+   "module": "Q10",
+   "cluster": "F07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 229,
+    "fields": [
+     "前方に直射敵、遮蔽から傘を展開可能",
+     "安全な場所で開き、パージ経路を選ぶ",
+     "横・背後の敵接近"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 150,
+    "note": "休止：敵の傘展開前の露出と側面・背後を監視",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": "自キャンピングシェルター専用規則を休止。原文は履歴保持、敵/味方の観測情報のみ別規則で利用。",
+   "scope": "RETIRED_SELF_CAMP",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "B02",
+   "module": "Q10",
+   "cluster": "F07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 230,
+    "fields": [
+     "パージで味方と安全に前進できる",
+     "入口へパージ、味方と進む",
+     "傘破壊予兆・側面危険"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 151,
+    "note": "休止：味方パージを利用する場合も別方向と盾の残存時間を確認",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": "自キャンピングシェルター専用規則を休止。原文は履歴保持、敵/味方の観測情報のみ別規則で利用。",
+   "scope": "RETIRED_SELF_CAMP",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "B03",
+   "module": "Q10",
+   "cluster": "F07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 231,
+    "fields": [
+     "敵がパージだけに注目、横に安全経路",
+     "パージを囮に別方向から攻撃",
+     "敵が自分を捕捉"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 152,
+    "note": "休止：敵パージと敵本体の位置を別々に追跡",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": "自キャンピングシェルター専用規則を休止。原文は履歴保持、敵/味方の観測情報のみ別規則で利用。",
+   "scope": "RETIRED_SELF_CAMP",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "B04",
+   "module": "Q10",
+   "cluster": "F07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 232,
+    "fields": [
+     "敵が近く傘展開が間に合わない",
+     "射撃で先制できるか遮蔽退避を比較",
+     "安全な距離・傘展開"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 153,
+    "note": "休止：敵の展開前の攻撃窓を推定するが即キルを保証しない",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": "自キャンピングシェルター専用規則を休止。原文は履歴保持、敵/味方の観測情報のみ別規則で利用。",
+   "scope": "RETIRED_SELF_CAMP",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "B05",
+   "module": "Q10",
+   "cluster": "F07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 233,
+    "fields": [
+     "傘が壊れそう・使用不能",
+     "遮蔽と味方へ後退、回復待ち",
+     "再使用可能"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 154,
+    "note": "休止：盾破壊後の本体の移動・再使用を監視",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": "自キャンピングシェルター専用規則を休止。原文は履歴保持、敵/味方の観測情報のみ別規則で利用。",
+   "scope": "RETIRED_SELF_CAMP",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "B06",
+   "module": "Q10",
+   "cluster": "F07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 234,
+    "fields": [
+     "爆風や貫通で傘裏が危険",
+     "傘の真後ろを避け別角度・退避",
+     "敵攻撃終了"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 155,
+    "note": "休止：敵盾への攻撃と本体への曲射・別射線を比較。貫通仕様は要検証",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": "自キャンピングシェルター専用規則を休止。原文は履歴保持、敵/味方の観測情報のみ別規則で利用。",
+   "scope": "RETIRED_SELF_CAMP",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "B07",
+   "module": "Q10",
+   "cluster": "F07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 235,
+    "fields": [
+     "敵が複数いて味方が援護できない",
+     "パージに追従して孤立しない",
+     "味方到達"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 156,
+    "note": "休止：味方キャンプが孤立する進路で援護の可否を判断",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": "自キャンピングシェルター専用規則を休止。原文は履歴保持、敵/味方の観測情報のみ別規則で利用。",
+   "scope": "RETIRED_SELF_CAMP",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "B08",
+   "module": "Q10",
+   "cluster": "F07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 236,
+    "fields": [
+     "味方復帰経路が長く安全な場所がある",
+     "重要地点近くの遮蔽裏へビーコン設置",
+     "敵接近・戦闘開始"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 157,
+    "note": "休止：味方ビーコンを復帰候補、敵ビーコンを復帰妨害対象とする",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": "自キャンピングシェルター専用規則を休止。原文は履歴保持、敵/味方の観測情報のみ別規則で利用。",
+   "scope": "RETIRED_SELF_CAMP",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "B09",
+   "module": "Q10",
+   "cluster": "F07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 237,
+    "fields": [
+     "ビーコンを置く間に得点機会が消える",
+     "設置せず攻撃・ルール関与",
+     "安全な空き時間"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 158,
+    "note": "休止：敵の設置中の隙や設置後の復帰先を確認",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "RETIRED_SELF_CAMP",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "B10",
+   "module": "Q10",
+   "cluster": "F07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 238,
+    "fields": [
+     "既存ビーコンが安全かつ同目的を満たす",
+     "別の有用な位置か設置省略",
+     "既存が破壊される"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 159,
+    "note": "休止：敵ビーコンの重複は破壊優先度に関係。自分の設置手順は除外",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": null,
+   "scope": "RETIRED_SELF_CAMP",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "B11",
+   "module": "Q10",
+   "cluster": "F07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 239,
+    "fields": [
+     "味方ホコ・ヤグラなどの進行を正面射撃が止めている",
+     "吸収可能な攻撃に向けキューインキで援護",
+     "側面攻撃・吸収終了"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 160,
+    "note": "休止：味方キューインキの防護方向と吸収不能攻撃を確認",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": "自キャンピングシェルター専用規則を休止。原文は履歴保持、敵/味方の観測情報のみ別規則で利用。",
+   "scope": "RETIRED_SELF_CAMP",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "B12",
+   "module": "Q10",
+   "cluster": "F07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 240,
+    "fields": [
+     "キューインキ中に側面・背後が空く",
+     "味方保護と遮蔽への移動、発射後の安全を確保",
+     "発射終了"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 161,
+    "note": "休止：敵キューインキへの横・背後・終了後を比較。吸収仕様を確認",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": "自キャンピングシェルター専用規則を休止。原文は履歴保持、敵/味方の観測情報のみ別規則で利用。",
+   "scope": "RETIRED_SELF_CAMP",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "B13",
+   "module": "Q10",
+   "cluster": "F07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 241,
+    "fields": [
+     "味方が敵を拘束、敵の近距離に安全に入れる",
+     "パージや遮蔽から射撃で仕留める",
+     "敵が自分へ向く・射撃失敗"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 162,
+    "note": "休止：敵キャンプの近接到達とパージを別々に警戒",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": "自キャンピングシェルター専用規則を休止。原文は履歴保持、敵/味方の観測情報のみ別規則で利用。",
+   "scope": "RETIRED_SELF_CAMP",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "B14",
+   "module": "Q10",
+   "cluster": "F07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 242,
+    "fields": [
+     "味方が来ないのに敵がパージを見ている",
+     "ヘイトを買い続けず後退・別目標",
+     "味方が利用可能"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 163,
+    "note": "休止：敵が盾で注意を引くだけなら直接得点・別敵へ",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": "自キャンピングシェルター専用規則を休止。原文は履歴保持、敵/味方の観測情報のみ別規則で利用。",
+   "scope": "RETIRED_SELF_CAMP",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "B15",
+   "module": "Q10",
+   "cluster": "F07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 243,
+    "fields": [
+     "抑えで敵が通る入口を封鎖できる",
+     "傘を使い侵入時間を遅らせる",
+     "傘破壊・敵SP・別入口"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 164,
+    "note": "休止：敵盾による入口遅延を別経路・側面・破壊で解く",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": "自キャンピングシェルター専用規則を休止。原文は履歴保持、敵/味方の観測情報のみ別規則で利用。",
+   "scope": "RETIRED_SELF_CAMP",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D152",
+   "module": "Q10",
+   "cluster": "F07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 656,
+    "fields": [
+     "キャンプ：敵が正面を狙う",
+     "傘展開までの隙を遮蔽で補い、展開・パージ・後退を選ぶ",
+     "敵が側面へ"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 165,
+    "note": "休止：敵傘展開の準備と本体の露出を観測",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": "自キャンピングシェルター専用規則を休止。原文は履歴保持、敵/味方の観測情報のみ別規則で利用。",
+   "scope": "RETIRED_SELF_CAMP",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D153",
+   "module": "Q10",
+   "cluster": "F07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 657,
+    "fields": [
+     "キャンプ：パージを進めたい",
+     "直線上の敵、パージが通る地形、味方の進行、横からの攻撃を確認",
+     "パージ破壊・敵側面"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 166,
+    "note": "休止：敵パージが通れる経路と本体の別方向を監視",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": "自キャンピングシェルター専用規則を休止。原文は履歴保持、敵/味方の観測情報のみ別規則で利用。",
+   "scope": "RETIRED_SELF_CAMP",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D154",
+   "module": "Q10",
+   "cluster": "F07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 658,
+    "fields": [
+     "キャンプ：敵がパージに集中",
+     "傘と同じ進路に乗るか、遮蔽物から横へ出るか、後退するかを比較。敵の照準と別敵を確認",
+     "敵が本体へ向く"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 167,
+    "note": "休止：敵がパージに追従・横移動・退避のいずれも選ぶ可能性",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": "自キャンピングシェルター専用規則を休止。原文は履歴保持、敵/味方の観測情報のみ別規則で利用。",
+   "scope": "RETIRED_SELF_CAMP",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D155",
+   "module": "Q10",
+   "cluster": "F07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 659,
+    "fields": [
+     "キャンプ：傘再生成待ち",
+     "傘がある前提で前進せず、遮蔽間移動と射撃・回復を選ぶ",
+     "傘復旧"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 168,
+    "note": "休止：敵の傘再生成待ちは推定。盾の有無を観測",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": "自キャンピングシェルター専用規則を休止。原文は履歴保持、敵/味方の観測情報のみ別規則で利用。",
+   "scope": "RETIRED_SELF_CAMP",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D156",
+   "module": "Q10",
+   "cluster": "F07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 660,
+    "fields": [
+     "キャンプ：ビーコン設置候補",
+     "味方が着地後に射線を切れる場所、敵が発見・破壊しにくい場所を優先。前線喪失時の代替も考慮",
+     "敵侵入・ビーコン消失"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 169,
+    "note": "休止：敵ビーコンの着地後遮蔽と破壊・出口制御を評価",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": "自キャンピングシェルター専用規則を休止。原文は履歴保持、敵/味方の観測情報のみ別規則で利用。",
+   "scope": "RETIRED_SELF_CAMP",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D157",
+   "module": "Q10",
+   "cluster": "F07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 661,
+    "fields": [
+     "キャンプ：キューインキ使用候補",
+     "味方・得点対象に向かう吸収可能な攻撃と、自分への側面・近接攻撃を比較。味方が利用できる位置で使う",
+     "敵側面・効果終了"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 170,
+    "note": "休止：敵・味方キューインキの吸引方向、終了位置、側面を区別",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": "自キャンピングシェルター専用規則を休止。原文は履歴保持、敵/味方の観測情報のみ別規則で利用。",
+   "scope": "RETIRED_SELF_CAMP",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "D158",
+   "module": "Q10",
+   "cluster": "F07",
+   "original": {
+    "file": "archive/handbook-v2.md",
+    "blob": "543c1e892a123ed97ed506a706d8f6bca3bb6d2d",
+    "line": 662,
+    "fields": [
+     "キャンプ：敵が傘を無視・貫通・迂回できる",
+     "傘だけで防げると仮定せず、地形遮蔽・別角度・味方射線へ移る",
+     "敵攻撃方式変更"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 171,
+    "note": "休止：盾を万能とせず攻撃の相互作用は別途検証",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": "自キャンピングシェルター専用規則を休止。原文は履歴保持、敵/味方の観測情報のみ別規則で利用。",
+   "scope": "RETIRED_SELF_CAMP",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-WEAP-008",
+   "module": "Q10",
+   "cluster": "F07",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 151,
+    "fields": [
+     "キャンプでパージを出す入口が狭い",
+     "横・上からの攻撃とパージが進む方向の味方到着を確認してから展開",
+     "別角度で傘が無力ならルート変更"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 172,
+    "note": "休止：敵が狭い入口でパージ、本体が横に出る可能性を確認",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": "自キャンピングシェルター専用規則を休止。原文は履歴保持、敵/味方の観測情報のみ別規則で利用。",
+   "scope": "RETIRED_SELF_CAMP",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-WEAP-009",
+   "module": "Q10",
+   "cluster": "F07",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 152,
+    "fields": [
+     "キャンプでビーコンを設置できるが味方が交戦中",
+     "設置の時間・インクと今必要な射撃・パージを比較。後から安全に設置できるなら援護優先",
+     "味方が離脱したら設置"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 173,
+    "note": "休止：敵のビーコン設置と直接妨害の期限を比較。味方の設置を命令しない",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": "自キャンピングシェルター専用規則を休止。原文は履歴保持、敵/味方の観測情報のみ別規則で利用。",
+   "scope": "RETIRED_SELF_CAMP",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  },
+  {
+   "id": "V3-WEAP-010",
+   "module": "Q10",
+   "cluster": "F07",
+   "original": {
+    "file": "knowledge/common-v3-b01.md",
+    "blob": "61adff6e6e78d5aa69d6ede1ff357f1b1f1aa21f",
+    "line": 153,
+    "fields": [
+     "キャンプでキューインキを使う直前",
+     "吸引できる攻撃方向と側面の敵、効果終了後に味方が進めるかを確認",
+     "吸引で防げない脅威が来るなら別行動"
+    ],
+    "noExplicitEnd": false
+   },
+   "audit": {
+    "file": "research/rule-weapon-audit-v2.md",
+    "blob": "6d3da74a8a436c1e37a850114354d9d2ed76cdc9",
+    "line": 174,
+    "note": "休止：キューインキの方向・範囲・吸収可否を敵SP対策にのみ利用",
+    "observe": null,
+    "counterexample": null
+   },
+   "override": "自キャンピングシェルター専用規則を休止。原文は履歴保持、敵/味方の観測情報のみ別規則で利用。",
+   "scope": "RETIRED_SELF_CAMP",
+   "originalMatch": "MATCH_AFTER_FORMAT_NORMALIZATION",
+   "evidence": "TACTIC_CONDITIONAL_NOT_EMPIRICALLY_VERIFIED"
+  }
+ ]
+}
