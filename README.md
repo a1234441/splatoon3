@@ -5,7 +5,15 @@
 ## 使用ブキ（現行）
 エクスプロッシャー無印（暫定）・スクリュースロッシャーネオの2ブキ。キャンピングシェルターは敵/味方対策のみ。[詳細と履歴の扱い](knowledge/weapon-scope.md)。
 
-## 勝敗への変換・個別監査 v17（最新）
+## 実戦用教科書・意味統合 v18（最新）
+- **[実戦用教科書：5問で一手を決める](knowledge/field-handbook-v18.md)**
+- [65クラスタ→10判断体系の索引](research/semantic-cluster-index-v18.json)
+- [735規則の原文・個別注記対応 A75](research/semantic-rule-index-v18-a.json) / [B150](research/semantic-rule-index-v18-b.json) / [C220](research/semantic-rule-index-v18-c.json) / [D76](research/semantic-rule-index-v18-d.json) / [E92](research/semantic-rule-index-v18-e.json) / [F122](research/semantic-rule-index-v18-f.json)
+- [24判断競合・観測条件・解決・例外](research/decision-conflicts-v18.json)
+
+原文735/735を正規化内容照合、重複ID0・欠落0・不一致0。資料IDと戦術IDを区別、M01–16の中断欄なしを保持、v10上書き63件を保存。65クラスタを意味上の機能により10体系へルーティングし、5問・4ルール×3状態・2ブキの実戦用候補をまとめた。24競合は43原文IDに接続、全意味等価・全外部出典・実戦勝率の証明ではない。元射線0/400、歩行実測0/600、目的地点0/200、映像E3=0は未完。
+
+## 勝敗への変換・個別監査 v17（保持）
 - [実戦判断・ヘイト・相対射程・終盤](knowledge/field-decision-v17.md)
 - [行動比較コード](tools/action_compare_v17.js) / [23人工条件テスト](research/action-compare-tests-v17.json)
 - [優先判断・復帰・SPの75個別監査](research/priority-individual-audit-v17.json)
