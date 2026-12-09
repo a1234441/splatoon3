@@ -1,0 +1,627 @@
+{
+  "scope": "Public map-planner variants; states not independent layouts. Source metadata is not full collision geometry. Tower lengths are sums of source path segments, not walking paths.",
+  "rows": [
+    {
+      "id": "M10-Z",
+      "state": "mid-turn",
+      "path": "app/features/map-planner/maps/6-SZ-mid-turn.json",
+      "blob": "9e3a3ffad4b6410d9b3fd626f8b00ed3954e03fb",
+      "projection": {
+        "scale": 8.3077,
+        "yaw": 250,
+        "tilt": 25,
+        "origin": [
+          960,
+          578.14
+        ]
+      },
+      "spawn": [
+        [
+          59.501,
+          15,
+          46.69
+        ],
+        [
+          -59.501,
+          15,
+          -46.69
+        ]
+      ],
+      "outlineVertexCount": 163,
+      "markCounts": {
+        "bunker": 4,
+        "sponge": 6,
+        "rail": 0
+      },
+      "zoneIcons": [
+        [
+          960,
+          561.3
+        ]
+      ]
+    },
+    {
+      "id": "M10-Z",
+      "state": "turned",
+      "path": "app/features/map-planner/maps/6-SZ-turned.json",
+      "blob": "3394b5f190216495835b1e532854d0aae6dc15aa",
+      "projection": {
+        "scale": 8.3077,
+        "yaw": 250,
+        "tilt": 25,
+        "origin": [
+          960,
+          578.14
+        ]
+      },
+      "spawn": [
+        [
+          59.501,
+          15,
+          46.69
+        ],
+        [
+          -59.501,
+          15,
+          -46.69
+        ]
+      ],
+      "outlineVertexCount": 163,
+      "markCounts": {
+        "bunker": 4,
+        "sponge": 6,
+        "rail": 0
+      },
+      "zoneIcons": [
+        [
+          960,
+          561.3
+        ]
+      ]
+    },
+    {
+      "id": "M10-Y",
+      "state": "mid-turn",
+      "path": "app/features/map-planner/maps/6-TC-mid-turn.json",
+      "blob": "23b6a7ad0c46e6df641dfc3de481868557ced656",
+      "projection": {
+        "scale": 8.3077,
+        "yaw": 250,
+        "tilt": 25,
+        "origin": [
+          960,
+          578.14
+        ]
+      },
+      "spawn": [
+        [
+          59.501,
+          15,
+          46.69
+        ],
+        [
+          -59.501,
+          15,
+          -46.69
+        ]
+      ],
+      "outlineVertexCount": 154,
+      "markCounts": {
+        "bunker": 4,
+        "sponge": 2,
+        "rail": 0
+      },
+      "towerRoutes": [
+        {
+          "length3D": 96.86327878339195,
+          "checkpointGauges": [
+            8,
+            12,
+            6
+          ]
+        },
+        {
+          "length3D": 96.86427878339194,
+          "checkpointGauges": [
+            8,
+            12,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M10-Y",
+      "state": "turned",
+      "path": "app/features/map-planner/maps/6-TC-turned.json",
+      "blob": "a705782faf7c6a636e7a9911f7b5ed31ee48e066",
+      "projection": {
+        "scale": 8.3077,
+        "yaw": 250,
+        "tilt": 25,
+        "origin": [
+          960,
+          578.14
+        ]
+      },
+      "spawn": [
+        [
+          59.501,
+          15,
+          46.69
+        ],
+        [
+          -59.501,
+          15,
+          -46.69
+        ]
+      ],
+      "outlineVertexCount": 154,
+      "markCounts": {
+        "bunker": 4,
+        "sponge": 2,
+        "rail": 0
+      },
+      "towerRoutes": [
+        {
+          "length3D": 96.86327878339195,
+          "checkpointGauges": [
+            8,
+            12,
+            6
+          ]
+        },
+        {
+          "length3D": 96.86427878339194,
+          "checkpointGauges": [
+            8,
+            12,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M10-H",
+      "state": "mid-turn",
+      "path": "app/features/map-planner/maps/6-RM-mid-turn.json",
+      "blob": "ed2a732b06f4afdaa372ed36a567851f9c124dfb",
+      "projection": {
+        "scale": 8.3077,
+        "yaw": 250,
+        "tilt": 25,
+        "origin": [
+          960,
+          578.14
+        ]
+      },
+      "spawn": [
+        [
+          59.501,
+          15,
+          46.69
+        ],
+        [
+          -59.501,
+          15,
+          -46.69
+        ]
+      ],
+      "outlineVertexCount": 130,
+      "markCounts": {
+        "bunker": 4,
+        "sponge": 4,
+        "rail": 0
+      },
+      "start": [
+        0,
+        8.6,
+        0
+      ],
+      "goals": [
+        [
+          -41.5,
+          12.1,
+          -24
+        ],
+        [
+          41.5,
+          12.1,
+          24
+        ]
+      ],
+      "checkpoints": [
+        [
+          [
+            -0.5,
+            10,
+            -18.5
+          ]
+        ],
+        [
+          [
+            0.5,
+            10,
+            18.5
+          ]
+        ]
+      ],
+      "countAreaCount": 31
+    },
+    {
+      "id": "M10-H",
+      "state": "turned",
+      "path": "app/features/map-planner/maps/6-RM-turned.json",
+      "blob": "2841ba92074b91d1a96a55e5006c1b71a0a517ea",
+      "projection": {
+        "scale": 8.3077,
+        "yaw": 250,
+        "tilt": 25,
+        "origin": [
+          960,
+          578.14
+        ]
+      },
+      "spawn": [
+        [
+          59.501,
+          15,
+          46.69
+        ],
+        [
+          -59.501,
+          15,
+          -46.69
+        ]
+      ],
+      "outlineVertexCount": 130,
+      "markCounts": {
+        "bunker": 4,
+        "sponge": 4,
+        "rail": 0
+      },
+      "start": [
+        0,
+        8.6,
+        0
+      ],
+      "goals": [
+        [
+          -41.5,
+          12.1,
+          -24
+        ],
+        [
+          41.5,
+          12.1,
+          24
+        ]
+      ],
+      "checkpoints": [
+        [
+          [
+            -0.5,
+            10,
+            -18.5
+          ]
+        ],
+        [
+          [
+            0.5,
+            10,
+            18.5
+          ]
+        ]
+      ],
+      "countAreaCount": 31
+    },
+    {
+      "id": "M10-C",
+      "state": "mid-turn",
+      "path": "app/features/map-planner/maps/6-CB-mid-turn.json",
+      "blob": "9237803e18ff02502bb657a489ae091fddfdab96",
+      "projection": {
+        "scale": 8.3077,
+        "yaw": 250,
+        "tilt": 25,
+        "origin": [
+          960,
+          578.14
+        ]
+      },
+      "spawn": [
+        [
+          59.501,
+          15,
+          46.69
+        ],
+        [
+          -59.501,
+          15,
+          -46.69
+        ]
+      ],
+      "outlineVertexCount": 150,
+      "markCounts": {
+        "bunker": 4,
+        "sponge": 4,
+        "rail": 0
+      },
+      "clamSpawnCount": 17,
+      "clamSpawnHeightSpan": 8.5,
+      "baskets": [
+        [
+          -22,
+          7,
+          -31.5
+        ],
+        [
+          22,
+          7,
+          31.5
+        ]
+      ]
+    },
+    {
+      "id": "M10-C",
+      "state": "turned",
+      "path": "app/features/map-planner/maps/6-CB-turned.json",
+      "blob": "9237803e18ff02502bb657a489ae091fddfdab96",
+      "projection": {
+        "scale": 8.3077,
+        "yaw": 250,
+        "tilt": 25,
+        "origin": [
+          960,
+          578.14
+        ]
+      },
+      "spawn": [
+        [
+          59.501,
+          15,
+          46.69
+        ],
+        [
+          -59.501,
+          15,
+          -46.69
+        ]
+      ],
+      "outlineVertexCount": 150,
+      "markCounts": {
+        "bunker": 4,
+        "sponge": 4,
+        "rail": 0
+      },
+      "clamSpawnCount": 17,
+      "clamSpawnHeightSpan": 8.5,
+      "baskets": [
+        [
+          -22,
+          7,
+          -31.5
+        ],
+        [
+          22,
+          7,
+          31.5
+        ]
+      ]
+    },
+    {
+      "id": "M15-Z",
+      "state": "low-tide",
+      "path": "app/features/map-planner/maps/7-SZ-low-tide.json",
+      "blob": "ca9e962416050e433f1772f90835d07a9aefa229",
+      "projection": {
+        "scale": 7.7143,
+        "yaw": 230,
+        "tilt": 25,
+        "origin": [
+          960,
+          613.74
+        ]
+      },
+      "spawn": [
+        [
+          70.062,
+          19.501,
+          25.698
+        ],
+        [
+          -70.062,
+          19.501,
+          -25.698
+        ]
+      ],
+      "outlineVertexCount": 187,
+      "markCounts": {
+        "bunker": 4,
+        "sponge": 2,
+        "rail": 2
+      },
+      "zoneIcons": [
+        [
+          960,
+          578.5
+        ]
+      ]
+    },
+    {
+      "id": "M15-Y",
+      "state": "low-tide",
+      "path": "app/features/map-planner/maps/7-TC-low-tide.json",
+      "blob": "9959974f00fde5bbdd6140f4a048cd9ef46d2c2e",
+      "projection": {
+        "scale": 7.7143,
+        "yaw": 230,
+        "tilt": 25,
+        "origin": [
+          960,
+          613.74
+        ]
+      },
+      "spawn": [
+        [
+          69.356,
+          19.501,
+          26.458
+        ],
+        [
+          -69.356,
+          19.501,
+          -26.458
+        ]
+      ],
+      "outlineVertexCount": 127,
+      "markCounts": {
+        "bunker": 6,
+        "sponge": 2,
+        "rail": 2
+      },
+      "towerRoutes": [
+        {
+          "length3D": 67.50079541026827,
+          "checkpointGauges": [
+            6,
+            14,
+            8
+          ]
+        },
+        {
+          "length3D": 67.50079541026827,
+          "checkpointGauges": [
+            6,
+            14,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M15-H",
+      "state": "low-tide",
+      "path": "app/features/map-planner/maps/7-RM-low-tide.json",
+      "blob": "227b441cba5cfb8ca3a3ab942a3728fc4ad27506",
+      "projection": {
+        "scale": 7.7143,
+        "yaw": 230,
+        "tilt": 25,
+        "origin": [
+          960,
+          613.74
+        ]
+      },
+      "spawn": [
+        [
+          69.356,
+          19.501,
+          26.458
+        ],
+        [
+          -69.356,
+          19.501,
+          -26.458
+        ]
+      ],
+      "outlineVertexCount": 133,
+      "markCounts": {
+        "bunker": 2,
+        "sponge": 2,
+        "rail": 2
+      },
+      "start": [
+        0,
+        14.5,
+        0
+      ],
+      "goals": [
+        [
+          -50.5,
+          16,
+          -2.25
+        ],
+        [
+          50.5,
+          16,
+          2.25
+        ]
+      ],
+      "checkpoints": [
+        [
+          [
+            -20.625,
+            19,
+            8
+          ],
+          [
+            -21,
+            16,
+            -15
+          ]
+        ],
+        [
+          [
+            21,
+            16,
+            15
+          ],
+          [
+            20.625,
+            19,
+            -8
+          ]
+        ]
+      ],
+      "countAreaCount": 33
+    },
+    {
+      "id": "M15-C",
+      "state": "low-tide",
+      "path": "app/features/map-planner/maps/7-CB-low-tide.json",
+      "blob": "17dc80990e1c4654bcd5e40535250df75eea7999",
+      "projection": {
+        "scale": 7.7143,
+        "yaw": 230,
+        "tilt": 25,
+        "origin": [
+          960,
+          613.74
+        ]
+      },
+      "spawn": [
+        [
+          70.062,
+          19.501,
+          25.698
+        ],
+        [
+          -70.062,
+          19.501,
+          -25.698
+        ]
+      ],
+      "outlineVertexCount": 127,
+      "markCounts": {
+        "bunker": 6,
+        "sponge": 2,
+        "rail": 2
+      },
+      "clamSpawnCount": 12,
+      "clamSpawnHeightSpan": 3,
+      "baskets": [
+        [
+          -36.25,
+          13,
+          7
+        ],
+        [
+          36.25,
+          13,
+          -7
+        ]
+      ]
+    }
+  ]
+}
