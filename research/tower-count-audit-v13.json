@@ -1,0 +1,1085 @@
+{
+  "scope": "Comparison of historical one-rider totals and printed counts from v12 diagrams; no present-version guarantee. Reported count/sec is overall average including checkpoints and not a validated rate for a local segment or multiplayer checkpoint. Source has publication/update 2024-03-26/2025-02-21 but some pre-8.0 values. Newer Wiki pages have mixed text/version sections.",
+  "sources": [
+    "https://macarongamemo.com/entry/splatoon3-tower_control-speed",
+    "https://gamepedia.jp/splatoon3/archives/16306",
+    "https://wikiwiki.jp/splatoon3mix/ガチヤグラ"
+  ],
+  "records": [
+    {
+      "id": "M01-Y",
+      "diagram": [
+        [
+          79,
+          67
+        ],
+        [
+          53,
+          43
+        ],
+        [
+          12,
+          6
+        ]
+      ],
+      "diagramStates": [
+        "normal"
+      ],
+      "historicalSource": {
+        "soloTotalSeconds": 45.17,
+        "meanCountPerSecond": 2.214,
+        "checkpoints": [
+          [
+            79,
+            67
+          ],
+          [
+            53,
+            43
+          ],
+          [
+            12,
+            6
+          ]
+        ]
+      },
+      "comparison": "EXACT_MATCH",
+      "newerWiki": null,
+      "stageCurrentVerified": false,
+      "usableDeadline": "HUD observed remaining count/time and current occupancy; no historical-average exact deadline",
+      "firstCheckpointChordM": 11.37
+    },
+    {
+      "id": "M02-Y",
+      "diagram": [
+        [
+          96,
+          88
+        ],
+        [
+          63,
+          51
+        ],
+        [
+          29,
+          17
+        ]
+      ],
+      "diagramStates": [
+        "normal"
+      ],
+      "historicalSource": {
+        "soloTotalSeconds": 39.78,
+        "meanCountPerSecond": 2.514,
+        "checkpoints": [
+          [
+            96,
+            88
+          ],
+          [
+            63,
+            51
+          ],
+          [
+            29,
+            17
+          ]
+        ]
+      },
+      "comparison": "EXACT_MATCH",
+      "newerWiki": null,
+      "stageCurrentVerified": false,
+      "usableDeadline": "HUD observed remaining count/time and current occupancy; no historical-average exact deadline",
+      "firstCheckpointChordM": 4.36
+    },
+    {
+      "id": "M03-Y",
+      "diagram": [
+        [
+          73,
+          61
+        ],
+        [
+          40,
+          30
+        ],
+        [
+          18,
+          8
+        ]
+      ],
+      "diagramStates": [
+        "normal"
+      ],
+      "historicalSource": {
+        "soloTotalSeconds": 44.12,
+        "meanCountPerSecond": 2.267,
+        "checkpoints": [
+          [
+            73,
+            61
+          ],
+          [
+            40,
+            30
+          ],
+          [
+            18,
+            8
+          ]
+        ]
+      },
+      "comparison": "EXACT_MATCH",
+      "newerWiki": null,
+      "stageCurrentVerified": false,
+      "usableDeadline": "HUD observed remaining count/time and current occupancy; no historical-average exact deadline",
+      "firstCheckpointChordM": 29.39
+    },
+    {
+      "id": "M04-Y",
+      "diagram": [
+        [
+          96,
+          86
+        ],
+        [
+          59,
+          47
+        ],
+        [
+          24,
+          12
+        ]
+      ],
+      "diagramStates": [
+        "normal"
+      ],
+      "historicalSource": {
+        "soloTotalSeconds": 41.72,
+        "meanCountPerSecond": 2.397,
+        "checkpoints": [
+          [
+            96,
+            86
+          ],
+          [
+            59,
+            47
+          ],
+          [
+            24,
+            12
+          ]
+        ]
+      },
+      "comparison": "EXACT_MATCH",
+      "newerWiki": null,
+      "stageCurrentVerified": false,
+      "usableDeadline": "HUD observed remaining count/time and current occupancy; no historical-average exact deadline",
+      "firstCheckpointChordM": 5.88
+    },
+    {
+      "id": "M05-Y",
+      "diagram": [
+        [
+          90,
+          80
+        ],
+        [
+          46,
+          36
+        ],
+        [
+          21,
+          11
+        ]
+      ],
+      "diagramStates": [
+        "normal"
+      ],
+      "historicalSource": {
+        "soloTotalSeconds": 46.35,
+        "meanCountPerSecond": 2.157,
+        "checkpoints": [
+          [
+            88,
+            78
+          ],
+          [
+            49,
+            39
+          ],
+          [
+            21,
+            11
+          ]
+        ]
+      },
+      "comparison": "VALUES_OR_ORDER_DIFF",
+      "newerWiki": {
+        "needs": [
+          10,
+          10,
+          10
+        ],
+        "note": "Wiki 6.1.0図面の必要数。開始/終了値の差は旧資料とv12で同じ。",
+        "url": "https://wikiwiki.jp/splatoon3mix/ステージ/ナメロウ金属"
+      },
+      "stageCurrentVerified": false,
+      "usableDeadline": "HUD observed remaining count/time and current occupancy; no historical-average exact deadline",
+      "firstCheckpointChordM": 12.97
+    },
+    {
+      "id": "M06-Y",
+      "diagram": [
+        [
+          90,
+          80
+        ],
+        [
+          61,
+          48
+        ],
+        [
+          16,
+          8
+        ]
+      ],
+      "diagramStates": [
+        "normal"
+      ],
+      "historicalSource": {
+        "soloTotalSeconds": 38.3,
+        "meanCountPerSecond": 2.611,
+        "checkpoints": [
+          [
+            88,
+            75
+          ],
+          [
+            34,
+            21
+          ]
+        ]
+      },
+      "comparison": "CHECKPOINT_COUNT_DIFF",
+      "newerWiki": {
+        "needs": [
+          10,
+          13,
+          8
+        ],
+        "note": "Wikiは8.0.0で関門1増・位置変更と明記。2関門の測定表は旧版の可能性。",
+        "url": "https://wikiwiki.jp/splatoon3mix/ステージ/クサヤ温泉"
+      },
+      "stageCurrentVerified": false,
+      "usableDeadline": "HUD observed remaining count/time and current occupancy; no historical-average exact deadline",
+      "firstCheckpointChordM": 10.78
+    },
+    {
+      "id": "M07-Y",
+      "diagram": [
+        [
+          88,
+          78
+        ],
+        [
+          60,
+          47
+        ],
+        [
+          31,
+          19
+        ]
+      ],
+      "diagramStates": [
+        "normal"
+      ],
+      "historicalSource": {
+        "soloTotalSeconds": 44.02,
+        "meanCountPerSecond": 2.272,
+        "checkpoints": [
+          [
+            88,
+            78
+          ],
+          [
+            60,
+            47
+          ],
+          [
+            31,
+            19
+          ]
+        ]
+      },
+      "comparison": "EXACT_MATCH",
+      "newerWiki": null,
+      "stageCurrentVerified": false,
+      "usableDeadline": "HUD observed remaining count/time and current occupancy; no historical-average exact deadline",
+      "firstCheckpointChordM": 17.07
+    },
+    {
+      "id": "M08-Y",
+      "diagram": [
+        [
+          90,
+          80
+        ],
+        [
+          56,
+          44
+        ],
+        [
+          26,
+          14
+        ]
+      ],
+      "diagramStates": [
+        "normal"
+      ],
+      "historicalSource": {
+        "soloTotalSeconds": 44.93,
+        "meanCountPerSecond": 2.226,
+        "checkpoints": [
+          [
+            90,
+            80
+          ],
+          [
+            56,
+            44
+          ],
+          [
+            26,
+            14
+          ]
+        ]
+      },
+      "comparison": "EXACT_MATCH",
+      "newerWiki": null,
+      "stageCurrentVerified": false,
+      "usableDeadline": "HUD observed remaining count/time and current occupancy; no historical-average exact deadline",
+      "firstCheckpointChordM": 9.48
+    },
+    {
+      "id": "M09-Y",
+      "diagram": [
+        [
+          84,
+          72
+        ],
+        [
+          42,
+          34
+        ],
+        [
+          12,
+          6
+        ]
+      ],
+      "diagramStates": [
+        "timed"
+      ],
+      "historicalSource": {
+        "soloTotalSeconds": 49.52,
+        "meanCountPerSecond": 2.019,
+        "checkpoints": [
+          [
+            84,
+            72
+          ],
+          [
+            42,
+            34
+          ],
+          [
+            12,
+            6
+          ]
+        ]
+      },
+      "comparison": "EXACT_MATCH",
+      "newerWiki": null,
+      "stageCurrentVerified": false,
+      "usableDeadline": "HUD observed remaining count/time and current occupancy; no historical-average exact deadline",
+      "firstCheckpointChordM": 13.91
+    },
+    {
+      "id": "M10-Y",
+      "diagram": [
+        [
+          85,
+          77
+        ],
+        [
+          53,
+          41
+        ],
+        [
+          18,
+          12
+        ]
+      ],
+      "diagramStates": [
+        "normal"
+      ],
+      "historicalSource": {
+        "soloTotalSeconds": 42.45,
+        "meanCountPerSecond": 2.356,
+        "checkpoints": [
+          [
+            85,
+            77
+          ],
+          [
+            53,
+            41
+          ],
+          [
+            18,
+            12
+          ]
+        ]
+      },
+      "comparison": "EXACT_MATCH",
+      "newerWiki": null,
+      "stageCurrentVerified": false,
+      "usableDeadline": "HUD observed remaining count/time and current occupancy; no historical-average exact deadline",
+      "firstCheckpointChordM": 15.17
+    },
+    {
+      "id": "M11-Y",
+      "diagram": [
+        [
+          88,
+          76
+        ],
+        [
+          50,
+          38
+        ],
+        [
+          18,
+          9
+        ]
+      ],
+      "diagramStates": [
+        "normal"
+      ],
+      "historicalSource": null,
+      "comparison": "NOT_IN_REFERENCE",
+      "newerWiki": {
+        "needs": [
+          12,
+          12,
+          9
+        ],
+        "note": "Wiki掲載。v12図面の差と一致。全通過時間なし。",
+        "url": "https://wikiwiki.jp/splatoon3mix/ステージ/リュウグウターミナル"
+      },
+      "stageCurrentVerified": false,
+      "usableDeadline": "HUD observed remaining count/time and current occupancy; no historical-average exact deadline",
+      "firstCheckpointChordM": 12.73
+    },
+    {
+      "id": "M12-Y",
+      "diagram": [
+        [
+          81,
+          66
+        ],
+        [
+          37,
+          27
+        ]
+      ],
+      "diagramStates": [
+        "normal"
+      ],
+      "historicalSource": null,
+      "comparison": "NOT_IN_REFERENCE",
+      "newerWiki": {
+        "needs": [
+          15,
+          10
+        ],
+        "note": "Wiki掲載。v12図面の差と一致。全通過時間なし。",
+        "url": "https://wikiwiki.jp/splatoon3mix/ステージ/デカライン高架下"
+      },
+      "stageCurrentVerified": false,
+      "usableDeadline": "HUD observed remaining count/time and current occupancy; no historical-average exact deadline",
+      "firstCheckpointChordM": 16.59
+    },
+    {
+      "id": "M13-Y",
+      "diagram": [
+        [
+          84,
+          74
+        ],
+        [
+          59,
+          50
+        ],
+        [
+          17,
+          9
+        ]
+      ],
+      "diagramStates": [
+        "normal"
+      ],
+      "historicalSource": {
+        "soloTotalSeconds": 42.58,
+        "meanCountPerSecond": 2.349,
+        "checkpoints": [
+          [
+            84,
+            74
+          ],
+          [
+            58,
+            50
+          ],
+          [
+            17,
+            9
+          ]
+        ]
+      },
+      "comparison": "VALUES_OR_ORDER_DIFF",
+      "newerWiki": {
+        "needs": [
+          10,
+          8,
+          8
+        ],
+        "note": "Wiki掲載、第2関門必要数は公開時間表と一致、v12図面の読み9と異なる。",
+        "url": "https://wikiwiki.jp/splatoon3mix/ステージ/バイガイ亭"
+      },
+      "stageCurrentVerified": false,
+      "usableDeadline": "HUD observed remaining count/time and current occupancy; no historical-average exact deadline",
+      "firstCheckpointChordM": 15.32
+    },
+    {
+      "id": "M14-Y",
+      "diagram": [
+        [
+          92,
+          82
+        ],
+        [
+          58,
+          44
+        ],
+        [
+          20,
+          12
+        ]
+      ],
+      "diagramStates": [
+        "normal"
+      ],
+      "historicalSource": {
+        "soloTotalSeconds": 35.43,
+        "meanCountPerSecond": 2.822,
+        "checkpoints": [
+          [
+            91,
+            81
+          ],
+          [
+            40,
+            28
+          ]
+        ]
+      },
+      "comparison": "CHECKPOINT_COUNT_DIFF",
+      "newerWiki": {
+        "needs": [
+          10,
+          14,
+          8
+        ],
+        "note": "8.0.0図面のWiki掲載。旧表2関門は使わない。",
+        "url": "https://wikiwiki.jp/splatoon3mix/ステージ/ナンプラー遺跡"
+      },
+      "stageCurrentVerified": false,
+      "usableDeadline": "HUD observed remaining count/time and current occupancy; no historical-average exact deadline",
+      "firstCheckpointChordM": 8.88
+    },
+    {
+      "id": "M15-Y",
+      "diagram": [
+        [
+          89,
+          83
+        ],
+        [
+          65,
+          51
+        ],
+        [
+          21,
+          13
+        ]
+      ],
+      "diagramStates": [
+        "old_high_water",
+        "old_low_water"
+      ],
+      "historicalSource": {
+        "soloTotalSeconds": 35.32,
+        "meanCountPerSecond": 2.831,
+        "checkpoints": [
+          [
+            94,
+            84
+          ],
+          [
+            63,
+            51
+          ],
+          [
+            24,
+            16
+          ]
+        ]
+      },
+      "comparison": "VALUES_OR_ORDER_DIFF",
+      "newerWiki": {
+        "needs": [
+          10,
+          12,
+          8
+        ],
+        "note": "Wiki 5.1.0図面、v12は改修前。",
+        "url": "https://wikiwiki.jp/splatoon3mix/ステージ/マヒマヒリゾート＆スパ"
+      },
+      "stageCurrentVerified": false,
+      "usableDeadline": "HUD observed remaining count/time and current occupancy; no historical-average exact deadline",
+      "firstCheckpointChordM": 9.28
+    },
+    {
+      "id": "M16-Y",
+      "diagram": [
+        [
+          83,
+          73
+        ],
+        [
+          39,
+          31
+        ],
+        [
+          15,
+          9
+        ]
+      ],
+      "diagramStates": [
+        "normal"
+      ],
+      "historicalSource": {
+        "soloTotalSeconds": 39.52,
+        "meanCountPerSecond": 2.53,
+        "checkpoints": [
+          [
+            83,
+            73
+          ],
+          [
+            39,
+            31
+          ],
+          [
+            15,
+            9
+          ]
+        ]
+      },
+      "comparison": "EXACT_MATCH",
+      "newerWiki": null,
+      "stageCurrentVerified": false,
+      "usableDeadline": "HUD observed remaining count/time and current occupancy; no historical-average exact deadline",
+      "firstCheckpointChordM": 15.37
+    },
+    {
+      "id": "M17-Y",
+      "diagram": [
+        [
+          76,
+          64
+        ],
+        [
+          33,
+          23
+        ]
+      ],
+      "diagramStates": [
+        "state1",
+        "state2"
+      ],
+      "historicalSource": {
+        "soloTotalSeconds": 36.08,
+        "meanCountPerSecond": 2.772,
+        "checkpoints": [
+          [
+            76,
+            64
+          ],
+          [
+            33,
+            23
+          ]
+        ]
+      },
+      "comparison": "EXACT_MATCH",
+      "newerWiki": null,
+      "stageCurrentVerified": false,
+      "usableDeadline": "HUD observed remaining count/time and current occupancy; no historical-average exact deadline",
+      "firstCheckpointChordM": 17.7
+    },
+    {
+      "id": "M18-Y",
+      "diagram": [
+        [
+          89,
+          79
+        ],
+        [
+          58,
+          48
+        ],
+        [
+          17,
+          9
+        ]
+      ],
+      "diagramStates": [
+        "normal"
+      ],
+      "historicalSource": {
+        "soloTotalSeconds": 42.72,
+        "meanCountPerSecond": 2.341,
+        "checkpoints": [
+          [
+            89,
+            79
+          ],
+          [
+            58,
+            48
+          ],
+          [
+            17,
+            9
+          ]
+        ]
+      },
+      "comparison": "EXACT_MATCH",
+      "newerWiki": null,
+      "stageCurrentVerified": false,
+      "usableDeadline": "HUD observed remaining count/time and current occupancy; no historical-average exact deadline",
+      "firstCheckpointChordM": 10.57
+    },
+    {
+      "id": "M19-Y",
+      "diagram": [
+        [
+          91,
+          77
+        ],
+        [
+          49,
+          37
+        ],
+        [
+          24,
+          14
+        ]
+      ],
+      "diagramStates": [
+        "lift1",
+        "lift2"
+      ],
+      "historicalSource": {
+        "soloTotalSeconds": 45.82,
+        "meanCountPerSecond": 2.182,
+        "checkpoints": [
+          [
+            91,
+            77
+          ],
+          [
+            49,
+            37
+          ],
+          [
+            24,
+            14
+          ]
+        ]
+      },
+      "comparison": "EXACT_MATCH",
+      "newerWiki": null,
+      "stageCurrentVerified": false,
+      "usableDeadline": "HUD observed remaining count/time and current occupancy; no historical-average exact deadline",
+      "firstCheckpointChordM": 9.63
+    },
+    {
+      "id": "M20-Y",
+      "diagram": [
+        [
+          88,
+          73
+        ],
+        [
+          41,
+          29
+        ]
+      ],
+      "diagramStates": [
+        "normal"
+      ],
+      "historicalSource": {
+        "soloTotalSeconds": 38.62,
+        "meanCountPerSecond": 2.589,
+        "checkpoints": [
+          [
+            88,
+            73
+          ],
+          [
+            41,
+            29
+          ]
+        ]
+      },
+      "comparison": "EXACT_MATCH",
+      "newerWiki": null,
+      "stageCurrentVerified": false,
+      "usableDeadline": "HUD observed remaining count/time and current occupancy; no historical-average exact deadline",
+      "firstCheckpointChordM": 11.27
+    },
+    {
+      "id": "M21-Y",
+      "diagram": [
+        [
+          31,
+          23
+        ],
+        [
+          61,
+          49
+        ],
+        [
+          90,
+          78
+        ]
+      ],
+      "diagramStates": [
+        "normal"
+      ],
+      "historicalSource": {
+        "soloTotalSeconds": 38.35,
+        "meanCountPerSecond": 2.608,
+        "checkpoints": [
+          [
+            90,
+            75
+          ],
+          [
+            45,
+            33
+          ]
+        ]
+      },
+      "comparison": "CHECKPOINT_COUNT_DIFF",
+      "newerWiki": {
+        "needs": [
+          12,
+          12,
+          8
+        ],
+        "note": "Wiki 8.0.0の表は3関門、同ページ本文は旧2関門の記載。v12順序不整合。開始値を推定しない。",
+        "url": "https://wikiwiki.jp/splatoon3mix/ステージ/タラポートショッピングパーク"
+      },
+      "stageCurrentVerified": false,
+      "usableDeadline": "HUD observed remaining count/time and current occupancy; no historical-average exact deadline",
+      "firstCheckpointChordM": 11.18
+    },
+    {
+      "id": "M22-Y",
+      "diagram": [
+        [
+          90,
+          78
+        ],
+        [
+          50,
+          35
+        ],
+        [
+          17,
+          9
+        ]
+      ],
+      "diagramStates": [
+        "normal"
+      ],
+      "historicalSource": {
+        "soloTotalSeconds": 49.58,
+        "meanCountPerSecond": 2.017,
+        "checkpoints": [
+          [
+            90,
+            78
+          ],
+          [
+            50,
+            35
+          ],
+          [
+            17,
+            9
+          ]
+        ]
+      },
+      "comparison": "EXACT_MATCH",
+      "newerWiki": null,
+      "stageCurrentVerified": false,
+      "usableDeadline": "HUD observed remaining count/time and current occupancy; no historical-average exact deadline",
+      "firstCheckpointChordM": 13.78
+    },
+    {
+      "id": "M23-Y",
+      "diagram": [
+        [
+          78,
+          63
+        ],
+        [
+          28,
+          18
+        ]
+      ],
+      "diagramStates": [
+        "normal"
+      ],
+      "historicalSource": {
+        "soloTotalSeconds": 41.7,
+        "meanCountPerSecond": 2.398,
+        "checkpoints": [
+          [
+            78,
+            63
+          ],
+          [
+            28,
+            18
+          ]
+        ]
+      },
+      "comparison": "EXACT_MATCH",
+      "newerWiki": null,
+      "stageCurrentVerified": false,
+      "usableDeadline": "HUD observed remaining count/time and current occupancy; no historical-average exact deadline",
+      "firstCheckpointChordM": 21.36
+    },
+    {
+      "id": "M24-Y",
+      "diagram": [
+        [
+          86,
+          76
+        ],
+        [
+          20,
+          12
+        ],
+        [
+          55,
+          45
+        ]
+      ],
+      "diagramStates": [
+        "normal"
+      ],
+      "historicalSource": {
+        "soloTotalSeconds": 45.48,
+        "meanCountPerSecond": 2.199,
+        "checkpoints": [
+          [
+            86,
+            76
+          ],
+          [
+            55,
+            45
+          ],
+          [
+            20,
+            12
+          ]
+        ]
+      },
+      "comparison": "VALUES_OR_ORDER_DIFF",
+      "newerWiki": {
+        "needs": [
+          10,
+          10,
+          8
+        ],
+        "note": "Wiki必要数は第2=10、第3=8。別2資料の順序とも整合するが現行確認ではない。",
+        "url": "https://wikiwiki.jp/splatoon3mix/ステージ/海女美術大学"
+      },
+      "stageCurrentVerified": false,
+      "usableDeadline": "HUD observed remaining count/time and current occupancy; no historical-average exact deadline",
+      "firstCheckpointChordM": 14.98
+    },
+    {
+      "id": "M25-Y",
+      "diagram": [
+        [
+          86,
+          74
+        ],
+        [
+          51,
+          41
+        ],
+        [
+          19,
+          11
+        ]
+      ],
+      "diagramStates": [
+        "normal"
+      ],
+      "historicalSource": {
+        "soloTotalSeconds": 42.07,
+        "meanCountPerSecond": 2.377,
+        "checkpoints": [
+          [
+            86,
+            74
+          ],
+          [
+            51,
+            41
+          ],
+          [
+            19,
+            11
+          ]
+        ]
+      },
+      "comparison": "EXACT_MATCH",
+      "newerWiki": null,
+      "stageCurrentVerified": false,
+      "usableDeadline": "HUD observed remaining count/time and current occupancy; no historical-average exact deadline",
+      "firstCheckpointChordM": 14.02
+    }
+  ]
+}
