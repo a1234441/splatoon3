@@ -5,7 +5,12 @@
 ## 使用ブキ（現行）
 エクスプロッシャー無印（暫定）・スクリュースロッシャーネオの2ブキ。キャンピングシェルターは敵/味方対策のみ。[詳細と履歴の扱い](knowledge/weapon-scope.md)。
 
-## 複数長射程・ヘイト変換 v34（最新補遺）
+## 敵行動誘導・攻撃対象 v35（最新補遺）
+- [研究報告](research/enemy-induction-v35.md)・[経路条件](research/induction-route-v35.json)・[ダメージ条件](research/induction-damage-v35.json)・[再現コード](tools/enemy_induction_v35.js)
+
+ホコ複数関門候補34側の1836仮定条件で最早到着の遅延を比較。直接ダメージ810条件。閉鎖・速度・経路・飛行時間は仮定であり実機検証ではない。
+
+## 複数長射程・ヘイト変換 v34（履歴）
 - [研究報告](research/multi-threat-attention-v34.md)・[複数敵位置集計](research/multi-threat-v34.json)・[ヘイト条件格子](research/attention-window-v34.json)・[再現コード](tools/multi_threat_attention_v34.js)
 
 v33の20カードに異なる仮想敵2地点を組み合わせ19,440条件（77,760地点評価枠）。全4点中心弾道成立の代替に最小余裕改善2,556、単独改善だが最小余裕悪化1,512。ヘイト変換は合成1944条件、候補120。仮想位置・射程・時間であり、実機・映像検証に加算しない。

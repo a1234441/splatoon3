@@ -1,0 +1,450 @@
+{
+  "sourceBlob": "35c13da38097343973358dbc4279e81389613afc",
+  "scope": "Hypothetical independent checkpoint gates with waiting, no navigability or closure evidence.",
+  "stats": {
+    "teams": 50,
+    "multi": 34,
+    "scenarios": 1836,
+    "oneCanDelay": 716,
+    "oneDelay30": 192,
+    "oneDelay60": 24,
+    "oneNoDelay": 1120,
+    "twoCanDelay": 1214,
+    "twoDelay30": 596,
+    "twoDelay60": 286,
+    "twoAdds30": 418,
+    "fastestOnlySuboptimal": 0,
+    "byWeapon": {
+      "EX": {
+        "n": 918,
+        "one30": 96,
+        "two30": 320,
+        "twoAdds30": 230
+      },
+      "SC": {
+        "n": 918,
+        "one30": 96,
+        "two30": 276,
+        "twoAdds30": 188
+      }
+    }
+  },
+  "rows": [
+    {
+      "layout": "M01-H",
+      "team": 0,
+      "stage": "ユノハナ大渓谷",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 14,
+      "two30": 29,
+      "twoAdds30": 13
+    },
+    {
+      "layout": "M01-H",
+      "team": 1,
+      "stage": "ユノハナ大渓谷",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 14,
+      "two30": 29,
+      "twoAdds30": 13
+    },
+    {
+      "layout": "M02-H",
+      "team": 0,
+      "stage": "ゴンズイ地区",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 0,
+      "two30": 8,
+      "twoAdds30": 6
+    },
+    {
+      "layout": "M02-H",
+      "team": 1,
+      "stage": "ゴンズイ地区",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 0,
+      "two30": 8,
+      "twoAdds30": 6
+    },
+    {
+      "layout": "M03-H",
+      "team": 0,
+      "stage": "ヤガラ市場",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 14,
+      "two30": 26,
+      "twoAdds30": 21
+    },
+    {
+      "layout": "M03-H",
+      "team": 1,
+      "stage": "ヤガラ市場",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 14,
+      "two30": 26,
+      "twoAdds30": 21
+    },
+    {
+      "layout": "M04-H",
+      "team": 0,
+      "stage": "マテガイ放水路",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 14,
+      "two30": 26,
+      "twoAdds30": 24
+    },
+    {
+      "layout": "M04-H",
+      "team": 1,
+      "stage": "マテガイ放水路",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 14,
+      "two30": 26,
+      "twoAdds30": 24
+    },
+    {
+      "layout": "M05-H",
+      "team": 0,
+      "stage": "ナメロウ金属",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 6,
+      "two30": 17,
+      "twoAdds30": 16
+    },
+    {
+      "layout": "M05-H",
+      "team": 1,
+      "stage": "ナメロウ金属",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 6,
+      "two30": 17,
+      "twoAdds30": 16
+    },
+    {
+      "layout": "M15-H",
+      "team": 0,
+      "stage": "マヒマヒリゾート＆スパ",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 0,
+      "two30": 13,
+      "twoAdds30": 8
+    },
+    {
+      "layout": "M15-H",
+      "team": 1,
+      "stage": "マヒマヒリゾート＆スパ",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 0,
+      "two30": 13,
+      "twoAdds30": 8
+    },
+    {
+      "layout": "M17-H",
+      "team": 0,
+      "stage": "チョウザメ造船",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 6,
+      "two30": 17,
+      "twoAdds30": 13
+    },
+    {
+      "layout": "M17-H",
+      "team": 1,
+      "stage": "チョウザメ造船",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 6,
+      "two30": 17,
+      "twoAdds30": 13
+    },
+    {
+      "layout": "M16-H",
+      "team": 0,
+      "stage": "ザトウマーケット",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 0,
+      "two30": 9,
+      "twoAdds30": 3
+    },
+    {
+      "layout": "M16-H",
+      "team": 1,
+      "stage": "ザトウマーケット",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 0,
+      "two30": 9,
+      "twoAdds30": 3
+    },
+    {
+      "layout": "M09-H",
+      "team": 0,
+      "stage": "スメーシーワールド",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 0,
+      "two30": 13,
+      "twoAdds30": 9
+    },
+    {
+      "layout": "M09-H",
+      "team": 1,
+      "stage": "スメーシーワールド",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 0,
+      "two30": 13,
+      "twoAdds30": 9
+    },
+    {
+      "layout": "M07-H",
+      "team": 0,
+      "stage": "ヒラメが丘団地",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 14,
+      "two30": 26,
+      "twoAdds30": 16
+    },
+    {
+      "layout": "M07-H",
+      "team": 1,
+      "stage": "ヒラメが丘団地",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 14,
+      "two30": 26,
+      "twoAdds30": 16
+    },
+    {
+      "layout": "M18-H",
+      "team": 0,
+      "stage": "マンタマリア号",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 0,
+      "two30": 10,
+      "twoAdds30": 10
+    },
+    {
+      "layout": "M18-H",
+      "team": 1,
+      "stage": "マンタマリア号",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 0,
+      "two30": 10,
+      "twoAdds30": 10
+    },
+    {
+      "layout": "M25-H",
+      "team": 0,
+      "stage": "コンブトラック",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 2,
+      "two30": 13,
+      "twoAdds30": 13
+    },
+    {
+      "layout": "M25-H",
+      "team": 1,
+      "stage": "コンブトラック",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 2,
+      "two30": 13,
+      "twoAdds30": 13
+    },
+    {
+      "layout": "M22-H",
+      "team": 0,
+      "stage": "タカアシ経済特区",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 0,
+      "two30": 10,
+      "twoAdds30": 4
+    },
+    {
+      "layout": "M22-H",
+      "team": 1,
+      "stage": "タカアシ経済特区",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 0,
+      "two30": 10,
+      "twoAdds30": 4
+    },
+    {
+      "layout": "M23-H",
+      "team": 0,
+      "stage": "オヒョウ海運",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 14,
+      "two30": 26,
+      "twoAdds30": 16
+    },
+    {
+      "layout": "M23-H",
+      "team": 1,
+      "stage": "オヒョウ海運",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 14,
+      "two30": 26,
+      "twoAdds30": 16
+    },
+    {
+      "layout": "M20-H",
+      "team": 0,
+      "stage": "ネギトロ炭鉱",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 12,
+      "two30": 26,
+      "twoAdds30": 11
+    },
+    {
+      "layout": "M20-H",
+      "team": 1,
+      "stage": "ネギトロ炭鉱",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 12,
+      "two30": 26,
+      "twoAdds30": 11
+    },
+    {
+      "layout": "M13-H",
+      "team": 0,
+      "stage": "バイガイ亭",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 0,
+      "two30": 11,
+      "twoAdds30": 8
+    },
+    {
+      "layout": "M13-H",
+      "team": 1,
+      "stage": "バイガイ亭",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 0,
+      "two30": 11,
+      "twoAdds30": 8
+    },
+    {
+      "layout": "M11-H",
+      "team": 0,
+      "stage": "リュウグウターミナル",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 0,
+      "two30": 18,
+      "twoAdds30": 18
+    },
+    {
+      "layout": "M11-H",
+      "team": 1,
+      "stage": "リュウグウターミナル",
+      "routes": 2,
+      "scenarios": 54,
+      "one30": 0,
+      "two30": 18,
+      "twoAdds30": 18
+    }
+  ],
+  "examples": {
+    "twoOnly": {
+      "layout": "M01-H",
+      "team": 0,
+      "weapon": "EX",
+      "speed": 0.16,
+      "impact": 30,
+      "duration": 120,
+      "routes": [
+        {
+          "id": 1,
+          "arrival": 150.8125,
+          "tail": 271.03125
+        },
+        {
+          "id": 0,
+          "arrival": 190.725,
+          "tail": 296.9875
+        }
+      ],
+      "baseline": 421.84375,
+      "one": [
+        421.84375,
+        421.84375
+      ],
+      "best1": 0,
+      "best2": 54.1875,
+      "bestTwo": [
+        {
+          "i": 0,
+          "k": 0,
+          "finish": 476.03125
+        },
+        {
+          "i": 1,
+          "k": 0,
+          "finish": 476.03125
+        }
+      ]
+    },
+    "one": {
+      "layout": "M01-H",
+      "team": 0,
+      "weapon": "EX",
+      "speed": 0.16,
+      "impact": 90,
+      "duration": 120,
+      "routes": [
+        {
+          "id": 1,
+          "arrival": 150.8125,
+          "tail": 271.03125
+        },
+        {
+          "id": 0,
+          "arrival": 190.725,
+          "tail": 296.9875
+        }
+      ],
+      "baseline": 421.84375,
+      "one": [
+        481.03125,
+        421.84375
+      ],
+      "best1": 59.1875,
+      "best2": 85.14375000000001,
+      "bestTwo": [
+        {
+          "i": 1,
+          "k": 0,
+          "finish": 506.9875
+        }
+      ]
+    }
+  },
+  "tests": 6
+}
