@@ -1,0 +1,2977 @@
+{
+  "version": 32,
+  "scope": "Historical timing scenario, not current measurement. 0.5s/gauge supported for Scorch Gorge; extrapolation to other stages is a hypothesis. Constant 3D path velocity fitted to historical total only when checkpoint counts agree. Count agreement does not verify same path version. No multiplayer dwell rates inferred.",
+  "sources": [
+    "https://macarongamemo.com/entry/splatoon3-tower_control-speed",
+    "https://splatoonwiki.org/wiki/Scorch_Gorge"
+  ],
+  "stats": {
+    "layouts": 25,
+    "historicalFound": 23,
+    "matchedLayouts": 18,
+    "mismatchLayouts": 5,
+    "calibratedTeams": 36,
+    "checkpoints": 142,
+    "calibratedCheckpoints": 102
+  },
+  "rows": [
+    {
+      "layout": "M01-Y",
+      "stage": "ユノハナ大渓谷",
+      "historicalKOSeconds": 45.17,
+      "teams": [
+        {
+          "team": 0,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.3057,
+          "checkpoints": [
+            {
+              "count": [
+                79,
+                67
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 8.912,
+              "modelClearSec": 14.912
+            },
+            {
+              "count": [
+                53,
+                43
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 21.288,
+              "modelClearSec": 26.288
+            },
+            {
+              "count": [
+                12,
+                6
+              ],
+              "gauge": 6,
+              "assumedSingleRiderDwellSec": 3,
+              "modelArrivalSec": 39.447,
+              "modelClearSec": 42.447
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        },
+        {
+          "team": 1,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.3057,
+          "checkpoints": [
+            {
+              "count": [
+                79,
+                67
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 8.912,
+              "modelClearSec": 14.912
+            },
+            {
+              "count": [
+                53,
+                43
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 21.288,
+              "modelClearSec": 26.288
+            },
+            {
+              "count": [
+                12,
+                6
+              ],
+              "gauge": 6,
+              "assumedSingleRiderDwellSec": 3,
+              "modelArrivalSec": 39.447,
+              "modelClearSec": 42.447
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        }
+      ]
+    },
+    {
+      "layout": "M02-Y",
+      "stage": "ゴンズイ地区",
+      "historicalKOSeconds": 39.78,
+      "teams": [
+        {
+          "team": 0,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.217,
+          "checkpoints": [
+            {
+              "count": [
+                96,
+                88
+              ],
+              "gauge": 8,
+              "assumedSingleRiderDwellSec": 4,
+              "modelArrivalSec": 1.399,
+              "modelClearSec": 5.399
+            },
+            {
+              "count": [
+                63,
+                51
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 14.258,
+              "modelClearSec": 20.258
+            },
+            {
+              "count": [
+                29,
+                17
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 27.718,
+              "modelClearSec": 33.718
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        },
+        {
+          "team": 1,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.217,
+          "checkpoints": [
+            {
+              "count": [
+                96,
+                88
+              ],
+              "gauge": 8,
+              "assumedSingleRiderDwellSec": 4,
+              "modelArrivalSec": 1.399,
+              "modelClearSec": 5.399
+            },
+            {
+              "count": [
+                63,
+                51
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 14.258,
+              "modelClearSec": 20.258
+            },
+            {
+              "count": [
+                29,
+                17
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 27.718,
+              "modelClearSec": 33.718
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        }
+      ]
+    },
+    {
+      "layout": "M03-Y",
+      "stage": "ヤガラ市場",
+      "historicalKOSeconds": 44.12,
+      "teams": [
+        {
+          "team": 0,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.2789,
+          "checkpoints": [
+            {
+              "count": [
+                73,
+                61
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 11.292,
+              "modelClearSec": 17.292
+            },
+            {
+              "count": [
+                40,
+                30
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 25.753,
+              "modelClearSec": 30.753
+            },
+            {
+              "count": [
+                18,
+                8
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 35.994,
+              "modelClearSec": 40.994
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        },
+        {
+          "team": 1,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.2789,
+          "checkpoints": [
+            {
+              "count": [
+                73,
+                61
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 11.292,
+              "modelClearSec": 17.292
+            },
+            {
+              "count": [
+                40,
+                30
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 25.753,
+              "modelClearSec": 30.753
+            },
+            {
+              "count": [
+                18,
+                8
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 35.994,
+              "modelClearSec": 40.994
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        }
+      ]
+    },
+    {
+      "layout": "M04-Y",
+      "stage": "マテガイ放水路",
+      "historicalKOSeconds": 41.72,
+      "teams": [
+        {
+          "team": 0,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.2303,
+          "checkpoints": [
+            {
+              "count": [
+                96,
+                86
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 1.672,
+              "modelClearSec": 6.672
+            },
+            {
+              "count": [
+                59,
+                47
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 16.718,
+              "modelClearSec": 22.718
+            },
+            {
+              "count": [
+                24,
+                12
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 31.309,
+              "modelClearSec": 37.309
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        },
+        {
+          "team": 1,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.2303,
+          "checkpoints": [
+            {
+              "count": [
+                96,
+                86
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 1.672,
+              "modelClearSec": 6.672
+            },
+            {
+              "count": [
+                59,
+                47
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 16.718,
+              "modelClearSec": 22.718
+            },
+            {
+              "count": [
+                24,
+                12
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 31.309,
+              "modelClearSec": 37.309
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        }
+      ]
+    },
+    {
+      "layout": "M05-Y",
+      "stage": "ナメロウ金属",
+      "historicalKOSeconds": 46.35,
+      "teams": [
+        {
+          "team": 0,
+          "checkpointMatchHistorical": false,
+          "assumedTravelSpeedWorldPerSec": null,
+          "checkpoints": [
+            {
+              "count": [
+                90,
+                80
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            },
+            {
+              "count": [
+                46,
+                36
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            },
+            {
+              "count": [
+                21,
+                11
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            }
+          ],
+          "status": "NO_CALIBRATION"
+        },
+        {
+          "team": 1,
+          "checkpointMatchHistorical": false,
+          "assumedTravelSpeedWorldPerSec": null,
+          "checkpoints": [
+            {
+              "count": [
+                90,
+                80
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            },
+            {
+              "count": [
+                46,
+                36
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            },
+            {
+              "count": [
+                21,
+                11
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            }
+          ],
+          "status": "NO_CALIBRATION"
+        }
+      ]
+    },
+    {
+      "layout": "M08-Y",
+      "stage": "マサバ海峡大橋",
+      "historicalKOSeconds": 44.93,
+      "teams": [
+        {
+          "team": 0,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.2757,
+          "checkpoints": [
+            {
+              "count": [
+                90,
+                80
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 4.122,
+              "modelClearSec": 9.122
+            },
+            {
+              "count": [
+                56,
+                44
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 19.498,
+              "modelClearSec": 25.498
+            },
+            {
+              "count": [
+                26,
+                14
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 32.901,
+              "modelClearSec": 38.901
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        },
+        {
+          "team": 1,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.2757,
+          "checkpoints": [
+            {
+              "count": [
+                90,
+                80
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 4.122,
+              "modelClearSec": 9.122
+            },
+            {
+              "count": [
+                56,
+                44
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 19.498,
+              "modelClearSec": 25.498
+            },
+            {
+              "count": [
+                26,
+                14
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 32.901,
+              "modelClearSec": 38.901
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        }
+      ]
+    },
+    {
+      "layout": "M10-Y",
+      "stage": "キンメダイ美術館",
+      "historicalKOSeconds": 42.45,
+      "teams": [
+        {
+          "team": 0,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.2891,
+          "checkpoints": [
+            {
+              "count": [
+                85,
+                77
+              ],
+              "gauge": 8,
+              "assumedSingleRiderDwellSec": 4,
+              "modelArrivalSec": 5.963,
+              "modelClearSec": 9.963
+            },
+            {
+              "count": [
+                53,
+                41
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 19.54,
+              "modelClearSec": 25.54
+            },
+            {
+              "count": [
+                18,
+                12
+              ],
+              "gauge": 6,
+              "assumedSingleRiderDwellSec": 3,
+              "modelArrivalSec": 34.845,
+              "modelClearSec": 37.845
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        },
+        {
+          "team": 1,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.2891,
+          "checkpoints": [
+            {
+              "count": [
+                85,
+                77
+              ],
+              "gauge": 8,
+              "assumedSingleRiderDwellSec": 4,
+              "modelArrivalSec": 5.963,
+              "modelClearSec": 9.963
+            },
+            {
+              "count": [
+                53,
+                41
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 19.54,
+              "modelClearSec": 25.54
+            },
+            {
+              "count": [
+                18,
+                12
+              ],
+              "gauge": 6,
+              "assumedSingleRiderDwellSec": 3,
+              "modelArrivalSec": 34.845,
+              "modelClearSec": 37.845
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        }
+      ]
+    },
+    {
+      "layout": "M15-Y",
+      "stage": "マヒマヒリゾート＆スパ",
+      "historicalKOSeconds": 35.32,
+      "teams": [
+        {
+          "team": 0,
+          "checkpointMatchHistorical": false,
+          "assumedTravelSpeedWorldPerSec": null,
+          "checkpoints": [
+            {
+              "count": [
+                89,
+                83
+              ],
+              "gauge": 6,
+              "assumedSingleRiderDwellSec": 3,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            },
+            {
+              "count": [
+                65,
+                51
+              ],
+              "gauge": 14,
+              "assumedSingleRiderDwellSec": 7,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            },
+            {
+              "count": [
+                21,
+                13
+              ],
+              "gauge": 8,
+              "assumedSingleRiderDwellSec": 4,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            }
+          ],
+          "status": "NO_CALIBRATION"
+        },
+        {
+          "team": 1,
+          "checkpointMatchHistorical": false,
+          "assumedTravelSpeedWorldPerSec": null,
+          "checkpoints": [
+            {
+              "count": [
+                89,
+                83
+              ],
+              "gauge": 6,
+              "assumedSingleRiderDwellSec": 3,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            },
+            {
+              "count": [
+                65,
+                51
+              ],
+              "gauge": 14,
+              "assumedSingleRiderDwellSec": 7,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            },
+            {
+              "count": [
+                21,
+                13
+              ],
+              "gauge": 8,
+              "assumedSingleRiderDwellSec": 4,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            }
+          ],
+          "status": "NO_CALIBRATION"
+        }
+      ]
+    },
+    {
+      "layout": "M24-Y",
+      "stage": "海女美術大学",
+      "historicalKOSeconds": 45.48,
+      "teams": [
+        {
+          "team": 0,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.3112,
+          "checkpoints": [
+            {
+              "count": [
+                86,
+                76
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 6.04,
+              "modelClearSec": 11.04
+            },
+            {
+              "count": [
+                55,
+                45
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 20.486,
+              "modelClearSec": 25.486
+            },
+            {
+              "count": [
+                20,
+                12
+              ],
+              "gauge": 8,
+              "assumedSingleRiderDwellSec": 4,
+              "modelArrivalSec": 36.204,
+              "modelClearSec": 40.204
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        },
+        {
+          "team": 1,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.3112,
+          "checkpoints": [
+            {
+              "count": [
+                86,
+                76
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 6.04,
+              "modelClearSec": 11.04
+            },
+            {
+              "count": [
+                55,
+                45
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 20.486,
+              "modelClearSec": 25.486
+            },
+            {
+              "count": [
+                20,
+                12
+              ],
+              "gauge": 8,
+              "assumedSingleRiderDwellSec": 4,
+              "modelArrivalSec": 36.204,
+              "modelClearSec": 40.204
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        }
+      ]
+    },
+    {
+      "layout": "M17-Y",
+      "stage": "チョウザメ造船",
+      "historicalKOSeconds": 36.08,
+      "teams": [
+        {
+          "team": 0,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.3451,
+          "checkpoints": [
+            {
+              "count": [
+                76,
+                64
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 7.728,
+              "modelClearSec": 13.728
+            },
+            {
+              "count": [
+                33,
+                23
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 23.593,
+              "modelClearSec": 28.593
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        },
+        {
+          "team": 1,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.3451,
+          "checkpoints": [
+            {
+              "count": [
+                76,
+                64
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 7.728,
+              "modelClearSec": 13.728
+            },
+            {
+              "count": [
+                33,
+                23
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 23.593,
+              "modelClearSec": 28.593
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        }
+      ]
+    },
+    {
+      "layout": "M16-Y",
+      "stage": "ザトウマーケット",
+      "historicalKOSeconds": 39.52,
+      "teams": [
+        {
+          "team": 0,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.2631,
+          "checkpoints": [
+            {
+              "count": [
+                83,
+                73
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 6.318,
+              "modelClearSec": 11.318
+            },
+            {
+              "count": [
+                39,
+                31
+              ],
+              "gauge": 8,
+              "assumedSingleRiderDwellSec": 4,
+              "modelArrivalSec": 23.565,
+              "modelClearSec": 27.565
+            },
+            {
+              "count": [
+                15,
+                9
+              ],
+              "gauge": 6,
+              "assumedSingleRiderDwellSec": 3,
+              "modelArrivalSec": 33.402,
+              "modelClearSec": 36.402
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        },
+        {
+          "team": 1,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.2631,
+          "checkpoints": [
+            {
+              "count": [
+                83,
+                73
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 6.318,
+              "modelClearSec": 11.318
+            },
+            {
+              "count": [
+                39,
+                31
+              ],
+              "gauge": 8,
+              "assumedSingleRiderDwellSec": 4,
+              "modelArrivalSec": 23.565,
+              "modelClearSec": 27.565
+            },
+            {
+              "count": [
+                15,
+                9
+              ],
+              "gauge": 6,
+              "assumedSingleRiderDwellSec": 3,
+              "modelArrivalSec": 33.402,
+              "modelClearSec": 36.402
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        }
+      ]
+    },
+    {
+      "layout": "M09-Y",
+      "stage": "スメーシーワールド",
+      "historicalKOSeconds": 49.52,
+      "teams": [
+        {
+          "team": 0,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.3495,
+          "checkpoints": [
+            {
+              "count": [
+                84,
+                72
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 7.989,
+              "modelClearSec": 13.989
+            },
+            {
+              "count": [
+                42,
+                34
+              ],
+              "gauge": 8,
+              "assumedSingleRiderDwellSec": 4,
+              "modelArrivalSec": 28.822,
+              "modelClearSec": 32.822
+            },
+            {
+              "count": [
+                12,
+                6
+              ],
+              "gauge": 6,
+              "assumedSingleRiderDwellSec": 3,
+              "modelArrivalSec": 43.682,
+              "modelClearSec": 46.682
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        },
+        {
+          "team": 1,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.3495,
+          "checkpoints": [
+            {
+              "count": [
+                84,
+                72
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 7.989,
+              "modelClearSec": 13.989
+            },
+            {
+              "count": [
+                42,
+                34
+              ],
+              "gauge": 8,
+              "assumedSingleRiderDwellSec": 4,
+              "modelArrivalSec": 28.822,
+              "modelClearSec": 32.822
+            },
+            {
+              "count": [
+                12,
+                6
+              ],
+              "gauge": 6,
+              "assumedSingleRiderDwellSec": 3,
+              "modelArrivalSec": 43.682,
+              "modelClearSec": 46.682
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        }
+      ]
+    },
+    {
+      "layout": "M07-Y",
+      "stage": "ヒラメが丘団地",
+      "historicalKOSeconds": 44.02,
+      "teams": [
+        {
+          "team": 0,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.2564,
+          "checkpoints": [
+            {
+              "count": [
+                88,
+                78
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 5.094,
+              "modelClearSec": 10.094
+            },
+            {
+              "count": [
+                60,
+                47
+              ],
+              "gauge": 13,
+              "assumedSingleRiderDwellSec": 6.5,
+              "modelArrivalSec": 17.444,
+              "modelClearSec": 23.944
+            },
+            {
+              "count": [
+                31,
+                19
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 30.343,
+              "modelClearSec": 36.343
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        },
+        {
+          "team": 1,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.2564,
+          "checkpoints": [
+            {
+              "count": [
+                88,
+                78
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 5.094,
+              "modelClearSec": 10.094
+            },
+            {
+              "count": [
+                60,
+                47
+              ],
+              "gauge": 13,
+              "assumedSingleRiderDwellSec": 6.5,
+              "modelArrivalSec": 17.444,
+              "modelClearSec": 23.944
+            },
+            {
+              "count": [
+                31,
+                19
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 30.343,
+              "modelClearSec": 36.343
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        }
+      ]
+    },
+    {
+      "layout": "M06-Y",
+      "stage": "クサヤ温泉",
+      "historicalKOSeconds": 38.3,
+      "teams": [
+        {
+          "team": 0,
+          "checkpointMatchHistorical": false,
+          "assumedTravelSpeedWorldPerSec": null,
+          "checkpoints": [
+            {
+              "count": [
+                90,
+                80
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            },
+            {
+              "count": [
+                61,
+                48
+              ],
+              "gauge": 13,
+              "assumedSingleRiderDwellSec": 6.5,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            },
+            {
+              "count": [
+                16,
+                8
+              ],
+              "gauge": 8,
+              "assumedSingleRiderDwellSec": 4,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            }
+          ],
+          "status": "NO_CALIBRATION"
+        },
+        {
+          "team": 1,
+          "checkpointMatchHistorical": false,
+          "assumedTravelSpeedWorldPerSec": null,
+          "checkpoints": [
+            {
+              "count": [
+                90,
+                80
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            },
+            {
+              "count": [
+                61,
+                48
+              ],
+              "gauge": 13,
+              "assumedSingleRiderDwellSec": 6.5,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            },
+            {
+              "count": [
+                16,
+                8
+              ],
+              "gauge": 8,
+              "assumedSingleRiderDwellSec": 4,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            }
+          ],
+          "status": "NO_CALIBRATION"
+        }
+      ]
+    },
+    {
+      "layout": "M18-Y",
+      "stage": "マンタマリア号",
+      "historicalKOSeconds": 42.72,
+      "teams": [
+        {
+          "team": 0,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.2822,
+          "checkpoints": [
+            {
+              "count": [
+                89,
+                79
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 4.57,
+              "modelClearSec": 9.57
+            },
+            {
+              "count": [
+                58,
+                48
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 17.877,
+              "modelClearSec": 22.877
+            },
+            {
+              "count": [
+                17,
+                9
+              ],
+              "gauge": 8,
+              "assumedSingleRiderDwellSec": 4,
+              "modelArrivalSec": 35.064,
+              "modelClearSec": 39.064
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        },
+        {
+          "team": 1,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.2822,
+          "checkpoints": [
+            {
+              "count": [
+                89,
+                79
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 4.57,
+              "modelClearSec": 9.57
+            },
+            {
+              "count": [
+                58,
+                48
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 17.877,
+              "modelClearSec": 22.877
+            },
+            {
+              "count": [
+                17,
+                9
+              ],
+              "gauge": 8,
+              "assumedSingleRiderDwellSec": 4,
+              "modelArrivalSec": 35.064,
+              "modelClearSec": 39.064
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        }
+      ]
+    },
+    {
+      "layout": "M14-Y",
+      "stage": "ナンプラー遺跡",
+      "historicalKOSeconds": 35.43,
+      "teams": [
+        {
+          "team": 0,
+          "checkpointMatchHistorical": false,
+          "assumedTravelSpeedWorldPerSec": null,
+          "checkpoints": [
+            {
+              "count": [
+                92,
+                82
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            },
+            {
+              "count": [
+                58,
+                44
+              ],
+              "gauge": 14,
+              "assumedSingleRiderDwellSec": 7,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            },
+            {
+              "count": [
+                20,
+                12
+              ],
+              "gauge": 8,
+              "assumedSingleRiderDwellSec": 4,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            }
+          ],
+          "status": "NO_CALIBRATION"
+        },
+        {
+          "team": 1,
+          "checkpointMatchHistorical": false,
+          "assumedTravelSpeedWorldPerSec": null,
+          "checkpoints": [
+            {
+              "count": [
+                92,
+                82
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            },
+            {
+              "count": [
+                58,
+                44
+              ],
+              "gauge": 14,
+              "assumedSingleRiderDwellSec": 7,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            },
+            {
+              "count": [
+                20,
+                12
+              ],
+              "gauge": 8,
+              "assumedSingleRiderDwellSec": 4,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            }
+          ],
+          "status": "NO_CALIBRATION"
+        }
+      ]
+    },
+    {
+      "layout": "M25-Y",
+      "stage": "コンブトラック",
+      "historicalKOSeconds": 42.07,
+      "teams": [
+        {
+          "team": 0,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.26,
+          "checkpoints": [
+            {
+              "count": [
+                86,
+                74
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 5.276,
+              "modelClearSec": 11.276
+            },
+            {
+              "count": [
+                51,
+                41
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 20.24,
+              "modelClearSec": 25.24
+            },
+            {
+              "count": [
+                19,
+                11
+              ],
+              "gauge": 8,
+              "assumedSingleRiderDwellSec": 4,
+              "modelArrivalSec": 33.679,
+              "modelClearSec": 37.679
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        },
+        {
+          "team": 1,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.26,
+          "checkpoints": [
+            {
+              "count": [
+                86,
+                74
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 5.276,
+              "modelClearSec": 11.276
+            },
+            {
+              "count": [
+                51,
+                41
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 20.24,
+              "modelClearSec": 25.24
+            },
+            {
+              "count": [
+                19,
+                11
+              ],
+              "gauge": 8,
+              "assumedSingleRiderDwellSec": 4,
+              "modelArrivalSec": 33.679,
+              "modelClearSec": 37.679
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        }
+      ]
+    },
+    {
+      "layout": "M21-Y",
+      "stage": "タラポートショッピングパーク",
+      "historicalKOSeconds": 38.35,
+      "teams": [
+        {
+          "team": 0,
+          "checkpointMatchHistorical": false,
+          "assumedTravelSpeedWorldPerSec": null,
+          "checkpoints": [
+            {
+              "count": [
+                90,
+                78
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            },
+            {
+              "count": [
+                61,
+                49
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            },
+            {
+              "count": [
+                31,
+                23
+              ],
+              "gauge": 8,
+              "assumedSingleRiderDwellSec": 4,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            }
+          ],
+          "status": "NO_CALIBRATION"
+        },
+        {
+          "team": 1,
+          "checkpointMatchHistorical": false,
+          "assumedTravelSpeedWorldPerSec": null,
+          "checkpoints": [
+            {
+              "count": [
+                90,
+                78
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            },
+            {
+              "count": [
+                61,
+                49
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            },
+            {
+              "count": [
+                31,
+                23
+              ],
+              "gauge": 8,
+              "assumedSingleRiderDwellSec": 4,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            }
+          ],
+          "status": "NO_CALIBRATION"
+        }
+      ]
+    },
+    {
+      "layout": "M22-Y",
+      "stage": "タカアシ経済特区",
+      "historicalKOSeconds": 49.58,
+      "teams": [
+        {
+          "team": 0,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.3189,
+          "checkpoints": [
+            {
+              "count": [
+                90,
+                78
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 5.154,
+              "modelClearSec": 11.154
+            },
+            {
+              "count": [
+                50,
+                35
+              ],
+              "gauge": 15,
+              "assumedSingleRiderDwellSec": 7.5,
+              "modelArrivalSec": 24.9,
+              "modelClearSec": 32.4
+            },
+            {
+              "count": [
+                17,
+                9
+              ],
+              "gauge": 8,
+              "assumedSingleRiderDwellSec": 4,
+              "modelArrivalSec": 41.364,
+              "modelClearSec": 45.364
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        },
+        {
+          "team": 1,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.3189,
+          "checkpoints": [
+            {
+              "count": [
+                90,
+                78
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 5.154,
+              "modelClearSec": 11.154
+            },
+            {
+              "count": [
+                50,
+                35
+              ],
+              "gauge": 15,
+              "assumedSingleRiderDwellSec": 7.5,
+              "modelArrivalSec": 24.9,
+              "modelClearSec": 32.4
+            },
+            {
+              "count": [
+                17,
+                9
+              ],
+              "gauge": 8,
+              "assumedSingleRiderDwellSec": 4,
+              "modelArrivalSec": 41.364,
+              "modelClearSec": 45.364
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        }
+      ]
+    },
+    {
+      "layout": "M23-Y",
+      "stage": "オヒョウ海運",
+      "historicalKOSeconds": 41.7,
+      "teams": [
+        {
+          "team": 0,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.3796,
+          "checkpoints": [
+            {
+              "count": [
+                78,
+                63
+              ],
+              "gauge": 15,
+              "assumedSingleRiderDwellSec": 7.5,
+              "modelArrivalSec": 8.592,
+              "modelClearSec": 16.092
+            },
+            {
+              "count": [
+                28,
+                18
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 29.687,
+              "modelClearSec": 34.687
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        },
+        {
+          "team": 1,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.3796,
+          "checkpoints": [
+            {
+              "count": [
+                78,
+                63
+              ],
+              "gauge": 15,
+              "assumedSingleRiderDwellSec": 7.5,
+              "modelArrivalSec": 8.592,
+              "modelClearSec": 16.092
+            },
+            {
+              "count": [
+                28,
+                18
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 29.687,
+              "modelClearSec": 34.687
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        }
+      ]
+    },
+    {
+      "layout": "M20-Y",
+      "stage": "ネギトロ炭鉱",
+      "historicalKOSeconds": 38.62,
+      "teams": [
+        {
+          "team": 0,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.3439,
+          "checkpoints": [
+            {
+              "count": [
+                88,
+                73
+              ],
+              "gauge": 15,
+              "assumedSingleRiderDwellSec": 7.5,
+              "modelArrivalSec": 3.962,
+              "modelClearSec": 11.462
+            },
+            {
+              "count": [
+                41,
+                29
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 22.602,
+              "modelClearSec": 28.602
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        },
+        {
+          "team": 1,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.3439,
+          "checkpoints": [
+            {
+              "count": [
+                88,
+                73
+              ],
+              "gauge": 15,
+              "assumedSingleRiderDwellSec": 7.5,
+              "modelArrivalSec": 3.962,
+              "modelClearSec": 11.462
+            },
+            {
+              "count": [
+                41,
+                29
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 22.602,
+              "modelClearSec": 28.602
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        }
+      ]
+    },
+    {
+      "layout": "M13-Y",
+      "stage": "バイガイ亭",
+      "historicalKOSeconds": 42.58,
+      "teams": [
+        {
+          "team": 0,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.2895,
+          "checkpoints": [
+            {
+              "count": [
+                84,
+                74
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 6.458,
+              "modelClearSec": 11.458
+            },
+            {
+              "count": [
+                58,
+                50
+              ],
+              "gauge": 8,
+              "assumedSingleRiderDwellSec": 4,
+              "modelArrivalSec": 17.918,
+              "modelClearSec": 21.918
+            },
+            {
+              "count": [
+                17,
+                9
+              ],
+              "gauge": 8,
+              "assumedSingleRiderDwellSec": 4,
+              "modelArrivalSec": 34.932,
+              "modelClearSec": 38.932
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        },
+        {
+          "team": 1,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.2895,
+          "checkpoints": [
+            {
+              "count": [
+                84,
+                74
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 6.458,
+              "modelClearSec": 11.458
+            },
+            {
+              "count": [
+                58,
+                50
+              ],
+              "gauge": 8,
+              "assumedSingleRiderDwellSec": 4,
+              "modelArrivalSec": 17.918,
+              "modelClearSec": 21.918
+            },
+            {
+              "count": [
+                17,
+                9
+              ],
+              "gauge": 8,
+              "assumedSingleRiderDwellSec": 4,
+              "modelArrivalSec": 34.932,
+              "modelClearSec": 38.932
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        }
+      ]
+    },
+    {
+      "layout": "M19-Y",
+      "stage": "カジキ空港",
+      "historicalKOSeconds": 45.82,
+      "teams": [
+        {
+          "team": 0,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.2738,
+          "checkpoints": [
+            {
+              "count": [
+                91,
+                77
+              ],
+              "gauge": 14,
+              "assumedSingleRiderDwellSec": 7,
+              "modelArrivalSec": 4.124,
+              "modelClearSec": 11.124
+            },
+            {
+              "count": [
+                49,
+                37
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 23.189,
+              "modelClearSec": 29.189
+            },
+            {
+              "count": [
+                24,
+                14
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 34.864,
+              "modelClearSec": 39.864
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        },
+        {
+          "team": 1,
+          "checkpointMatchHistorical": true,
+          "assumedTravelSpeedWorldPerSec": 3.2738,
+          "checkpoints": [
+            {
+              "count": [
+                91,
+                77
+              ],
+              "gauge": 14,
+              "assumedSingleRiderDwellSec": 7,
+              "modelArrivalSec": 4.124,
+              "modelClearSec": 11.124
+            },
+            {
+              "count": [
+                49,
+                37
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": 23.189,
+              "modelClearSec": 29.189
+            },
+            {
+              "count": [
+                24,
+                14
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": 34.864,
+              "modelClearSec": 39.864
+            }
+          ],
+          "status": "HISTORICAL_CONDITIONAL_MODEL_ONLY"
+        }
+      ]
+    },
+    {
+      "layout": "M11-Y",
+      "stage": "リュウグウターミナル",
+      "historicalKOSeconds": null,
+      "teams": [
+        {
+          "team": 0,
+          "checkpointMatchHistorical": null,
+          "assumedTravelSpeedWorldPerSec": null,
+          "checkpoints": [
+            {
+              "count": [
+                88,
+                76
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            },
+            {
+              "count": [
+                50,
+                38
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            },
+            {
+              "count": [
+                18,
+                9
+              ],
+              "gauge": 9,
+              "assumedSingleRiderDwellSec": 4.5,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            }
+          ],
+          "status": "NO_CALIBRATION"
+        },
+        {
+          "team": 1,
+          "checkpointMatchHistorical": null,
+          "assumedTravelSpeedWorldPerSec": null,
+          "checkpoints": [
+            {
+              "count": [
+                88,
+                76
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            },
+            {
+              "count": [
+                50,
+                38
+              ],
+              "gauge": 12,
+              "assumedSingleRiderDwellSec": 6,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            },
+            {
+              "count": [
+                18,
+                9
+              ],
+              "gauge": 9,
+              "assumedSingleRiderDwellSec": 4.5,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            }
+          ],
+          "status": "NO_CALIBRATION"
+        }
+      ]
+    },
+    {
+      "layout": "M12-Y",
+      "stage": "デカライン高架下",
+      "historicalKOSeconds": null,
+      "teams": [
+        {
+          "team": 0,
+          "checkpointMatchHistorical": null,
+          "assumedTravelSpeedWorldPerSec": null,
+          "checkpoints": [
+            {
+              "count": [
+                81,
+                66
+              ],
+              "gauge": 15,
+              "assumedSingleRiderDwellSec": 7.5,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            },
+            {
+              "count": [
+                37,
+                27
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            }
+          ],
+          "status": "NO_CALIBRATION"
+        },
+        {
+          "team": 1,
+          "checkpointMatchHistorical": null,
+          "assumedTravelSpeedWorldPerSec": null,
+          "checkpoints": [
+            {
+              "count": [
+                81,
+                66
+              ],
+              "gauge": 15,
+              "assumedSingleRiderDwellSec": 7.5,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            },
+            {
+              "count": [
+                37,
+                27
+              ],
+              "gauge": 10,
+              "assumedSingleRiderDwellSec": 5,
+              "modelArrivalSec": null,
+              "modelClearSec": null
+            }
+          ],
+          "status": "NO_CALIBRATION"
+        }
+      ]
+    }
+  ],
+  "rainmaker": {
+    "scope": "Only chord length ranks, not navigable route",
+    "stats": {
+      "teams": 50,
+      "multipleChoices": 34
+    },
+    "rows": [
+      {
+        "layout": "M01-H",
+        "stage": "ユノハナ大渓谷",
+        "team": 0,
+        "alternatives": [
+          {
+            "index": 1,
+            "viaChord3D": 67.706,
+            "startToCPHorizontal": 24.13,
+            "cpToGoalHorizontal": 43.365
+          },
+          {
+            "index": 0,
+            "viaChord3D": 78.365,
+            "startToCPHorizontal": 30.516,
+            "cpToGoalHorizontal": 47.518
+          }
+        ],
+        "ratio": 1.157,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M01-H",
+        "stage": "ユノハナ大渓谷",
+        "team": 1,
+        "alternatives": [
+          {
+            "index": 1,
+            "viaChord3D": 67.706,
+            "startToCPHorizontal": 24.13,
+            "cpToGoalHorizontal": 43.365
+          },
+          {
+            "index": 0,
+            "viaChord3D": 78.365,
+            "startToCPHorizontal": 30.516,
+            "cpToGoalHorizontal": 47.518
+          }
+        ],
+        "ratio": 1.157,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M02-H",
+        "stage": "ゴンズイ地区",
+        "team": 0,
+        "alternatives": [
+          {
+            "index": 1,
+            "viaChord3D": 60.041,
+            "startToCPHorizontal": 29.741,
+            "cpToGoalHorizontal": 30.15
+          },
+          {
+            "index": 0,
+            "viaChord3D": 62.152,
+            "startToCPHorizontal": 37.031,
+            "cpToGoalHorizontal": 24.941
+          }
+        ],
+        "ratio": 1.035,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M02-H",
+        "stage": "ゴンズイ地区",
+        "team": 1,
+        "alternatives": [
+          {
+            "index": 1,
+            "viaChord3D": 60.041,
+            "startToCPHorizontal": 29.741,
+            "cpToGoalHorizontal": 30.15
+          },
+          {
+            "index": 0,
+            "viaChord3D": 62.152,
+            "startToCPHorizontal": 37.031,
+            "cpToGoalHorizontal": 24.941
+          }
+        ],
+        "ratio": 1.035,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M03-H",
+        "stage": "ヤガラ市場",
+        "team": 0,
+        "alternatives": [
+          {
+            "index": 1,
+            "viaChord3D": 55.618,
+            "startToCPHorizontal": 27,
+            "cpToGoalHorizontal": 28.46
+          },
+          {
+            "index": 0,
+            "viaChord3D": 68.655,
+            "startToCPHorizontal": 32.222,
+            "cpToGoalHorizontal": 35.795
+          }
+        ],
+        "ratio": 1.234,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M03-H",
+        "stage": "ヤガラ市場",
+        "team": 1,
+        "alternatives": [
+          {
+            "index": 1,
+            "viaChord3D": 55.618,
+            "startToCPHorizontal": 27,
+            "cpToGoalHorizontal": 28.46
+          },
+          {
+            "index": 0,
+            "viaChord3D": 68.655,
+            "startToCPHorizontal": 32.222,
+            "cpToGoalHorizontal": 35.795
+          }
+        ],
+        "ratio": 1.234,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M04-H",
+        "stage": "マテガイ放水路",
+        "team": 0,
+        "alternatives": [
+          {
+            "index": 1,
+            "viaChord3D": 56.43,
+            "startToCPHorizontal": 26.613,
+            "cpToGoalHorizontal": 29.476
+          },
+          {
+            "index": 0,
+            "viaChord3D": 85.008,
+            "startToCPHorizontal": 47.802,
+            "cpToGoalHorizontal": 37.062
+          }
+        ],
+        "ratio": 1.506,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M04-H",
+        "stage": "マテガイ放水路",
+        "team": 1,
+        "alternatives": [
+          {
+            "index": 1,
+            "viaChord3D": 56.43,
+            "startToCPHorizontal": 26.613,
+            "cpToGoalHorizontal": 29.476
+          },
+          {
+            "index": 0,
+            "viaChord3D": 85.008,
+            "startToCPHorizontal": 47.802,
+            "cpToGoalHorizontal": 37.062
+          }
+        ],
+        "ratio": 1.506,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M05-H",
+        "stage": "ナメロウ金属",
+        "team": 0,
+        "alternatives": [
+          {
+            "index": 1,
+            "viaChord3D": 57.894,
+            "startToCPHorizontal": 33.221,
+            "cpToGoalHorizontal": 24.354
+          },
+          {
+            "index": 0,
+            "viaChord3D": 69.376,
+            "startToCPHorizontal": 30,
+            "cpToGoalHorizontal": 38.917
+          }
+        ],
+        "ratio": 1.198,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M05-H",
+        "stage": "ナメロウ金属",
+        "team": 1,
+        "alternatives": [
+          {
+            "index": 1,
+            "viaChord3D": 57.894,
+            "startToCPHorizontal": 33.221,
+            "cpToGoalHorizontal": 24.354
+          },
+          {
+            "index": 0,
+            "viaChord3D": 69.376,
+            "startToCPHorizontal": 30,
+            "cpToGoalHorizontal": 38.917
+          }
+        ],
+        "ratio": 1.198,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M08-H",
+        "stage": "マサバ海峡大橋",
+        "team": 0,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 69.909,
+            "startToCPHorizontal": 16.66,
+            "cpToGoalHorizontal": 52.65
+          }
+        ],
+        "ratio": null,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M08-H",
+        "stage": "マサバ海峡大橋",
+        "team": 1,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 69.909,
+            "startToCPHorizontal": 16.66,
+            "cpToGoalHorizontal": 52.65
+          }
+        ],
+        "ratio": null,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M10-H",
+        "stage": "キンメダイ美術館",
+        "team": 0,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 59.98,
+            "startToCPHorizontal": 18.507,
+            "cpToGoalHorizontal": 41.367
+          }
+        ],
+        "ratio": null,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M10-H",
+        "stage": "キンメダイ美術館",
+        "team": 1,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 59.98,
+            "startToCPHorizontal": 18.507,
+            "cpToGoalHorizontal": 41.367
+          }
+        ],
+        "ratio": null,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M15-H",
+        "stage": "マヒマヒリゾート＆スパ",
+        "team": 0,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 54.302,
+            "startToCPHorizontal": 22.122,
+            "cpToGoalHorizontal": 31.584
+          },
+          {
+            "index": 1,
+            "viaChord3D": 57.988,
+            "startToCPHorizontal": 25.807,
+            "cpToGoalHorizontal": 32.137
+          }
+        ],
+        "ratio": 1.068,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M15-H",
+        "stage": "マヒマヒリゾート＆スパ",
+        "team": 1,
+        "alternatives": [
+          {
+            "index": 1,
+            "viaChord3D": 54.302,
+            "startToCPHorizontal": 22.122,
+            "cpToGoalHorizontal": 31.584
+          },
+          {
+            "index": 0,
+            "viaChord3D": 57.988,
+            "startToCPHorizontal": 25.807,
+            "cpToGoalHorizontal": 32.137
+          }
+        ],
+        "ratio": 1.068,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M24-H",
+        "stage": "海女美術大学",
+        "team": 0,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 65.211,
+            "startToCPHorizontal": 18.742,
+            "cpToGoalHorizontal": 45.839
+          }
+        ],
+        "ratio": null,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M24-H",
+        "stage": "海女美術大学",
+        "team": 1,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 65.211,
+            "startToCPHorizontal": 18.742,
+            "cpToGoalHorizontal": 45.839
+          }
+        ],
+        "ratio": null,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M17-H",
+        "stage": "チョウザメ造船",
+        "team": 0,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 66.691,
+            "startToCPHorizontal": 33.015,
+            "cpToGoalHorizontal": 32.202
+          },
+          {
+            "index": 1,
+            "viaChord3D": 74.306,
+            "startToCPHorizontal": 35.711,
+            "cpToGoalHorizontal": 38.422
+          }
+        ],
+        "ratio": 1.114,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M17-H",
+        "stage": "チョウザメ造船",
+        "team": 1,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 66.691,
+            "startToCPHorizontal": 33.015,
+            "cpToGoalHorizontal": 32.202
+          },
+          {
+            "index": 1,
+            "viaChord3D": 74.306,
+            "startToCPHorizontal": 35.711,
+            "cpToGoalHorizontal": 38.422
+          }
+        ],
+        "ratio": 1.114,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M16-H",
+        "stage": "ザトウマーケット",
+        "team": 0,
+        "alternatives": [
+          {
+            "index": 1,
+            "viaChord3D": 62.954,
+            "startToCPHorizontal": 30.301,
+            "cpToGoalHorizontal": 32.367
+          },
+          {
+            "index": 0,
+            "viaChord3D": 68.521,
+            "startToCPHorizontal": 36.865,
+            "cpToGoalHorizontal": 31.655
+          }
+        ],
+        "ratio": 1.088,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M16-H",
+        "stage": "ザトウマーケット",
+        "team": 1,
+        "alternatives": [
+          {
+            "index": 1,
+            "viaChord3D": 62.954,
+            "startToCPHorizontal": 30.301,
+            "cpToGoalHorizontal": 32.367
+          },
+          {
+            "index": 0,
+            "viaChord3D": 68.521,
+            "startToCPHorizontal": 36.865,
+            "cpToGoalHorizontal": 31.655
+          }
+        ],
+        "ratio": 1.088,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M09-H",
+        "stage": "スメーシーワールド",
+        "team": 0,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 63.757,
+            "startToCPHorizontal": 35.004,
+            "cpToGoalHorizontal": 28.352
+          },
+          {
+            "index": 1,
+            "viaChord3D": 69.186,
+            "startToCPHorizontal": 33.948,
+            "cpToGoalHorizontal": 34.872
+          }
+        ],
+        "ratio": 1.085,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M09-H",
+        "stage": "スメーシーワールド",
+        "team": 1,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 63.757,
+            "startToCPHorizontal": 35.004,
+            "cpToGoalHorizontal": 28.352
+          },
+          {
+            "index": 1,
+            "viaChord3D": 69.186,
+            "startToCPHorizontal": 33.948,
+            "cpToGoalHorizontal": 34.872
+          }
+        ],
+        "ratio": 1.085,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M07-H",
+        "stage": "ヒラメが丘団地",
+        "team": 0,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 65.912,
+            "startToCPHorizontal": 25.896,
+            "cpToGoalHorizontal": 38.692
+          },
+          {
+            "index": 1,
+            "viaChord3D": 77.641,
+            "startToCPHorizontal": 36.724,
+            "cpToGoalHorizontal": 40.753
+          }
+        ],
+        "ratio": 1.178,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M07-H",
+        "stage": "ヒラメが丘団地",
+        "team": 1,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 65.912,
+            "startToCPHorizontal": 25.896,
+            "cpToGoalHorizontal": 38.692
+          },
+          {
+            "index": 1,
+            "viaChord3D": 77.641,
+            "startToCPHorizontal": 36.724,
+            "cpToGoalHorizontal": 40.753
+          }
+        ],
+        "ratio": 1.178,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M06-H",
+        "stage": "クサヤ温泉",
+        "team": 0,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 74.361,
+            "startToCPHorizontal": 20.252,
+            "cpToGoalHorizontal": 53.316
+          }
+        ],
+        "ratio": null,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M06-H",
+        "stage": "クサヤ温泉",
+        "team": 1,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 74.361,
+            "startToCPHorizontal": 20.252,
+            "cpToGoalHorizontal": 53.316
+          }
+        ],
+        "ratio": null,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M18-H",
+        "stage": "マンタマリア号",
+        "team": 0,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 64.645,
+            "startToCPHorizontal": 26.059,
+            "cpToGoalHorizontal": 36.995
+          },
+          {
+            "index": 1,
+            "viaChord3D": 65.453,
+            "startToCPHorizontal": 29.053,
+            "cpToGoalHorizontal": 35.442
+          }
+        ],
+        "ratio": 1.012,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M18-H",
+        "stage": "マンタマリア号",
+        "team": 1,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 64.645,
+            "startToCPHorizontal": 26.059,
+            "cpToGoalHorizontal": 36.995
+          },
+          {
+            "index": 1,
+            "viaChord3D": 65.453,
+            "startToCPHorizontal": 29.053,
+            "cpToGoalHorizontal": 35.442
+          }
+        ],
+        "ratio": 1.012,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M14-H",
+        "stage": "ナンプラー遺跡",
+        "team": 0,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 63.474,
+            "startToCPHorizontal": 18.783,
+            "cpToGoalHorizontal": 44.403
+          }
+        ],
+        "ratio": null,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M14-H",
+        "stage": "ナンプラー遺跡",
+        "team": 1,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 63.474,
+            "startToCPHorizontal": 18.783,
+            "cpToGoalHorizontal": 44.403
+          }
+        ],
+        "ratio": null,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M25-H",
+        "stage": "コンブトラック",
+        "team": 0,
+        "alternatives": [
+          {
+            "index": 1,
+            "viaChord3D": 66.851,
+            "startToCPHorizontal": 36.007,
+            "cpToGoalHorizontal": 30.698
+          },
+          {
+            "index": 0,
+            "viaChord3D": 82.717,
+            "startToCPHorizontal": 33.526,
+            "cpToGoalHorizontal": 49.099
+          }
+        ],
+        "ratio": 1.237,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M25-H",
+        "stage": "コンブトラック",
+        "team": 1,
+        "alternatives": [
+          {
+            "index": 1,
+            "viaChord3D": 66.851,
+            "startToCPHorizontal": 36.007,
+            "cpToGoalHorizontal": 30.698
+          },
+          {
+            "index": 0,
+            "viaChord3D": 82.717,
+            "startToCPHorizontal": 33.526,
+            "cpToGoalHorizontal": 49.099
+          }
+        ],
+        "ratio": 1.237,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M21-H",
+        "stage": "タラポートショッピングパーク",
+        "team": 0,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 67.193,
+            "startToCPHorizontal": 29.411,
+            "cpToGoalHorizontal": 37.752
+          }
+        ],
+        "ratio": null,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M21-H",
+        "stage": "タラポートショッピングパーク",
+        "team": 1,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 67.193,
+            "startToCPHorizontal": 29.411,
+            "cpToGoalHorizontal": 37.752
+          }
+        ],
+        "ratio": null,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M22-H",
+        "stage": "タカアシ経済特区",
+        "team": 0,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 65.465,
+            "startToCPHorizontal": 26.575,
+            "cpToGoalHorizontal": 37.407
+          },
+          {
+            "index": 1,
+            "viaChord3D": 69.212,
+            "startToCPHorizontal": 30.336,
+            "cpToGoalHorizontal": 38.108
+          }
+        ],
+        "ratio": 1.057,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M22-H",
+        "stage": "タカアシ経済特区",
+        "team": 1,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 65.465,
+            "startToCPHorizontal": 26.575,
+            "cpToGoalHorizontal": 37.407
+          },
+          {
+            "index": 1,
+            "viaChord3D": 69.212,
+            "startToCPHorizontal": 30.336,
+            "cpToGoalHorizontal": 38.108
+          }
+        ],
+        "ratio": 1.057,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M23-H",
+        "stage": "オヒョウ海運",
+        "team": 0,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 50.857,
+            "startToCPHorizontal": 26.501,
+            "cpToGoalHorizontal": 24.313
+          },
+          {
+            "index": 1,
+            "viaChord3D": 65.156,
+            "startToCPHorizontal": 40.746,
+            "cpToGoalHorizontal": 23.975
+          }
+        ],
+        "ratio": 1.281,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M23-H",
+        "stage": "オヒョウ海運",
+        "team": 1,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 50.857,
+            "startToCPHorizontal": 26.501,
+            "cpToGoalHorizontal": 24.313
+          },
+          {
+            "index": 1,
+            "viaChord3D": 65.156,
+            "startToCPHorizontal": 40.746,
+            "cpToGoalHorizontal": 23.975
+          }
+        ],
+        "ratio": 1.281,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M20-H",
+        "stage": "ネギトロ炭鉱",
+        "team": 0,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 67.911,
+            "startToCPHorizontal": 21.303,
+            "cpToGoalHorizontal": 45.517
+          },
+          {
+            "index": 1,
+            "viaChord3D": 75.119,
+            "startToCPHorizontal": 36.781,
+            "cpToGoalHorizontal": 37.132
+          }
+        ],
+        "ratio": 1.106,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M20-H",
+        "stage": "ネギトロ炭鉱",
+        "team": 1,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 67.911,
+            "startToCPHorizontal": 21.303,
+            "cpToGoalHorizontal": 45.517
+          },
+          {
+            "index": 1,
+            "viaChord3D": 75.119,
+            "startToCPHorizontal": 36.781,
+            "cpToGoalHorizontal": 37.132
+          }
+        ],
+        "ratio": 1.106,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M13-H",
+        "stage": "バイガイ亭",
+        "team": 0,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 61.848,
+            "startToCPHorizontal": 21.617,
+            "cpToGoalHorizontal": 39.314
+          },
+          {
+            "index": 1,
+            "viaChord3D": 65.413,
+            "startToCPHorizontal": 22.209,
+            "cpToGoalHorizontal": 42.753
+          }
+        ],
+        "ratio": 1.058,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M13-H",
+        "stage": "バイガイ亭",
+        "team": 1,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 61.848,
+            "startToCPHorizontal": 21.617,
+            "cpToGoalHorizontal": 39.314
+          },
+          {
+            "index": 1,
+            "viaChord3D": 65.413,
+            "startToCPHorizontal": 22.209,
+            "cpToGoalHorizontal": 42.753
+          }
+        ],
+        "ratio": 1.058,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M19-H",
+        "stage": "カジキ空港",
+        "team": 0,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 59.371,
+            "startToCPHorizontal": 17.028,
+            "cpToGoalHorizontal": 41.915
+          }
+        ],
+        "ratio": null,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M19-H",
+        "stage": "カジキ空港",
+        "team": 1,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 59.371,
+            "startToCPHorizontal": 17.028,
+            "cpToGoalHorizontal": 41.915
+          }
+        ],
+        "ratio": null,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M11-H",
+        "stage": "リュウグウターミナル",
+        "team": 0,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 70.639,
+            "startToCPHorizontal": 29.742,
+            "cpToGoalHorizontal": 40.455
+          },
+          {
+            "index": 1,
+            "viaChord3D": 75.608,
+            "startToCPHorizontal": 22.696,
+            "cpToGoalHorizontal": 51.94
+          }
+        ],
+        "ratio": 1.07,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M11-H",
+        "stage": "リュウグウターミナル",
+        "team": 1,
+        "alternatives": [
+          {
+            "index": 1,
+            "viaChord3D": 70.639,
+            "startToCPHorizontal": 29.742,
+            "cpToGoalHorizontal": 40.455
+          },
+          {
+            "index": 0,
+            "viaChord3D": 75.608,
+            "startToCPHorizontal": 22.696,
+            "cpToGoalHorizontal": 51.94
+          }
+        ],
+        "ratio": 1.07,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M12-H",
+        "stage": "デカライン高架下",
+        "team": 0,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 70.101,
+            "startToCPHorizontal": 24.373,
+            "cpToGoalHorizontal": 44.978
+          }
+        ],
+        "ratio": null,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      },
+      {
+        "layout": "M12-H",
+        "stage": "デカライン高架下",
+        "team": 1,
+        "alternatives": [
+          {
+            "index": 0,
+            "viaChord3D": 70.101,
+            "startToCPHorizontal": 24.373,
+            "cpToGoalHorizontal": 44.978
+          }
+        ],
+        "ratio": null,
+        "status": "DISTANCE_RANK_ONLY_NOT_ROUTE"
+      }
+    ]
+  }
+}
