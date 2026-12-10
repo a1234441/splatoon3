@@ -1,6 +1,6 @@
 {
   "version": 48,
-  "scope": "Structural mapping only; preserve v44 dispositions, evidence and scope. No empirical promotion. Multiple nodes possible.",
+  "scope": "Structural mapping only; preserve v44 dispositions, evidence and scope. Excluded self-operation and archived originals never enter operational flow. No empirical promotion. Multiple nodes possible.",
   "sourceBlob": "1622ecd0c502d8191bc4311b91d0e2a9513af6a1",
   "nodes": {
     "G": "goal and deadline",
@@ -111,13 +111,13 @@
     ]
   },
   "counts": {
-    "G": 360,
-    "I": 316,
-    "A": 409,
-    "U": 142,
-    "R": 39,
-    "O": 70,
-    "S": 25
+    "G": 359,
+    "I": 310,
+    "A": 403,
+    "U": 139,
+    "R": 38,
+    "S": 35,
+    "O": 70
   },
   "records": [
     {
@@ -1007,8 +1007,7 @@
       "disposition": "EXCLUDE_SELF_OPERATION",
       "reviewPath": "research/rule-evidence-audit-v28.json",
       "flow_nodes": [
-        "R",
-        "G"
+        "S"
       ],
       "vod_status": "NOT_INDIVIDUALLY_VERIFIED"
     },
@@ -2350,8 +2349,7 @@
       "disposition": "EXCLUDE_SELF_OPERATION",
       "reviewPath": "research/rule-evidence-audit-v28.json",
       "flow_nodes": [
-        "A",
-        "I"
+        "S"
       ],
       "vod_status": "NOT_INDIVIDUALLY_VERIFIED"
     },
@@ -2364,8 +2362,7 @@
       "disposition": "EXCLUDE_SELF_OPERATION",
       "reviewPath": "research/rule-evidence-audit-v28.json",
       "flow_nodes": [
-        "A",
-        "I"
+        "S"
       ],
       "vod_status": "NOT_INDIVIDUALLY_VERIFIED"
     },
@@ -2378,8 +2375,7 @@
       "disposition": "EXCLUDE_SELF_OPERATION",
       "reviewPath": "research/rule-evidence-audit-v28.json",
       "flow_nodes": [
-        "A",
-        "I"
+        "S"
       ],
       "vod_status": "NOT_INDIVIDUALLY_VERIFIED"
     },
@@ -3232,8 +3228,7 @@
       "disposition": "EXCLUDE_SELF_OPERATION",
       "reviewPath": "research/rule-evidence-audit-v28.json",
       "flow_nodes": [
-        "A",
-        "I"
+        "S"
       ],
       "vod_status": "NOT_INDIVIDUALLY_VERIFIED"
     },
@@ -5136,8 +5131,7 @@
       "disposition": "EXCLUDE_SELF_OPERATION",
       "reviewPath": "research/rule-evidence-audit-v29.json",
       "flow_nodes": [
-        "A",
-        "I"
+        "S"
       ],
       "vod_status": "NOT_INDIVIDUALLY_VERIFIED"
     },
@@ -5262,8 +5256,7 @@
       "disposition": "EXCLUDE_SELF_OPERATION",
       "reviewPath": "research/rule-evidence-audit-v29.json",
       "flow_nodes": [
-        "A",
-        "I"
+        "S"
       ],
       "vod_status": "NOT_INDIVIDUALLY_VERIFIED"
     },
@@ -5962,7 +5955,7 @@
       "disposition": "EXCLUDE_SELF_OPERATION",
       "reviewPath": "research/rule-evidence-audit-v24.json",
       "flow_nodes": [
-        "U"
+        "S"
       ],
       "vod_status": "NOT_INDIVIDUALLY_VERIFIED"
     },
@@ -6053,7 +6046,7 @@
       "disposition": "EXCLUDE_SELF_OPERATION",
       "reviewPath": "research/rule-evidence-audit-v24.json",
       "flow_nodes": [
-        "U"
+        "S"
       ],
       "vod_status": "NOT_INDIVIDUALLY_VERIFIED"
     },
@@ -6105,7 +6098,7 @@
       "disposition": "EXCLUDE_SELF_OPERATION",
       "reviewPath": "research/rule-evidence-audit-v24.json",
       "flow_nodes": [
-        "U"
+        "S"
       ],
       "vod_status": "NOT_INDIVIDUALLY_VERIFIED"
     },
